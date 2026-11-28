@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-28T18:18:50+00:00",
+  "checked_at": "2026-11-28T23:47:32+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,7 +19,7 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "mexico": {
       "ok": true,
@@ -34,7 +34,7 @@
     "europa": {
       "ok": true,
       "error": null,
-      "count": 7
+      "count": 10
     },
     "global": {
       "ok": true,
@@ -43,6 +43,37 @@
     }
   },
   "items": [
+    {
+      "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53cl9rVHpLVVdOa0NkVTJRVVdGb1VOYm9ZV1N4SFJJUjM5UW5kSlBUUmJGSEpPTjNlNG9OX2gtUm9nODhoWUdUY1RNNnhxZlh6X1Jadkowcl94MjY2cFE?oc=5",
+      "published_at": "2026-11-28T23:14:55+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT19Hd2hkcmE0VHpmalE3RTlNVVoxS05YcGFKUVdlVkRxR0Rwam1PT2NHdlNNdjFKUTdVSGw5Yk01ZC1PTDFJQjBlX1U2X0Y4OFJia2xweTJvTnRHNnc3R3I5TmJDdkFKUzdVNDBkSVVNVXJWQ3M2eXdPVGpUMW1ZWUNmOFlEV1lSR3dqbTJWNC1MRTAyOHQxc3dwbXRSeEpZd0s4OVVsbkZFYXJZ?oc=5",
+      "published_at": "2026-11-28T20:58:29+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "CSS recibirá 2.4 millones de tabletas de irbesartán y otros 42 medicamentos en diciembre",
+      "publisher": "La Estrella de Panamá",
+      "publisher_url": "https://www.laestrella.com.pa",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPakpuckJ5cmRUVlFoNEI3cTNtX3pBMm54RDJWRjQwYTN2XzNyVVdvNU10a3BPRWNRR2xsR0FpSkhRZkx2eDdIMVRLTzdJeHFDbDhIYTk4U2FWNV9PVlZIVlZTUTB3TENlaE4zb01wSWkwRjNPZHRHTkotY1ZTcVhLLUJBM0lsT0JOVHhmNFJkTDZLUEtTUVhVcnFMS2lPanYwTVhVY2dOelJHeEhIVVpVTnlyRmx2NWh2anlaUkw1M3AtLUkyMWIwdnJNc0tFYkJJNl9xWUhQR3hWaGZi0gHiAUFVX3lxTE1veUQ5cFdkbmdNdFJjY2hxdW5uN2xsZU9vTVFwb2ZkckRwaXVPdXRGWWFoV211NnhzUU1ETUFfZkEyU056bE1HSEZTMG53b0U2QWJrTzROck9pZlZabDlPOW1QLV95ZjFiQjBqY2xBQ2ZZQ3RydEJ1WGNNZjc3UjZKSUVkRjF4MDNHWlRza25GY0pXVHJCbEJGQ0xseXMxX3A4REVuWmtzSWNNa2Z1WmFXZmZxUHZ1VU0yZmFTUHFtaFZTcFVLNElUb1dJT2FSalpYOTBYdW9WQS05WnZCQkNaUHc?oc=5",
+      "published_at": "2026-11-28T20:42:41+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
     {
       "title": "Una planta emparentada el tabaco permite crear fármaco usado en quimioterapia",
       "publisher": "Forbes México",
@@ -81,17 +112,6 @@
       "published_at": "2026-11-28T16:12:59+00:00",
       "regions": [
         "europa"
-      ]
-    },
-    {
-      "title": "Mexico Took Down a Top Drug Kingpin. Can It Dismantle His Cartel?",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTE3aHliRkxuTkV1MXB3TG1VVkc1TnlhWUZnZ29oX3RtRXpxY0taMGt0ZnRwX3VycGg2QW1ndWkwMEM0ZjlVYUFhcjZCcHBISEFSNmdWVkdvNnRNS1dQcF9mQ3E2TDQtbnNsQjJjTVBuOG5LY2ZkTTJZZ25GS19Jdnp5NmpablRRcFJrdm93SnZmdDFnemxiRzZfNHhMbW5WeHc3eUNzd0hVenc?oc=5",
-      "published_at": "2026-11-28T15:02:38+00:00",
-      "regions": [
-        "global",
-        "usa"
       ]
     },
     {

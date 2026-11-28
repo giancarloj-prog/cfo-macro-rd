@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-28T18:18:49+00:00",
+  "checked_at": "2026-11-28T23:47:31+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "finance": {
       "ok": true,
@@ -53,7 +53,7 @@
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "economist_jaime": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 6
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,55 @@
     }
   },
   "items": [
+    {
+      "title": "Andy-Dauhajre-foro-economico-eldinero",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGQtYk9TemFqZkVwa1RPNGVYQ2puRXB0ODRJMENNNnQ2VUVvQ0VDWUdSMzNGdVJ6UzVKakZUUlItU3drYTVOb25NZWpXdlcyLXpEY2xvOXgtZjIzOFVUV0djNXJ5enpSSGhjTDg2bzUxQzRHa2UxdFlxUkRiZDNONGh4WGNtdHU4VnZpYkFfR1N4bV9DekFwSlg4RmpURnJQSFQ5TTFXZUxxR0hwOWx0S0ExcGlaaHAzU0xESGdtM1V6bjczLTE1aV9TQnR4ZDlyX3Fr?oc=5",
+      "published_at": "2026-11-28T22:38:57+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "Pedro-Urrutia-foro-economico-eldinero",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcDd5ZGVpRExsSzBaS1Zpb1FjbDdWZWNSZy1mWGE0c0dBWEdXdWRxRHZnQ1ZNYmlub056dVVvel9MckZHTEZ1a3pJX09LUk9sYzk2NHE3bkk5SktKZ1hUaVBtbEt2ZUE2ZW1MV3JCbFg4UFdjZklxamlleVpudVFEYzdCRWFUM0QwckF3bXhKVmNmejdMVlljS21YMnBCc3pmVy1mYWxrakhueU5ESWx5OTlYSXRHS0xxd0gxVk1MV3YwbDRSQy1YNF9KbGtLelR3SFA1YklURHF3Mnp1aG8xd3B6dmstZw?oc=5",
+      "published_at": "2026-11-28T22:38:49+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Raul-Ovalle-foro-economico-eldinero",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2Y3WG1ySGJHYnFjaVZtd3FjaEpVTkhnTFpUei1MZmh5cHpQb1R2Mmc2d015TjRnay1qUXVwZnZfSl8wejBqOXJwMVIyMzU1Qm1NNjFCVlBvcW9pQUJ0Z2JOUThVQk4ySjJudmFybENQLU9hRkZEVE1xZDBFV0cxSEJLa0c4c0pvVXVZZmpuX2lyeElUbjZxUjJWSzBUUENBMzFHbE8wczBmZWdJMDNqRlpBX3lOSFB3TlFVSkM2dm1MWjNrQzRaeDlYSnFhdk9K?oc=5",
+      "published_at": "2026-11-28T22:38:08+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
+      ]
+    },
     {
       "title": "Banco Central con encendido de su árbol y Belén",
       "publisher": "El Dia.com.do",
