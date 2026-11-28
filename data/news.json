@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-28T08:03:13+00:00",
+  "checked_at": "2026-11-28T18:18:50+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,7 +24,7 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 5
     },
     "usa": {
       "ok": true,
@@ -34,15 +34,96 @@
     "europa": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 7
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     }
   },
   "items": [
+    {
+      "title": "Una planta emparentada el tabaco permite crear fármaco usado en quimioterapia",
+      "publisher": "Forbes México",
+      "publisher_url": "https://forbes.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNel94QnhIYWZfNWhLYXB4SzM2Tmp0MVpXV3ptZTZYNU94Sl82SXdmakVESjdHSDRjZ3lEUHp0cmJ5QkVQbS1RQTFmeGhPRk9Vejk0OFBqMTNPMllCdURTUTJUWjY4Y04zVU1hQkw5clhHZklaektUSnhUQnJZX2IxMTN5RFZuQkhWTl9wVDBCUERrY3VaU3pYLWhMT1NFb095Vnc?oc=5",
+      "published_at": "2026-11-28T17:55:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Tailenders | Stop saying ‘Gateway Drug!",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YNjcxdUJWUUNVQm9faHNFeWNuUVBnd2F6OHFta1B0Z2U4eTFSdEdUUFlYOU05dTdVanIzWlFIaXpjbXJmMFNLeEJkWDFPTUg4?oc=5",
+      "published_at": "2026-11-28T17:07:57+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Inicia campaña de vacunación drive thru contra covid-19 e influenza en Guadalupe, NL",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTVQTTNjQ0d0UEQwWmVfRHdXUWFTS0NKbzlRWkFhMGNXRXM3REQ5cGdnVE0xekNxYjlocFNhbnFTbWdlSlBnNmEyaEhFaURfRDJlcHkxT0hyVWFUWThFdUxNT3dTNEZfdGJ5dFpvSzhfR2RaaGd0SUFuU0daVkVkQjFhWEdKNWszVVhSaXpkQUdfUHcweUFrSmVEYkQ1QdIBngFBVV95cUxQcXVEY1dkLXNheHZFTkx0RkJKM0lUX0dsOGhVblhDR1dZTFVCTE92Z2gtNkNNSVA5ZUdLSGxzeTV6dlZRQmlSN3djRVhtQ3hKOW1kOWM2dFYtSEFyZFFUR3BsRlNGbW1TMlVaTzVramlNOU15b0pUTVdweGsxNmczSXJfMzRyUEtIaTRwRVN4WXA3ZzlHeFlyaVVqd3Bidw?oc=5",
+      "published_at": "2026-11-28T16:55:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Stop saying ‘Gateway Drug!'",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83ejM1ZlhuS0ZzUVNxZ2VkZkxOZXZHVFZVbjVJRFdLeGJ1M1JxOG5lcUJmVmlXUzhRY2o1QnVEUEFfVlJKZGpyMTBsTGY0ck5Pek9adg?oc=5",
+      "published_at": "2026-11-28T16:12:59+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Mexico Took Down a Top Drug Kingpin. Can It Dismantle His Cartel?",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTE3aHliRkxuTkV1MXB3TG1VVkc1TnlhWUZnZ29oX3RtRXpxY0taMGt0ZnRwX3VycGg2QW1ndWkwMEM0ZjlVYUFhcjZCcHBISEFSNmdWVkdvNnRNS1dQcF9mQ3E2TDQtbnNsQjJjTVBuOG5LY2ZkTTJZZ25GS19Jdnp5NmpablRRcFJrdm93SnZmdDFnemxiRzZfNHhMbW5WeHc3eUNzd0hVenc?oc=5",
+      "published_at": "2026-11-28T15:02:38+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "IMSS instala módulos drive thru de vacunación invernal en 9 unidades de NL; ¿cuándo y dónde?",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlU4NG5yN0h1VU56YVBvUTM2WVd5TjBZMlEwV3BOeG9XeTZCU1J4UWIwbW84ZkRFbTFINnloR3dFOXJpNExTeVN5ekU4bl80cWc0MjY2aDUwNjExaTd1N3pPWVNWNjdmZUd5UnBxYWtxUDdBWWY0eGh2VDE4Sl91YUJ2bXo1ZTVleklwZTktd005UGRoanphMTBvNXhrd9IBngFBVV95cUxOT282YXBOb3MyVk1Hamh6UkZSandIa1c0RE9xS3EzVjVrYlpWVzhmVnJvblNoTG9WaHgyZDltcU5kUkNpTjRzdU94dzgxZm9IWnBFa0JqT2NYWGI1QkxTSDA4WTJDb2RUbHV6d2Q1VUhmdUFWcGhNQ3I4UUlQbEZBblkycjVoMlVUdTRUQkdPM2l5TldNRURuVEpzUFliZw?oc=5",
+      "published_at": "2026-11-28T14:47:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Proyecto de ley en EU busca facilitar acceso a medicamentos para tratar adicción a opioides",
+      "publisher": "Forbes México",
+      "publisher_url": "https://forbes.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0puN2tiOUVabS1OZ3FIUkNsMkQ2NW54ZV9wRTlkNl8tc3BjNmh4T2MwTDBIX0NSdlREMGVzSlg1a0NQTkhOQnBFdEg3TC1iSGZzVnNEMmx4SUFfdC1vSlZhbmhLSi1MMGd3a0tLcUQwU2U5ZjEtbmJQNDNGcUxlTThnRml0SmhRUTJHU05BbmlYaFlXa0Z6VjBGcjVyM2R1TUVtZ1hMRE5KME9Vd0lXN1NRV0c?oc=5",
+      "published_at": "2026-11-28T14:44:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Pharmacies in England to Prescribe More Medication",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlYkhKaDBZVEw4TzQyQUxpVkdhTkFtdFAySTNrRVZTQ1VZYTJ5QWVkLTlFdTdfbXM2VllpbHhvN0hTNHpzS1VSb1VnNHlfaTByWWVV?oc=5",
+      "published_at": "2026-11-28T07:54:34+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
     {
       "title": "Pharmacies get new power to swap some prescriptions",
       "publisher": "BBC",
@@ -60,18 +141,8 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FT2l3aTNPa3V3OW15RjJoWnd1UnM4RnlibUdtdU94amVkbTRfV045QmwzZ3BfWXRmXzZuSl9fNW1ZMFBHQ2NzSm5Bd1Jpb2cwUmllUV90Y3dQWG00R1E?oc=5",
       "published_at": "2026-11-28T06:00:11+00:00",
       "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT19Hd2hkcmE0VHpmalE3RTlNVVoxS05YcGFKUVdlVkRxR0Rwam1PT2NHdlNNdjFKUTdVSGw5Yk01ZC1PTDFJQjBlX1U2X0Y4OFJia2xweTJvTnRHNnc3R3I5TmJDdkFKUzdVNDBkSVVNVXJWQ3M2eXdPVGpUMW1ZWUNmOFlEV1lSR3dqbTJWNC1MRTAyOHQxc3dwbXRSeEpZd0s4OVVsbkZFYXJZ?oc=5",
-      "published_at": "2026-11-28T05:58:28+00:00",
-      "regions": [
-        "global",
-        "usa"
+        "europa",
+        "global"
       ]
     },
     {
