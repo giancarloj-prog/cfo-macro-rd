@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-29T07:43:30+00:00",
+  "checked_at": "2026-11-29T18:45:56+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "fiscal": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "economist_andy": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 4
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,88 @@
     }
   },
   "items": [
+    {
+      "title": "Los gestores de capital ven a RD en ruta hacia el grado de inversión",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMU1jellLNXl0dUh1QmM2TmdIcnNla1pfcllpWFZHa083MS1oOWtDY01QbG94dTNubjEtejBUa2o5bmx0WU16RWlwT0RCSjdOS2tRX0JrOGl2UVJrbGJkcUgxY2VrcmtUQm1CRThxdHNnbjh1dkNSRjE4aFBQcEg5X0xlYXRZZTNjdzFtd09DRlJGRDBCamVuZnlGcnc3SjM2cFVUaGVIUjVjQ2VfeUpqb29QaDV1UF93OW8wb1hfOENMc19z0gHKAUFVX3lxTE85Wjl5dHRuV2R2WHNWQXQxbEZNQl9oSDhQZ3ExOFpWT0VhbjBvcUJNaU1ja0t0NDB5QV9YODBsQ1B5UlRjZVpQaW1TOEEyb3hBQURGT1JjZzRKVDhZLUJxZ0dKcXlqelBGWks1ZFpHb2tmU0dIV3dIbDFGRk4xQmpxX1JwbGNNcklOOS1rR1NTRWQ4Q3RxYjV0OVZWM0RPNDRSck5YYmljc3AzcEhOS2hFdUtHOGZkR3NrMHExeXVxMk9vRVh0UmQ2Nnc?oc=5",
+      "published_at": "2026-11-29T15:47:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "Valdez Albizu recibe visita de firma estadounidense de banca de inversión",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUi1Wc0JvLWlmZHZyeDdGSDN1cjRyeDR0QTdWcXNLVVZyLTY3TEdLblRCdnltUzFFWTN4WmxvTHJ4MGF3LThxX2d3dlQzZlB6YlE1STVKbXJiWVliN0g1UzZ1enVDeko4WjNJWE1ianRSbGxaS2s5bldRalVOU0hxemhLWl9GQUhVTGJXcGlHSG1hcTRLNWRwcS0xeFJSWUlaVTQyc3F5cTRldl82OTMxTUwxRUpEV0U?oc=5",
+      "published_at": "2026-11-29T12:50:04+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Director de la Escuela de Economía Pucmm considera acertado el consejo de Pepín Corripio respecto a subsidios",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNajlSQ3FBU3FPOVB5Y2RSLTA3djFXNWtDVnk3QUk0TUVUQVJ1Q2JEdFpQcmZibThsSGlKVHpOa1FyWmlwa1kxZDRRZ3d1UGVJOTYzLUtqcnZicVhKYy10VjZXMERNWjZoeFBsckFGR0hhLWlKYmV5X29hNTVTS3pkVl9aTl9iQXJxRll2ckNGYWlOSjk4WkREN3Q2WDBjV1lGX2M5NkpITXI2eHhta3pMa2EwRWlnWElNVl9RZnpwZVpQOXQzUVVidnR6QWpVNFpqeUN5Tjdn?oc=5",
+      "published_at": "2026-11-29T12:49:26+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
+      ]
+    },
+    {
+      "title": "Valdez Albizu recibe la visita de la firma estadounidense de banca de inversión, Oppenheimer Investment Management",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQlI3cUUzTVh1UzRXT0d4OHRLdVBpYjRRLVlhQXFPWHpQR1IweGtLZm14MUFFTUt2WXRGTjZ1bk9uU1huV245YWFjNjlJRTdWSUNSeDh1UUxjYXMzc2MwVWlnMzlGUjdlR2laazdKcF9KR2pIUk5wRU5SbG1URUpmSmdnTXJxR1J5YjI1blByLTM0T3JsdEpaSkRCS3JFOUo1UjdpcHl0WFltTU15V2E3bVJlMUQxOGN5YVU0amV6UjAwR0RWZTJNUmZWSUZUb3luaVJ6LTNjT1pYVExkcVE?oc=5",
+      "published_at": "2026-11-29T12:17:48+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Banco Popular es reconocido como el mejor banco para pymes del Caribe por Global Finance",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWZMM2dFSUxMZGphQmdQSlNBSmdySXZjWEM2QzFMeXJXc1VlV3VGdFIwVkxrSUo5SVl1TjMxcUtFamtpYWhGRmpuTElkSGhnanp6YU5uZGw1TEs1QlVJRzZQOGlOUGltRmVkQ2xiWVZsQTVHQ05ta1lNZVhBS2VhN1VZcGRrTDdhODl3Mk10T3RJUEZzS01BZHBjM21FdWdXYS1EZWhYYkJfbGduUmRJOEFHYTllNGxvd3NEOFRtV1lhUjB4X2N1aEx4RURQVmfSAc8BQVVfeXFMTU1mTDNnRUlMTGRqYUJnUEpTQUpnckl2Y1hDNkMxTHlyV3NVZVd1RnRSMFZMa0lKOUlZdU4zMXFLRWpraWFoRkZqbkxJZEhoZ2p6emFObmRsNUxLNUJVSUc2UDhpTlBpbUZlZENsYllWbEE1R0NObWtZTWVYQUtlYTdVWXBka0w3YTg5dzJNdE90SVBGc0tNQWRwYzNtRXVnV2EtRGVoWGJCX2xnblJkSThBR2E5ZTRsb3dzRDhUbVdZYVIweF9jdWhMeEVEUFZn?oc=5",
+      "published_at": "2026-11-29T12:10:07+00:00",
+      "topics": [
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "finance"
+      ]
+    },
     {
       "title": "Andy-Dauhajre-foro-economico-eldinero",
       "publisher": "Periódico elDinero",

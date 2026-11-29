@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-29T07:43:30+00:00",
+  "checked_at": "2026-11-29T18:45:56+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,43 +12,128 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aeldia.com.do+OR+site%3Aelnuevodiario.com.do+OR+site%3Ahoy.com.do%29++after%3A2026-11-28+before%3A2026-12-01&hl=es-419&gl=DO&ceid=DO%3Aes-419",
       "count": 0
     },
     "centroamerica": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aprensa.com+OR+site%3Alaestrella.com.pa+OR+site%3Alaprensani.com%29++after%3A2026-11-28+before%3A2026-12-01&hl=es-419&gl=MX&ceid=MX%3Aes-419",
       "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 4
     },
     "global": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Abiopharmadive.com%29++after%3A2026-11-28+before%3A2026-12-01&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 6
     }
   },
   "items": [
+    {
+      "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYlZ5MmVQXzBFcjF1LXgxVjZoc0dGTjFtektWRzNVNGhXZ1NzeF9XbEZHWllnUGRlNHp0QVJjSGdPZ2ZIckVLa1ZFUVlXTlNMOXNTdHBjenJkUU9Da1pkMG1KRmlNczktOUpTa05QLXNKMmJBQ3RTQnN2TnhEYThTbDFFdWVVMk5xVkp0d2RfZnpha1hfa3VQRUdHRW5lZXg4N1NNU0ZlMDF5aUNGU245Vmg4SHg1clg2bzJoNVFpdGZ6UEZpMEU4QkRhemc4SFNoSmRFRHpJbGxiQlRZWkUxVFJWaXh4TklUd3BqcWp3?oc=5",
+      "published_at": "2026-11-29T17:30:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "IMSS innovará con máquinas despachadoras para surtir medicamentos contra diabetes e hipertensión: así funciona",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjVISnV2OU1tN2NLeWlabjctVExVQURfTXZ3ZTA5a25YdHZha1c1dU1Pc2pIZkVORU9FaXl2d1NzcW5CUFlwMnY4Mlp6cV9sTk16SldQVkNoQ2hta1VYWTBoQUhKdmZLTjQ5ZHRUYk1DVVI5MlZnTTVpdHVQem1kQjJxVDFzWHRQd3J4dm5Zb9IBjwFBVV95cUxPMkpkWEtBUUl0V0c2c2hQbmQ0QnpQaHZZbGNpdWF6TW1UaFlwbTRIa3Z1RXF4WWNhQjd4OHdLZWZzTDJZYnFVT2NDSllXQ0psTm9yc3l5b1JFWXJ2bkg5VWFSNXBUNmRyNm04cGsxSGR1X2pPQnZsajJlZzFWX3RkVXNwTFowTEthQW5CZDlwZw?oc=5",
+      "published_at": "2026-11-29T17:29:57+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Acuden a módulos drive thru del IMSS para vacunación; ¿cuáles dosis aplican y en qué horario?",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVRMNXhoUERWRjFCdTNobnJzUHVZUXF5aDlRdm1Vc3VGSXM0aEFFX3VHdDBfTXRWMFg4Ql9FYWtuTU9TdkUtTFZfLXNMOVMtcHNXdzhpNFAwLWF4ZXBiRkZfeGZ0RktVZU9vYmJfT1d6VzlFcXRzaHJSbmN4N3BiLTNIWlpiWWx1V3JDbXl3ZnV6MkdzR0tEZDMyT1podTN3aHFjd9IBpAFBVV95cUxPN2QtV0tZdGtMOFpNNUVLdlNEak1SNGN6bEhnTm9kTmMtN3FXRllnMk8zNzMyT2M1bnk2ZVRyM05WOW90a3dZUjNycnZndkFkcWJGS3lkaGROZGVwbUR5bkNVTkNRc01zTXdWcTYtZFJfRnFha092NldEal9hYklQb0ticlRMTC1SU0xQWHJmd1lBWmVVdUlIVUJZbkwxcUlmZi1jTw?oc=5",
+      "published_at": "2026-11-29T16:51:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Duterte to stand trial at ICC over deadly drug war",
+      "publisher": "DW.com",
+      "publisher_url": "https://p.dw.com",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBLbmNVYUpMRS1ZRjVyWnZCWDBBR3RsWjUzdExFZ0RzSU1PbWVSY1lITFFqT2VFZzJqRGVRTg?oc=5",
+      "published_at": "2026-11-29T16:10:14+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "GE HealthCare's icometrix aims to advance multiple sclerosis assessment and tumor segmentation with U.S. FDA 510(k) submission of expanded icobrain capabilities – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjdhLVBJcnNrQ2dGNU8zYm1KWXZ2T3N2amNZb2FDdWt2NjBzeWEwcWdQalFrYlQzTWdXT1R1cmJabG1WMmlJbDNtS2tjb0xvUG5jUXRqUDF5dTFVanBDUVd4S21Zbzd4dWpmTU80QS1ZY1A3UFhkeWlCMEJ6Y3dodnltMG5McmN2YWRsQjVQUW1RVW5WYnA4QzFlTU5wM2NYTEtneW1n?oc=5",
+      "published_at": "2026-11-29T13:00:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkhEMlJvcmdYRzhCNzNlVGQyN0oza1dOWVF2UkdLY3NsTmFOUm5oNWd4ZE1CSlpMR3JSU1J0a0U1MkxvNUtNZDJYUmNDM1lScjJLTEZqbFBVaG04b040RE54ZGdlbFUxZ05GV2NkR3BNcDFSb0pzT2RrOHpWODhPam9TQ0VyM1owT2phLW8yaEthbXpvYUJMTzV2dWxlWmlGQnNabkdGblQtNko5cmRocQ?oc=5",
+      "published_at": "2026-11-29T10:30:58+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXNBY0I5cDJoTFV5dFZjMmw5cUswRUtuOElKS1JOTEQzR3hKcThFZ2Z5VTc3UHhDTm1ta0xidE9fNVFROENUTVJoQmM5WmxFdkUxd0d5SE9IaEZ6cmlRelNyTmtocVkzS3BWYWdLdFpEZ0Y1bDZiMlNvYVlWNFhaUlQ0WHFzRU9WbktZRGw0MU12NU9ua0FqVklraGlCSzUtVzgtemdn?oc=5",
+      "published_at": "2026-11-29T10:30:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
     {
       "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
       "publisher": "AP News",
       "publisher_url": "https://apnews.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
-      "published_at": "2026-11-29T04:00:00+00:00",
+      "published_at": "2026-11-29T06:32:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "With flu season in full swing, vaccine makers GSK, CSL Sequiris and Sanofi take a shot at boosting US uptake",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlBicnRsU2dPVU9XMVQ1V05BanRTNVZzRnZaRldRTTRMd2d1aVhobDZURVBZdV95MTRCR2VLTS0tbVlqQ2ZwcHpUSnVPS2dWdU92U2hENkFQZWxkMjkxcklCNEM4S3B6dElsbld3SjFCX0Z1R3BMSmo4aUszZlFidWFId19uX2xYRWxhaDBXa0pabVN3U0M4dXcxdW8yR2VLSzNfSy1heHp2UnRJUTVlM1JSM0lnZnpyOU1qTFJrNlV0Rm8?oc=5",
+      "published_at": "2026-11-29T06:00:00+00:00",
       "regions": [
         "global",
         "usa"
