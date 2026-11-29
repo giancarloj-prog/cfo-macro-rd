@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-28T23:47:31+00:00",
+  "checked_at": "2026-11-29T07:43:30+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "fiscal": {
       "ok": true,
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "finance": {
       "ok": true,
@@ -100,21 +100,6 @@
       ]
     },
     {
-      "title": "Pedro-Urrutia-foro-economico-eldinero",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcDd5ZGVpRExsSzBaS1Zpb1FjbDdWZWNSZy1mWGE0c0dBWEdXdWRxRHZnQ1ZNYmlub056dVVvel9MckZHTEZ1a3pJX09LUk9sYzk2NHE3bkk5SktKZ1hUaVBtbEt2ZUE2ZW1MV3JCbFg4UFdjZklxamlleVpudVFEYzdCRWFUM0QwckF3bXhKVmNmejdMVlljS21YMnBCc3pmVy1mYWxrakhueU5ESWx5OTlYSXRHS0xxd0gxVk1MV3YwbDRSQy1YNF9KbGtLelR3SFA1YklURHF3Mnp1aG8xd3B6dmstZw?oc=5",
-      "published_at": "2026-11-28T22:38:49+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
       "title": "Raul-Ovalle-foro-economico-eldinero",
       "publisher": "Periódico elDinero",
       "publisher_url": "https://eldinero.com.do",
@@ -129,37 +114,6 @@
       "economist_match": "search",
       "searches": [
         "economist_raul"
-      ]
-    },
-    {
-      "title": "Banco Central con encendido de su árbol y Belén",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fd3Z4YTA3TTBjRW5MLVN1bEZLTVNOeTFaTkw3dWZacE5rdjdWMlpZenB5d1hPYWlGNUQ2OXBQb1NZUURRbEV2XzR0VXZqUUd0Wk1EaHRWbDFIbUI5aU9fUy1aVldDbXFqTlZKSUVjdGx4WDdiRWZiaA?oc=5",
-      "published_at": "2026-11-28T04:02:00+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Director de la DGII aboga por ampliar plazo de facturación electrónica",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaU1PMVRETlM2elFlSFhPaVdGNWJnQ3BVOGJHWjJQZElrYXRlREx5VUZuc3l1WVZBWUxaQmFvOTduVmJOUjRubDViT2NLenRxMHlOTXpJRUpiQ1dkTm91WHVzczV4UGxQMkZaRklvTjhMZVhidnBjc3FNRFFtSmZLbDdYNWF6Q1dPM0RsOXlSc2RBVklCcjdtRGYzR3d2Zm1uSTE2REt1WXpJbkZ3WjFKeTExMm12ZEU4SHJlaVZPQ3JiRmhXT0HSAcsBQVVfeXFMTjNFTTJSQ3hDVzNkcVhNNVdYcUZCS3JqcGJ3RUtsTUVMOUlZQTQ3V1ZJeUR5NEZCQl9IdVZjNFphTVdvLXc2aHRVOEI0QWp1VlYwejlhVWZwRjA1d0cxRXV1QWI3X0dkTnVqeTJTZlhRelJHbkliWnRZbTZYeUo5WXNpUFdYRGZIMlJMY3k3LUlWUUNVT2p1OFgxYVNUeGd0UEJrSGg0Y255QWppU3N2RXE3TGE3XzFiN185X083cndvUC1ONnpseF9rM0E?oc=5",
-      "published_at": "2026-11-28T04:00:00+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
       ]
     },
     {
@@ -220,7 +174,7 @@
       "publisher": "Periódico elDinero",
       "publisher_url": "https://eldinero.com.do",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeW5RTGE1TWpWUnk2RjZFT3hZSEVvSHR6ZnBrZ2cxeFRuc3pxU2Ridk1WWHdVZjlCQ1c0cWc3d1dBYmtPRFJ2ZGtUbTcxQ21lbzJjTDd1N2U4bzdQV000N091dVFXTzVGQVVLaDIwaGstXzA3Q1JzWUhFS2pnTUdUdGtaekxabXFjMDh4Y0NsbDU3U0FINzRuSHBkUnlZbVAycElvT3FZYjdzMFNwcEkxRlpKWDEwTnJCQmR2S1k0akJIUEI4d1RQdlF3RVAxa2kxN3gxNk43b05icDRmTnoyc3N4MU53Zw?oc=5",
-      "published_at": "2026-11-26T07:18:47+00:00",
+      "published_at": "2026-11-26T08:00:00+00:00",
       "topics": [
         "opinion"
       ],
@@ -321,23 +275,6 @@
       "economist_match": "search",
       "searches": [
         "economist_andy"
-      ]
-    },
-    {
-      "title": "La caída del rey Midas",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnhIa1I2LVdzS3otRE9idVItczdmSEdZc01QcWVySmM4UE5DdEpUODU0bXpVb180UTBvNmNfbUFwRFlMdWhlX1hwM3ZyOEtzQjhLdGVBQ2cyZ01FZ3E0OElmR2F5ZHU2eTFzUUlSVjNqWkFOcmhqQVczVjZVbl9WMUlFaVh1eUdjejVuS0hzVU1JcGPSAZgBQVVfeXFMTVFlR1oxU21qVi12VHpXV21SRGJNM2JSc2xkdHdoMVplYWczbzE4cUhnVklUNUR4WXg2WmpIZDc2cWxWdEl4bWNsMzBDYkdJMkN0ZW1fM3BxY0VMS0dwSzZsS244ZFo0QnRsSkt4VDVzbkhVQ1RjWTFtWGRxenRQa0JKaVl1N0lJdVdHc2lxeFByb1c2NGplaVg?oc=5",
-      "published_at": "2026-11-23T03:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "jaime"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_jaime"
       ]
     }
   ],

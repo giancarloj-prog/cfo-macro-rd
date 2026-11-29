@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-28T23:47:32+00:00",
+  "checked_at": "2026-11-29T07:43:30+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,12 +19,12 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 0
     },
     "usa": {
       "ok": true,
@@ -34,145 +34,24 @@
     "europa": {
       "ok": true,
       "error": null,
-      "count": 10
+      "count": 0
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     }
   },
   "items": [
     {
-      "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53cl9rVHpLVVdOa0NkVTJRVVdGb1VOYm9ZV1N4SFJJUjM5UW5kSlBUUmJGSEpPTjNlNG9OX2gtUm9nODhoWUdUY1RNNnhxZlh6X1Jadkowcl94MjY2cFE?oc=5",
-      "published_at": "2026-11-28T23:14:55+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT19Hd2hkcmE0VHpmalE3RTlNVVoxS05YcGFKUVdlVkRxR0Rwam1PT2NHdlNNdjFKUTdVSGw5Yk01ZC1PTDFJQjBlX1U2X0Y4OFJia2xweTJvTnRHNnc3R3I5TmJDdkFKUzdVNDBkSVVNVXJWQ3M2eXdPVGpUMW1ZWUNmOFlEV1lSR3dqbTJWNC1MRTAyOHQxc3dwbXRSeEpZd0s4OVVsbkZFYXJZ?oc=5",
-      "published_at": "2026-11-28T20:58:29+00:00",
+      "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeHJTVjN5UTQ5UUVtVVB6Uml5aUVWeDNwQktGY2Niem5wRlpkbVE3RWhGbnNoa2I2VUlTTldsM0tldjdYNXpTOU10dHp5ZEYzb0RkYkhsWHVrREY4R2wwb2NYaFRiYS02S1d1bkZBdzJ5YnNBWGlpYkVIUkJ4eGpqQkxJOXU2VXhDUG55eDJPS1o2RlpDRDNYRFQzV2FvX0JLbnFxUHR1TnJSYXc?oc=5",
+      "published_at": "2026-11-29T04:00:00+00:00",
       "regions": [
         "global",
         "usa"
-      ]
-    },
-    {
-      "title": "CSS recibirá 2.4 millones de tabletas de irbesartán y otros 42 medicamentos en diciembre",
-      "publisher": "La Estrella de Panamá",
-      "publisher_url": "https://www.laestrella.com.pa",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPakpuckJ5cmRUVlFoNEI3cTNtX3pBMm54RDJWRjQwYTN2XzNyVVdvNU10a3BPRWNRR2xsR0FpSkhRZkx2eDdIMVRLTzdJeHFDbDhIYTk4U2FWNV9PVlZIVlZTUTB3TENlaE4zb01wSWkwRjNPZHRHTkotY1ZTcVhLLUJBM0lsT0JOVHhmNFJkTDZLUEtTUVhVcnFMS2lPanYwTVhVY2dOelJHeEhIVVpVTnlyRmx2NWh2anlaUkw1M3AtLUkyMWIwdnJNc0tFYkJJNl9xWUhQR3hWaGZi0gHiAUFVX3lxTE1veUQ5cFdkbmdNdFJjY2hxdW5uN2xsZU9vTVFwb2ZkckRwaXVPdXRGWWFoV211NnhzUU1ETUFfZkEyU056bE1HSEZTMG53b0U2QWJrTzROck9pZlZabDlPOW1QLV95ZjFiQjBqY2xBQ2ZZQ3RydEJ1WGNNZjc3UjZKSUVkRjF4MDNHWlRza25GY0pXVHJCbEJGQ0xseXMxX3A4REVuWmtzSWNNa2Z1WmFXZmZxUHZ1VU0yZmFTUHFtaFZTcFVLNElUb1dJT2FSalpYOTBYdW9WQS05WnZCQkNaUHc?oc=5",
-      "published_at": "2026-11-28T20:42:41+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "Una planta emparentada el tabaco permite crear fármaco usado en quimioterapia",
-      "publisher": "Forbes México",
-      "publisher_url": "https://forbes.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNel94QnhIYWZfNWhLYXB4SzM2Tmp0MVpXV3ptZTZYNU94Sl82SXdmakVESjdHSDRjZ3lEUHp0cmJ5QkVQbS1RQTFmeGhPRk9Vejk0OFBqMTNPMllCdURTUTJUWjY4Y04zVU1hQkw5clhHZklaektUSnhUQnJZX2IxMTN5RFZuQkhWTl9wVDBCUERrY3VaU3pYLWhMT1NFb095Vnc?oc=5",
-      "published_at": "2026-11-28T17:55:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Tailenders | Stop saying ‘Gateway Drug!",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YNjcxdUJWUUNVQm9faHNFeWNuUVBnd2F6OHFta1B0Z2U4eTFSdEdUUFlYOU05dTdVanIzWlFIaXpjbXJmMFNLeEJkWDFPTUg4?oc=5",
-      "published_at": "2026-11-28T17:07:57+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Inicia campaña de vacunación drive thru contra covid-19 e influenza en Guadalupe, NL",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVTVQTTNjQ0d0UEQwWmVfRHdXUWFTS0NKbzlRWkFhMGNXRXM3REQ5cGdnVE0xekNxYjlocFNhbnFTbWdlSlBnNmEyaEhFaURfRDJlcHkxT0hyVWFUWThFdUxNT3dTNEZfdGJ5dFpvSzhfR2RaaGd0SUFuU0daVkVkQjFhWEdKNWszVVhSaXpkQUdfUHcweUFrSmVEYkQ1QdIBngFBVV95cUxQcXVEY1dkLXNheHZFTkx0RkJKM0lUX0dsOGhVblhDR1dZTFVCTE92Z2gtNkNNSVA5ZUdLSGxzeTV6dlZRQmlSN3djRVhtQ3hKOW1kOWM2dFYtSEFyZFFUR3BsRlNGbW1TMlVaTzVramlNOU15b0pUTVdweGsxNmczSXJfMzRyUEtIaTRwRVN4WXA3ZzlHeFlyaVVqd3Bidw?oc=5",
-      "published_at": "2026-11-28T16:55:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Stop saying ‘Gateway Drug!'",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83ejM1ZlhuS0ZzUVNxZ2VkZkxOZXZHVFZVbjVJRFdLeGJ1M1JxOG5lcUJmVmlXUzhRY2o1QnVEUEFfVlJKZGpyMTBsTGY0ck5Pek9adg?oc=5",
-      "published_at": "2026-11-28T16:12:59+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "IMSS instala módulos drive thru de vacunación invernal en 9 unidades de NL; ¿cuándo y dónde?",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlU4NG5yN0h1VU56YVBvUTM2WVd5TjBZMlEwV3BOeG9XeTZCU1J4UWIwbW84ZkRFbTFINnloR3dFOXJpNExTeVN5ekU4bl80cWc0MjY2aDUwNjExaTd1N3pPWVNWNjdmZUd5UnBxYWtxUDdBWWY0eGh2VDE4Sl91YUJ2bXo1ZTVleklwZTktd005UGRoanphMTBvNXhrd9IBngFBVV95cUxOT282YXBOb3MyVk1Hamh6UkZSandIa1c0RE9xS3EzVjVrYlpWVzhmVnJvblNoTG9WaHgyZDltcU5kUkNpTjRzdU94dzgxZm9IWnBFa0JqT2NYWGI1QkxTSDA4WTJDb2RUbHV6d2Q1VUhmdUFWcGhNQ3I4UUlQbEZBblkycjVoMlVUdTRUQkdPM2l5TldNRURuVEpzUFliZw?oc=5",
-      "published_at": "2026-11-28T14:47:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Proyecto de ley en EU busca facilitar acceso a medicamentos para tratar adicción a opioides",
-      "publisher": "Forbes México",
-      "publisher_url": "https://forbes.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0puN2tiOUVabS1OZ3FIUkNsMkQ2NW54ZV9wRTlkNl8tc3BjNmh4T2MwTDBIX0NSdlREMGVzSlg1a0NQTkhOQnBFdEg3TC1iSGZzVnNEMmx4SUFfdC1vSlZhbmhLSi1MMGd3a0tLcUQwU2U5ZjEtbmJQNDNGcUxlTThnRml0SmhRUTJHU05BbmlYaFlXa0Z6VjBGcjVyM2R1TUVtZ1hMRE5KME9Vd0lXN1NRV0c?oc=5",
-      "published_at": "2026-11-28T14:44:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Pharmacies in England to Prescribe More Medication",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlYkhKaDBZVEw4TzQyQUxpVkdhTkFtdFAySTNrRVZTQ1VZYTJ5QWVkLTlFdTdfbXM2VllpbHhvN0hTNHpzS1VSb1VnNHlfaTByWWVV?oc=5",
-      "published_at": "2026-11-28T07:54:34+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Pharmacies get new power to swap some prescriptions",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xT2tLVmlwQ1BPV1B2NnNOVzhiQnBsUlpOaWJZcUR1YU5MQV9JUnpYU1l2eTdJWktzYUFNUjhVN2Y5dUR4TjlINWJUeFNieTI5RXBtVg?oc=5",
-      "published_at": "2026-11-28T06:38:37+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Pharmacies get new powers to swap prescriptions during shortages",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FT2l3aTNPa3V3OW15RjJoWnd1UnM4RnlibUdtdU94amVkbTRfV045QmwzZ3BfWXRmXzZuSl9fNW1ZMFBHQ2NzSm5Bd1Jpb2cwUmllUV90Y3dQWG00R1E?oc=5",
-      "published_at": "2026-11-28T06:00:11+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Cupón Farmacias del Ahorro: hasta 70% en Noviembre 2026",
-      "publisher": "El Universal",
-      "publisher_url": "https://www.eluniversal.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnI0QTNHaVkxbzBYemh6MWZfVjFvT2prNlU0SS1VVE54UHpiU196eTlBVS1zWk0wM3FNbXhrSWlxLXZLZkVjejZ0allBM2w4SFBlSE9BVEJybUVoYWdtRXJsMFlKYi1VNWtaY3gyVUVJQ0w2cmZIc21fRmxPOTBpRUJB?oc=5",
-      "published_at": "2026-11-28T05:46:24+00:00",
-      "regions": [
-        "mexico"
       ]
     }
   ],
