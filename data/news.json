@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-29T18:45:56+00:00",
+  "checked_at": "2026-11-30T01:25:21+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,46 +12,137 @@
   },
   "source_health": {
     "rd": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aeldia.com.do+OR+site%3Aelnuevodiario.com.do+OR+site%3Ahoy.com.do%29++after%3A2026-11-28+before%3A2026-12-01&hl=es-419&gl=DO&ceid=DO%3Aes-419",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "centroamerica": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aprensa.com+OR+site%3Alaestrella.com.pa+OR+site%3Alaprensani.com%29++after%3A2026-11-28+before%3A2026-12-01&hl=es-419&gl=MX&ceid=MX%3Aes-419",
-      "count": 0
-    },
-    "mexico": {
       "ok": true,
       "error": null,
       "count": 2
     },
+    "mexico": {
+      "ok": true,
+      "error": null,
+      "count": 5
+    },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 5
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 7
     },
     "global": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Abiopharmadive.com%29++after%3A2026-11-28+before%3A2026-12-01&hl=en-US&gl=US&ceid=US%3Aen",
-      "count": 6
+      "ok": true,
+      "error": null,
+      "count": 7
     }
   },
   "items": [
+    {
+      "title": "Exclusive | Bayer Signals Next Pharma Deals Might Target More Midstage Assets",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT19Hd2hkcmE0VHpmalE3RTlNVVoxS05YcGFKUVdlVkRxR0Rwam1PT2NHdlNNdjFKUTdVSGw5Yk01ZC1PTDFJQjBlX1U2X0Y4OFJia2xweTJvTnRHNnc3R3I5TmJDdkFKUzdVNDBkSVVNVXJWQ3M2eXdPVGpUMW1ZWUNmOFlEV1lSR3dqbTJWNC1MRTAyOHQxc3dwbXRSeEpZd0s4OVVsbkZFYXJZ?oc=5",
+      "published_at": "2026-11-29T23:58:30+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "OMS ofrece apoyo a Venezuela para mejorar regulación de medicamentos y vacunas importadas",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWlJac2xlYlBJV2FDYWxoT0lmQ09NVkQ3UndncUpRNFZFVTJWOFNNcHRDN0prRzZfb2JTVm1oVnYxRzRYbXRsTjFWU1ZlZVdsYl9yWDdicWZRMHBUb2RyVDFnYThhbktHLTFEWThMcG5BbEJ0WVRWMmJ0Wm15T2djNGlsN3RjX29iUGFiMTJ2U0lKYURhZFpMZXdpM29RTEVpcFNFVmE5OFNiSDVsZ09EeFhxT05iVVd6bnZBX3VuZGVQN1BheFcwY1loV3ZxcFBzT2hoQm9CYngxdTVKRktia9IB5gFBVV95cUxPQU9Rc0tSSXEwNmxNM21jMEhGM1U2WjU5Z1owSGNNRXFhaF9LenlacE1acm9JWE9Ga2s4bzl2TzBsb0pnSUNxc3h4VU8zckI3OVZEQzJIdkNqMUUtRlIwV204eThnUVN2bzM5RE1KbGQ4VlhpUUtsV3F6OUFTVGVFcVZRekhhdV9qUzVZb29WWnpfckd1M0pGdmo2WkxPaUVld1lNbzEyQnBiNzdYWmZpbHlYbGUtQW53V3RDNUpGNHkyNHFWZzVncWFEZTJoMkt5eVVyZlhMS2wzWl90RXRCaVFLVFNyUQ?oc=5",
+      "published_at": "2026-11-29T23:52:07+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "Libya's southern security seizes thousands of Lyrica drug pills",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaVRlY0xuMlE5Nkl1RC1oSUxhbzRLUDJZRUlkMlgtdU5VUlBub3FJdHZHZDhfMGVHcHJIZHJ5QU14RXJ6YjVSM0Z1Y2ZZOWp2VW9VeEpMWFRHUTNTeXYtaEJOT052Y2Q0dFV6V21WNzVjeHh6X2tQTVVsQS0xWkpWd1hjbFRfakZCNFRxWXBDQjloeVl4eWYzNnU0Nk8xdmYyMGZkSndCRWFqT3JXU1p1RmlLV2hWdVQzTFJCMkxBMEJDM2l5aXNtc0VlRQ?oc=5",
+      "published_at": "2026-11-29T20:47:02+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "IMSS autoriza instalación de 338 máquinas despachadoras en Farmacias del Bienestar",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRmVRbVdmYXlrNHo2bUdUODB5bjV0OHNsaEtjM3dhOFdzRkRVeV9tcl9tdGdiY2dZTXQ3bWkxZF9QUV95ZWdkcGZhTEFHUVJybHpkTXI4TDhRLUt2cFhPSXpBdmdoZ09SRG5yanl1UGdMOHFmb2RPbTRTdUFSc1lsMU5SM09VNWNLdlR4WkFuUkM0S1dvdW14VUl2QU0xOHYzSlhBUGxJTExuVEVMR2FhUmVlLWtEOUN6b0hJZzZseUJiNlQ0Ym1NYzhfZ2ZnQWtwajYxY2RIV1I3cVpucjM4T09xXzBIMmwwcU1pU0xtMWJEQdIBhgJBVV95cUxQOW5QYUIzd0JRd2FHc3NybDBILXBSSk5UMFdkVHdBY3lRT0FKTjNxWjQ1cHVqd0lhbFlpTFc3Mm0zalB6MDA3ZVBDTjU2VGJHbjRCOEFsekV1WkhEWFJQMzdhVVVzV2M3ZFBBVGV0OWswdUhzcE9sUG9pN0tTOGp0SGhkVjZWeVhFbGpFeHg2YVNENG83OXV3d1NpMnVRNDAxemxTd3dEWjNFampqeEJ0VW5DX1FkdTlWVGVhMXBZRkkzZ01YbUQ2dW5kVXFGTFBkNTRmaWNydnBGU0Z5NUpNdkRqSTFuNElKV1ZRV2YxTlNJV2JXcDVWVjJKOUU3blVrRC1tYmVn?oc=5",
+      "published_at": "2026-11-29T20:23:49+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "¡Avanza vacunación invernal en Guanajuato! Aplican más de 456 mil dosis contra influenza y Covid; campaña cier",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTk1vbFB0OHdLQjNIVFBJbnIxNjRVa2JjVW45cHc4S2hxNkJZeW1zUXFsd3gtOV9YbjNUYmtVWFozbnllbDBZYmZtY3U0VEhvbExGZV9rekV1emNacFJPRXlXdXkzcTJmZ1JEY1JVcjEzaHlsN2hqbm01X0dRdmYtbU10b19Qd2ZNYUdpVnA3TExKbEcyeDNaajhrNkNqSzgweG9ieTRn0gGmAUFVX3lxTFB6bndiVG1xdFZXYjk3NXJORE5Xakt4cXpWcnBUbGhJd0JKN0toMDUwVDFGMTN6d0RIOVJ5X1BWZXQxc2tKSjBKcC1SbHl3bVRHYzN0UHFTT0o0WkFIQllIMW9mZ3lXb0ZjS0tiTDkzMVF0RFFCVTVPenhDMXVHeFl3Y1picWt6WWNqS00zREM1cWlyX09nTF9iRWtBclRaaXRMTzNkWUE?oc=5",
+      "published_at": "2026-11-29T20:21:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
     {
       "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
       "publisher": "The Guardian",
       "publisher_url": "https://www.theguardian.com",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYlZ5MmVQXzBFcjF1LXgxVjZoc0dGTjFtektWRzNVNGhXZ1NzeF9XbEZHWllnUGRlNHp0QVJjSGdPZ2ZIckVLa1ZFUVlXTlNMOXNTdHBjenJkUU9Da1pkMG1KRmlNczktOUpTa05QLXNKMmJBQ3RTQnN2TnhEYThTbDFFdWVVMk5xVkp0d2RfZnpha1hfa3VQRUdHRW5lZXg4N1NNU0ZlMDF5aUNGU245Vmg4SHg1clg2bzJoNVFpdGZ6UEZpMEU4QkRhemc4SFNoSmRFRHpJbGxiQlRZWkUxVFJWaXh4TklUd3BqcWp3?oc=5",
-      "published_at": "2026-11-29T17:30:00+00:00",
+      "published_at": "2026-11-29T19:41:00+00:00",
       "regions": [
         "europa",
         "global"
+      ]
+    },
+    {
+      "title": "Duterte on ICC trial over Philippines drug war killings",
+      "publisher": "Euronews.com",
+      "publisher_url": "https://www.euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnNNN05RY3lMdjYxTXNxaVJnejdreUlQME5BVDh5ZW1nNkNFRnNlVzVRYzlxMFh4QngzdmJ3XzR0M1Y2Y1Y0S1RXQlpDSGd4dHM2NTMzS1FrZmVVNjdDdm5ISVpCd2ZNTV94Sk1XbS1VcXNhWUFrWC1vcDEyZFZsVXRyU2taUmZuaTZaYWtISnBkdU16MUE?oc=5",
+      "published_at": "2026-11-29T19:40:26+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Video. Duterte on ICC trial over Philippines drug war killings",
+      "publisher": "Euronews.com",
+      "publisher_url": "https://www.euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb1dmeDNxcXZBOEs2M3l4dFNyS1VRMFJtZXB0RE5kN0NWNGM3eEZnUkFJY3NraHp4V295SlJxSlVMT3BHMlFVRDVwbUdrQ0U3c2tzT0FyVmRTTEF6STUzOFRsVjRrcThUcEpHa2RuelhEM0x3eWg0ekh1WVp1aWdWLTNnSXFwOXR4d1FWUzJzZzNxcy1HUk0ydmRxRE1FQQ?oc=5",
+      "published_at": "2026-11-29T19:40:26+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "CSS anuncia llegada de medicamentos por $37,4 millones hasta diciembre",
+      "publisher": "La Estrella de Panamá",
+      "publisher_url": "https://www.laestrella.com.pa",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdEFoR3E0MU9ubnRRbUNkQzR0RDNGWEhHMW5HSlY0U1d4OUlMSjA2LTNza1hiZ0RBX0VjSHd1X0VueGJ1MlZocUVlbUNzVVFqYzNUMEo1a3Y2UVFKTEhnQVh2d09VUWRxRGI2MmFsR2lWSWlXSjlpOThYdFFBeENCcjlkalRkTkszZ0ViczRwMkU0WDVxYlEwOVl0aFNVTGFmRzRyc0J0V01POENEcDN0NXJTSE9nQWJJeEowYkhXRGZ4VDg?oc=5",
+      "published_at": "2026-11-29T18:42:33+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Facturación Farmacias Guadalajara 2026: tienda, web y plazo",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUTJCbjZQcVYzYWtZVVVfR0FidVUybTZzcm4ydzJpS3pPek8xa3NNU0Y3Z1phNVhla0p6em1MSEhuckJISjFOZlJvUlVpZkU5UXphWW9EczVMdTY2MW80SkhRVTZhYk1FT1A1UzByZjZSdmhYcmd1T2g0UWZGOGF2dw?oc=5",
+      "published_at": "2026-11-29T18:00:00+00:00",
+      "regions": [
+        "mexico"
       ]
     },
     {
@@ -67,8 +158,8 @@
     {
       "title": "Acuden a módulos drive thru del IMSS para vacunación; ¿cuáles dosis aplican y en qué horario?",
       "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVRMNXhoUERWRjFCdTNobnJzUHVZUXF5aDlRdm1Vc3VGSXM0aEFFX3VHdDBfTXRWMFg4Ql9FYWtuTU9TdkUtTFZfLXNMOVMtcHNXdzhpNFAwLWF4ZXBiRkZfeGZ0RktVZU9vYmJfT1d6VzlFcXRzaHJSbmN4N3BiLTNIWlpiWWx1V3JDbXl3ZnV6MkdzR0tEZDMyT1podTN3aHFjd9IBpAFBVV95cUxPN2QtV0tZdGtMOFpNNUVLdlNEak1SNGN6bEhnTm9kTmMtN3FXRllnMk8zNzMyT2M1bnk2ZVRyM05WOW90a3dZUjNycnZndkFkcWJGS3lkaGROZGVwbUR5bkNVTkNRc01zTXdWcTYtZFJfRnFha092NldEal9hYklQb0ticlRMTC1SU0xQWHJmd1lBWmVVdUlIVUJZbkwxcUlmZi1jTw?oc=5",
+      "publisher_url": "https://amp.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2QtV0tZdGtMOFpNNUVLdlNEak1SNGN6bEhnTm9kTmMtN3FXRllnMk8zNzMyT2M1bnk2ZVRyM05WOW90a3dZUjNycnZndkFkcWJGS3lkaGROZGVwbUR5bkNVTkNRc01zTXdWcTYtZFJfRnFha092NldEal9hYklQb0ticlRMTC1SU0xQWHJmd1lBWmVVdUlIVUJZbkwxcUlmZi1jT9IBpAFBVV95cUxPN2QtV0tZdGtMOFpNNUVLdlNEak1SNGN6bEhnTm9kTmMtN3FXRllnMk8zNzMyT2M1bnk2ZVRyM05WOW90a3dZUjNycnZndkFkcWJGS3lkaGROZGVwbUR5bkNVTkNRc01zTXdWcTYtZFJfRnFha092NldEal9hYklQb0ticlRMTC1SU0xQWHJmd1lBWmVVdUlIVUJZbkwxcUlmZi1jTw?oc=5",
       "published_at": "2026-11-29T16:51:00+00:00",
       "regions": [
         "mexico"
@@ -77,11 +168,21 @@
     {
       "title": "Duterte to stand trial at ICC over deadly drug war",
       "publisher": "DW.com",
-      "publisher_url": "https://p.dw.com",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBLbmNVYUpMRS1ZRjVyWnZCWDBBR3RsWjUzdExFZ0RzSU1PbWVSY1lITFFqT2VFZzJqRGVRTg?oc=5",
-      "published_at": "2026-11-29T16:10:14+00:00",
+      "publisher_url": "https://www.dw.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNnA1LTM2VGwxX1B5b1EtNTR2Z3hfYkFQOUdQUHZXdzdiMnRmMWh4Y1FtQkgycWM3NVNNbnFxR0RraEFiNGVUd1BhUm41czhGZTJjSTc4UnoxcUU0cUk4dXcwTllzOG9YTUR5T2FzQXFGWExMUmx2Y0ZoSzNGb3RVdE5SWHpPcVpsWTVDZk9zWU82U2Z2d0EzcjB3QjA3eDEyd1Mxa0thOFRCeHFMODQ5S1NWanNmSFk?oc=5",
+      "published_at": "2026-11-29T16:04:25+00:00",
       "regions": [
         "europa"
+      ]
+    },
+    {
+      "title": "¿Hay medicamentos en la CSS? Esto dice la entidad sobre el abastecimiento para diciembre",
+      "publisher": "La Estrella de Panamá",
+      "publisher_url": "https://www.laestrella.com.pa",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcnRHUDRMWW5kS040eG5CMkVEalNpR0YwNWVseU9UVm9EWjFQa1RRalFzWFNRWExsYjZBODFwc2lKRWtCWUcwYlJTTUIycjlTSE5icjRWWTY4U0xWcFQteEJCcEFHM2k2WlU5ZzFaa3RjMGl0bFItcUNtVDIyMER3VlA3VVlLWVNSVGNtNExaaXVnQ2w2bEdENkJoN3o5WDlNcXFDZng2Z0hlc1NvSjJlMHJlcVg0bWlhcElHd1FrUl9JSXhtRks0dEdWQVROcTJjTmJQYXNUSXBNbDJoelloSC1nc09qd9IB6wFBVV95cUxQME5lYzlyRlc5R1c5UFR3SlZSUmpIVnhkZXNpUWRtTG54SEFpcEIzQVdyZ1lhZFVfcTJZcDhBOVFjQkcwcHlSSFdXbm56T2ZqcVBUT3Z0R1V6eGllU2JQalppb0ZMdjFfNThYTW9tSEFpRXJwcVoyZ19LakRwdUllcVIxZ1pJMlJCNTI5T2Vra29PeE1neWNpZHRtYTdMdVFTZElCcHlCS0FkbDM2M1lWVGJRRGRVOXpJVENFNTF3NjNkNG83SlJQbGt4U1Z3T0dscmQtYy1xNE5oSHItNHNxc2xGdGIyelZ1M0xF?oc=5",
+      "published_at": "2026-11-29T14:00:00+00:00",
+      "regions": [
+        "centroamerica"
       ]
     },
     {
@@ -96,21 +197,21 @@
       ]
     },
     {
-      "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
       "publisher": "WSJ",
       "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkhEMlJvcmdYRzhCNzNlVGQyN0oza1dOWVF2UkdLY3NsTmFOUm5oNWd4ZE1CSlpMR3JSU1J0a0U1MkxvNUtNZDJYUmNDM1lScjJLTEZqbFBVaG04b040RE54ZGdlbFUxZ05GV2NkR3BNcDFSb0pzT2RrOHpWODhPam9TQ0VyM1owT2phLW8yaEthbXpvYUJMTzV2dWxlWmlGQnNabkdGblQtNko5cmRocQ?oc=5",
-      "published_at": "2026-11-29T10:30:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXNBY0I5cDJoTFV5dFZjMmw5cUswRUtuOElKS1JOTEQzR3hKcThFZ2Z5VTc3UHhDTm1ta0xidE9fNVFROENUTVJoQmM5WmxFdkUxd0d5SE9IaEZ6cmlRelNyTmtocVkzS3BWYWdLdFpEZ0Y1bDZiMlNvYVlWNFhaUlQ0WHFzRU9WbktZRGw0MU12NU9ua0FqVklraGlCSzUtVzgtemdn?oc=5",
+      "published_at": "2026-11-29T10:30:00+00:00",
       "regions": [
         "global",
         "usa"
       ]
     },
     {
-      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+      "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
       "publisher": "WSJ",
       "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXNBY0I5cDJoTFV5dFZjMmw5cUswRUtuOElKS1JOTEQzR3hKcThFZ2Z5VTc3UHhDTm1ta0xidE9fNVFROENUTVJoQmM5WmxFdkUxd0d5SE9IaEZ6cmlRelNyTmtocVkzS3BWYWdLdFpEZ0Y1bDZiMlNvYVlWNFhaUlQ0WHFzRU9WbktZRGw0MU12NU9ua0FqVklraGlCSzUtVzgtemdn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkhEMlJvcmdYRzhCNzNlVGQyN0oza1dOWVF2UkdLY3NsTmFOUm5oNWd4ZE1CSlpMR3JSU1J0a0U1MkxvNUtNZDJYUmNDM1lScjJLTEZqbFBVaG04b040RE54ZGdlbFUxZ05GV2NkR3BNcDFSb0pzT2RrOHpWODhPam9TQ0VyM1owT2phLW8yaEthbXpvYUJMTzV2dWxlWmlGQnNabkdGblQtNko5cmRocQ?oc=5",
       "published_at": "2026-11-29T10:30:00+00:00",
       "regions": [
         "global",

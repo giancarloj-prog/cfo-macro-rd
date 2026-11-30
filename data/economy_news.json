@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-29T18:45:56+00:00",
+  "checked_at": "2026-11-30T01:25:20+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "fiscal": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 4
     },
     "economist_andy": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 3
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,25 @@
     }
   },
   "items": [
+    {
+      "title": "Inversionistas de EE. UU. ven a República Dominicana encaminada hacia el grado de inversión",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaGZyRFd2Y3I0TXlIQlctdEgzeDJfRWNFUjc0OE5DOEw2SWlSanVvR0NibHFLNGtiT18xUTBoSWtRazctdGVzX0hXVnB6Wk9XdHFqMy1reW5RalNCUHdGckJ1Smd4QlB0T2ptaUdPQThwOVFKeFhrc1FFb2VkclM3Q3lvZWEzQWVXd3B1QW1ZU3I1ZUVUN0hma0xUbGlHU1RPcHVwYk9PQjZNRER4anRDdmF1Q3hxekNuazQxRVM5ekxmbUMyMklzSGR4UURMUdIBzgFBVV95cUxPaGZyRFd2Y3I0TXlIQlctdEgzeDJfRWNFUjc0OE5DOEw2SWlSanVvR0NibHFLNGtiT18xUTBoSWtRazctdGVzX0hXVnB6Wk9XdHFqMy1reW5RalNCUHdGckJ1Smd4QlB0T2ptaUdPQThwOVFKeFhrc1FFb2VkclM3Q3lvZWEzQWVXd3B1QW1ZU3I1ZUVUN0hma0xUbGlHU1RPcHVwYk9PQjZNRER4anRDdmF1Q3hxekNuazQxRVM5ekxmbUMyMklzSGR4UURMUQ?oc=5",
+      "published_at": "2026-11-29T20:00:54+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy",
+        "finance"
+      ]
+    },
     {
       "title": "Los gestores de capital ven a RD en ruta hacia el grado de inversión",
       "publisher": "Diario Libre",
@@ -106,11 +125,13 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUi1Wc0JvLWlmZHZyeDdGSDN1cjRyeDR0QTdWcXNLVVZyLTY3TEdLblRCdnltUzFFWTN4WmxvTHJ4MGF3LThxX2d3dlQzZlB6YlE1STVKbXJiWVliN0g1UzZ1enVDeko4WjNJWE1ianRSbGxaS2s5bldRalVOU0hxemhLWl9GQUhVTGJXcGlHSG1hcTRLNWRwcS0xeFJSWUlaVTQyc3F5cTRldl82OTMxTUwxRUpEV0U?oc=5",
       "published_at": "2026-11-29T12:50:04+00:00",
       "topics": [
+        "economy",
         "finance"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
+        "economy",
         "finance"
       ]
     },
