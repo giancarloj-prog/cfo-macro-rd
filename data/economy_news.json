@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-30T08:42:20+00:00",
+  "checked_at": "2026-11-30T23:28:38+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,22 +23,22 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 6
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 5
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 5
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,240 @@
     }
   },
   "items": [
+    {
+      "title": "BCRD mantiene en 5.50 % la tasa de política monetaria en noviembre",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbjd5MGJLRjl6OFZBRG1sTXM0LWU5cjRoWUNLRXFEVzBwSXpROWN1ZnlSMUQ3cGotUkdfT084Q213T3V3bjU1cjVSWFBidzEyUFFUMi1Pck5OT2xXX3g3UkhKbmJ5Y2prbVUwdWdRMzdvZ2RyTklnMkVZQ3BlMzdlRzg5Zk9LUFVxSGNKWDhlRVhZZEpTRzczUlpOYXNPZTEzaERFWHlzNmxBTTNI0gGsAUFVX3lxTFBuN3kwYktGOXo4VkFEbWxNczQtZTlyNGhZQ0tFcURXMHBJelE5Y3VmeVIxRDdwai1SR19PTzhDbXdPdXduNTVyNVJYUGJ3MTJQUVQyLU9yTk5PbFdfeDdSSEpuYnljamttVTB1Z1EzN29nZHJOSWcyRVlDcGUzN2VHODlmT0tQVXFIY0pYOGVFWFlkSlNHNzNSWk5hc09lMTNoREVYeXM2bEFNM0g?oc=5",
+      "published_at": "2026-11-30T20:45:10+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "title": "Bono Navideño 2026: distribuirán 2.7 millones de ayudas; estos son los requisitos para recibirlas",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVmZOZ2Y3aGFJa0JVYTVTSjBQZjM0Vmx5c0ZxMU42UmhTMVc5cklpcDVfbUtJbFJ4dVExRUxrMlB2UG1WXzctdnlOMHhwZVd0TWUxRnIzdFFNTWkxY2diS3dReWNMQ1pCdDRDMTFXbnhHSjlFVFdpbU5FZTRZQ0doeFk0eGFXZk4tZnVGOXYtTHhBLTNxZExhYjduQTdnOVFPT0xNS3dvUE1ZTXF5cGN2STJjcjNIVHR2T1doRnZrWGdXYVRaVzNCZnZmRzNiMHV4cVZiYnVHT3fSAdgBQVVfeXFMTVZmTmdmN2hhSWtCVWE1U0owUGYzNFZseXNGcTFONlJoUzFXOXJJaXA1X21LSWxSeHVRMUVMazJQdlBtVl83LXZ5TjB4cGVXdE1lMUZyM3RRTU1pMWNnYkt3UXljTENaQnQ0QzExV254R0o5RVRXaW1ORWU0WUNHaHhZNHhhV2ZOLWZ1Rjl2LUx4QS0zcWRMYWI3bkE3ZzlRT09MTUt3b1BNWU1xeXBjdkkyY3IzSFR0dk9XaEZ2a1hnV2FUWlczQmZ2ZkczYjB1eHFWYmJ1R093?oc=5",
+      "published_at": "2026-11-30T19:53:46+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Las exportaciones dominicanas crecen un 11.5 % apoyadas en el oro",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORXdKa2F0UVVVanNnZlZBLUtTYjNQRDk4VGh2czI4Rzd4dl84REd3dU9zV1did0JtTHdkdnhQZHl3ejk3VzIydjlGYU5IU0xDY3drVkJPUDQtWXphbndlNmdsOGRoaVBBbjJrS3pRa2JwUFVxMF9EMFlpR3lVSkRLaHZDbU4tdGNmQTlXUzNxWlYxbFBONjhlRzdSQXRjUnN3Zy0tZnlLWXRBbWJqdElPaTBzSXlkSTlocDBPWW8wWWpNeE1YaWfSAcsBQVVfeXFMTklzWHFfWmdRbnpQeGhzbFRtalFWSFF1Um5oRG9WM0pSN1MtUnJUdlVlaWRzUHhmenE3Vkx6R3luZ0lJelZld3BqY25WNlI3R1Q2NXFyTS1YbDhtWncwMEdpcDlGRHVHc0ZXMkZDLWpZWmVnQ3FicEM5YUZiWGVpelQ5Mm1OZFIzaHhKNmtWbndPZW5mU0hXVWE1RHBCeVVyUUVjZ1ZMUFE2ZDNqU0RtZVV3WE5Ydm9GSGJYblByejkwb1VCcWtDQ1ltZ28?oc=5",
+      "published_at": "2026-11-30T19:31:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "El cajero deja de ser un dispensador de efectivo: llega a RD la banca de autoservicio inteligente",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSDF4Z210bDg3dmN3amprMlh5RS1ybG5GWVZkbmR1OE5aM01nSUF1cTNlLWxiWU42d0FONmRCQkpoYTRYdWJGc2ttcjFhVktSOUtRTnhubkNrY21WOU8yWnZjXzZZTnVKeU5vbkRNdHJDSnFVbm54S0RDTmVaLTZkMGd0eC1Ea1oyNV9yazdhcVE2RHo2QzZGNUtDWEVFMFk4SzF3UkZ2NlVKdGs4cWNzWWhxbFNjZEZ0ZnJzNWdRVi1nSmtI?oc=5",
+      "published_at": "2026-11-30T19:14:30+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Presidente Sport: las 26 bancas de apuestas vinculadas a Eliezer Salvador y los requisitos para operarlas",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajVpSXBLYU1LTjAyTk9ZRU5ud0RnWVpoU1kwOVh2YXkwYlVxaVZZQzBoM1FJem9lSjlubS1HQWNIZG5faTBYaV9Mc1pMTmFDZFQzbmdKMDl6d2JlM0VQeTdmbmZ3RTU0UmlHZS1NYmdrMmU3SElEcEVpZGIzc3V3d1lXU3B5bTVWeGk5YUN5VGRYNUdxSUtlU3ZwOUE5c21EX3hNbXByUzc2N0dtdFlhdnZKbUp0ZmtWVDhyR2hKZnBvczQ2?oc=5",
+      "published_at": "2026-11-30T18:02:01+00:00",
+      "topics": [
+        "dgii",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "¿Cómo verificar si soy beneficiario del Bono Navideño Supérate 2026?",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWnRaYkk5ZERWT2FuVFlxeUhRcnpKeF90UzZNZnJnaXYwU285YnNuOEJfRmZ4OW5nb3ZXdFBKOEx5b0ZZZDdVZVJ6dUZqM2NIWmJETzl0V2pOMzB2eDh0eFFXUHNsTHMzSEpxaWU4ejRCLUgxbVF6TTE4QXg3LU1IeFQ5T1JEbG12ZUdqZ2ZCaGhTQVZEVkRVMVI3cDc?oc=5",
+      "published_at": "2026-11-30T15:35:30+00:00",
+      "topics": [
+        "finance",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "DGII anunciará en 2027 nuevos plazos de facturación electrónica para colmados y pymes",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeDh3TEZzVHhUa3lDN2FOTGpnQVJPbkdpNGVHOERTRklmckpvd1lockdMcW5JblY1anRGalpYVGlJcTVhNUJiTDNJOXZzMlJWUzZ6dGhoZWlEWHVzSkpUX293ek0xREhZNWdDWS1lblpOTmQyY3pXTDBnenotOVN3c1YybXFHZWVJTzlkNlBtMnNFdFpPZkVmUzVuaU9KWHRmZkFaeHhBQ2V5T2s?oc=5",
+      "published_at": "2026-11-30T14:28:23+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "DGII anunciará en primer trimestre de 2027 nuevos plazos de facturación electrónica para colmados y pymes",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNajNrNTlHaUkxSUx4Ni1NYzF1M0JORXZLRG1kMU5pRjRvR2JOMXlhM1R5N2k4N2tVLWdadWR2SVdMazNiU0VGcFY4SWg1SlJRN0EyS3RBNllqVTE0R3Y3bWNQUnhDRXViMDZBWHNLbWI0Qmg4VkFwQ3dPaEhVUU53RXVfRFg0eFZQMVktRFdscWFGYURFVHJDUXh3dFlIOVM1X2x5S0VWcll3bTBtODVEVFhKbGJWWnVoc2xXM0xaNjY0MnY0MzR0YmNzOUUtSnFI?oc=5",
+      "published_at": "2026-11-30T14:19:30+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Banco Popular es el mejor banco para pymes del Caribe, según Global Finance",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdkJpbzMyam5qLXlKbmJfREJaN0tFMWlkeHNYd3hPRURUNnphaU5OYXlJWEtLXzV6amNLZUlXM1g5eFQ3S0hoRGVmQkFXeHgtcVZGcE1jVkxyQUtaRVNDbjNLZUhqMWZzMm84VmJkYVpZT0lVWGJGNXQ4NEZSQWxEYnVPMldYdVNCMDVOS1F6MnE4VDV1MFV1NEZhUnNrWTUwVzNGNzhBcFQwQQ?oc=5",
+      "published_at": "2026-11-30T14:14:16+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "DGII recauda RD$83,680.6 millones en octubre de 2026, un crecimiento interanual de 5.3%",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGpYd1JzUG1NN05PY0Q0VFZHUTdndVRvUUlHTEhhU3habUFhNmJkQ3NDSnVhTW02R2Ixb2UxTW9XRXFSZ0NRYTRKRGplMG11em9PeWJUNl9KVDNMMkQySTJKTzVRVEoyT2ZVM3R6MTllWndQUzVBUXlyV2xLRFFHZzVUbk9rZGZBTHB0X080b1VhZ3F2NEVBOHdBdnZmUnpNT1NiYVZpc3dza3U2czY0bGxIZVV4UQ?oc=5",
+      "published_at": "2026-11-30T14:03:17+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Comercio y construcción lideran los empleos informales en República Dominicana",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLWZMZWdDdVlZdjJHTElKRVkzam9qaFA2cGxqdVdsTE9hb0RTaW5GdWNvMDdqU2xUUndha0trSlQ5WHo0LUdCcWNuVGVqZHNPMjJUeV8zOHdIWFhqcHctaHM2U3lsSkt5SEJ6ZXVZVjVxQzBSRi1QYUM4QzBhZmhBNUNQR1R4N1dqUkdtTGk0ajh3cUlFdkJHVkp0bjBjeERPR2xmMUJNcHUwR3JqNFdv?oc=5",
+      "published_at": "2026-11-30T13:04:29+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "DGII anunciará en 2027 nuevos plazos para la facturación electrónica de colmados y mipymes",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXNHNDdnOHpTc2Nvd25pbjl6Mmd5Y0ItWTA4elJHWW1TRlg4VUF3eUtSN082UzgySXZvS2V2bnhUSUUzbzJ6VFlVOTFxMWNMcjRsQ21CWG8yaXg2azR0MjA0V1NQMk9SVXdRT3BjMlFNSUlLb2lRVkE4dVdoQnB3aHc0dUdzRk1HdzcwSG93NkJ2NzBON1ctX2ZBVTU0TjRHLW00TG9EVXlkMDFlLVRfTTg1YlFvRDM1TjlYQXJrZWVUaHUtOUV5NG9oSFRzN3PSAc8BQVVfeXFMT3lzRzQ3Zzh6U3Njb3duaW45ejJneWNCLVkwOHpSR1ltU0ZYOFVBd3lLUjdPNlM4Mkl2b0tldm54VElFM28yelRZVTkxcTFjTHI0bENtQlhvMml4Nms0dDIwNFdTUDJPUlV3UU9wYzJRTUlJS29pUVZBOHVXaEJwd2h3NHVHc0ZNR3c3MEhvdzZCdjcwTjdXLV9mQVU1NE40Ry1tNExvRFV5ZDAxZS1UX004NWJRb0QzNU45WEFya2VlVGh1LTlFeTRvaEhUczdz?oc=5",
+      "published_at": "2026-11-30T12:51:59+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Hacia una nación de propietarios",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmxTM19PVHRrQWpTN3Q0XzhmYVJ5aG1VQV9HT2dLYUJFSXZzbzQ4bGV2N3ZwTmNjN2h3WnVIQnNzM1JXUEkxYkVLRUJ6VVdJczdEckJhRDNDU21Fa1pxdFY0UGlEX2RubFoxRDdpOXJwaVRKbERFMFdHV2h3ZVN6a0JLWQ?oc=5",
+      "published_at": "2026-11-30T11:31:04+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "El problema de la caída de los precios del petróleo y la inflación dominicana",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEdCOF9IRC0tX0pyUDkxUmM0NE94RzQ2eFZmUm1OTTBmSkxUNHI2cXVkME9fUzFIb2VYZldPQy03MVBlcDFobEVKZEQ0eUF3VWMwLW12aW9SQzZBMHRUQy1QV2p4SHpESllHLWhNd0FwUmItQ1JVQmZtYm5NU3Z3N0ZKRzVOYWxKNGFOQ1ZOQ3RNazZucHJMM1lEMEZWTGZH?oc=5",
+      "published_at": "2026-11-30T11:00:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Popular, el mejor banco para mipymes",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmd0JCT3R6SWVKbEdMQ0s4Z3pGSGVYQjJHSWtmRTVnRC1hbS1GTEJaeWU1RW9OeDdrNXFMcEF2cmU3bkdVR2tYckl4eUlTY3l4QkFVMWlfR3NRZFJ0YW5LaTNYVXBJRk5ldVk0QlUxVUZ5RVhhU2ppM0tvNUrSAXxBVV95cUxQZndCQk90ekllSmxHTENLOGd6RkhlWEIyR0lrZkU1Z0QtYW0tRkxCWnllNUVvTng3azVxTHBBdnJlN25HVUdrWHJJeHlJU2N5eEJBVTFpX0dzUWRSdGFuS2kzWFVwSUZOZXVZNEJVMVVGeUVYYVNqaTNLbzVK?oc=5",
+      "published_at": "2026-11-30T04:00:00+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
     {
       "title": "El empleo formal superó al informal en 2025",
       "publisher": "El Caribe",
@@ -98,27 +332,10 @@
       ]
     },
     {
-      "title": "Hacia una nación de propietarios",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmxTM19PVHRrQWpTN3Q0XzhmYVJ5aG1VQV9HT2dLYUJFSXZzbzQ4bGV2N3ZwTmNjN2h3WnVIQnNzM1JXUEkxYkVLRUJ6VVdJczdEckJhRDNDU21Fa1pxdFY0UGlEX2RubFoxRDdpOXJwaVRKbERFMFdHV2h3ZVN6a0JLWQ?oc=5",
-      "published_at": "2026-11-30T04:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
-      ]
-    },
-    {
       "title": "Lo monetario, con reservas",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0dHWUtoNUlIUTgwTkhHaE9mOW54Vk1ZSzJuRFptWXZtbEJDeWxDSUxqNnVxaVk2a2wxZVdoNDB1YVVnWTktd1o3SnhSRnA2Y3V1UGMtZkJvWkNldnJ6REVvcWotd0NPMllmQzc0RFVSLU9INE9TQ05SSjhmVEJ6aXYxeWE4aXFGSnl3Nk1tTVNTMkIwV3NQY240Z2UxYlc2anpIeDJFZEc3SUV3ejZ0V21BU09VdWhVYmfSAboBQVVfeXFMT29HR1lLaDVJSFE4ME5IR2hPZjlueFZNWUsybkRabVl2bWxCQ3lsQ0lMajZ1cWlZNmtsMWVXaDQwdWFVZ1k5LXdaN0p4UkZwNmN1dVBjLWZCb1pDZXZyekRFb3FqLXdDTzJZZkM3NERVUi1PSDRPU0NOUko4ZlRCeml2MXlhOGlxRkp5dzZNbU1TUzJCMFdzUGNuNGdlMWJXNmp6SHgyRWRHN0lFd3o2dFdtQVNPVXVoVWJn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUhWOWV1YzhiNEdMX3BwZmh5a0xLZzBvOGtvbFFXaVBIMkJfV0JsY2FjaFk2SWNVZk53SGdmTElHeEFDSjhyYjFhTXQ4SDVueFFMV0ZEY0lFV1ZWRGROaXExVGhtaGl4LV9KSXRvcXB4QW5wR3hqRlpJcXNwZ2Rnc1BhYVRUMy0yVVRSQkZoekpUSXg0Z2d5bzU1X244Qksxb0NSekNPM21rTG0zZVdiUE1jR1HSAboBQVVfeXFMT29HR1lLaDVJSFE4ME5IR2hPZjlueFZNWUsybkRabVl2bWxCQ3lsQ0lMajZ1cWlZNmtsMWVXaDQwdWFVZ1k5LXdaN0p4UkZwNmN1dVBjLWZCb1pDZXZyekRFb3FqLXdDTzJZZkM3NERVUi1PSDRPU0NOUko4ZlRCeml2MXlhOGlxRkp5dzZNbU1TUzJCMFdzUGNuNGdlMWJXNmp6SHgyRWRHN0lFd3o2dFdtQVNPVXVoVWJn?oc=5",
       "published_at": "2026-11-30T03:00:00+00:00",
       "topics": [
         "opinion"
@@ -171,6 +388,23 @@
       "publisher_url": "https://eldinero.com.do",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGQtYk9TemFqZkVwa1RPNGVYQ2puRXB0ODRJMENNNnQ2VUVvQ0VDWUdSMzNGdVJ6UzVKakZUUlItU3drYTVOb25NZWpXdlcyLXpEY2xvOXgtZjIzOFVUV0djNXJ5enpSSGhjTDg2bzUxQzRHa2UxdFlxUkRiZDNONGh4WGNtdHU4VnZpYkFfR1N4bV9DekFwSlg4RmpURnJQSFQ5TTFXZUxxR0hwOWx0S0ExcGlaaHAzU0xESGdtM1V6bjczLTE1aV9TQnR4ZDlyX3Fr?oc=5",
       "published_at": "2026-11-28T22:38:57+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "perdidas-acumuladas-del-sector-electrico-dominicano",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSzUwUy0wSVctWHdYYURmRVpkRERTck5OZV9vLTItNlNJU29mRkVDVU9RMG9zQ1J1MHg3Vjl2WHI4VkNlS1dTS0tKc3RlandPZThzaC1YcGk1MGplc0pTQ3UyVGpUYWdUaG51d2tKUHZqb2ExTG96cVo1cTJySHlqNkxtbkdMWUpZdDYxZ3VxNVh0UFFCMzZOS19yQXNsNER4UURGSEtXOXl0UUtkdEZGV0hDUTVvZlE2Q01pc0UxSnZ6bGdTR04xMjlwWUlmdmltbDhERXZKbmZMNE9FTnYxT2JNenJSQQ?oc=5",
+      "published_at": "2026-11-28T22:38:53+00:00",
       "topics": [
         "opinion"
       ],
