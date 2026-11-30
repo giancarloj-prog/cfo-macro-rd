@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-11-30T01:25:20+00:00",
+  "checked_at": "2026-11-30T08:42:20+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "fiscal": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,17 +48,17 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 1
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 5
     },
     "economist_jaime": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economist_juan_ariel": {
       "ok": true,
@@ -83,56 +83,52 @@
   },
   "items": [
     {
-      "title": "Inversionistas de EE. UU. ven a República Dominicana encaminada hacia el grado de inversión",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaGZyRFd2Y3I0TXlIQlctdEgzeDJfRWNFUjc0OE5DOEw2SWlSanVvR0NibHFLNGtiT18xUTBoSWtRazctdGVzX0hXVnB6Wk9XdHFqMy1reW5RalNCUHdGckJ1Smd4QlB0T2ptaUdPQThwOVFKeFhrc1FFb2VkclM3Q3lvZWEzQWVXd3B1QW1ZU3I1ZUVUN0hma0xUbGlHU1RPcHVwYk9PQjZNRER4anRDdmF1Q3hxekNuazQxRVM5ekxmbUMyMklzSGR4UURMUdIBzgFBVV95cUxPaGZyRFd2Y3I0TXlIQlctdEgzeDJfRWNFUjc0OE5DOEw2SWlSanVvR0NibHFLNGtiT18xUTBoSWtRazctdGVzX0hXVnB6Wk9XdHFqMy1reW5RalNCUHdGckJ1Smd4QlB0T2ptaUdPQThwOVFKeFhrc1FFb2VkclM3Q3lvZWEzQWVXd3B1QW1ZU3I1ZUVUN0hma0xUbGlHU1RPcHVwYk9PQjZNRER4anRDdmF1Q3hxekNuazQxRVM5ekxmbUMyMklzSGR4UURMUQ?oc=5",
-      "published_at": "2026-11-29T20:00:54+00:00",
-      "topics": [
-        "bcrd",
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy",
-        "finance"
-      ]
-    },
-    {
-      "title": "Los gestores de capital ven a RD en ruta hacia el grado de inversión",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMU1jellLNXl0dUh1QmM2TmdIcnNla1pfcllpWFZHa083MS1oOWtDY01QbG94dTNubjEtejBUa2o5bmx0WU16RWlwT0RCSjdOS2tRX0JrOGl2UVJrbGJkcUgxY2VrcmtUQm1CRThxdHNnbjh1dkNSRjE4aFBQcEg5X0xlYXRZZTNjdzFtd09DRlJGRDBCamVuZnlGcnc3SjM2cFVUaGVIUjVjQ2VfeUpqb29QaDV1UF93OW8wb1hfOENMc19z0gHKAUFVX3lxTE85Wjl5dHRuV2R2WHNWQXQxbEZNQl9oSDhQZ3ExOFpWT0VhbjBvcUJNaU1ja0t0NDB5QV9YODBsQ1B5UlRjZVpQaW1TOEEyb3hBQURGT1JjZzRKVDhZLUJxZ0dKcXlqelBGWks1ZFpHb2tmU0dIV3dIbDFGRk4xQmpxX1JwbGNNcklOOS1rR1NTRWQ4Q3RxYjV0OVZWM0RPNDRSck5YYmljc3AzcEhOS2hFdUtHOGZkR3NrMHExeXVxMk9vRVh0UmQ2Nnc?oc=5",
-      "published_at": "2026-11-29T15:47:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "Valdez Albizu recibe visita de firma estadounidense de banca de inversión",
+      "title": "El empleo formal superó al informal en 2025",
       "publisher": "El Caribe",
       "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUi1Wc0JvLWlmZHZyeDdGSDN1cjRyeDR0QTdWcXNLVVZyLTY3TEdLblRCdnltUzFFWTN4WmxvTHJ4MGF3LThxX2d3dlQzZlB6YlE1STVKbXJiWVliN0g1UzZ1enVDeko4WjNJWE1ianRSbGxaS2s5bldRalVOU0hxemhLWl9GQUhVTGJXcGlHSG1hcTRLNWRwcS0xeFJSWUlaVTQyc3F5cTRldl82OTMxTUwxRUpEV0U?oc=5",
-      "published_at": "2026-11-29T12:50:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTEZ0TnBhNnZzTE1CVER4cWRiNk1WRzFTNjM5Y000WFM0eV9GYmxEMlVFZ1pvYXQ3NmFCZVRmZ2FHUVR2X0pucjRXa252dW1LYWtkZWxtbFB1REJlZjVzMDhtX3RPVWZzX3NjYVFLd3FSM2FVVkFKdzJEN1BIWVQtT05JRktQQU9zbnlxc21Sd2I5QQ?oc=5",
+      "published_at": "2026-11-30T04:00:00+00:00",
       "topics": [
-        "economy",
-        "finance"
+        "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "economy",
-        "finance"
+        "economy"
+      ]
+    },
+    {
+      "title": "Hacia una nación de propietarios",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmxTM19PVHRrQWpTN3Q0XzhmYVJ5aG1VQV9HT2dLYUJFSXZzbzQ4bGV2N3ZwTmNjN2h3WnVIQnNzM1JXUEkxYkVLRUJ6VVdJczdEckJhRDNDU21Fa1pxdFY0UGlEX2RubFoxRDdpOXJwaVRKbERFMFdHV2h3ZVN6a0JLWQ?oc=5",
+      "published_at": "2026-11-30T04:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "Lo monetario, con reservas",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0dHWUtoNUlIUTgwTkhHaE9mOW54Vk1ZSzJuRFptWXZtbEJDeWxDSUxqNnVxaVk2a2wxZVdoNDB1YVVnWTktd1o3SnhSRnA2Y3V1UGMtZkJvWkNldnJ6REVvcWotd0NPMllmQzc0RFVSLU9INE9TQ05SSjhmVEJ6aXYxeWE4aXFGSnl3Nk1tTVNTMkIwV3NQY240Z2UxYlc2anpIeDJFZEc3SUV3ejZ0V21BU09VdWhVYmfSAboBQVVfeXFMT29HR1lLaDVJSFE4ME5IR2hPZjlueFZNWUsybkRabVl2bWxCQ3lsQ0lMajZ1cWlZNmtsMWVXaDQwdWFVZ1k5LXdaN0p4UkZwNmN1dVBjLWZCb1pDZXZyekRFb3FqLXdDTzJZZkM3NERVUi1PSDRPU0NOUko4ZlRCeml2MXlhOGlxRkp5dzZNbU1TUzJCMFdzUGNuNGdlMWJXNmp6SHgyRWRHN0lFd3o2dFdtQVNPVXVoVWJn?oc=5",
+      "published_at": "2026-11-30T03:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "jaime"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_jaime"
       ]
     },
     {
@@ -153,36 +149,20 @@
       ]
     },
     {
-      "title": "Valdez Albizu recibe la visita de la firma estadounidense de banca de inversión, Oppenheimer Investment Management",
+      "title": "jairon-severino-carlos-jose-marti-andy-dauhajre",
       "publisher": "Periódico elDinero",
       "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQlI3cUUzTVh1UzRXT0d4OHRLdVBpYjRRLVlhQXFPWHpQR1IweGtLZm14MUFFTUt2WXRGTjZ1bk9uU1huV245YWFjNjlJRTdWSUNSeDh1UUxjYXMzc2MwVWlnMzlGUjdlR2laazdKcF9KR2pIUk5wRU5SbG1URUpmSmdnTXJxR1J5YjI1blByLTM0T3JsdEpaSkRCS3JFOUo1UjdpcHl0WFltTU15V2E3bVJlMUQxOGN5YVU0amV6UjAwR0RWZTJNUmZWSUZUb3luaVJ6LTNjT1pYVExkcVE?oc=5",
-      "published_at": "2026-11-29T12:17:48+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSGdEcG01NEYwZXlYQnhnbzR1OXkzclZxczZIdG9hRWk3Vzg2clhnc3lDMXJtMTI3OUZ2MDRla25YSUJtWW9kMDRvQ1FBU0IwRVFzVkJUUmp1MU9FVWJNd1Y3TTBURTFrNmcweU1KdFlZdUdDOFQ1dThfZXJPT2pDa21EWm5ucEtjNS1rVzBfcFhIVG5CMjVBZEZ5enZyTzhZZmktVUFTVlE2MmZqbTFwQURVLU9GTkZqZGJsZW1rYTNjQmZRQ2hpTWJfRGVkRVltd1lWVU1wbEd0S3NoaXR2Nw?oc=5",
+      "published_at": "2026-11-28T22:39:09+00:00",
       "topics": [
-        "bcrd",
-        "finance"
+        "opinion"
       ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Banco Popular es reconocido como el mejor banco para pymes del Caribe por Global Finance",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWZMM2dFSUxMZGphQmdQSlNBSmdySXZjWEM2QzFMeXJXc1VlV3VGdFIwVkxrSUo5SVl1TjMxcUtFamtpYWhGRmpuTElkSGhnanp6YU5uZGw1TEs1QlVJRzZQOGlOUGltRmVkQ2xiWVZsQTVHQ05ta1lNZVhBS2VhN1VZcGRrTDdhODl3Mk10T3RJUEZzS01BZHBjM21FdWdXYS1EZWhYYkJfbGduUmRJOEFHYTllNGxvd3NEOFRtV1lhUjB4X2N1aEx4RURQVmfSAc8BQVVfeXFMTU1mTDNnRUlMTGRqYUJnUEpTQUpnckl2Y1hDNkMxTHlyV3NVZVd1RnRSMFZMa0lKOUlZdU4zMXFLRWpraWFoRkZqbkxJZEhoZ2p6emFObmRsNUxLNUJVSUc2UDhpTlBpbUZlZENsYllWbEE1R0NObWtZTWVYQUtlYTdVWXBka0w3YTg5dzJNdE90SVBGc0tNQWRwYzNtRXVnV2EtRGVoWGJCX2xnblJkSThBR2E5ZTRsb3dzRDhUbVdZYVIweF9jdWhMeEVEUFZn?oc=5",
-      "published_at": "2026-11-29T12:10:07+00:00",
-      "topics": [
-        "economy",
-        "finance"
+      "economists": [
+        "andy"
       ],
-      "economists": [],
-      "economist_match": null,
+      "economist_match": "search",
       "searches": [
-        "economy",
-        "finance"
+        "economist_andy"
       ]
     },
     {
@@ -361,23 +341,6 @@
       "searches": [
         "economist_raul",
         "economy"
-      ]
-    },
-    {
-      "title": "La pobreza es más baja",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aRlk0Qi04QTZabG1oVHdPWG5LTllXMHVzelMzWnNzMmU2aWJuWlNscE9tei1BQWl4ekcyV1hMMG1ZeVQ1TGZNTU5JcGlJdnZPOEk1eXo5R2QwbmFuTzRQSlFKcUpFa2pFbl9hbkdn?oc=5",
-      "published_at": "2026-11-23T04:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
       ]
     }
   ],
