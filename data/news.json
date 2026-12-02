@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-01T16:18:22+00:00",
+  "checked_at": "2026-12-02T08:04:55+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,64 +14,63 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 1
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 13
+      "count": 1
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 24
+      "count": 2
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 10
+      "count": 1
     }
   },
   "items": [
     {
-      "title": "West Yorkshire Police launch drink/drug driving campaign.",
+      "title": "Two drug-driving arrests on first day of campaign",
       "publisher": "BBC",
       "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NNzl5emxjZV9CTmtncHJPWmtvNnRYY2NYVU5hYzFkR2IyOHhBYmxmLWpYdUxnTTdzTnVwcktER3JFbWJKV203QkU2YXB3OFpsTElJOQ?oc=5",
-      "published_at": "2026-12-01T15:56:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xSHBjQlBYdlJoSkJrZ3NBZTdtMUZVX0JJbXY4OHp1RlB4OTdrM1JxYWZsd0RxNkd3cnNiN3lVbVF1ZHppZzBHdGZpN0UwQjBTQzBUZTZ1T3Ayc3B5NXc?oc=5",
+      "published_at": "2026-12-02T06:12:00+00:00",
       "regions": [
         "europa"
       ]
     },
     {
-      "title": "A profile of Judy Faulkner, and a new FDA leader",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN20tSVR1R0FjaDBnaV9URjFWODhWSFduSk5zenZQZUlMUFg0b2JLXzI3bVk0Rk90Vk5SVGJoTFJzdy1YaWZYckFycTZrM1dVaGVnRFFsQnlQX2J4WFM3NkxjaWdzX0VRTEhYcWlZWHhrZTVaZVJsNlpuYVFZTFcxcUJDYk9iQ1M1aHhkSnJDQk5KWWh2dnRJUW8xdmlMWk11RnN5SGV5UVY0c3RkVzFtYWFaR2poenNFeGpUd0Nn?oc=5",
-      "published_at": "2026-12-01T15:29:12+00:00",
+      "title": "Farmacia Itzel",
+      "publisher": "La Estrella de Panamá",
+      "publisher_url": "https://www.laestrella.com.pa",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TMTFDS1Vab1cyclFCa1NBRmxnVnk1Nmc2RjNSZEN3VVlqOE1ocFliWlJ1RlFKSVFocm9qX1A0Y2hHU2Q0aGp2eU45Qk90enRQanJCMWlVanI4N1JnVnFzOU1EQU5PUQ?oc=5",
+      "published_at": "2026-12-02T05:06:45+00:00",
       "regions": [
-        "global",
-        "usa"
+        "centroamerica"
       ]
     },
     {
-      "title": "Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVBqLUNKNUNIUkJwdGpzZU54elByZUtQcUhNWXp0N3NsMm5WczJ6N0tTMjlnNUNMUUFqM19xclJEWFZ5a3NmM0NEeWV5V3Y4NlVIUE5SUlhXN2Z0amNqSl9fU1dxNHdncC1vdE02Q18zUlk4QV9ja1dTLVpPX3BKSUxrYTJEVDBxMWkzQzY3cGZfYlhkd3VSQVd0dFIyYmdzaDNfZTlR?oc=5",
-      "published_at": "2026-12-01T15:08:00+00:00",
+      "title": "Cupón Farmacias del Ahorro: hasta 70% en Diciembre 2026",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnI0QTNHaVkxbzBYemh6MWZfVjFvT2prNlU0SS1VVE54UHpiU196eTlBVS1zWk0wM3FNbXhrSWlxLXZLZkVjejZ0allBM2w4SFBlSE9BVEJybUVoYWdtRXJsMFlKYi1VNWtaY3gyVUVJQ0w2cmZIc21fRmxPOTBpRUJB?oc=5",
+      "published_at": "2026-12-02T04:36:49+00:00",
       "regions": [
-        "europa"
+        "mexico"
       ]
     },
     {
@@ -79,368 +78,20 @@
       "publisher": "WSJ",
       "publisher_url": "https://www.wsj.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGl5OUZtUUp6NzdlNjQwUWt2bVAtVFJVdGdYNTVfNFdoeHVGXzRiXzZIVTZheERsZkY3YlpmSTVyTlBWak1MbnhZT3duZ3NsQ3pkQ0MxbWlaTTR3S0Z4LUtQdW5ZTVZta0tXSlQzbnU1MWE4QmMtSjBEWVZPUFhkRjdoTndBem41UjhPWmlOVkd6U2JEWVl1VlBaek1mQnc?oc=5",
-      "published_at": "2026-12-01T15:01:04+00:00",
+      "published_at": "2026-12-02T04:31:10+00:00",
       "regions": [
         "global",
         "usa"
       ]
     },
     {
-      "title": "Life After Bariatric Surgery Is Getting Fresh Attention From Biotech – Company Announcement",
+      "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares",
       "publisher": "Financial Times",
       "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZUVXUVMxdDF3dmJSQVlnR0gyLUpRRWpJS0Q0WEFtSmNGQVF6dEtDcVZ1WmllbmMya3BPTDZVcHNmR0R4Ymkwb2EtR0xwUTdNeEF0N2VFUjhtRVJhZmtSUV9PaHhtV1pfdV8zZ1RiQTVyT3RGaHlsUGRrQmYwVWR1OG5BcVR0QXlCZzJ2dVNNcjNTNmY1QVE?oc=5",
-      "published_at": "2026-12-01T15:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSjllVjVhQ0VUckVGX2dhV1NEem52U0dlYlV6UkZ1UTl5Tl9Wa1BOSm1nVXd3Ni1LT0NHN1J3M2hweWp2ZUFocnY0U2FhSGJXYVhlMDROUzRKdDFPSGNQS0NKdmkyUTN6b3ktbFZ4M29sREdLRDJTZXZKRE9wN0lKQ04teWdwckRaMlVmaW11c2tNWldPYVJV?oc=5",
+      "published_at": "2026-12-02T04:24:28+00:00",
       "regions": [
         "europa"
-      ]
-    },
-    {
-      "title": "Pharmalittle: We're reading about an acting FDA commish, a potential Keytruda rival, and more",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnY5QnRnZTE5OHF4WWY4bVZSWXc5RkNLNmJuaDVlM1pPdW5rX2pndjc0cjRoaHpRYktaX3FGSnU4WkgtekhKa0NDZHpZcXoxQmVkV0pVaUlSYVJTNmx6dTJfaWo5V05qRHFldTVWS1JXcG5ETG80allSYUU2TjBub09CVzJtYlduNDZlbUJfV0pHMzgwYWVsem9nZG5ZaTlWNDhnN0tiNUhWVThH?oc=5",
-      "published_at": "2026-12-01T14:28:41+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
-      "publisher": "Fierce Healthcare",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2JCM21aZGRsU0tfTVBpeEJMQXpCdXVjcnc4LTJoUE10cXJDVzYzWnlMVnFNLWRuXzczSnZBSnNJNFhJRVJfUVNCMHgwb2tTZkJ0S1dvT0wyWjdERGdpLWs1b1BGRnlZRmdEeDVqSU4ySVRvRjI5c25kMkJVNkg4cUFBeDA2U1EtNkpnc2JJbFFQR19qY2xjMzdJWlVreXBRSXc?oc=5",
-      "published_at": "2026-12-01T14:23:31+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
-      "publisher": "CNBC",
-      "publisher_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTdZejV2TmQ2T01FMmpmZWRQNkphbWhLbU5FVDJqdGlqSXltUlIzbFN4TkRDUVhhZVlVQjlFTXBuYi0tWmhmSWtzQjB3Y0FpNlFtNzBURERpT2k0RGNmdVMyaEhOSFdRWnJmSkNJNTJqaExEWU9JbkRlVklXNTUxOGxPZHZ3d2fSAYwBQVVfeXFMT2NkLXpwNzEtNXBpMVZyalhyTG5MeExETlBKX2pzNXVWZ20xY0lPQWtKbzZGU0Zyd0VaS2RYVmhGeTZhNHU2dTJwX3dsVlZ4eWx0c1dCdjlfOUJvODlFODJGZVhkMmdLeTExOG4zU3pCU1dNR0RXRzJsZ1otNHJCbGVmVHFvOEJEOUpKNGc?oc=5",
-      "published_at": "2026-12-01T14:20:23+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "FDA sees Candel’s prostate cancer data as insufficient",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFB6NkNVTUhhck4xYUNtZms1TDZ6RXFTLUtTc1M2aWJydkszcHhHOExqdUpGTkhMQm4zTDFpZUZVVVJMRHZmM3d6MmVtUmxXLVYyMmdFaUQ0NG0xRE43eXkzekZHVTFYajc4SVdTcEVqZGNKQ0xuYUJiSDlHeFlNRDhoOEktSzlqWmJRRVlEUXhIek9PcWxxemIzZHpzc2c3bDhmUg?oc=5",
-      "published_at": "2026-12-01T14:14:17+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Brentwood drug-driver admits killing friend in Purleigh crash",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BYlh5X2owWjhpNURoT0dqVXMxWVQxNzd6b3RGdGhSb0F0SVRyS1pibVpyYWJTaXYtemZvQ0l0TExUaTlLSVlJQWRHUG5kOHV2anhvckswRWQxWE13RkE?oc=5",
-      "published_at": "2026-12-01T14:01:55+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Alkem handed FDA warning letter citing failed dissolution issues",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3ZwZDhxSjR5bmtlUzlRaUlOWTZhLTVNTnYyUnZUczZRRC1QdEtnWXR4bjhBQU14RGVELWQybnBtVHlxbmVhTU5BSEtXaUl4NkhSeDZkR3ZicXdwN1oyamtOTkt4aFVQVGNKTEVFZzRHMXhqSmJ4QnRWbDN1YVVZd3dWQ3hGT083NlVYSm5RbTRaRm1lajFjbUFCa3Jka3g5c1FPbFliNG4?oc=5",
-      "published_at": "2026-12-01T14:00:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Abbott receives FDA approval for next-generation Amulet™ 360 device to treat people with atrial fibrillation at risk of stroke – Company Announcement - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3VwbDFOSGxRZWhKNXdPM2RWSDBJYklzZFNBdFB2RWdmRUItOE5tbXNaeDdHNGRzTHRZcVdFaDZIRHNUb0tFY3hTVzVqX0hWZTZSRUlDNUJJQm41cm1sSUNZYnZlX01QT1VlWGdKeGNrZ080ZEppMi1rUmY1dnR0YVZLcFNNLXB0M2JfVGIwWHJaZHRIcjJpRA?oc=5",
-      "published_at": "2026-12-01T14:00:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Sweden's Cinclus says GERD drug chalks up phase 3 win",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWhWWDR5LXhRMzlxWWlWcTJJOGQyZGJjV0pBNUhTVzFMYURlMWNjRnl2UmRhOEhBMXZDSDJwTU5UT0gwMDA3TDBrRExJaVZEamN6YUlic2ZpQmt1V3JKRjZWQnhZdlowQ1hMYlRsN3VSdkh5UjZ1X08yMmxlTHZ2MFp0RUd3QQ?oc=5",
-      "published_at": "2026-12-01T13:56:33+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "The Biotech Growth Trust PLC - Total Voting Rights – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV09Nd2FTbnRLYzdBWGhuRE4wM1gzbXA2RWNXN0FNRjVaTGxrNTM4TUJzNGFXaDZGVHdwUGxFSi1GWWNkeFc5cy01UXBTWlRzNmFYMHRMeWVYVENmXzZRWmp5a3ZaYkhOS19WdEVFaFZ0aDJqX1FQbW9xUXh2ZEkyU1ZERnpIRW5YbklCbGNvSlV6MHNC?oc=5",
-      "published_at": "2026-12-01T13:39:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3dKbVFXSWUtalNtLVEwcVUtUWtBMjRaX3J2VlloeXdVNVhqeUlCZTd5eFJBSG1zdUZVUHc3b2lGVFRtR0dyUURmNHFGNDJPd2FuM1dlZDZpeDVhSzBibW5vbTZETHloUnZVZFF4eGVDdHVINEJram4tekJOckNWdFVKMTlscFVMV3BNNW5QNkNETDB6?oc=5",
-      "published_at": "2026-12-01T13:35:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "U.S. FDA Grants Priority Review to Gilead's Biktarvy® Applications for Infants and Children Living With HIV, Including a New Tablet-for-Oral-Suspension Formulation – Company Announcement - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYlhCck1EaVZadjkzLU5BTFU4aktSeXNCNlZpMjFubFFZUEpBcG1oaTVRNFlVTVRueWZBMmZJR0s4aHQzc3B1Rjh2R3h5UV9UcmJkRno1LUFiQkY4V3BUNFVPb0czMXRBNElGOTlLWVZKQ1dRX0huN3ZOemlpVnpzYUFaZXltd3dxX2Jfdkpna2ZxRHlaNktZREY3Sm4zXzg2SnRlSXR3?oc=5",
-      "published_at": "2026-12-01T13:30:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Report: Europe is losing ground in the race to develop new medicines",
-      "publisher": "Euronews.com",
-      "publisher_url": "https://www.euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYndoLUNUNXZZM3BXT3FZU2JuWU9IWEdVekdFQzhRNjB4SWZJUlBKRlF0elFoTmM2VE1pMW1uc2NRaGw5RHNNMWVLMkZFTHdHTHBOdEtXRDlJZ1ZQdXZ2UHNDZGRXdkpRTS1TUm9FQVpDTWw2WnBzaEcxNWhFVEo1cDd5WDBXSnd2eVBqMmZzaGFWem1lMVg4OU9meERzZ0tCS3lVVTQzYjRfakVhbUo5NnAteUg0WnB2SUdtbjExcw?oc=5",
-      "published_at": "2026-12-01T13:12:35+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Grieving Leeds family backs Christmas drug driving campaign",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HRnFFUFllVnVqNzBUWnItTkF2V21mZTNWbm5ycFE3VEhXWUdEd3gyWlFIa0JLN2V3U3M3bnl3MU5HUFFINzkxQ1FEM1pGdVoxem41MGcxckdDY1Y1emc?oc=5",
-      "published_at": "2026-12-01T13:05:36+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Voluntarios en RD Congo reciben vacuna experimental contra el ébola",
-      "publisher": "CR Hoy",
-      "publisher_url": "https://crhoy.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmpMNWkzX1F5bDRrUU9aOWF6M2JVU3NMQnBmTnBLWlc1VkdRaVVXLUJHX2phZEFtTm9CSEQ0VVVEb01yN3FQQWlMeVFCNHFxbTVMdmZOVXJlVUNWODJtcXJYNGkza3pWMlN4SXhSd20wdjZlUUxwSXJHVTg3TGdmdFkyZW9OYTZVczZsSkU1ZEZIdWVRUjIw?oc=5",
-      "published_at": "2026-12-01T12:55:07+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "No solo medicamentos: el modelo que reduce un 74 % la mortalidad de personas con VIH",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb08wSVNDakQ0M0xxTEFkSXQxTEMwNW1Tb3d0RWlqeGx5QjRUcllLMjY3TzUxVVRJTnk0TndsY2JSTXRwdEV6ejlvZGVxbXFQYUxWVFBsemotelJHVkxuUVpwX1dubTJBaTNzaXo5alRXck1HT3k5Z1AyUVVuNF9hWld3cVlIQUlVWU9uS1p2NlBqZkE3QmNHV1Q5b9IBmwFBVV95cUxQb08wSVNDakQ0M0xxTEFkSXQxTEMwNW1Tb3d0RWlqeGx5QjRUcllLMjY3TzUxVVRJTnk0TndsY2JSTXRwdEV6ejlvZGVxbXFQYUxWVFBsemotelJHVkxuUVpwX1dubTJBaTNzaXo5alRXck1HT3k5Z1AyUVVuNF9hWld3cVlIQUlVWU9uS1p2NlBqZkE3QmNHV1Q5bw?oc=5",
-      "published_at": "2026-12-01T12:50:50+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "China's rise in clinical trials is gathering pace",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSaTZ3Nm00T09PZWRlaFhwN09CVzBXNUpocVRvdmh0aTlxalVZU2Q2NWdMTENkNjN3c3Qxa2p5UGlwcURnT0l3WnRzaHJ5ZGg0aWhaUTU3aHhsc3cxSHRQN1NLTXAwZVVlRkx2TE1JZ1VJUkxBMDdxVzd4M3k?oc=5",
-      "published_at": "2026-12-01T12:49:18+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Jazz Pharmaceuticals to Present Ziihera® (zanidatamab-hrii) Research Alongside Real-World Evidence Highlighting Unmet Needs in Metastatic Breast Cancer at SABCS 2026 – Company Announcement - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcndvNUFNUF9ScldDZTROYVpUdnNTLUN5VHI0WWVFUURRSFRleE9hMWEycVVVSTlpb3gza190Q3dQWUNUNlAzZzhhUVQwQWUzb09Vd0tpaDB3a09iVU1QeFVzRm1FZTV6NXlSYm9fOVFBa0hXUXYySWJJZmZqWFBRSjNRc09HUC1qdzFiR1BBZHRNWVpTckJoag?oc=5",
-      "published_at": "2026-12-01T12:45:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Arrowhead Pharmaceuticals to Present New Data at the Upcoming World Congress of Insulin Resistance, Diabetes, and Cardiovascular Disease – Company Announcement - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzdVN1RhS0Y5eUU3Zjc5U1JoN3lBQmpuOGwzWjhCaFdJTm93SUVwQjZNZkJBQVFlTm1aejhEYmRaTDNPODdoMV9uN0RmUmViZ3padW9wM3FieS10dkc3YUt5NW55UXA1LWFWMjA1MzJvY29RNUtTRzlYQWtlUGhtcG5wZHFXVmZkWklZVmVuQ3BuQ3ZiTHpCUkpfWGtvQVhrb3UzcDJB?oc=5",
-      "published_at": "2026-12-01T12:30:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDRsV01fOTJGWTlfQ0xSNjRJRWpVMlJNYk02WW1JUEkyYkh0VDFQeHNlUUpwVXc0cjJvb0NwM2Faakg1S2NmUWs1ZlJoYzNMMTQyOWEtNFlGYzVqb3RfeVA4OHdOWEhRRzNKOW84Tmp0bmY5aHBla1ctbFJwdkNOUl9GVHd3OEFpS2tTYUxEYkd0LUlOaW5kc3cycElQRVpHUUhz?oc=5",
-      "published_at": "2026-12-01T12:17:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Biopharma layoffs are easing, but will it last?",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzdlX0lxVl9yQWRoZWNKbFFEVG5lQTN1UHhmNVJ3Y0Rta1VMUFI2ZDZqS0JOckJqMDVwRkE3aVNzeWJUTmFOODBiVDdSOGZ2b1o5TXpNNG80aV9pVkVPV2RlZnRJTFk3SDRzTzZBWjhBNl9UU2dYc3BIWThQN0ozWXJOdm9RbTNNZlow?oc=5",
-      "published_at": "2026-12-01T11:54:11+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Pediatrix Medical Group Launches MDxtend™ to Expand Access to Maternal-Fetal Medicine Care",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODBzaUZGMF85dXhSRy1XWndnYzJLcVNyTHowdmg3ZnlTVHZLUHo0c21hdzhrZzlEbm1tcFpDeTU1bUwzOXQ1dm1NbXlVY082Tloyc2lERW5Fd3pFcDh2MGZfQWpFdk10MW94NzJrTXc1eV93Ql9JaWE5M24zbjNGNkYya21zTzVqUk9fTHYzZnUxaElvVXpKaWc3SGtEMU91LXV5dkhR?oc=5",
-      "published_at": "2026-12-01T11:45:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "UK pumps £39m into NHS clinical trials programme",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4VXdXeXNxZ3hsamgwLTQ0SUloMy1uMHZfeEdQdXlGQnp4b0JOTTlvMTJfcXVJaDh0RlpxaVhGLXhZXzhRMV9Kc3Y3VF9CQ3RPZDlrYVFGOURFOGZfNGlZNmUwODhvQkVLMGhoZlp1MmlPWHlxdFNqUGZtZ3lZUWs?oc=5",
-      "published_at": "2026-12-01T10:55:21+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "MAHA ally Brenner to step in as interim FDA head; Kennedy",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmc3UkxXWjJWZ1Z3cVVWbkJCd29sZDlqU1VET0dJUDZWSzl1cmk2MFdNZXotWlY5Skh2eG1PdTN4ay1zbzQtR05OWjFocDBGbTFQTFdVeXVrVHczZGdncG1WMGY1bEVFTmJkcWRkQ3VyV3oxNEJtcWJJamVRalJ2VWNPbw?oc=5",
-      "published_at": "2026-12-01T10:14:15+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Video: Binance Executive Tied to Drug Traffickers",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ1psQnFSUmVXOGFtVE9KZ2JDNlBael9jRkFRWVBDcU9GMzVqaEU2bFp0U3BnS3lmTUdjekNJbzRRMl9vNFY1VF9XUzdWalpTRVpidzMxQ0JsWDI2ZkY1RHVSVEVLY244VERuM1pvYnI4VjJXMjlaOHlPX0xkNmJ5Q2J3SEVqVVUyQ2ZXeDNfWjB4ZWNUU0dWWWpMSTY5US0wcWFuRQ?oc=5",
-      "published_at": "2026-12-01T10:11:22+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOend4eFhWWTdkT2hCMDcxZVVhdVdjOFAzbmRnNXJuMGIxaENwdjd2MVVPNEZVaTlxbGkxQ25xSFMwSzRab040WHU2aXN4aVd0YkJUNm01bXB4VHgxMlBNUUJrcG4zR3Y3UE5DR2N1SEYwUXl1SldRckNCVDV6cDY2cFE3ZVAxckg2d3BESA?oc=5",
-      "published_at": "2026-12-01T10:00:23+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "FDA Minutes from IBT's Pre-BLA Meeting Confirm Company's Previous Interpretation",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjVaZ0FYRkNhQWExTlE1MU1ZSmRpbTR6M25tZ0RrWmc5ZHB3TG9tcVlTaG52anRqdGMwaHJDTU5Wdk55R0pQSm9RcExQS1hjWHo2U1F0Z0x1QzU2eFlGZ0wzU0ZFZzh6TUdGZ0wyMU5ITmRnRTdyWGdiaXJqSllwN3VuY2YyMkpsUFFVcE5hbUVqQUZTRGVaQXNkcXplQ3pnT3FfVEJXRVI5NXZnWEdHT2ZJQTdwSjZseEo4?oc=5",
-      "published_at": "2026-12-01T09:56:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "FDA scolds Arcutis over Simone Biles’ ‘Good Morning America’ slot",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTlSUDZQMkp6RkpWT08xQ190Uk9ib3RuMEpjclpJU25hemJQVGVEdDRjS2dvUGI1a2NtX3lBSWJaNnI0MW40OHdENFJ4OTUtalp3eHJFcXBiNHBrbFpsRTlza2N6b1FqOVlKak1NNkEwRzVrV3gzanFPUFRISGpVZ214NEVOdW1SLW82aHU1ODhYYnNMRHlaLUlrQ3NpelZ3d3hR?oc=5",
-      "published_at": "2026-12-01T09:48:10+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONWlCS3RLZHI5aWdhVGNBblBSWENDQ1U4VURnSGhoYTNfYmV6ZThCVlVsM282OVhuamJTd0E3Y09aNHBwcW5uUVFIX0xvRUd4TTVFZktrTGlQdFJoRGVFQThyU2EyZXhBMlM5ZjJNMi0zcDZFbGNhejh0QUY3RThBMHBhekZJeXJuakpJbFd5SUJXdw?oc=5",
-      "published_at": "2026-12-01T08:12:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "How will AI turn drug discovery from a craft into a process?",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GdGVHTUtnMm90THNyd1BKTEhkeXd3dkJMTG5GUXpjZWNqN1ZFTTlxQlRNekR1NEkyRGJZcVp4eFZFSkdRS092azFxMXAzS1ZydERFcURzRUUxRWZsYkpvaGJjVG5YMXpsTG9tVG1fQWpQN0JaUGVDbzVJdHNzZw?oc=5",
-      "published_at": "2026-12-01T08:00:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Cinclus Pharma Announces Positive Results from Phase III HEEALING1 Study of Linaprazan Glurate in Erosive GERD",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlE4TEwybmdMNzFGaGVwc2hMd1V1TDFfM3hLbDU4RFp6MkdjY25sbG9yODVpbFFlX3U0a2NScEVkWE5KTXZxTjR0VlJ5TjhneE5oNjZ4UEljRXVyX19OeWxIODFtNTF1c25fUHdJVmp6VmxsaVEydmxsWmY5bThGaGdfbUd2emlmUG14eVBjQVNlbmlFMXAtMlhRdkJPV0h5SE9hcWd2YkJjVS1ZY2QwaUVrbVkwRGVVN0FJ?oc=5",
-      "published_at": "2026-12-01T06:30:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Festive crackdown on drink and drug drivers begins after 'epidemic' warning",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sZmdjdlBqUjRJdGV4ZGxEd2ZaaUdLeEx6TUkyWlN3RXh3M3FJbGxNcVlwa2Z5ZjIteGJIekw3MTVkNXJyTVFzVklNWkR6b2VNX1hsZVl5RFpVaDlUcGc?oc=5",
-      "published_at": "2026-12-01T06:04:41+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Â¿Hay medicamentos en la CSS? Esto dice la entidad sobre el abastecimiento para diciembre",
-      "publisher": "La Estrella de Panamá",
-      "publisher_url": "https://www.laestrella.com.pa",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWdkbm5kb2FEWkF6OWY5elo1Wlk4bHV0T1puUURid2UydFZvRjVNbk53WUdUWTdzS3JTLXZyR0EtTDVPRmU4OWV1SVNhVTRpYkpJQThGTUJCOEVvZnBpMFZMWjdsOGRCSUhKcmpNSW1aVWx6RVlSMVFjTEtFQ0FManNUYTd6SDUxVWc?oc=5",
-      "published_at": "2026-12-01T05:15:48+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "CSS identifica 19 empresas que incumplieron contratos por casi 10 millones de medicamentos",
-      "publisher": "La Estrella de Panamá",
-      "publisher_url": "https://www.laestrella.com.pa",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2d0bTNLa1pVRGQ1NlFRLXpTNFlkaWtnNHBTNDFxMC15cUtlOTQ3c2hCYTM1TWJLTklNaTVrdjl0SGdrSTBnSlh2QUoxcnpwRzM0c3Q4a3U3SThyWnNnTE1xSmtWSjZZRU9TZlVnNjgwR1pPenExeGxKVFJLc3Q5SS05blNNSE5IR1E?oc=5",
-      "published_at": "2026-12-01T05:15:47+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "El calvario de conseguir medicamentos",
-      "publisher": "La Estrella de Panamá",
-      "publisher_url": "https://www.laestrella.com.pa",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1VvbUZkZ0hWQW54UjZWWVZzckRTdzdUdzFaaGN0NWJiVEtPcTh4S0V1dGhIcm1FQ0lUaUJTSWpnbkxuNGhTSEVmRHlWTnpfTHhOb1IyZ2pjTlhEYk1YMU5IR1dOYWdXUmJodjh5b0JGMm93UlJXSDRCUEpEdDJ6THNGMVRxS0t0RFpSUS1PRW1jSkt5eUtFZEktUTBRQ0NCVXlzcjhXcw?oc=5",
-      "published_at": "2026-12-01T05:02:58+00:00",
-      "regions": [
-        "centroamerica"
       ]
     }
   ],

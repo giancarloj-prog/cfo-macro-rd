@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-01T16:18:21+00:00",
+  "checked_at": "2026-12-02T08:04:55+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "dgii": {
       "ok": true,
@@ -38,22 +38,22 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 0
     },
     "securities": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 3
     },
     "economist_jaime": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 5
     },
     "economist_jose_luis": {
       "ok": true,
@@ -83,122 +83,11 @@
   },
   "items": [
     {
-      "title": "“El Chey” dirigía banca sin cumplir requisito de no tener antecedentes",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHRPRDh3a0Q1TldFT1N2VzdvUWZuNG12SjliTTFMZm00azREWGdNWnVQYi1ucTg4dl9ld0tIX25YMWxDM0lJMmU1RjdUYVRqZXJxa3BWODlyYWJFSzNKYUxndGU5bHlPdzRfaXpPTF9UdS1LX3ZWdjFWRkhPY1M3QjFjblNudkpnakdLakNWVnMxQkVR?oc=5",
-      "published_at": "2026-12-01T15:29:02+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Turismo inmobiliario supera los US$11,000 millones en inversión y genera más de 34,000 empleos directos en RD",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX1M2cVkyckFJeUU3Q1dub19OMDVjeUQydHg0NjRJV3Nub3phMkRWYU9rZ3hDMFJRZC1ySVhPblpJbEM0VTNFN000NEkyNjZncnZwN0RIQXM4MzlhRWYzV0plcnlrWnB5NjdpMjFmR0UyckhlYWdFaW9ra0pybzdfeDBZb2xoZGF4WWUtaHRKTmM5QVVMLVloSUJ2LVVQcWt0T19QQi1QSE1JWHNOOWNBVHc5LW9Wb2czaVJfYm56X09xSzllYWZPUFQ1SWZxUFpIM1FlZw?oc=5",
-      "published_at": "2026-12-01T14:55:40+00:00",
-      "topics": [
-        "securities"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "securities"
-      ]
-    },
-    {
-      "title": "Bancos dominicanos avanzan en gestión de riesgos ambientales y sociales, pero persisten retos institucionales",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQkc3NkQ2VHh0Ql85amk5SkFNeFU3dGVUeTJhSjFNWDhJWklqZEY4NDNMU1JnS2doZjU5U2txWHBTNll4dzFqbUhQQ0I3TnVnUTFSdHoxeFNOdDZDa1BsNWtSanlLZTljdW9ScFBxOTVaTDZNbmFZdV9MUENScjFLRWFEZko1cTRWNmpTOXBQMm1UaFRUSExnb05MTk51QW1IMGZXQS1oMmRtLUo4c1dEQXdBa1Zod040UUFlYVBfUWg2MFRHS0Z2MXU4dXJLUzNIZXduYU10VQ?oc=5",
-      "published_at": "2026-12-01T12:50:08+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Ministro de Economía: ¿cómo marcha la economía dominicana y qué dicen los indicadores?",
+      "title": "Cuando la inflación pasa por el paredón de las monedas",
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmJmM1ZsRDluZ2N4WDhrcHNHYzQzMXd2eFJIaFhzUUt1c19NSS11ck4wbFpWbGdKOTV0Vm5XOXVnR0hVVFZkczlVUTdCNUhJNEJjRndmN1BxSllHcXNUWi0wa29YNmlKdlB1cS0xTUlfOUtCeTFIZ255YS1wT0daNXBwbTN3YzFTUVZvSHVkSmpJWlc5TUVVQzRTc3FSQW51bnFtYU1B0gGrAUFVX3lxTE9NMUtXYnZXN2UyQXN5T3JDTEt4bWZvUVllVE9tM2R1RnN5bXlrWm40Sy0yYVF2eTJXOURrS3M4dFVUY21qRk9VWWhKQWdQaEpEcEl6Vm83bk5mcUQtOTFmV3hqWWZQaUxyNEMwOHB4Wk1CV1NjTVNiU2hkWWxYRHpNWG0tUWNvSzVlRWhfeGo2ZjR0anhlNF9zOEhNZVNsV0prV1ZGRlh3QTU5cw?oc=5",
-      "published_at": "2026-12-01T12:02:38+00:00",
-      "topics": [
-        "economy",
-        "finance",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "finance",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Casi uno de cada cuatro pesos de la banca está prestado al Estado",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODVBTkRkRG9WT2EtTU4tMlYxbGpxeHNIVVlJemFLMjlDeVRLRWZwMEwxT01jLURUY01WUElSQ0d4SlNvTEtkZTNiSnJZaGhtM05OLURNNEZZVE9rUkNfVUdxZnh2YjQ1RHBVYmJTOFlzWlprTGVBbXJiNmpxdEoxYlRqVzNxSWxrZFROUW1zaFBqbFRCVUJlRGROcEJ4RFh6MW9XOGdBRjFPUnp1MVHSAa4BQVVfeXFMTzg1QU5EZERvVk9hLU1OLTJWMWxqcXhzSFVZSXphSzI5Q3lUS0VmcDBMMU9NYy1EVGNNVlBJUkNHeEpTb0xLZGUzYkpyWWhobTNOTi1ETTRGWVRPa1JDX1VHcWZ4dmI0NURwVWJiUzhZc1paa0xlQW1yYjZqcXRKMWJUalczcUlsa2RUTlFtc2hQamxUQlVCZURkTnBCeERYejFvVzhnQUYxT1J6dTFR?oc=5",
-      "published_at": "2026-12-01T07:00:23+00:00",
-      "topics": [
-        "finance",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "2006-2026: inflación, subsidios, pobreza, desigualdad y movilidad social",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHZnZlFVMHpuVHFndkdVenl3VjIwVEpKVndhbXFGZThmUExEdF82NHh3VzZwRDljQXhrRWF6MnV0THBxMFRGREp1aDBNR0FjcEE4SUhnYnpaeTZpSzRxUkxYVzVaYm84Rk9ibmJXT2YzOThhemNTaC1qWXhMekNuX0VZdy1PWE9HYlJWZ1BVNlV2MkFBVDNTWnhEVHJBbEJHMjNGMllGR2N4QdIBrwFBVV95cUxOM1h3aTQtS0swV0dXTVVSeE1iSGFuOWptemVjcWZiNFFiM2hocDJUV0VuUVBRRms1Sl9nQXVqeks5R1VNcG8wWURmUGNXc1BsenljOEZUcGxRcEpwYkJTTjdXbkFMY25NMVUxSFQzakxJc1B6Y1ktWDZndHN1eXRvWldMTWgxQ0RFTlByeW1YMEY3bnNKLWd6amdNOUpXR21HSDdmaENYQWtYcF9Md3Uw?oc=5",
-      "published_at": "2026-12-01T04:05:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "BCRD mantiene tasa política monetaria",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWxJLU5mVEZnYjh3Um9yQlRWMUtBR3pESzRsRGZpdTAza3BoSE1rZGhIck9qZVVTX3ZQaE52dlU5c0hDM3ZmUVFMbnZYX2xUWENQY2dhNXdITi1HQjMyRXVWTmVCMWZ1WHdBWTRLRFhWcTRPTGpQZkJhbnJEdnVvN0V5YjPSAYoBQVVfeXFMUFRVVW9oZkhlMi0wWEZLRWtlY0tMRDY0Yi1oVmdNTEpHNHpSSlJHdnkwMkF1eE1kMkppZFdNdnJ2UmVpNVBCWGotaTdWcV9GaXVmeEtYNi02Y1dUSVEtLU5Bd3ZTMFR6QnpaVHlXN1pod0RLYjBiWDZ5SUtNV2ZYYU9NQk9TWjFXdEpR?oc=5",
-      "published_at": "2026-12-01T04:00:00+00:00",
-      "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "BCRD mantiene tasa monetaria en 5.50 % anual",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcG56XzdwUW16ajJkZkZnLWIwQUpVVXlYLUpYYnJvaS02eEpMejdjcFZwM2tsSzdYMmVpdmdSTDkzUlNCZmtoVGdHZTBKc0U3UDMxTXJwbENaZjZfWEdKM0dtbzM5TTVkMEw4Y0tUUXBHajkzU2FYSWYwdWs2UlBqaUZOV0V3dm9SX1pjeTRObmU?oc=5",
-      "published_at": "2026-12-01T04:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbDBIMmlZTHo4eHRZR2w3RnlCRUdVTmxWbVBWRWItSDVrRXZ6MDJoZW9JdHlDRWJNaG0yS0xYY3o4X2stSGFDTllld000VnQwWlR2dUF2Uzl2MjJPVS0zaW92NkJpWC1EUmZEN1BFQTUtOE1MUnVNem5CMjNrcklHRtIBgAFBVV95cUxNbDBIMmlZTHo4eHRZR2w3RnlCRUdVTmxWbVBWRWItSDVrRXZ6MDJoZW9JdHlDRWJNaG0yS0xYY3o4X2stSGFDTllld000VnQwWlR2dUF2Uzl2MjJPVS0zaW92NkJpWC1EUmZEN1BFQTUtOE1MUnVNem5CMjNrcklHRg?oc=5",
+      "published_at": "2026-12-02T04:00:00+00:00",
       "topics": [
         "bcrd",
         "economy"
@@ -208,22 +97,6 @@
       "searches": [
         "bcrd",
         "economy"
-      ]
-    },
-    {
-      "title": "El Banco Central mantiene su tasa de interés en 5.50% anual",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb08ycGRwQVJXZ1RlTTlqay1qN2V1LVowRENZa3hITEppMVVveVdYVkJnb3hUMkZPYUJqR19MbFIzMmlJZk5BeEdUV2hQSkZ4dnJnOG45TVY1SUR2eWkyLUJ0SnNyXzFSd1pQOVR2bFZJdnN5a1NiamNVNDRXeGw3SGpQNG1pTTVkcTZfd2pzRnpJZzhuYXZiLVFsSU5scVVSYjg0bFVURHpBejN3UHJ3ekxfcHjSAbQBQVVfeXFMTm9PMnBkcEFSV2dUZU05amstajdldS1aMERDWWt4SExKaTFVb3lXWFZCZ294VDJGT2FCakdfTGxSMzJpSWZOQXhHVFdoUEpGeHZyZzhuOU1WNUlEdnlpMi1CdEpzcl8xUndaUDlUdmxWSXZzeWtTYmpjVTQ0V3hsN0hqUDRtaU01ZHE2X3dqc0Z6SWc4bmF2Yi1RbElObHFVUmI4NGxVVER6QXozd1Byd3pMX3B4?oc=5",
-      "published_at": "2026-12-01T04:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
       ]
     },
     {
@@ -368,6 +241,23 @@
       "publisher_url": "https://acento.com.do",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzJOWTVwd3J6QWIzMFZ2dVV0ZUlRVFJWNWV1UEZCQ3dMeDlPVU5RSE5WNEdiSTEwbTR4WEdRQjlzTkhtWFNsQjRxekJDWE9EY25jc01nTWtLeXp1bmxYaG15NjRyampFZDVxVDhFTHp3VGE1WXFFamFqamxvV1RVTWFDVVdqY3Jzb3d5RXNzMXB4ZFhpSTUyS29EWjkwaVNjRXBhU281d2c4YTFoWGRKem5OVFI3Mzh1TFBFUFNmcHdMUUdUMlM3aTNqZ0FERkXSAc8BQVVfeXFMTWcyTlk1cHdyekFiMzBWdnVVdGVJUVRSVjVldVBGQkN3THg5T1VOUUhOVjRHYkkxMG00eFhHUUI5c05IbVhTbEI0cXpCQ1hPRGNuY3NNZ01rS3l6dW5sWGhteTY0cmpqRWQ1cVQ4RUx6d1RhNVlxRWphampsb1dUVU1hQ1VXamNyc293eUVzczFweGRYaUk1MktvRFo5MGlTY0VwYVNvNXdnOGExaFhkSnpuTlRSNzM4dUxQRVBTZnB3TFFHVDJTN2kzamdBREZF?oc=5",
       "published_at": "2026-11-27T21:00:50+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
+      ]
+    },
+    {
+      "title": "Amchamdr y congresistas de EE.UU. analizan oportunidades comerciales y de inversión con RD",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2pGX3AxRW9wRENwUzlYSEhKdjYycURxVFBzWElMWTVXOU9QOC1ycTNzLURMNVQ3ZlRMZnFuRDZQdTNfdlBmNGRaaUFsWm91NFp2T2FKZkF3TFVPTi1NdmdGVlJYNXpzZGtRdFlPTjA0b3doVXFZYkJldTY0c2R5YlZxczdNcHpMTng2cWZ2MXlXZHdxVHVyMjlkU3M5X1R6TWVMMXFpb1lLbVh1RWwyUEotdHl2dnctZnliLVF3?oc=5",
+      "published_at": "2026-11-27T18:37:03+00:00",
       "topics": [
         "opinion"
       ],
