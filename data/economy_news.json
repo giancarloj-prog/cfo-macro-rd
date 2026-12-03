@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-02T21:45:24+00:00",
+  "checked_at": "2026-12-03T12:41:46+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,27 +23,27 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "securities": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economy": {
       "ok": true,
@@ -53,7 +53,7 @@
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "economist_jaime": {
       "ok": true,
@@ -83,87 +83,28 @@
   },
   "items": [
     {
-      "title": "PRM y aliados aprueban proyecto que permite aumentar emisión de la deuda pública",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZk9NM0M1TERoVGZRNW9kQWRjSmRvSjJjbDZMNHlHMlpsd2VKSTluMkx1QTlWOFRXOXplaktsUmZ0T0c3YjRHOHB2ak1UNWRxTmtocGNvbHY3Z05JUjVUaEdZREFCOURMOWxBMVVLODAycW9yZkJnQngwRUtGc3JvUUhuYnZndVEzTlZQOFZqUm5KME5JYUZINmh2WkgtTWRSZVZIU3BMSzNXaVRMU0VpM1lBaGd1dTJrVTdaTkR4eFM?oc=5",
-      "published_at": "2026-12-02T20:35:08+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "En busca del grado de inversión",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SbjBvWmNLOWg4dEtWWjBkLTFiSHVXbENsZmx6MnBZdmFWbVRHV1M0UmxySDE5SzY5eXdxdkVyemhtS20xVnB1c3V5cG9vdnhHQ0EycnhwdzY4aVhfRGpkdWlzVEw0LXpWcWN4VTVR0gFzQVVfeXFMTkcyVGFzbWtFb2V4SmRjbWQyczJISmZWV3FqeWhaLUFRbTg5UWxqUjdpcUlCRTN6QlQ5WjNlVVhYWFJkc2V1bEY4bk5PYmVtZUFQSDFwNTlZTjhFcDFiNHlBMWtYU1pmRUlOeGZ6UnJkWl9zNA?oc=5",
-      "published_at": "2026-12-02T20:04:00+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "PRD y FP rechazan aumento de límite de deuda por RD$75,667 millones",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd01XVjBTNk1PcjBVUUdUeldSeGNHUUt4RmozMGhkODBkVGFoMnFRaHBxbmdCU3JCeVVkQXBYSmxBWDJRVmdnOHhKdlpmVXRMRG1MMnZ6QnozT1R2cDBjZlFhcGJvY2NJM3ZsaVBEUXFOcG9BeW5Za1NBRUhKX3VtSkNhWFVfLU1QMndobFl6YW4xNjFTNzZqaElfLWtMWExKbFFVdEVQLWNrSlI5?oc=5",
-      "published_at": "2026-12-02T18:56:13+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Trabajadoras de bancas de lotería: qué derechos deben garantizarles y qué cambiará",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRS1nVU10bjVGejJxenRtc2xpVTJHUktGQl82eUdDdUNhQWN0UXhLazQ5VGFrYnNTWXRJSllpTFJFM3pybnNvNm5NUFQza25oaUlGRGhmNEdQVFl1T3pmZlFGRzdnT1JrWTBmTm9GcHRYdnMzdEhKb0hpX01Na1dfdU5aSnNQZ3ZpNUtEY05zMzlSNFh1OC1NZUtkQlA4eXREalZLcVRrQk5VWTlqeEozQjJ5TmJjWHNwSW5GTmJXSWZHSlHSAcMBQVVfeXFMT0UtZ1VNdG41RnoycXp0bXNsaVUyR1JLRkJfNnlHQ3VDYUFjdFF4S2s0OVRha2JzU1l0SUpZaUxSRTN6cm5zbzZuTVBUM2tuaGlJRkRoZjRHUFRZdU96ZmZRRkc3Z09Sa1kwZk5vRnB0WHZzM3RISm9IaV9NTWtXX3VOWkpzUGd2aTVLRGNOczM5UjRYdTgtTWVLZEJQOHl0RGpWS3FUa0JOVVk5anhKM0IyeU5iY1hzcEluRk5iV0lmR0pR?oc=5",
-      "published_at": "2026-12-02T16:07:57+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Bono Navideño 2026: ¿Si me dan una tarjeta, podré activarla aunque no cumpla con los requisitos?",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVU0wSndWX0VoQnNOeEw0ODNYV2oxNmh4Y2lsSDlQc1VxaG5LR1g4cE8xYUZvUFItSHhtWERGb29ibGJQcXlYRkE2V3UzWkhqeURaWHVEa1FXZDhGOWZJQlE5aWhiRjNwZ19lT0FfTFRuenhHdzB4ZDhyRDlVUG02YkJPMTN0NU9aeUt0M1dGZExfZldhT05JTkJDM2xER2JzZExQOWRKSkpLT3BNTUZTd9IBsAFBVV95cUxQVU0wSndWX0VoQnNOeEw0ODNYV2oxNmh4Y2lsSDlQc1VxaG5LR1g4cE8xYUZvUFItSHhtWERGb29ibGJQcXlYRkE2V3UzWkhqeURaWHVEa1FXZDhGOWZJQlE5aWhiRjNwZ19lT0FfTFRuenhHdzB4ZDhyRDlVUG02YkJPMTN0NU9aeUt0M1dGZExfZldhT05JTkJDM2xER2JzZExQOWRKSkpLT3BNTUZTdw?oc=5",
-      "published_at": "2026-12-02T14:41:04+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "¿Qué pasa si alguien intenta activar una tarjeta del Bono Navideño que no le corresponde?",
+      "title": "Razones del ciclo económico: ¿por qué la economía crece y cae periódicamente?",
       "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1MMTczc2hnY25PT2djY3p3QkFGUFBXY1VyWlBhcWN1SkxGUzdHVm41Yy1GS3VQTGtQTGJyRnVyWnlvR1FzejE1Vzd3TUxpanJoYXBYYm02ZGM2bEdyXzhJVWZWazB4NFRSbGoydHNPVlJyY3VvdEtHakltbG9CWnd5TXk3YVRUQlZQSVZ5LU96Y0R4WnVwODg0aHdJM2FvTlpURWNKX1hCbXJ1eDJma0RldlF2WnFLamZ3bGZ2ZXNZRHhY?oc=5",
-      "published_at": "2026-12-02T14:20:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1hJUnpXMTRkT1JnZE9reGdUZDFEemsxMGFJaFFKQmFfSENSMm5uN2k4YTVORXJIUGg2Y0NYa1dBOW5ndVVGUmtMQ2UtZ25oM05fUGRZS0ZxVmdkVWd3UWluSkVRWjlZSDhfV2tzZkNKLXU4MVZDeF9wOUhXT2ozdnN0aWpQdXUwaXJZQWNkalpJeG9WTEpzRVRxbFU?oc=5",
+      "published_at": "2026-12-03T11:00:00+00:00",
       "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "El plan complementario de su AFP: ahorro sin impuestos, inembargable y con puerta para la primera casa",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMkRzUlVIWmE3d2h2XzBQWVlDYi1JQzhDWklGaUE5N21NcF9FeEFMOV9QTHRKejcxTF9jb05yMXZ3U243MURvaVpyNWhGMnZwRkhVWFd0d04xdVNWLXZKc19sYlR2Sml2VkhLaTQ5TWRXSXE3Z0ktczJYS0NFbmhvb3RUc2JFNlFpakVOLWNUNHoySU9rRGxETWpieXhlSDFULWRyR083QXR5VFdsQ0xrY1NrckpKcHJpYjdXTTNaeTRPSUR2d3BjY2Z4THUwY0YySk4yQVpMemRyb0h40gHcAUFVX3lxTE4yRHNSVUhaYTd3aHZfMFBZWUNiLUlDOENaSUZpQTk3bU1wX0V4QUw5X1BMdEp6NzFMX2NvTnIxdndTbjcxRG9pWnI1aEYydnBGSFVYV3R3TjF1U1YtdkpzX2xiVHZKaXZWSEtpNDlNZFdJcTdnSS1zMlhLQ0VuaG9vdFRzYkU2UWlqRU4tY1Q0ejJJT2tEbERNamJ5eGVIMVQtZHJHTzdBdHlUV2xDTGtjU2tySkpwcmliN1dNM1p5NE9JRHZ3cGNjZnhMdTBjRjJKTjJBWkx6ZHJvSHg?oc=5",
+      "published_at": "2026-12-03T07:00:53+00:00",
+      "topics": [
+        "dgii",
         "finance"
       ],
       "economists": [],
@@ -173,26 +114,11 @@
       ]
     },
     {
-      "title": "La Superintendencia de Bancos alerta a la ciudadanía sobre falsos colaboradores",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZXlGVkIxdEFWRGZUTHd1ckpsZHNzbmFSWGxndlJ3NzNrbFRYRTBha2x4cjJndC1ieVpPZU5YNS15aDR5eFg3dGZsMTJJdUtpbjVfd2JHVUlqb3FjMXU5ZXFIeHhETmNodkt2bERxalhjaXQwam9XajUwTEUwXzAycW44MkNMT2lnSDh6MTNydjNXQ20wellLN0hlTVJaTHZhMVk4bW1hR1dDRUFkZWc?oc=5",
-      "published_at": "2026-12-02T14:10:51+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "La DGII anunciará nuevos plazos para facturación electrónica en primer trimestre de 2027",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTVo2RzBfS3RJV3hCaVVLcmdpLTFUSDJjUldIeFZjbnpnQU5BbVJtSkpmZnB6RWFUYTBEY195TUZvRm9tZS1BUmI3dU9RNjlheTExTGJBbkdCakwyS0NVanJIX0hHQXotbmJfUG1OMHVCa3ZsYzZRTEYxS0NhLWUxOEZwcFR3Njcyc2lmYUcwUDBCZXhUbGF6ZF9nVk5lcHlQOGlyX0s2WWV5Sm5LQ0xMUUQ0M25MQ1FIdUZyRTlQd0V2eS14TS1zYUhHVdIB0AFBVV95cUxOZWZoRWhPejNSUW5sNzFmM0RkX3Q2SEI2WFp1NnVfal9kaUJ1SUpPRXJJb1VvY1VWT0Vma0ZtRkptem9oclFLTjJtSTlNenVTaDNMdmU2eTIzNUswSjUtTHRUalpxNUMtcUFQc2s5OTJMWlFmUkdFbVYxTlppekJFTzRWeFhvVzV1QU1EMlhsV1pVTDBaRkR1N2kwS3JxNUx3Y3lQQUF1SWRZUFNBNzU5OG0yTEFPV0dWd2lCRHhNbklNdXgyRmlPZDBGR3ROQVZo?oc=5",
-      "published_at": "2026-12-02T13:15:00+00:00",
+      "title": "Los RD$2 de impuestos al galón de gasolina y gasoil han aportado RD$22,338.9 millones",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVE9hbmVsTUpPdlZGVTJ4SFRVUEpia20wOFo3bVN2dTVQWUZxMURMd0xDRHlxZFZtdmYyOG5kMExtTzcwZGl1LU54clNnOVF6LXkwY09uZkhydTl2ZzVoTjc0MnlWQTUyZkxORW8ydDhKVDlPTVh4R1pZWHJzUmt2ajBMYnUxTmhhMGRrQjZhcVFZVUZNakdxRDVMLXBlbmFhbzZKTTVnY09VYWMxWWZYTng1U0M?oc=5",
+      "published_at": "2026-12-03T05:47:54+00:00",
       "topics": [
         "dgii"
       ],
@@ -203,20 +129,48 @@
       ]
     },
     {
-      "title": "Cuando la inflación pasa por el paredón de las monedas",
+      "title": "Anuncian mejoras laborales para las bancas, pero persisten las precariedades",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2RFM3YzUEVMQmlkUlNuN21wV0MtZlJ6aEpFMWlmSE9FZ2NWcmJmejBoaFlBOE0tMW02aVY0NUNUZzRUSkhlNGFWSjZHZXdxMklfcVhvUUNGSmtZYlBNcnJtWmE4Q1RpLVBBMUk3VVpxbHpqN0VQLUNQOWdreW94VnY4NDViSnlVcEhkWDNTemk0WC1RUFYxNWJzZVRyTm5VWVZFcG9RN0ZmaUpOb2kzNjNrREVmZWxQSUsya0JvMF9xOFhO0gHKAUFVX3lxTE81Nkl6Um14Ny10UFVCemJkcGRhVjg4LVZnLWZONzY3MEE2UWY3YkloVTU5Z0NOZUw1bWNVVGl1MzZHV093eUtlN2V4WFlRaUUtMmlKV1lrU2lSb3lMZlpEWlgtSmVzc2dBSVY5LUYyckxaa01GcnVkVzFwV3hXaGRSNVRTaFhfVEhtRHVOaFM4cXE3WXpGYVNXd3IyQXUwcTRJRDIyQ3RnMHhRV3hhaXB1ZmMtdzhlb2VTZk1wZnBaeFlWQ1FXaUV5aUE?oc=5",
+      "published_at": "2026-12-03T04:01:00+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Mercado de Valores Summit 2026 reúne a financieros",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlckNpV0JFSmc4WGZ6NlM1OWZvY2tObkJSNURacEtXWVRDS0VpSGN1WDE5XzgzczNXLXNzdWJjNV95TGJ1ZnlORnBIVzdBeU5jMmh0enFOZWlSdk5lRldnZzF4ekpNMlI1LWd5NF9OZFpoYjBCMlExSVU2Skc?oc=5",
+      "published_at": "2026-12-03T04:01:00+00:00",
+      "topics": [
+        "securities"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "securities"
+      ]
+    },
+    {
+      "title": "Cámara de Diputados aprueba Presupuesto 2026 aumento RD$75 mm",
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbDBIMmlZTHo4eHRZR2w3RnlCRUdVTmxWbVBWRWItSDVrRXZ6MDJoZW9JdHlDRWJNaG0yS0xYY3o4X2stSGFDTllld000VnQwWlR2dUF2Uzl2MjJPVS0zaW92NkJpWC1EUmZEN1BFQTUtOE1MUnVNem5CMjNrcklHRtIBgAFBVV95cUxNbDBIMmlZTHo4eHRZR2w3RnlCRUdVTmxWbVBWRWItSDVrRXZ6MDJoZW9JdHlDRWJNaG0yS0xYY3o4X2stSGFDTllld000VnQwWlR2dUF2Uzl2MjJPVS0zaW92NkJpWC1EUmZEN1BFQTUtOE1MUnVNem5CMjNrcklHRg?oc=5",
-      "published_at": "2026-12-02T04:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYll3OXRyQlNHY0lpNEMzcUxMblEwSklzVV9YbTdRTU5BX2w0VlRuMUgzMTl1WGk1TW1CM2owQURSdHMyTGo3czg5SmFicUpBUFNpencybllNMTk0S2VhajN3OWhRaGxBdkl6RnVyWHhTVXZYdzBYekZlLW9waTJsYTdZS3M4UXp5WFRxS0tmSnVGeVd6d1loTDZRa1A3RzjSAaQBQVVfeXFMTmF1Rk5qZHgyVTIzVDZ0bl8zVjZ2amV6Um8wY3M3YUU1Vk83VWRsQWgzeUx5VVY5azZoY1FCQmZyeHNCWGNyNk1wNktMZzZoN09iRTVmUUpGMnNEb20yUWtlS1cyNXoyeGlfSjdqb1EwSkZrTzc5RFYzMWFDNmpNRHpUWFBDU2pNQ3VXUmF2NlBmTFlFY2hyNU5XWkFJUUU5SzVNQWg?oc=5",
+      "published_at": "2026-12-03T04:00:00+00:00",
       "topics": [
-        "bcrd",
-        "economy"
+        "fiscal"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "bcrd",
-        "economy"
+        "fiscal"
       ]
     },
     {
@@ -259,6 +213,23 @@
       "publisher_url": "https://elnuevodiario.com.do",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNajlSQ3FBU3FPOVB5Y2RSLTA3djFXNWtDVnk3QUk0TUVUQVJ1Q2JEdFpQcmZibThsSGlKVHpOa1FyWmlwa1kxZDRRZ3d1UGVJOTYzLUtqcnZicVhKYy10VjZXMERNWjZoeFBsckFGR0hhLWlKYmV5X29hNTVTS3pkVl9aTl9iQXJxRll2ckNGYWlOSjk4WkREN3Q2WDBjV1lGX2M5NkpITXI2eHhta3pMa2EwRWlnWElNVl9RZnpwZVpQOXQzUVVidnR6QWpVNFpqeUN5Tjdn?oc=5",
       "published_at": "2026-11-29T12:49:26+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
+      ]
+    },
+    {
+      "title": "Director de la Escuela de Economía Pucamaima considera acertado el consejo de Pepín Corripio respecto a subsidios",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDBmMllPeDJCaDI0a3lwdGphRmgxSndYQ1dScURhV0tUQ0xqTFVnZE9zT0g0clRGcG1McWZsSG0xTFY3aUotM0pwUFVvaWdpUzBQQjdCeEllTDctdm4zc2xsY3l5QkpBMXhmczZHaDBNNWZJT3M3QS05YWRJRkRoUFpIalp5YlN6UERCRVBGazJnSl82X0hWYURlb1d3QTU0SjdmUUp1LXhXd2xXMzdvTmpRcVREWDBjM2dtYnZmNHV1eDA3LXFOb09WWkJEdTNWM1NvSEM0b2JQRlk?oc=5",
+      "published_at": "2026-11-29T12:44:26+00:00",
       "topics": [
         "opinion"
       ],
@@ -406,78 +377,6 @@
       "searches": [
         "economist_raul",
         "economy"
-      ]
-    },
-    {
-      "title": "Jairon Severino: elDinero crea con su foro anual un espacio de aportes",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeW5RTGE1TWpWUnk2RjZFT3hZSEVvSHR6ZnBrZ2cxeFRuc3pxU2Ridk1WWHdVZjlCQ1c0cWc3d1dBYmtPRFJ2ZGtUbTcxQ21lbzJjTDd1N2U4bzdQV000N091dVFXTzVGQVVLaDIwaGstXzA3Q1JzWUhFS2pnTUdUdGtaekxabXFjMDh4Y0NsbDU3U0FINzRuSHBkUnlZbVAycElvT3FZYjdzMFNwcEkxRlpKWDEwTnJCQmR2S1k0akJIUEI4d1RQdlF3RVAxa2kxN3gxNk43b05icDRmTnoyc3N4MU53Zw?oc=5",
-      "published_at": "2026-11-26T08:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
-      ]
-    },
-    {
-      "title": "Ovalle propone reformar incentivos fiscales en República Dominicana",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLXRMZ0pkUVVCLUxlNnJSYWJZV1JoaUtKR29DaEhuNFA2dnpSalFVbmtzMVZBdjVqRDNyU19pUUxOWXpyMC00RElUejRYYUVURTRYa0k4UFJzUE43T1JlUGFOX3hCSTlPX0ZkbldZY3pkRTAyUERCNzZZY2Q1cjJJX3NteDNXai1UYjh4SjFmTkl0c3dYVl9zczhhQUJWMTlQ?oc=5",
-      "published_at": "2026-11-26T06:30:22+00:00",
-      "topics": [
-        "economy",
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul",
-        "economy"
-      ]
-    },
-    {
-      "title": "Andy Dauhajre propone privatizar las EDE antes de la reforma fiscal",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlF6V2pBTFNBRnI3N1l6OVFwUFVtY1JsMVJvdG1RUm9RWlVkak82QjJPNG5TR3VFaXg2aXVtekw2cUo3UzhJeG5xdkVfVkZFbTgtYldsS3hnSnAwN3k4N1hIYXlZN1FZbGJQTWd2WWpGTHFEdGlZdUMyQi00U25aUDZxeGwxelJBQVQ0Mm1oaFpoclVYUVN2MGlRUTdtRkdl?oc=5",
-      "published_at": "2026-11-26T05:09:59+00:00",
-      "topics": [
-        "dgii",
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "headline",
-      "searches": [
-        "dgii",
-        "economist_andy"
-      ]
-    },
-    {
-      "title": "Gobernar a RD no es como ir a una kermés",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLVWRnMHBHUXlSMGh0X0lKZVhqNmgwdU1wWC02ZmdVTm1fVnVPQ3FsdFE5bFlfVFpGQnRGR2RxMGt3M2VsTkFHLThTbGJyU1ZQcmN0eEFCVW03U0s2Rm1iYWFTdXZVaW1LSGJnbVR5SlpvdGQwMzJfRnRpWlc?oc=5",
-      "published_at": "2026-11-26T04:04:47+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
       ]
     }
   ],
