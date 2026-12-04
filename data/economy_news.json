@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-04T08:21:17+00:00",
+  "checked_at": "2026-12-04T13:37:13+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -38,17 +38,17 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "securities": {
       "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+val",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+v",
       "count": 0
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -56,9 +56,9 @@
       "count": 1
     },
     "economist_jaime": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Jaime+Aristy%22+OR+%22Jaime+Aristy+Escuder%22%29+after%3A2026-11-26+befo",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "economist_juan_ariel": {
       "ok": true,

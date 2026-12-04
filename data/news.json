@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-04T08:21:18+00:00",
+  "checked_at": "2026-12-04T13:37:14+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -17,8 +17,8 @@
       "count": 0
     },
     "centroamerica": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aelmundo.sv+OR+site%3Alaprensa.hn+OR+site%3Aelheraldo.hn%29++after%3A2026-12-03+before%3A2026-12-06&hl=es-419&gl=MX&ceid=MX%3Aes-419",
+      "ok": true,
+      "error": null,
       "count": 1
     },
     "mexico": {
@@ -29,38 +29,145 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 8
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 7
     }
   },
   "items": [
     {
-      "title": "Paciente lleva meses sin medicamento que frena sus tumores pese a orden judicial",
-      "publisher": "CR Hoy",
-      "publisher_url": "https://crhoy.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDNZdTFabEJULV9ad1hjcjBOQ0tCSzh3MjVUeElnRGE4NE02S0NzVU9CdldRTERUZkNiWDdFeWRKTGdvcFB6RVNoOWVzSzJIWTlWaUFZZjB2X0h3SEJVekF4RE1IbFNkZHQ0OU5nYlpMNjBuYjdhWTNDd3l2a1VmWk5HQlRZLWhFWmNLYmxCVlNuVEtHeWNNX1VMVkpqeEx0VVJRUGR4aGhaZ0k2RmtR?oc=5",
-      "published_at": "2026-12-04T07:15:01+00:00",
+      "title": "Insilico Medicine and Hansa Biopharma Announce AI-Driven Enzyme Discovery Collaboration",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM3JoS1BTN0FodVFWLUVOWGZXNEZNek1ta3IyX0J0Uy1JME92YlRlWlA2UnQ2Z3lkdFVlSFlLOElzU2xtNDhGeVNoaWN2dlB2OUR4ZVIzOXhPNThzOFVKa2pYYjJCd3VpWFl0WHZuaHRfYnRocWlFMEJxMXBMdjBJWDdpNGU1RHhra1BUZ2F4cjNrR081TUdyLQ?oc=5",
+      "published_at": "2026-12-04T13:00:00+00:00",
       "regions": [
-        "centroamerica"
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Innocan Pharma Announces Second Tranche Closing of Private Placement of Units",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEIwc291Z2R5ek5zTjhQV0tDOU1GS1p6R1BIa1V5VjNKWkxReFliMlhzb1pUNEV2UmxrQTRtYkhEQzNEcjliSDdpNmZrOTFJNjRMNEdoUURzTTFlNzdVY2tBXzNsaWVfUkVIOW5EeGc5UmtPN25Vb19tRVdWY25oTnJuSXEtcFJKeUJNeGtJNU9RdkJPOFo2Tw?oc=5",
+      "published_at": "2026-12-04T12:45:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "NEWSLETTER: GLP-1 weight-loss drugs may delay breast cancer recurrence, analysis suggests",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRFNqNGcyRU9nQm1YaW93OWpFTk1pU2pBN1hmSUkyLVE0YllwRjNrazNoZ205YnlZUXFTbElRVXNGeWMxV3JBczI1cV9HMktOWVZQczEwbzJQMkZNVGpvbjBXb3owN05SR2NjYng0RmJKeUdlSjN3M2xma3BvWm5jZkdCR0RwQnlrdVMwQlNwRkZJTVo1clAzX25BSXdxY01odXVnbjZOZWFlcl82anFWdTJuSmZqMVBFZWxfcG0zaXZGZDBkdmtMUDNqWklubFhORlE5SHV1OXQ5a29iTjh5VnBR?oc=5",
+      "published_at": "2026-12-04T12:05:44+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "UPS CEO Eyes Drug, Data Center Logistics as Next Growth Drivers",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWRrdXFRVWpUN3ZjY0d4d2F4SlhCMERrQ1BOcU5OSUdkQ0V5ZHZVMTBGNUhkOTd4UTIzQUpIdVh5R3VRYlA1N1BSMjdmOXBWU3ZUN2VkZ3FUaGtWWHlkQ1g4MjM0aWNrNk90WExMR05RX1ZGeFk5RWFmdEhPZUNMMVlPSkc4Tl9FamZpSG9xOGNQUHlQNmpTb3pqRUc4UzlVS0RJbWVDaDVFUk1pZDBN?oc=5",
+      "published_at": "2026-12-04T11:28:13+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOend4eFhWWTdkT2hCMDcxZVVhdVdjOFAzbmRnNXJuMGIxaENwdjd2MVVPNEZVaTlxbGkxQ25xSFMwSzRab040WHU2aXN4aVd0YkJUNm01bXB4VHgxMlBNUUJrcG4zR3Y3UE5DR2N1SEYwUXl1SldRckNCVDV6cDY2cFE3ZVAxckg2d3BESA?oc=5",
+      "published_at": "2026-12-04T11:27:40+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Cereno Scientific Strengthens Patent Protection for Drug Candidate CS1 in Canada – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnFSV2RNOHZwcy0wbFFkam9lS2g4UDBXbEdzaHhzTFN2UXN1Z2VLMG0xQnZscFAxbnFQS0Vud05NQjQ4aHJtRk9Vd3gwb0dyUjYxcGpYcFB2NC1IalFsZGItMzZVUXFwbGlhWExHMFhfRUVwcjYzSXJLN01EVUdwb09SZWtYc3FnY2h3X0tqNzhxQVpwV0xsSnZnWGQzMnhIZGtXckdFTU9EMFF5VzRNeGpoaTZLRXZJc1Fn?oc=5",
+      "published_at": "2026-12-04T11:00:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Study suggests 'Viagra-like' drug can slow Alzheimer’s",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xZXVJMGg4cFZzajdZVnNSVWxqN2hZeEdwcHAtT1otb3g1UEJJc09lWHdsV3lUU2M3clF1VDhhTkZxMVFtbjdERndXTTI2cmE4OTNj?oc=5",
+      "published_at": "2026-12-04T10:51:03+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Lundbeck takes PACAP migraine drug into phase 3",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zc2paakI1dG4yUUtZY3RIdGVkdnlrVlVmZ2ZlWk5LRlFtUmV1VGdwVkM2eXRCOXR3MW8wUnIxT3ItRWVZTWRLYlBaX3NwbldOUTZRb095U0xGbE5fV0RGSXFGVmE2by1GVHBaZDJ2ZGhGUjNOV05NRUdLQjM?oc=5",
+      "published_at": "2026-12-04T10:00:40+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "'It's an Eli Lilly vs Novo Nordisk market' in weight loss drugs | The Exchange",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWVGOEh1dnQ3WTI0akI2elpqVGxhS29LNkUwWE43WUp1QVRYcW9OVDZyUF9HQUc2US1mdzdha0VlYnJna0tsNzNDUlJfandrSVlmM1Q1dWRFdTk1ZURoeVJ5TjA3c042aVphZF9GN3BSUi12emNWaVl1dWpkQXppbHdSV1E?oc=5",
+      "published_at": "2026-12-04T09:18:38+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records",
+      "publisher": "DW.com",
+      "publisher_url": "https://www.dw.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5",
+      "published_at": "2026-12-04T08:23:31+00:00",
+      "regions": [
+        "europa"
       ]
     },
     {
       "title": "Drugs, crossbows and cash seized in police raids",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zWGc5Tmw5eFVjVnEwNUFOWmtrMXRnVlE1SnpxYXdTblV4LUV1ZUhVU0FpazhXcEpSSkNaYmxGeHhnMXBuclRGQlg5WWVXcng1N1V1ak14Q3RkczRUQ3c?oc=5",
-      "published_at": "2026-12-04T06:16:44+00:00",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6UThadGlEbl83WHcyOFBoalNrWlJXLTFfZmZxMEg2WVlMT3FWUmVzZ0I5anI4QVNWV2dZQW5kZVYzSi1JcS1VWDROd1VPMEdTeW8tLVpmNHJoYlk?oc=5",
+      "published_at": "2026-12-04T07:23:42+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Paciente lleva meses sin medicamento que frena sus tumores pese a orden judicial",
+      "publisher": "CR Hoy",
+      "publisher_url": "https://crhoy.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDNZdTFabEJULV9ad1hjcjBOQ0tCSzh3MjVUeElnRGE4NE02S0NzVU9CdldRTERUZkNiWDdFeWRKTGdvcFB6RVNoOWVzSzJIWTlWaUFZZjB2X0h3SEJVekF4RE1IbFNkZHQ0OU5nYlpMNjBuYjdhWTNDd3l2a1VmWk5HQlRZLWhFWmNLYmxCVlNuVEtHeWNNX1VMVkpqeEx0VVJRUGR4aGhaZ0k2RmtR?oc=5",
+      "published_at": "2026-12-04T07:15:51+00:00",
+      "regions": [
+        "centroamerica"
       ]
     },
     {
@@ -71,16 +178,6 @@
       "published_at": "2026-12-04T06:05:56+00:00",
       "regions": [
         "europa"
-      ]
-    },
-    {
-      "title": "Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOend4eFhWWTdkT2hCMDcxZVVhdVdjOFAzbmRnNXJuMGIxaENwdjd2MVVPNEZVaTlxbGkxQ25xSFMwSzRab040WHU2aXN4aVd0YkJUNm01bXB4VHgxMlBNUUJrcG4zR3Y3UE5DR2N1SEYwUXl1SldRckNCVDV6cDY2cFE3ZVAxckg2d3BESA?oc=5",
-      "published_at": "2026-12-04T05:18:40+00:00",
-      "regions": [
-        "usa"
       ]
     }
   ],
