@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-03T12:41:46+00:00",
+  "checked_at": "2026-12-04T01:15:23+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -28,17 +28,17 @@
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 5
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -48,12 +48,12 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_jaime": {
       "ok": true,
@@ -82,6 +82,128 @@
     }
   },
   "items": [
+    {
+      "title": "El Estado dominicano denuncia a ejecutivos de Falcondo por defraudación fiscal de RD$13,000 millones",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN3dpUGNvY1NYYm5LbmVPMEw1QTdNR2preUpqVkJLZnBUeTFOZXhtMGV6amZjcGdJeTl6MldRVVVMaFc2aGt5QzZhbjFRTVNUTmdhX2M0X0pxdXlPczJsYzNBRDhjNVd5UHBhYmZwZVY0X3ZNVV9XRlY3cjI1MFRKTmdHUGNWNjI1VnZOc0kyRjQydlFtaXpPbXNkT1FmUk0yRnpIS1ZJemZtS2wwM2liUEhxdFVHdmhYQkhnQVRhTmh4S2lwRlhtN3Npd3BJU3RVZ3VFZWJVcnVMTi0yT05jMEdPTTNsLTdldFE?oc=5",
+      "published_at": "2026-12-03T20:13:57+00:00",
+      "topics": [
+        "dgii",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Crónica de un naufragio económico",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4ydDNVemxCczlTdUpPcHhJZ1JvUVg1UXBiTEQ1VThwVFBBNzd3MWs3YVRZN0c0angwYTN3VjZoTnplbE04UDA5QnRlN3kyV2VPdFhCTUZUY0FVUkh1VlctRVhtcW5TN2NxdWNMR1Fra1A?oc=5",
+      "published_at": "2026-12-03T19:05:04+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "(VIDEO) Oposición exige al Gobierno revelar cuáles instituciones dejaron recursos sin ejecutar para aumentar la deuda pública",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLWtwbEpvWXE3dG9kbjNnVGIzVHFRN1dIS1pndHQ4T1ktQTRnQ3BucDdTcUJaS1AzcE1TVjZwMU41RmZxc2ladGYyUlk2Vl83U09WNmxfNVJPSjVidEZMeE92NkMxNGt0ZF9lSkY3V19OdVY4c2hMbHIyY0FDZ05JcHZJV2tFa3NDTWdEUFBaZDJ2bUlUbVFSZmVNblpJVVBpczFyc2gwMURPY3ZWazNGUHo1TFluck93cHd6aWN6OGhDajZoaDNRczJLTzdQVUd0ZW9kY2dwcWpuS1dQeDV6cg?oc=5",
+      "published_at": "2026-12-03T18:00:02+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Saint-Hilaire alerta sobre riesgos de permitir que Viettel opere en instituciones públicas y el sector financiero",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ016OFZYbUtld1c3MHM4bl9waWxCMGoxOGtoNnlsWmhfbkRnTkVDb3ZoUkJwdnJuVFZlYnEtME9WUkJtUHZtWGdsMVZ0Mzl0azE5V3pndGw0UnVYdS1CV2RFTEp3Y0c2SXVFTDR4SmZ2Ym5samhOYUJzY3g2dTBuTGV5d3IydHNSWm1zcnBuN0c4S05Ock1MeVc3MC1hWEpKM09mMnR1SUN5dHppNlFKQVQ0cHBZZlBRM2tZYVRtQ3FHajhrZy03d1VjSHFEeXN2Nnl6Yko2TEE2cTA?oc=5",
+      "published_at": "2026-12-03T17:19:58+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Leonel: \"El PRM tiene al país en crisis económica porque su política fiscal ha sido desastrosa\"",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcldCeDFlRVZxRS1md0F0U3UyTjA2TUNQajV4YUxRV2d6c1ZlNlExcFh5eU9DQW9oSWRXWXZxZ2NGOU41RVhMb0Z1WkNwU2gzSjFMWkkwNVZXcVRPRDI3dGRZWkZJRFFybGhNQVhLR3B2R290d2ZMMm5vZ1NRaWg4ZGdOYzl0RHpuWUtYSjhFUm44NVkyZkxyTlE1Rk52a2NpaXhqWUpjYTJoZnlOQ2pEZ1BIN3hFNm84OWxFMzRfN3BWX0RK?oc=5",
+      "published_at": "2026-12-03T17:19:58+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Gobierno presenta denuncia contra Falcondo por presunta defraudación fiscal por RD$13,000 millones",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZjNCMnI3bk9TWndBODJidjNrbi02czYzNHBxTkZONjVFc1lUNlBwNmg5SmhWSF9WVTdKQWZWTEM3MkxzZURzUEpJUkR4V0ptRTVUa1Y5UDYtRnAwYjJmUkFBWjVHaTdGYnVlQjFMcVZRNEVqUkp6Ni1OYTQ3UUxEXzZzcmZLcV9JNk1TYy1GQ3hVNkQ0aUp1bzFDVzFhSEdVajREQ1NzanlQRnBNQzZPSGkyakhSV2gtS0dqeVVvR3VjYlZUY2ZLSThSX2N0NGpWY0xleFlzMmhESHFWWTRTd1duUQ?oc=5",
+      "published_at": "2026-12-03T16:29:58+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Banreservas supera los US$2,000 MM en remesas y concentra casi el 50 % de esos flujos",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGkzUmdHQ0EtdHZNUDhpLV90bDgyV0VzVzdxLXJScm1NbTBWdDVWM25JMzVqTnMyaTk0TnNwazNqNWFEZFhFY3RNbDF4RzNfUmFtRzU3a2lhNHA2UmEwc2FoTUxGbVNMNHdMV3FTUWIxdTNBV1cwTnA4LXJJT3VmYXhacDNuTS0xYmRzdUJTWlhqQ0ZHeG5MX0F3YkNHNkxWUjA0Y0pYZUtnV2RpTFFUVkpDUWlRU1VP0gG-AUFVX3lxTFBhLXJqajEzd0d5bHVNZXlqSGhkMDNOTFE4WklpQXFGSnFzVHJYVEZSMjRsUnoyWXBpbG53Z1ZNakw3bTdwVVppQU9RaTA0Rmc1YUE1RU83cnVRbW1taFJfUUxNVW13Y2xtYkRuUFpsRklCYzB6RXhjLWo5cFJnRUlOazVlMFBzdzNDT3VzS2VVNXZ5RExrdjlTZHBwb0wyZ0kzWjlTeGpYaG1TRFRONFQ5RmF4OWs1eUxXa3MwZWc?oc=5",
+      "published_at": "2026-12-03T15:48:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "PLD cuestiona endeudamiento del Gobierno y advierte que intereses consumirán RD$422,000 millones en 2027",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYjEyLUdLMlhTVGh5Z2dFcmtRd3RrTER3VlZIdUI0OXJZZnNaX2ZuVnJYNzNiS3Bic2Z5QU95dkVzc1BacjlpT2twQ19LXzVxSjRrbFIwZUx4RWprSWMxWjRsU2pkYlBwa1pmamFrQUFpODZqcl9RWGc2REhOdG5xVExobVlwb1dnbTVDXzRybEd0cTJIX1BUdTFIak5XYk41X2pvV1hsdy1QSnRrX0ZmbXU1TERRVC1FcnFYc3A0Q3pvRXlpVUZKNnp2NlRSQ3IwLXZNM2l3UjBxaXIwd19Z?oc=5",
+      "published_at": "2026-12-03T14:14:07+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
     {
       "title": "Razones del ciclo económico: ¿por qué la economía crece y cae periódicamente?",
       "publisher": "El Dia.com.do",
@@ -129,21 +251,6 @@
       ]
     },
     {
-      "title": "Anuncian mejoras laborales para las bancas, pero persisten las precariedades",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2RFM3YzUEVMQmlkUlNuN21wV0MtZlJ6aEpFMWlmSE9FZ2NWcmJmejBoaFlBOE0tMW02aVY0NUNUZzRUSkhlNGFWSjZHZXdxMklfcVhvUUNGSmtZYlBNcnJtWmE4Q1RpLVBBMUk3VVpxbHpqN0VQLUNQOWdreW94VnY4NDViSnlVcEhkWDNTemk0WC1RUFYxNWJzZVRyTm5VWVZFcG9RN0ZmaUpOb2kzNjNrREVmZWxQSUsya0JvMF9xOFhO0gHKAUFVX3lxTE81Nkl6Um14Ny10UFVCemJkcGRhVjg4LVZnLWZONzY3MEE2UWY3YkloVTU5Z0NOZUw1bWNVVGl1MzZHV093eUtlN2V4WFlRaUUtMmlKV1lrU2lSb3lMZlpEWlgtSmVzc2dBSVY5LUYyckxaa01GcnVkVzFwV3hXaGRSNVRTaFhfVEhtRHVOaFM4cXE3WXpGYVNXd3IyQXUwcTRJRDIyQ3RnMHhRV3hhaXB1ZmMtdzhlb2VTZk1wZnBaeFlWQ1FXaUV5aUE?oc=5",
-      "published_at": "2026-12-03T04:01:00+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
       "title": "Mercado de Valores Summit 2026 reúne a financieros",
       "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
@@ -156,6 +263,21 @@
       "economist_match": null,
       "searches": [
         "securities"
+      ]
+    },
+    {
+      "title": "Anuncian mejoras laborales para las bancas, pero persisten las precariedades",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2RFM3YzUEVMQmlkUlNuN21wV0MtZlJ6aEpFMWlmSE9FZ2NWcmJmejBoaFlBOE0tMW02aVY0NUNUZzRUSkhlNGFWSjZHZXdxMklfcVhvUUNGSmtZYlBNcnJtWmE4Q1RpLVBBMUk3VVpxbHpqN0VQLUNQOWdreW94VnY4NDViSnlVcEhkWDNTemk0WC1RUFYxNWJzZVRyTm5VWVZFcG9RN0ZmaUpOb2kzNjNrREVmZWxQSUsya0JvMF9xOFhO0gHKAUFVX3lxTE81Nkl6Um14Ny10UFVCemJkcGRhVjg4LVZnLWZONzY3MEE2UWY3YkloVTU5Z0NOZUw1bWNVVGl1MzZHV093eUtlN2V4WFlRaUUtMmlKV1lrU2lSb3lMZlpEWlgtSmVzc2dBSVY5LUYyckxaa01GcnVkVzFwV3hXaGRSNVRTaFhfVEhtRHVOaFM4cXE3WXpGYVNXd3IyQXUwcTRJRDIyQ3RnMHhRV3hhaXB1ZmMtdzhlb2VTZk1wZnBaeFlWQ1FXaUV5aUE?oc=5",
+      "published_at": "2026-12-03T04:01:00+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
       ]
     },
     {
