@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-04T13:37:13+00:00",
+  "checked_at": "2026-12-04T19:08:21+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -28,12 +28,12 @@
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "finance": {
       "ok": true,
@@ -41,13 +41,13 @@
       "count": 0
     },
     "securities": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+v",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economy": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportaciones)",
       "count": 0
     },
     "economist_andy": {
@@ -82,6 +82,23 @@
     }
   },
   "items": [
+    {
+      "title": "Estado denuncia a Falcondo por presunto perjuicio fiscal superior a RD$13,000 millones",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWTkydW9yRHFDbnZWMVVEY1Jna054VDdoRUJrVERmdWxYNVMyVWliNEFiSDRZM0wzSklyczAxQzhLLW5uSEcxS0RCc3RIQnI0emxRR0lrSjhXbnFUM0xBU0ItMDc1UWhvdTd3bElxYVVFVi0weERXVTlwVmM2MjM2OUlHRnkyUHNKb2hKeVBfT2NLTDFNbkFGYXNmT3VUWTcySzY4eGprcjRldGQxYjVHODlVLUN2S1lBYURtWUYzM0ExQTF3cVV4UU130gHKAUFVX3lxTE9ZOTJ1b3JEcUNudlYxVURjUmdrTnhUN2hFQmtURGZ1bFg1UzJVaWI0QWJINFkzTDNKSXJzMDFDOEstbm5IRzFLREJzdEhCcjR6bFFHSWtKOFducVQzTEFTQi0wNzVRaG91N3dsSXFhVUVWLTB4RFdVOXBWYzYyMzY5SUdGeTJQc0pvaEp5UF9PY0tMMU1uQUZhc2ZPdVRZNzJLNjh4amtyNGV0ZDFiNUc4OVUtQ3ZLWUFhRG1ZRjMzQTFBMXdxVXhRTXc?oc=5",
+      "published_at": "2026-12-04T13:00:51+00:00",
+      "topics": [
+        "dgii",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii",
+        "fiscal"
+      ]
+    },
     {
       "title": "Entidades apoyan el financiamiento inclusivo en el país",
       "publisher": "El Dia.com.do",
@@ -148,7 +165,7 @@
       "title": "PLD cuestiona nueva deuda pública que aprobó Cámara Baja",
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0t3V0R4NzhGelBxaVdnazlzanRNTlRmSXpXRkxFWWxiekh4RFF5TXJkOGYtRFdtOE5mdUJfUFBkNnUtY3dPNGR2bHhEOEZaZjdlM2FDUUIzQ1N2OVliN2QwRzZ2azA2RHlXa2VqTlZXSF9Dd3A1ZzJBNF9oLTEtcDZYWmtLaU10YlFaWkNJWlRnZnZmWDNn0gGcAUFVX3lxTE8tVk5Hd2JrRFB6SWRDMmhFRFdmcG5RMExHZzE3VDVGZS10dFdUWS1HQzIwSFByRXRWREhocWVxR0VxU1U4TktvZFdZMnlfc21wdmlGVVFRc2NPZlNrZEZuSEY2Ym1xM1JtcG51Mkg5ZWFJS3hBcUtQeDZGcEtWcVpyYVZJTms0TnlqRmJGWVB2QnF6SHZHTVdKYm1aeA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVZOR3dia0RQeklkQzJoRURXZnBuUTBMR2cxN1Q1RmUtdHRXVFktR0MyMEhQckV0VkRIaHFlcUdFcVNVOE5Lb2RXWTJ5X3NtcHZpRlVRUXNjT2ZTa2RGbkhGNmJtcTNSbXBudTJIOWVhSUt4QXFLUHg2RnBLVnFacmFWSU5rNE55akZiRllQdkJxekh2R01XSmJtWnjSAZwBQVVfeXFMTy1WTkd3YmtEUHpJZEMyaEVEV2ZwblEwTEdnMTdUNUZlLXR0V1RZLUdDMjBIUHJFdFZESGhxZXFHRXFTVThOS29kV1kyeV9zbXB2aUZVUVFzY09mU2tkRm5IRjZibXEzUm1wbnUySDllYUlLeEFxS1B4NkZwS1ZxWnJhVklOazROeWpGYkZZUHZCcXpIdkdNV0pibVp4?oc=5",
       "published_at": "2026-12-04T04:00:00+00:00",
       "topics": [
         "fiscal"
