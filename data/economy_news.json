@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-04T01:15:23+00:00",
+  "checked_at": "2026-12-04T08:21:17+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,17 +23,17 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 1
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "finance": {
       "ok": true,
@@ -41,9 +41,9 @@
       "count": 1
     },
     "securities": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+val",
+      "count": 0
     },
     "economy": {
       "ok": true,
@@ -56,9 +56,9 @@
       "count": 1
     },
     "economist_jaime": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Jaime+Aristy%22+OR+%22Jaime+Aristy+Escuder%22%29+after%3A2026-11-26+befo",
+      "count": 0
     },
     "economist_juan_ariel": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "economist_jose_luis": {
       "ok": true,
@@ -83,73 +83,11 @@
   },
   "items": [
     {
-      "title": "El Estado dominicano denuncia a ejecutivos de Falcondo por defraudación fiscal de RD$13,000 millones",
+      "title": "Entidades apoyan el financiamiento inclusivo en el país",
       "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN3dpUGNvY1NYYm5LbmVPMEw1QTdNR2preUpqVkJLZnBUeTFOZXhtMGV6amZjcGdJeTl6MldRVVVMaFc2aGt5QzZhbjFRTVNUTmdhX2M0X0pxdXlPczJsYzNBRDhjNVd5UHBhYmZwZVY0X3ZNVV9XRlY3cjI1MFRKTmdHUGNWNjI1VnZOc0kyRjQydlFtaXpPbXNkT1FmUk0yRnpIS1ZJemZtS2wwM2liUEhxdFVHdmhYQkhnQVRhTmh4S2lwRlhtN3Npd3BJU3RVZ3VFZWJVcnVMTi0yT05jMEdPTTNsLTdldFE?oc=5",
-      "published_at": "2026-12-03T20:13:57+00:00",
-      "topics": [
-        "dgii",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Crónica de un naufragio económico",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4ydDNVemxCczlTdUpPcHhJZ1JvUVg1UXBiTEQ1VThwVFBBNzd3MWs3YVRZN0c0angwYTN3VjZoTnplbE04UDA5QnRlN3kyV2VPdFhCTUZUY0FVUkh1VlctRVhtcW5TN2NxdWNMR1Fra1A?oc=5",
-      "published_at": "2026-12-03T19:05:04+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "(VIDEO) Oposición exige al Gobierno revelar cuáles instituciones dejaron recursos sin ejecutar para aumentar la deuda pública",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLWtwbEpvWXE3dG9kbjNnVGIzVHFRN1dIS1pndHQ4T1ktQTRnQ3BucDdTcUJaS1AzcE1TVjZwMU41RmZxc2ladGYyUlk2Vl83U09WNmxfNVJPSjVidEZMeE92NkMxNGt0ZF9lSkY3V19OdVY4c2hMbHIyY0FDZ05JcHZJV2tFa3NDTWdEUFBaZDJ2bUlUbVFSZmVNblpJVVBpczFyc2gwMURPY3ZWazNGUHo1TFluck93cHd6aWN6OGhDajZoaDNRczJLTzdQVUd0ZW9kY2dwcWpuS1dQeDV6cg?oc=5",
-      "published_at": "2026-12-03T18:00:02+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Saint-Hilaire alerta sobre riesgos de permitir que Viettel opere en instituciones públicas y el sector financiero",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ016OFZYbUtld1c3MHM4bl9waWxCMGoxOGtoNnlsWmhfbkRnTkVDb3ZoUkJwdnJuVFZlYnEtME9WUkJtUHZtWGdsMVZ0Mzl0azE5V3pndGw0UnVYdS1CV2RFTEp3Y0c2SXVFTDR4SmZ2Ym5samhOYUJzY3g2dTBuTGV5d3IydHNSWm1zcnBuN0c4S05Ock1MeVc3MC1hWEpKM09mMnR1SUN5dHppNlFKQVQ0cHBZZlBRM2tZYVRtQ3FHajhrZy03d1VjSHFEeXN2Nnl6Yko2TEE2cTA?oc=5",
-      "published_at": "2026-12-03T17:19:58+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Leonel: \"El PRM tiene al país en crisis económica porque su política fiscal ha sido desastrosa\"",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcldCeDFlRVZxRS1md0F0U3UyTjA2TUNQajV4YUxRV2d6c1ZlNlExcFh5eU9DQW9oSWRXWXZxZ2NGOU41RVhMb0Z1WkNwU2gzSjFMWkkwNVZXcVRPRDI3dGRZWkZJRFFybGhNQVhLR3B2R290d2ZMMm5vZ1NRaWg4ZGdOYzl0RHpuWUtYSjhFUm44NVkyZkxyTlE1Rk52a2NpaXhqWUpjYTJoZnlOQ2pEZ1BIN3hFNm84OWxFMzRfN3BWX0RK?oc=5",
-      "published_at": "2026-12-03T17:19:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMFBWNXRQLW5HOFhpLU9oR21Qc2NoaHFEQkduZW5jVmZScjZEZEotbnhseWtURVpnZnhmb0JJbElRM0tCM1JPS0tfajFsSXdhMzRjYjdMNHMxQ2NibTJva3dqeUFQcnRPRC1wZTlXODQ4OFZ0eTBIZ21kUjM0c1RGNHhPWQ?oc=5",
+      "published_at": "2026-12-04T07:06:12+00:00",
       "topics": [
         "economy"
       ],
@@ -160,56 +98,26 @@
       ]
     },
     {
-      "title": "Gobierno presenta denuncia contra Falcondo por presunta defraudación fiscal por RD$13,000 millones",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZjNCMnI3bk9TWndBODJidjNrbi02czYzNHBxTkZONjVFc1lUNlBwNmg5SmhWSF9WVTdKQWZWTEM3MkxzZURzUEpJUkR4V0ptRTVUa1Y5UDYtRnAwYjJmUkFBWjVHaTdGYnVlQjFMcVZRNEVqUkp6Ni1OYTQ3UUxEXzZzcmZLcV9JNk1TYy1GQ3hVNkQ0aUp1bzFDVzFhSEdVajREQ1NzanlQRnBNQzZPSGkyakhSV2gtS0dqeVVvR3VjYlZUY2ZLSThSX2N0NGpWY0xleFlzMmhESHFWWTRTd1duUQ?oc=5",
-      "published_at": "2026-12-03T16:29:58+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Banreservas supera los US$2,000 MM en remesas y concentra casi el 50 % de esos flujos",
+      "title": "La banca deberá tomar medidas para prevenir que sus usuarios caigan en el sobreendeudamiento",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGkzUmdHQ0EtdHZNUDhpLV90bDgyV0VzVzdxLXJScm1NbTBWdDVWM25JMzVqTnMyaTk0TnNwazNqNWFEZFhFY3RNbDF4RzNfUmFtRzU3a2lhNHA2UmEwc2FoTUxGbVNMNHdMV3FTUWIxdTNBV1cwTnA4LXJJT3VmYXhacDNuTS0xYmRzdUJTWlhqQ0ZHeG5MX0F3YkNHNkxWUjA0Y0pYZUtnV2RpTFFUVkpDUWlRU1VP0gG-AUFVX3lxTFBhLXJqajEzd0d5bHVNZXlqSGhkMDNOTFE4WklpQXFGSnFzVHJYVEZSMjRsUnoyWXBpbG53Z1ZNakw3bTdwVVppQU9RaTA0Rmc1YUE1RU83cnVRbW1taFJfUUxNVW13Y2xtYkRuUFpsRklCYzB6RXhjLWo5cFJnRUlOazVlMFBzdzNDT3VzS2VVNXZ5RExrdjlTZHBwb0wyZ0kzWjlTeGpYaG1TRFRONFQ5RmF4OWs1eUxXa3MwZWc?oc=5",
-      "published_at": "2026-12-03T15:48:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZm1zcU00VTExNWRSWXVFOEJ0bV9NZWc0eHVwWTlFNHE1b2FNTkh3emxjbi1HY2l0QTByZkRmdmxWdFlBRUhmcVZiVk44UmlnR2VheW5SNnZ1VExaMlFaYUVqeHludGJKRUpjWDBLNkUtMlhXTFRCaU1pcGhtakJJalJKRGc5MGZXYVM5V20yZGNKSzhkM2Y3VnlhWmJVRThwTURCLW94TnlNdGNnTl9hc1Z3QXo2SmlsR2ZlMTU4UlZZbVhBLUdV0gHMAUFVX3lxTFB1M1hmLTczWmtYcThvY2tUQlRwSHhCV0M4T1lYSjZDZlY0SGdDai13QnNZUE1PQW9jb3hySXF0UEZ2THhtNVQwb1dNMzlUTlpKN0VnSzhMdTdFakJ2anBpUEY1ZXE4MnRmbTlZTk9TbGRDNV9ualVSU3JlTWc2Q2doMGRFS2tlTWEyNTl5cDloeDNvNWZYZWkxRmU2VlpIMHgxM0poUUMwT3BoUDNxNFdlQ1F1QWs0M1hUZjRCNC0wNzdBV1NiS25jaXVEZA?oc=5",
+      "published_at": "2026-12-04T05:44:40+00:00",
       "topics": [
-        "economy"
+        "finance"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "economy"
+        "finance"
       ]
     },
     {
-      "title": "PLD cuestiona endeudamiento del Gobierno y advierte que intereses consumirán RD$422,000 millones en 2027",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYjEyLUdLMlhTVGh5Z2dFcmtRd3RrTER3VlZIdUI0OXJZZnNaX2ZuVnJYNzNiS3Bic2Z5QU95dkVzc1BacjlpT2twQ19LXzVxSjRrbFIwZUx4RWprSWMxWjRsU2pkYlBwa1pmamFrQUFpODZqcl9RWGc2REhOdG5xVExobVlwb1dnbTVDXzRybEd0cTJIX1BUdTFIak5XYk41X2pvV1hsdy1QSnRrX0ZmbXU1TERRVC1FcnFYc3A0Q3pvRXlpVUZKNnp2NlRSQ3IwLXZNM2l3UjBxaXIwd19Z?oc=5",
-      "published_at": "2026-12-03T14:14:07+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Razones del ciclo económico: ¿por qué la economía crece y cae periódicamente?",
+      "title": "Banreservas estima alcanzar US$2,400 millones remesas",
       "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1hJUnpXMTRkT1JnZE9reGdUZDFEemsxMGFJaFFKQmFfSENSMm5uN2k4YTVORXJIUGg2Y0NYa1dBOW5ndVVGUmtMQ2UtZ25oM05fUGRZS0ZxVmdkVWd3UWluSkVRWjlZSDhfV2tzZkNKLXU4MVZDeF9wOUhXT2ozdnN0aWpQdXUwaXJZQWNkalpJeG9WTEpzRVRxbFU?oc=5",
-      "published_at": "2026-12-03T11:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xRndHQlkxeDBOZ3dqbEpkYVNtSjhCMU9DTTN1Y1c2cWI5MXZpbGs4NGJ4dThMN1l1ZkdRSk1iNVJua1VzT284ejRfZTBCeTdXYTVUUkNYMVl3ZTYwZmZOV1lnNXpBbnRxc1BEUG80aTg4dlJzdURKTk1zRnBJUQ?oc=5",
+      "published_at": "2026-12-04T04:55:00+00:00",
       "topics": [
         "economy"
       ],
@@ -220,72 +128,28 @@
       ]
     },
     {
-      "title": "El plan complementario de su AFP: ahorro sin impuestos, inembargable y con puerta para la primera casa",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMkRzUlVIWmE3d2h2XzBQWVlDYi1JQzhDWklGaUE5N21NcF9FeEFMOV9QTHRKejcxTF9jb05yMXZ3U243MURvaVpyNWhGMnZwRkhVWFd0d04xdVNWLXZKc19sYlR2Sml2VkhLaTQ5TWRXSXE3Z0ktczJYS0NFbmhvb3RUc2JFNlFpakVOLWNUNHoySU9rRGxETWpieXhlSDFULWRyR083QXR5VFdsQ0xrY1NrckpKcHJpYjdXTTNaeTRPSUR2d3BjY2Z4THUwY0YySk4yQVpMemRyb0h40gHcAUFVX3lxTE4yRHNSVUhaYTd3aHZfMFBZWUNiLUlDOENaSUZpQTk3bU1wX0V4QUw5X1BMdEp6NzFMX2NvTnIxdndTbjcxRG9pWnI1aEYydnBGSFVYV3R3TjF1U1YtdkpzX2xiVHZKaXZWSEtpNDlNZFdJcTdnSS1zMlhLQ0VuaG9vdFRzYkU2UWlqRU4tY1Q0ejJJT2tEbERNamJ5eGVIMVQtZHJHTzdBdHlUV2xDTGtjU2tySkpwcmliN1dNM1p5NE9JRHZ3cGNjZnhMdTBjRjJKTjJBWkx6ZHJvSHg?oc=5",
-      "published_at": "2026-12-03T07:00:53+00:00",
-      "topics": [
-        "dgii",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Los RD$2 de impuestos al galón de gasolina y gasoil han aportado RD$22,338.9 millones",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVE9hbmVsTUpPdlZGVTJ4SFRVUEpia20wOFo3bVN2dTVQWUZxMURMd0xDRHlxZFZtdmYyOG5kMExtTzcwZGl1LU54clNnOVF6LXkwY09uZkhydTl2ZzVoTjc0MnlWQTUyZkxORW8ydDhKVDlPTVh4R1pZWHJzUmt2ajBMYnUxTmhhMGRrQjZhcVFZVUZNakdxRDVMLXBlbmFhbzZKTTVnY09VYWMxWWZYTng1U0M?oc=5",
-      "published_at": "2026-12-03T05:47:54+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Mercado de Valores Summit 2026 reúne a financieros",
+      "title": "El Concurso Anual de Economía Biblioteca",
       "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlckNpV0JFSmc4WGZ6NlM1OWZvY2tObkJSNURacEtXWVRDS0VpSGN1WDE5XzgzczNXLXNzdWJjNV95TGJ1ZnlORnBIVzdBeU5jMmh0enFOZWlSdk5lRldnZzF4ekpNMlI1LWd5NF9OZFpoYjBCMlExSVU2Skc?oc=5",
-      "published_at": "2026-12-03T04:01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rc2RiWW5ocTR2S2ZjUUF3UzViMENiLUg3c25lek1UeVhmcVVqZHg2cjFQRkVmeXZNQ19KU2w0THM2ckt0WG40MHBxd3hkS2FlemxIWTI0WjBxQ0pQVmlyMFNEQWpNQlhyc2hUREpmdw?oc=5",
+      "published_at": "2026-12-04T04:01:00+00:00",
       "topics": [
-        "securities"
+        "bcrd",
+        "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "securities"
+        "bcrd",
+        "economy"
       ]
     },
     {
-      "title": "Anuncian mejoras laborales para las bancas, pero persisten las precariedades",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2RFM3YzUEVMQmlkUlNuN21wV0MtZlJ6aEpFMWlmSE9FZ2NWcmJmejBoaFlBOE0tMW02aVY0NUNUZzRUSkhlNGFWSjZHZXdxMklfcVhvUUNGSmtZYlBNcnJtWmE4Q1RpLVBBMUk3VVpxbHpqN0VQLUNQOWdreW94VnY4NDViSnlVcEhkWDNTemk0WC1RUFYxNWJzZVRyTm5VWVZFcG9RN0ZmaUpOb2kzNjNrREVmZWxQSUsya0JvMF9xOFhO0gHKAUFVX3lxTE81Nkl6Um14Ny10UFVCemJkcGRhVjg4LVZnLWZONzY3MEE2UWY3YkloVTU5Z0NOZUw1bWNVVGl1MzZHV093eUtlN2V4WFlRaUUtMmlKV1lrU2lSb3lMZlpEWlgtSmVzc2dBSVY5LUYyckxaa01GcnVkVzFwV3hXaGRSNVRTaFhfVEhtRHVOaFM4cXE3WXpGYVNXd3IyQXUwcTRJRDIyQ3RnMHhRV3hhaXB1ZmMtdzhlb2VTZk1wZnBaeFlWQ1FXaUV5aUE?oc=5",
-      "published_at": "2026-12-03T04:01:00+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Cámara de Diputados aprueba Presupuesto 2026 aumento RD$75 mm",
+      "title": "PLD cuestiona nueva deuda pública que aprobó Cámara Baja",
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYll3OXRyQlNHY0lpNEMzcUxMblEwSklzVV9YbTdRTU5BX2w0VlRuMUgzMTl1WGk1TW1CM2owQURSdHMyTGo3czg5SmFicUpBUFNpencybllNMTk0S2VhajN3OWhRaGxBdkl6RnVyWHhTVXZYdzBYekZlLW9waTJsYTdZS3M4UXp5WFRxS0tmSnVGeVd6d1loTDZRa1A3RzjSAaQBQVVfeXFMTmF1Rk5qZHgyVTIzVDZ0bl8zVjZ2amV6Um8wY3M3YUU1Vk83VWRsQWgzeUx5VVY5azZoY1FCQmZyeHNCWGNyNk1wNktMZzZoN09iRTVmUUpGMnNEb20yUWtlS1cyNXoyeGlfSjdqb1EwSkZrTzc5RFYzMWFDNmpNRHpUWFBDU2pNQ3VXUmF2NlBmTFlFY2hyNU5XWkFJUUU5SzVNQWg?oc=5",
-      "published_at": "2026-12-03T04:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0t3V0R4NzhGelBxaVdnazlzanRNTlRmSXpXRkxFWWxiekh4RFF5TXJkOGYtRFdtOE5mdUJfUFBkNnUtY3dPNGR2bHhEOEZaZjdlM2FDUUIzQ1N2OVliN2QwRzZ2azA2RHlXa2VqTlZXSF9Dd3A1ZzJBNF9oLTEtcDZYWmtLaU10YlFaWkNJWlRnZnZmWDNn0gGcAUFVX3lxTE8tVk5Hd2JrRFB6SWRDMmhFRFdmcG5RMExHZzE3VDVGZS10dFdUWS1HQzIwSFByRXRWREhocWVxR0VxU1U4TktvZFdZMnlfc21wdmlGVVFRc2NPZlNrZEZuSEY2Ym1xM1JtcG51Mkg5ZWFJS3hBcUtQeDZGcEtWcVpyYVZJTms0TnlqRmJGWVB2QnF6SHZHTVdKYm1aeA?oc=5",
+      "published_at": "2026-12-04T04:00:00+00:00",
       "topics": [
         "fiscal"
       ],
@@ -446,59 +310,6 @@
       "economist_match": "search",
       "searches": [
         "economist_raul"
-      ]
-    },
-    {
-      "title": "Amchamdr aborda con congresistas de EE. UU. impacto de aranceles y oportunidades comerciales",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzJOWTVwd3J6QWIzMFZ2dVV0ZUlRVFJWNWV1UEZCQ3dMeDlPVU5RSE5WNEdiSTEwbTR4WEdRQjlzTkhtWFNsQjRxekJDWE9EY25jc01nTWtLeXp1bmxYaG15NjRyampFZDVxVDhFTHp3VGE1WXFFamFqamxvV1RVTWFDVVdqY3Jzb3d5RXNzMXB4ZFhpSTUyS29EWjkwaVNjRXBhU281d2c4YTFoWGRKem5OVFI3Mzh1TFBFUFNmcHdMUUdUMlM3aTNqZ0FERkXSAc8BQVVfeXFMTWcyTlk1cHdyekFiMzBWdnVVdGVJUVRSVjVldVBGQkN3THg5T1VOUUhOVjRHYkkxMG00eFhHUUI5c05IbVhTbEI0cXpCQ1hPRGNuY3NNZ01rS3l6dW5sWGhteTY0cmpqRWQ1cVQ4RUx6d1RhNVlxRWphampsb1dUVU1hQ1VXamNyc293eUVzczFweGRYaUk1MktvRFo5MGlTY0VwYVNvNXdnOGExaFhkSnpuTlRSNzM4dUxQRVBTZnB3TFFHVDJTN2kzamdBREZF?oc=5",
-      "published_at": "2026-11-27T21:00:50+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
-      ]
-    },
-    {
-      "title": "Amchamdr y congresistas de EE.UU. analizan oportunidades comerciales y de inversión con RD",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2pGX3AxRW9wRENwUzlYSEhKdjYycURxVFBzWElMWTVXOU9QOC1ycTNzLURMNVQ3ZlRMZnFuRDZQdTNfdlBmNGRaaUFsWm91NFp2T2FKZkF3TFVPTi1NdmdGVlJYNXpzZGtRdFlPTjA0b3doVXFZYkJldTY0c2R5YlZxczdNcHpMTng2cWZ2MXlXZHdxVHVyMjlkU3M5X1R6TWVMMXFpb1lLbVh1RWwyUEotdHl2dnctZnliLVF3?oc=5",
-      "published_at": "2026-11-27T18:37:03+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
-      ]
-    },
-    {
-      "title": "AmchamDR y congresistas estadounidenses abordan relaciones económicas bilaterales",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1I2ZlFiSnRGYjZoWExscE1oaDJuUFMycEE4YUtKTDdobnoxUUJmY3FHeDZnUmxhRnZrWVlZQ0R6dk01VUFMSjNndGo0Wkp1V2dWZk1EbmNfSy1TY241bmRaeWNWNFZCM1JhcXZYN2Zod2ZwQ1NyZ0MzMDZlaEZqSmhVcjMyZkxmZjRQbGZpQnVpSUR1N2o4R1JYcFpabkgwdk5RMjBWRkFmbk5Yc1plbEgyQlh5RXlLQUHSAb8BQVVfeXFMUFd1akRIaFZXOFpjUzVMekdYYmdDMTBUYXNJcG9iWTJXZUhQdkZZZzdadEJxSDB6MkktbUVfcGtCVnBFUXFmaC0zREJmb0dHSG00dDRRWHV2Wi1BUEdUTk9pQkVFcTNWdGF6Y3RhODAtZjlvYUJubHhlVUJDZU0tb19rQXo5bzNCUjg1NzJoSG1mbURLTVFwdHFrc3pzTlJTZTZ2OGNVUlVrZXNWUE5fU1ZrS3loU1M3Z3FHakxGX3M?oc=5",
-      "published_at": "2026-11-27T16:06:00+00:00",
-      "topics": [
-        "economy",
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul",
-        "economy"
       ]
     }
   ],
