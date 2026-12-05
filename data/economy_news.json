@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-05T08:03:06+00:00",
+  "checked_at": "2026-12-05T18:51:19+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -41,14 +41,14 @@
       "count": 0
     },
     "securities": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+val",
       "count": 0
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economist_andy": {
       "ok": true,
@@ -61,27 +61,60 @@
       "count": 1
     },
     "economist_juan_ariel": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Juan+Ariel+Jim%C3%A9nez%22+OR+%22Juan+Ariel+Jimenez%22)+after:2026-11-27+b",
       "count": 0
     },
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_jose_luis": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22)+after:2026-11",
       "count": 0
     },
     "economist_nassim": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Nassim+Alemany%22)+after:2026-11-27+before:2026-12-06&hl=es-419&gl=US&ceid",
       "count": 0
     }
   },
   "items": [
+    {
+      "title": "RD presenta una baja de su deuda externa por debajo del promedio mundial, según informe del Banco Mundial",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaHlhM3VSWFF4emJKTWlTLVNHV3ZtUHZDOE10UU1ZTmM5ZENCZjJPdGJ5MnJWYzJHWk5SSHVRY1RmLWFNNEpMaGVMZU5uQjYwa1Fvc1FLTW1MMWR0TzV3MGdOa1V6eHY4SzhxcFd1aWNkOHFINmNyRjY5V19OQm10UU9kZVVlelF4SW9QNXZyTDJwYjd1aEUxaFo5M2hjUkRyOGIyZ2NoUjZFcjlmelpuVjYzZ3JCV0NvNGtPcE9qSFZCZjJS?oc=5",
+      "published_at": "2026-12-05T16:50:18+00:00",
+      "topics": [
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Raul-Ovalle-fue-el-orador-invitado-a-un-encuentro-organizado-por-la-Asociacion-Cibao-en-Santiago",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNMmswa2JSOXMxUXdoWHlST0xhNG5yRnhlUVV0MFBlZUxOT1dVTHFlQ096VnJaRXdNeldNNW85Z2NIX0JJWGh3eVQ5dF82Z2xJTWlSbGQzdVcyQ1VBX3otLUl6MXl2R1pDZ0xneXh0OVE3UEZFTWp4Wk1CcnNHcktFYW5fd2VvaEl0Tm9ob3YzZGZSc0JEYWpVMm9VX243OTNvNVBnVEdaSnZMMEVuaFdPNmJtSXY5aXhRaDk0QVNibHpoMVkwa3ZFa3BiMlVIS1Q4d2VFNHRDWjFuUUQxNW94ejNjQWFSV3pwNzhfNEtQZFdnWWwwa2RIVE1aWGFCZEJ6ODltZlVaMFp0bklodDJmLVpIaXNUbkFlaHY3bWxRUmNDYWRYNnpYcUN3czdLbkJCNjZJRW43UQ?oc=5",
+      "published_at": "2026-12-04T22:39:48+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
+      ]
+    },
     {
       "title": "1 Mónica Ceballos, José Luis Ventura, Raúl Ovalle, Rebeca Meléndez y Randolph Phipps",
       "publisher": "Periódico elDinero",

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-05T08:03:07+00:00",
+  "checked_at": "2026-12-05T18:51:20+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,7 +19,7 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "mexico": {
       "ok": true,
@@ -29,20 +29,71 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 5
     },
     "global": {
-      "ok": true,
-      "error": null,
-      "count": 0
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Abiopharmadive.com%29++after%3A2026-12-04+before%3A2026-12-07&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 2
     }
   },
   "items": [
+    {
+      "title": "A Drug Conviction Haunted Billie Holiday. Trump Just Erased It.",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObUNPX001eENiN3MwWXRHS283RVdLMWgzOHBvN1hEYWhBSno0ZmhTdHJLTTFGajBsdkxocnZqRWRiYktaZTY4MHJUanAydHZPM0l1bzVkNnlMRkJKNkZ5MjZ3cWs3TGRicWlVdUNKZWhpelQzYTdPQ2ZGbFZFbTBXUDQycDk?oc=5",
+      "published_at": "2026-12-05T14:49:00+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Así puedes vacunarte en las vacaciones de fin de año: opciones, horarios y puntos disponibles",
+      "publisher": "La Hora",
+      "publisher_url": "https://lahora.gt",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOblQyMmprTWxvV1VQendXNGpDcnJGWVM2YzJQUy1tSmZLWm8zb0pndXdsWHUxV3ZJa0lET2ZTZzJZcmdXdURreFo4VUVCaHY1S3E4QmZodFdXUC1qc1RHUFQxS2RlcnZjOFhuSW41LVVReGhuVVc2SXBHVFhIclRMSTNfTW90QTJIaWozalphYmxmMlVyN1JXM3VucGp1OGFpN2Z3Slp1SXBLOXVsd0w1V2JLcldUUWJyNHVfdDAzZ0FUM3RxX2pPaXZsUzE5RXU2RXlxMnh4bzc?oc=5",
+      "published_at": "2026-12-05T13:48:58+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Eastbourne drug-drive arrest after car hits parked vehicles",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1VW9GcFkxWGJVaFU0VDV6QUJKaWc1SU1DcWY1U3RfVTl1d3UweTJaYzBvckdhUFlEOC1tS0FBem5XMlBNSWotRnkzdVRPVi1zSDdjeXFKMlhNY1Z4QXc?oc=5",
+      "published_at": "2026-12-05T11:47:04+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "No dedicated funding for Jersey's drug and alcohol strategy",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XV0RDaWh4R0RpenJ1SHNVQ3FHcHo1cFhwYUhodi1iTU1lYktPWUxPbU1YX1gxZUZjZHRLVWRmRVNwNWRmZ2NTT3Z6cGM4NWtaUUh1cEw1WEstY2twcEE?oc=5",
+      "published_at": "2026-12-05T11:18:02+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Former drug user backs Bradford campaign on nitrous oxide dangers",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZWWcyV1ZEYXZqcmxMaXN3dVl6cUtVRGZ5VXRkbzAwdDdtNlZmbURKZkRyWXoxM0tYR1YxeVhucnRmOWhsTmprWGhMSlhneGhnMkNjWWd5c1NxWjg?oc=5",
+      "published_at": "2026-12-05T09:32:14+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
     {
       "title": "Dr. Reddy's Receives U.S. FDA Approval for denosumab Biosimilars SYBDENSI™ and FIDONCY™",
       "publisher": "Financial Times",
@@ -60,7 +111,8 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnJOQ1hDeElZY0pJWHV3cmY4U1pISWt4VjdRZTZyUmdhaGYxV0M2VDlsQlREcDFyUk1KTE9YNFU0QU5uNDRfVHdzWlVjNER1TzkzYV9wX1FVdkhfYmI1NDNXLWlSSm5TLVA3UHRrQi01Z05qUUtNcWFzeGc1TVJicFFaWlg?oc=5",
       "published_at": "2026-12-05T05:01:15+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     }
   ],
