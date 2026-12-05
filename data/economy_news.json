@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-04T19:08:21+00:00",
+  "checked_at": "2026-12-05T01:52:32+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,22 +23,22 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 5
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -46,9 +46,9 @@
       "count": 0
     },
     "economy": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportaciones)",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 2
     },
     "economist_andy": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,100 @@
     }
   },
   "items": [
+    {
+      "title": "PLD alerta sobre presión de la deuda pública y reducción de recursos para inversión estatal",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd05DMXlHVlNZZzI5S1lnQlJRWTJmbXV5SktzTWIyVEd6U25BNE5xdTA3YzdkNFVYYzQ4dTloc1Jham5OcFJVYVZKekdaVFdzZ042elhCd3N6ZHg5Wll5enhNX19iMmxJRWdLUDdVbHhuTGVPZFBQVXV2WnpRSjZXQ2ZTenFfcFJmbGhjTGV3X2FLZjRwYUc0UlVKd0JQeHhvRVZ4SXpQNzBydHJ1Y0NQR2tZSFNKWDhocEtfWXFB?oc=5",
+      "published_at": "2026-12-04T23:50:13+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Banco Popular supera los RD$10,300 millones en financiamiento de vehículos mediante leasing",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcFI3VXVOS1MzcUphVlJjTlF4Rkh0ZGlzQkRZWEQ0WHRxeWpqb0EwX3NWRDA0d084MzFYLV9kcG1OcEcxMDVMWEtVYW1QaVBEZFd1SWtUNjBSbGgybWlEQnFqbDVLWlN6LURnMXNIeTJSVEVpNVNQcElRUEE3bTNpQ1pXbEpCMm52VW1PaHhkS3lGQ3g4T3lISTgwTm8tUkpaZ3BjbTBhMlNQcHk4dXBQdzJvcTIxZFVjSk00NkxGaWVaRXZKZFRiRkk3SS1Td9IBzgFBVV95cUxNcFI3VXVOS1MzcUphVlJjTlF4Rkh0ZGlzQkRZWEQ0WHRxeWpqb0EwX3NWRDA0d084MzFYLV9kcG1OcEcxMDVMWEtVYW1QaVBEZFd1SWtUNjBSbGgybWlEQnFqbDVLWlN6LURnMXNIeTJSVEVpNVNQcElRUEE3bTNpQ1pXbEpCMm52VW1PaHhkS3lGQ3g4T3lISTgwTm8tUkpaZ3BjbTBhMlNQcHk4dXBQdzJvcTIxZFVjSk00NkxGaWVaRXZKZFRiRkk3SS1Tdw?oc=5",
+      "published_at": "2026-12-04T23:45:27+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Gobierno responde a cuestionamientos del PLD: destaca menor ritmo de crecimiento de la deuda externa",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTzlvdGVDSlkzWkQ3WFg0MWVXXzRkVHBTS2tacm9Uam8wRU9INDVNZ29KaEVudkVqdVAzZDhoc3pUZ2RHNXE3YjM5aXI0TEd4dlI5R1RobUJod2xDa2QwMGJ1SkdmUTl5MmZxNkY3dkY2MGdkYUp6U3FySzRpclpPVmtBOEU1eF9FdndqaFM2UUhNQkJBX0hVYS1jU21XWkZ1ejlRQjhpVnFEeC1JZHdSLTM3QklyQ3FLak5WbTg0MTjSAcABQVVfeXFMTk85b3RlQ0pZM1pEN1hYNDFlV180ZFRwU0trWnJvVGpvMEVPSDQ1TWdvSmhFbnZFanVQM2Q4aHN6VGdkRzVxN2IzOWlyNExHeHZSOUdUaG1CaHdsQ2tkMDBidUpHZlE5eTJmcTZGN3ZGNjBnZGFKelNxcks0aXJaT1ZrQThFNXhfRXZ3amhTNlFITUJCQV9IVWEtY1NtV1pGdXo5UUI4aVZxRHgtSWR3Ui0zN0JJckNxS2pOVm04NDE4?oc=5",
+      "published_at": "2026-12-04T21:36:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "La deuda dominicana en cifras: así cambió durante los gobiernos de Leonel, Danilo y Abinader",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmNWNHdZTmxEWlRvYU5wS3NRbnRQOGh4WnlIS0lVNmJlNjktSFU2bENsalhOZ1c0VWttRE5JVGJvTnNfSGpIdGEwM3ViZjNVYS10TzJDdHd6SWlPaGFvdElfam5kWWxDSVJ4X3pnRmJTZlFid2lod2lEVjZtN25zQzFCRnRkWFNuajczTWlmMUFLUENsdVdsLVRLUGdxRHF1cTlyTFduMGMzQThpNGt1U3pB0gGyAUFVX3lxTE5GY1Y0d1lObERaVG9hTnBLc1FudFA4aHhaeUhLSVU2YmU2OS1IVTZsQ2xqWE5nVzRVa21ETklUYm9Oc19Iakh0YTAzdWJmM1VhLXRPMkN0d3pJaU9oYW90SV9qbmRZbENJUnhfemdGYlNmUWJ3aWh3aURWNm03bnNDMUJGdGRYU25qNzNNaWYxQUtQQ2x1V2wtVEtQZ3FEcXVxOXJMV24wYzNBOGk0a3VTekE?oc=5",
+      "published_at": "2026-12-04T21:14:05+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "La evasión y las exenciones dificultan la reforma fiscal, afirma Apolinar Veloz",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRnFmQzRLR3VhQUJJTXQ0bmt4U1ZkbUZGdE5mVXMzWVJEeXAzQXVScFZuTDRXQURNM1pqZHNZY21EcGNxeDBqMEthcnJYdWRzbFJsNmE5bnYtOWotc3F4RENGRUlqOFhLd1RKYUpBWWFlYVFoYnZNLUNDaUJ2blBMWXFkSXRGcFRYX05lSXUyOU93d0l1ZFo4bHhqOHZxV0lpTURpQzRXTS0wMkM0NjhZ?oc=5",
+      "published_at": "2026-12-04T20:01:13+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Congreso aprueba proyecto que autoriza deuda por RD$ 75,667 millones",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONGU1VUdoaHlzRGpJNW5iUnItQ2EwM1lTTGZFSXBvaHVsaVNXVzBNalZOYVdrc1llUU1WdmxDbFJmZlpSellzaGR5Rk5MS2lUMzNacDlLMy1Md3N5YVRVSTU3UUJOb2VWYUR4dzRrdDRsWWpkdTRfMGRIRzlZaXdOanZFMFY3VzczSmdvb3MtTjRxMXNpd0YxOVhwNUQ5MFU4VXd6djRtcTBpdFJVUm930gGvAUFVX3lxTE40ZTVVR2hoeXNEakk1bmJSci1DYTAzWVNMZkVJcG9odWxpU1dXME1qVk5hV2tzWWVRTVZ2bENsUmZmWlJ6WXNoZHlGTkxLaVQzM1pwOUszLUx3c3lhVFVJNTdRQk5vZVZhRHh3NGt0NGxZamR1NF8wZEhHOVlpd05qdkUwVjdXNzNKZ29vcy1ONHExc2l3RjE5WHA1RDkwVThVd3p2NG1xMGl0UlVSb3c?oc=5",
+      "published_at": "2026-12-04T18:11:36+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
     {
       "title": "Estado denuncia a Falcondo por presunto perjuicio fiscal superior a RD$13,000 millones",
       "publisher": "Acento",

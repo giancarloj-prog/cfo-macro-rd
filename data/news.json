@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-04T19:08:22+00:00",
+  "checked_at": "2026-12-05T01:52:33+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,12 +24,12 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 14
+      "count": 16
     },
     "europa": {
       "ok": true,
@@ -37,12 +37,66 @@
       "count": 20
     },
     "global": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Areuters.com+OR+site%3Aapnews.com+OR+site%3Acnn.com%29++after%3A2026-12-03+before%3A2026-12-06&hl=en-US&gl=US&ceid=US%3Aen; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Awsj.com+OR+site%3Aft.com+OR+site%3Abbc.com%29++after%3A2026-12-03+before%3A2026-12-06&hl=en-US&gl=US&ceid=US%3Aen",
-      "count": 12
+      "ok": true,
+      "error": null,
+      "count": 21
     }
   },
   "items": [
+    {
+      "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlZlZlBEREtaa2tua0h6QzFDYndZcVVVcHl3NThMLU9wSlZobHZEZ0NKSWp4ZkFSVk5mMlNWanVhOGNndlFYel9SbFBCT084MlJjTktVamVRbUdYbFY3YWpzR1BaREdFcklfWDM5bklGZllneWVIVmdJcnpIRXBhblh4THhwS1RBV0dQS3N5ZXBQQQ?oc=5",
+      "published_at": "2026-12-04T22:32:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5",
+      "published_at": "2026-12-04T21:35:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Trump pardons Billie Holiday nearly 80 years after her drug conviction",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRERwRHRDZnlyTUtHMjlCT3B0YjNxaktUQW1Ua2o3dktKazZzMjk5bEx4clc5Y0lmUjdKdGFCbFlCTU9KZXhkZ21Yei1WYktabmRvU0hoU1hnM2ctcU1WRktfMXhIUkZ4YWlzOVp3Q2pUaVN2VFB3SEhuRlF2T0h1RFhKSFlUYkhiakIyS1g0bHJOcFdpQnlOeWpKajBKeXJkbjVYWnhZcmJsWHJ5cEpaeXJfa1hQeHJBalFMbmFlOXhrcHNydEhLMA?oc=5",
+      "published_at": "2026-12-04T21:24:38+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "México alerta por venta ilegal de medicamentos falsos de tirzepatida, para diabetes y control de peso",
+      "publisher": "El Financiero",
+      "publisher_url": "https://www.elfinanciero.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOVYzbXFObks4WXlHRWJvQkx6Skc3Zkx1Q0R5VXNsWFl2MkdpQWlKZUgxa3M5TTlWbmdvODZIZFBneG1vbGNIb0ZOZ0J1OFR4V19ZWm0tY1VHQVcyRk45R2tuSG9tckk5ZDZzMTR6d1F0MUlLTXFOdHB4VnF4czJUOGpKWFptZ3gtTUk3ZDVvcWw5b08tQjNlMjJyQkEtWVFpb2VXcDlKWjhNODVid3hrenlvX00yOWF1dDNJUXJIQUk3SnMyekFURTF2V1o3THRkeHJKNjJwZ2ZmNzQ4ZW1QZUNCOUxEcTRN?oc=5",
+      "published_at": "2026-12-04T21:11:05+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "U.S. FDA Approves Alvotech’s AVT03 Biosimilars to Prolia® and Xgeva® – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQay1kcE1FMDlrUFo3cVcwY2MyLTltMGVaNEhZZ0lNWU56dm1rZFViWVo3X0plYWIzNGRIVGdUMFV1MTFBbGRQeXFFMXF0Y1cxcnowcHhiTnp4RE5senJpVGlsRGsySzdzWm0ybnlGc0FxOVB2VDV3MUFrSGFSUnNRUDY1d2ExcVF5LWxaQ3N1OTR6eVRmaXBkeXpvRQ?oc=5",
+      "published_at": "2026-12-04T19:15:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
     {
       "title": "Profeco alerta sobre la venta ilegal de fármacos para tratar la diabetes y la obesidad en México",
       "publisher": "Forbes México",
@@ -51,6 +105,17 @@
       "published_at": "2026-12-04T19:05:00+00:00",
       "regions": [
         "mexico"
+      ]
+    },
+    {
+      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1hOUDB6MTA3eXh4c2dYQmtaLVNhbGk0RS1fUVRILXVFS1JfdVZ2OFhNVWwtLVhyc3RnSDJselhWVURZQUFkSVprbDhDTW90aktDa0FUcWMxLV9PbnkySFRXWE1OT0YySG4ydjJOdzJBaVRHRlRKQVNOdlFwc2pQNThBWEU2V3VUdjhhNy1hVzFhSklrSnB2YmtyRFBsd0djdlNYZFlLc2ctQXJiSFlN?oc=5",
+      "published_at": "2026-12-04T19:00:12+00:00",
+      "regions": [
+        "global",
+        "usa"
       ]
     },
     {
@@ -69,19 +134,9 @@
       "publisher": "El Nuevo Diario",
       "publisher_url": "https://elnuevodiario.com.do",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEJwRnF4Y2hFUGIzWWV6YzA5N3FKaUs0ZWY1OHc4c3UwcG1reFBNS09yUkZOWUVTVzMtcEpVNnBZeG4zc1E0OWpCc1JCX21yOXRjOWVCYU0zQy1GNWNIcEx4RjRFY1hselBYWHUxYlFOLUJGQ2ZYak82eVU0Wmp5SDFUMUZ5TTFiT2NFcVlScGJCak1LMVA3Unk3bEhuekRVQTRtSDFjNFRvREE0OW83Y0lB?oc=5",
-      "published_at": "2026-12-04T18:51:18+00:00",
+      "published_at": "2026-12-04T18:55:41+00:00",
       "regions": [
         "rd"
-      ]
-    },
-    {
-      "title": "AbbVie, Genmab delay US filing for expanded use of cancer drug",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMG1Ra1pITm5MdTQyaUN4RFl1cWlxaGJZOTZWbmxPcS0tNFI1VXZKaFVtMTU4cTlMcHRITjJjZkd6di05M2NJU1BFQl9NTzNqMmRNbmowUVRGbjhONjJrOUJsTUY3N2VSajdwU3pWVFZXektsVXNURlVwZzM2UE1OMWlkcTNUaXFTOXRVYUJ4MUVOS3hUclNNME1xNkN3QkxtcWJKT2t4VFZLc2c?oc=5",
-      "published_at": "2026-12-04T18:45:38+00:00",
-      "regions": [
-        "europa"
       ]
     },
     {
@@ -89,20 +144,10 @@
       "publisher": "STAT",
       "publisher_url": "https://www.statnews.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2t2TjctV2lqLW9oa0FtT0tURnBZT3JLZGQxeHBjd2lWQWRGaFdfNTFrTXdYZ2lCMWhHcXJxRXo2dnZtZW1YREZFaVhwRU45S0tqNnprRC14Vkd0cmVBQUhGYzRlcmFnaTRqbXpxUWNKTFNERzFvVDJTZnVVa1JyX3pLSWREbmc4aWczdHBubVRwbG5O?oc=5",
-      "published_at": "2026-12-04T17:20:39+00:00",
+      "published_at": "2026-12-04T17:39:48+00:00",
       "regions": [
         "global",
         "usa"
-      ]
-    },
-    {
-      "title": "Lundbeck's epilepsy drug helps patients go longer without seizures",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQck9SN3hoQWt4ckRhdnhIdTJVM2c1MDRiNVV3ZDlPRzRKQlU5Y1lRZjk2b1VnYW5UZEp4amZhR3AxQkx3S01rWmpoMzhGZE9xNmRhRFFDREJYTml0UUUxTUUwTXFtbXlBYmFXRU9PbEpiNnB2TUJDZkJqS09XN2xudW1ZT0pFbU5PSG1FVENWOGZHOXhrVWVMalF1c0YtUy1zdXJUSnNzb0hXY0Y4ZGp4cV9DOHRERzRjWGZWWmdJX0MxdDZvckFxd1NRc1dnZTJZTzhZ?oc=5",
-      "published_at": "2026-12-04T17:18:19+00:00",
-      "regions": [
-        "europa"
       ]
     },
     {
@@ -114,6 +159,17 @@
       "regions": [
         "global",
         "usa"
+      ]
+    },
+    {
+      "title": "NDLEA Drug: Nigeria sentence South African golfer Grobler Henlo and Kenyan chef Abubakar Faiza to 40 years in prison for smuggling of drugs",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Bd1RVMU9RdGtBY3hWdjc4bTE5NTE1b0kyOEpKTEVLM1FJeVItdnlKRjk2N3R3bElKci1WNXVXcTEzNm0tV1k1UW5hTXBWcXRMRU0yQ1ZPSzhIU0w1M0HSAWNBVV95cUxQNHUxMjdNbS1fbXVTZE8zb1poRll0VDNzenMxVm1DaWI1bTNxSWd2Yk9pak8wckRhM0Jvd3JBNVlzOWxsQWxzaVl6ZXNBc1IzZ1hGRXd1UUFxVjh0WXRqTjNWVm8?oc=5",
+      "published_at": "2026-12-04T17:15:05+00:00",
+      "regions": [
+        "europa",
+        "global"
       ]
     },
     {
@@ -138,17 +194,6 @@
       ]
     },
     {
-      "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVXhrZzItUlpCRHRVcUVpR1RiRGpMZWVGbDJVR3E1RFBqa1JZQ2JHSVVvb1pUV3A3d0RjLUNkdGkxQ0h6eWs5WjNEWXg2Z25IRDJzRUtzZU5ab2d3cDVmUS1FMnNtREM3TmQyZ0JLV1pEYjRqcFJvSkdVTWhlclJ4MUk3N1ZjczlZSVNYNEpnbDU?oc=5",
-      "published_at": "2026-12-04T16:39:07+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
       "title": "Bipartisan push targets US drug costs with biosimilar, manufacturing reforms",
       "publisher": "Fierce Pharma",
       "publisher_url": "https://www.fiercepharma.com",
@@ -162,11 +207,12 @@
     {
       "title": "Drug rape husband denies 'duping' stranger, court hears",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Fd1d0ZjRSZW0wYWkxamVMQlVkNERYLVAtTm4xdTV1cjZ2ZXZhbzRNUE5ORE9Ka3N6V1hsWUhKX1JISThCM1NTVmJTeU9RNTBWQlIzNnJEdTZhOWZOYkE?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xb2NpMmVmN0RZVzlvZWxrelBHNWRJVHgwaWdudExhX213aFp3eW9tYzZWN2FWMmY2UXl0Y1g0OXI1YmRtSVZkWHBPRnpEYXRrRVFMWXkzSzNZR00?oc=5",
       "published_at": "2026-12-04T16:29:10+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     },
     {
@@ -268,7 +314,7 @@
       "publisher": "STAT",
       "publisher_url": "https://www.statnews.com",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbjdaajZMcEpHTTFiSFlmMnVFQVdoTUFIdFpYbEktSVhVV0txUHBkTWlYbHNRaHFJZklHU2JUVDNJMmd3OWlhUW5fR0lBWG5mbEZJMlZzcnJ1LTB6R2JzREV3M1JDWGRUbzRwbU5LenNiNTl1bEpWY0YxTEpGczlXZTBhWGxFNmF5T25DSkgwRUFLWVVsa3JOQ2ExSkk1WVZDNUV4MTFB?oc=5",
-      "published_at": "2026-12-04T14:30:17+00:00",
+      "published_at": "2026-12-04T14:31:29+00:00",
       "regions": [
         "global",
         "usa"
@@ -322,8 +368,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM3JoS1BTN0FodVFWLUVOWGZXNEZNek1ta3IyX0J0Uy1JME92YlRlWlA2UnQ2Z3lkdFVlSFlLOElzU2xtNDhGeVNoaWN2dlB2OUR4ZVIzOXhPNThzOFVKa2pYYjJCd3VpWFl0WHZuaHRfYnRocWlFMEJxMXBMdjBJWDdpNGU1RHhra1BUZ2F4cjNrR081TUdyLQ?oc=5",
       "published_at": "2026-12-04T13:00:00+00:00",
       "regions": [
-        "europa",
-        "global"
+        "europa"
       ]
     },
     {
@@ -333,8 +378,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEIwc291Z2R5ek5zTjhQV0tDOU1GS1p6R1BIa1V5VjNKWkxReFliMlhzb1pUNEV2UmxrQTRtYkhEQzNEcjliSDdpNmZrOTFJNjRMNEdoUURzTTFlNzdVY2tBXzNsaWVfUkVIOW5EeGc5UmtPN25Vb19tRVdWY25oTnJuSXEtcFJKeUJNeGtJNU9RdkJPOFo2Tw?oc=5",
       "published_at": "2026-12-04T12:45:00+00:00",
       "regions": [
-        "europa",
-        "global"
+        "europa"
       ]
     },
     {
@@ -360,32 +404,11 @@
       ]
     },
     {
-      "title": "UPS CEO Eyes Drug, Data Center Logistics as Next Growth Drivers",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWRrdXFRVWpUN3ZjY0d4d2F4SlhCMERrQ1BOcU5OSUdkQ0V5ZHZVMTBGNUhkOTd4UTIzQUpIdVh5R3VRYlA1N1BSMjdmOXBWU3ZUN2VkZ3FUaGtWWHlkQ1g4MjM0aWNrNk90WExMR05RX1ZGeFk5RWFmdEhPZUNMMVlPSkc4Tl9FamZpSG9xOGNQUHlQNmpTb3pqRUc4UzlVS0RJbWVDaDVFUk1pZDBN?oc=5",
-      "published_at": "2026-12-04T11:28:13+00:00",
-      "regions": [
-        "global"
-      ]
-    },
-    {
       "title": "Cereno Scientific Strengthens Patent Protection for Drug Candidate CS1 in Canada – Company Announcement",
       "publisher": "Financial Times",
       "publisher_url": "https://markets.ft.com",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQnFSV2RNOHZwcy0wbFFkam9lS2g4UDBXbEdzaHhzTFN2UXN1Z2VLMG0xQnZscFAxbnFQS0Vud05NQjQ4aHJtRk9Vd3gwb0dyUjYxcGpYcFB2NC1IalFsZGItMzZVUXFwbGlhWExHMFhfRUVwcjYzSXJLN01EVUdwb09SZWtYc3FnY2h3X0tqNzhxQVpwV0xsSnZnWGQzMnhIZGtXckdFTU9EMFF5VzRNeGpoaTZLRXZJc1Fn?oc=5",
       "published_at": "2026-12-04T11:00:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Study suggests 'Viagra-like' drug can slow Alzheimer’s",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xZXVJMGg4cFZzajdZVnNSVWxqN2hZeEdwcHAtT1otb3g1UEJJc09lWHdsV3lUU2M3clF1VDhhTkZxMVFtbjdERndXTTI2cmE4OTNj?oc=5",
-      "published_at": "2026-12-04T10:51:03+00:00",
       "regions": [
         "europa"
       ]
@@ -401,21 +424,11 @@
       ]
     },
     {
-      "title": "'It's an Eli Lilly vs Novo Nordisk market' in weight loss drugs | The Exchange",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWVGOEh1dnQ3WTI0akI2elpqVGxhS29LNkUwWE43WUp1QVRYcW9OVDZyUF9HQUc2US1mdzdha0VlYnJna0tsNzNDUlJfandrSVlmM1Q1dWRFdTk1ZURoeVJ5TjA3c042aVphZF9GN3BSUi12emNWaVl1dWpkQXppbHdSV1E?oc=5",
-      "published_at": "2026-12-04T09:18:38+00:00",
-      "regions": [
-        "global"
-      ]
-    },
-    {
       "title": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records",
       "publisher": "DW.com",
       "publisher_url": "https://www.dw.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh?oc=5",
-      "published_at": "2026-12-04T08:23:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5",
+      "published_at": "2026-12-04T08:41:36+00:00",
       "regions": [
         "europa"
       ]
@@ -435,8 +448,8 @@
       "title": "Paciente lleva meses sin medicamento que frena sus tumores pese a orden judicial",
       "publisher": "CR Hoy",
       "publisher_url": "https://crhoy.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbU0zRnh5NmZERFh3R0xKbXM1ZE0xUHpDUHJQczZSdWJOWUdDemtjU2dfSlpPZ0tWdTlJYVhsLVRFNkpqbE1Sb1dHYm0ySW9FaVRObU5WdzRmU09keHhhOHNQZ1M1NTN5SmZmQlpVX0NtLUdOS25OaWZsRWQwWUxUMEtzbk9LcDhNUkpBTUV3S1BCOS1JdjJ3amtmdmNpMy16?oc=5",
-      "published_at": "2026-12-04T07:15:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVDNZdTFabEJULV9ad1hjcjBOQ0tCSzh3MjVUeElnRGE4NE02S0NzVU9CdldRTERUZkNiWDdFeWRKTGdvcFB6RVNoOWVzSzJIWTlWaUFZZjB2X0h3SEJVekF4RE1IbFNkZHQ0OU5nYlpMNjBuYjdhWTNDd3l2a1VmWk5HQlRZLWhFWmNLYmxCVlNuVEtHeWNNX1VMVkpqeEx0VVJRUGR4aGhaZ0k2RmtR?oc=5",
+      "published_at": "2026-12-04T07:15:51+00:00",
       "regions": [
         "centroamerica"
       ]
@@ -444,11 +457,12 @@
     {
       "title": "Dad's plea for dwarfism drug after baby's surgery",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoRnZ4bGw4OV9kQm5yOXFad2xoOFFwZndna1lhSGpiYjhkVGo1RndPYzZvbGQyUHdCSmszakp4eVplSVdGR3VjSjRHandVcHRYN3U1clM5U0tFbFVrQVE?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pMGpPbm44WVVyc2RkQmxjV29NenlVakNUeXM4cVhYZERRejJibXU4c1FIeE9iYXlpT0pabzNrcTJUN1VUSGJfbTROeTF6ckFWQjFhaXR4RXlfSjg?oc=5",
       "published_at": "2026-12-04T06:05:56+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     }
   ],
