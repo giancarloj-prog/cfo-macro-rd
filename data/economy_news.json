@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-05T01:52:32+00:00",
+  "checked_at": "2026-12-05T08:03:06+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,22 +23,22 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 0
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -83,191 +83,20 @@
   },
   "items": [
     {
-      "title": "PLD alerta sobre presión de la deuda pública y reducción de recursos para inversión estatal",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd05DMXlHVlNZZzI5S1lnQlJRWTJmbXV5SktzTWIyVEd6U25BNE5xdTA3YzdkNFVYYzQ4dTloc1Jham5OcFJVYVZKekdaVFdzZ042elhCd3N6ZHg5Wll5enhNX19iMmxJRWdLUDdVbHhuTGVPZFBQVXV2WnpRSjZXQ2ZTenFfcFJmbGhjTGV3X2FLZjRwYUc0UlVKd0JQeHhvRVZ4SXpQNzBydHJ1Y0NQR2tZSFNKWDhocEtfWXFB?oc=5",
-      "published_at": "2026-12-04T23:50:13+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Banco Popular supera los RD$10,300 millones en financiamiento de vehículos mediante leasing",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcFI3VXVOS1MzcUphVlJjTlF4Rkh0ZGlzQkRZWEQ0WHRxeWpqb0EwX3NWRDA0d084MzFYLV9kcG1OcEcxMDVMWEtVYW1QaVBEZFd1SWtUNjBSbGgybWlEQnFqbDVLWlN6LURnMXNIeTJSVEVpNVNQcElRUEE3bTNpQ1pXbEpCMm52VW1PaHhkS3lGQ3g4T3lISTgwTm8tUkpaZ3BjbTBhMlNQcHk4dXBQdzJvcTIxZFVjSk00NkxGaWVaRXZKZFRiRkk3SS1Td9IBzgFBVV95cUxNcFI3VXVOS1MzcUphVlJjTlF4Rkh0ZGlzQkRZWEQ0WHRxeWpqb0EwX3NWRDA0d084MzFYLV9kcG1OcEcxMDVMWEtVYW1QaVBEZFd1SWtUNjBSbGgybWlEQnFqbDVLWlN6LURnMXNIeTJSVEVpNVNQcElRUEE3bTNpQ1pXbEpCMm52VW1PaHhkS3lGQ3g4T3lISTgwTm8tUkpaZ3BjbTBhMlNQcHk4dXBQdzJvcTIxZFVjSk00NkxGaWVaRXZKZFRiRkk3SS1Tdw?oc=5",
-      "published_at": "2026-12-04T23:45:27+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Gobierno responde a cuestionamientos del PLD: destaca menor ritmo de crecimiento de la deuda externa",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTzlvdGVDSlkzWkQ3WFg0MWVXXzRkVHBTS2tacm9Uam8wRU9INDVNZ29KaEVudkVqdVAzZDhoc3pUZ2RHNXE3YjM5aXI0TEd4dlI5R1RobUJod2xDa2QwMGJ1SkdmUTl5MmZxNkY3dkY2MGdkYUp6U3FySzRpclpPVmtBOEU1eF9FdndqaFM2UUhNQkJBX0hVYS1jU21XWkZ1ejlRQjhpVnFEeC1JZHdSLTM3QklyQ3FLak5WbTg0MTjSAcABQVVfeXFMTk85b3RlQ0pZM1pEN1hYNDFlV180ZFRwU0trWnJvVGpvMEVPSDQ1TWdvSmhFbnZFanVQM2Q4aHN6VGdkRzVxN2IzOWlyNExHeHZSOUdUaG1CaHdsQ2tkMDBidUpHZlE5eTJmcTZGN3ZGNjBnZGFKelNxcks0aXJaT1ZrQThFNXhfRXZ3amhTNlFITUJCQV9IVWEtY1NtV1pGdXo5UUI4aVZxRHgtSWR3Ui0zN0JJckNxS2pOVm04NDE4?oc=5",
-      "published_at": "2026-12-04T21:36:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "La deuda dominicana en cifras: así cambió durante los gobiernos de Leonel, Danilo y Abinader",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmNWNHdZTmxEWlRvYU5wS3NRbnRQOGh4WnlIS0lVNmJlNjktSFU2bENsalhOZ1c0VWttRE5JVGJvTnNfSGpIdGEwM3ViZjNVYS10TzJDdHd6SWlPaGFvdElfam5kWWxDSVJ4X3pnRmJTZlFid2lod2lEVjZtN25zQzFCRnRkWFNuajczTWlmMUFLUENsdVdsLVRLUGdxRHF1cTlyTFduMGMzQThpNGt1U3pB0gGyAUFVX3lxTE5GY1Y0d1lObERaVG9hTnBLc1FudFA4aHhaeUhLSVU2YmU2OS1IVTZsQ2xqWE5nVzRVa21ETklUYm9Oc19Iakh0YTAzdWJmM1VhLXRPMkN0d3pJaU9oYW90SV9qbmRZbENJUnhfemdGYlNmUWJ3aWh3aURWNm03bnNDMUJGdGRYU25qNzNNaWYxQUtQQ2x1V2wtVEtQZ3FEcXVxOXJMV24wYzNBOGk0a3VTekE?oc=5",
-      "published_at": "2026-12-04T21:14:05+00:00",
-      "topics": [
-        "bcrd",
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "La evasión y las exenciones dificultan la reforma fiscal, afirma Apolinar Veloz",
+      "title": "1 Mónica Ceballos, José Luis Ventura, Raúl Ovalle, Rebeca Meléndez y Randolph Phipps",
       "publisher": "Periódico elDinero",
       "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRnFmQzRLR3VhQUJJTXQ0bmt4U1ZkbUZGdE5mVXMzWVJEeXAzQXVScFZuTDRXQURNM1pqZHNZY21EcGNxeDBqMEthcnJYdWRzbFJsNmE5bnYtOWotc3F4RENGRUlqOFhLd1RKYUpBWWFlYVFoYnZNLUNDaUJ2blBMWXFkSXRGcFRYX05lSXUyOU93d0l1ZFo4bHhqOHZxV0lpTURpQzRXTS0wMkM0NjhZ?oc=5",
-      "published_at": "2026-12-04T20:01:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOZFltbHgzemhMNUdzRHJma1ZPejBybEpzLXczREFJTWV2aUotbUVPWllpNWdfSlp3ZzlVbzVTckNhckdHR3lFT1NuVGMwcEFDTWNSWnh0X0VXYmR1dEJ6aUphYlhzb29RMDFoalBTcDNwS2hQSmNQLURBV24wSzB4Q3FEdTVIZS1keDAzUFROLWY1TEFJM3c5VFlMNWcwNmVmTjB4QUdyU05UQmV0MW9tX0VkQkVEQ2NtRzhseUJhTzJpR2EtenU4TlJ2Z01xcnRzM3JhbGNjS2Z4Wkt6Z3dUZHQyWkFBSF9DMGlaOTA4Z1I3cXI1LW41SnFocUtQNDNCQTk0V1o5S2R6bkk3UVNXS3ZYcW5PMEUxT2RZLWxqSWNLVkRnaEpNa1Ixb2NlNGZQYWZHTlRxWmRfdw?oc=5",
+      "published_at": "2026-12-04T11:24:19+00:00",
       "topics": [
-        "dgii"
+        "opinion"
       ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Congreso aprueba proyecto que autoriza deuda por RD$ 75,667 millones",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONGU1VUdoaHlzRGpJNW5iUnItQ2EwM1lTTGZFSXBvaHVsaVNXVzBNalZOYVdrc1llUU1WdmxDbFJmZlpSellzaGR5Rk5MS2lUMzNacDlLMy1Md3N5YVRVSTU3UUJOb2VWYUR4dzRrdDRsWWpkdTRfMGRIRzlZaXdOanZFMFY3VzczSmdvb3MtTjRxMXNpd0YxOVhwNUQ5MFU4VXd6djRtcTBpdFJVUm930gGvAUFVX3lxTE40ZTVVR2hoeXNEakk1bmJSci1DYTAzWVNMZkVJcG9odWxpU1dXME1qVk5hV2tzWWVRTVZ2bENsUmZmWlJ6WXNoZHlGTkxLaVQzM1pwOUszLUx3c3lhVFVJNTdRQk5vZVZhRHh3NGt0NGxZamR1NF8wZEhHOVlpd05qdkUwVjdXNzNKZ29vcy1ONHExc2l3RjE5WHA1RDkwVThVd3p2NG1xMGl0UlVSb3c?oc=5",
-      "published_at": "2026-12-04T18:11:36+00:00",
-      "topics": [
-        "fiscal"
+      "economists": [
+        "raul"
       ],
-      "economists": [],
-      "economist_match": null,
+      "economist_match": "headline",
       "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Estado denuncia a Falcondo por presunto perjuicio fiscal superior a RD$13,000 millones",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWTkydW9yRHFDbnZWMVVEY1Jna054VDdoRUJrVERmdWxYNVMyVWliNEFiSDRZM0wzSklyczAxQzhLLW5uSEcxS0RCc3RIQnI0emxRR0lrSjhXbnFUM0xBU0ItMDc1UWhvdTd3bElxYVVFVi0weERXVTlwVmM2MjM2OUlHRnkyUHNKb2hKeVBfT2NLTDFNbkFGYXNmT3VUWTcySzY4eGprcjRldGQxYjVHODlVLUN2S1lBYURtWUYzM0ExQTF3cVV4UU130gHKAUFVX3lxTE9ZOTJ1b3JEcUNudlYxVURjUmdrTnhUN2hFQmtURGZ1bFg1UzJVaWI0QWJINFkzTDNKSXJzMDFDOEstbm5IRzFLREJzdEhCcjR6bFFHSWtKOFducVQzTEFTQi0wNzVRaG91N3dsSXFhVUVWLTB4RFdVOXBWYzYyMzY5SUdGeTJQc0pvaEp5UF9PY0tMMU1uQUZhc2ZPdVRZNzJLNjh4amtyNGV0ZDFiNUc4OVUtQ3ZLWUFhRG1ZRjMzQTFBMXdxVXhRTXc?oc=5",
-      "published_at": "2026-12-04T13:00:51+00:00",
-      "topics": [
-        "dgii",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Entidades apoyan el financiamiento inclusivo en el país",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMFBWNXRQLW5HOFhpLU9oR21Qc2NoaHFEQkduZW5jVmZScjZEZEotbnhseWtURVpnZnhmb0JJbElRM0tCM1JPS0tfajFsSXdhMzRjYjdMNHMxQ2NibTJva3dqeUFQcnRPRC1wZTlXODQ4OFZ0eTBIZ21kUjM0c1RGNHhPWQ?oc=5",
-      "published_at": "2026-12-04T07:06:12+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "La banca deberá tomar medidas para prevenir que sus usuarios caigan en el sobreendeudamiento",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZm1zcU00VTExNWRSWXVFOEJ0bV9NZWc0eHVwWTlFNHE1b2FNTkh3emxjbi1HY2l0QTByZkRmdmxWdFlBRUhmcVZiVk44UmlnR2VheW5SNnZ1VExaMlFaYUVqeHludGJKRUpjWDBLNkUtMlhXTFRCaU1pcGhtakJJalJKRGc5MGZXYVM5V20yZGNKSzhkM2Y3VnlhWmJVRThwTURCLW94TnlNdGNnTl9hc1Z3QXo2SmlsR2ZlMTU4UlZZbVhBLUdV0gHMAUFVX3lxTFB1M1hmLTczWmtYcThvY2tUQlRwSHhCV0M4T1lYSjZDZlY0SGdDai13QnNZUE1PQW9jb3hySXF0UEZ2THhtNVQwb1dNMzlUTlpKN0VnSzhMdTdFakJ2anBpUEY1ZXE4MnRmbTlZTk9TbGRDNV9ualVSU3JlTWc2Q2doMGRFS2tlTWEyNTl5cDloeDNvNWZYZWkxRmU2VlpIMHgxM0poUUMwT3BoUDNxNFdlQ1F1QWs0M1hUZjRCNC0wNzdBV1NiS25jaXVEZA?oc=5",
-      "published_at": "2026-12-04T05:44:40+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Banreservas estima alcanzar US$2,400 millones remesas",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xRndHQlkxeDBOZ3dqbEpkYVNtSjhCMU9DTTN1Y1c2cWI5MXZpbGs4NGJ4dThMN1l1ZkdRSk1iNVJua1VzT284ejRfZTBCeTdXYTVUUkNYMVl3ZTYwZmZOV1lnNXpBbnRxc1BEUG80aTg4dlJzdURKTk1zRnBJUQ?oc=5",
-      "published_at": "2026-12-04T04:55:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "El Concurso Anual de Economía Biblioteca",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rc2RiWW5ocTR2S2ZjUUF3UzViMENiLUg3c25lek1UeVhmcVVqZHg2cjFQRkVmeXZNQ19KU2w0THM2ckt0WG40MHBxd3hkS2FlemxIWTI0WjBxQ0pQVmlyMFNEQWpNQlhyc2hUREpmdw?oc=5",
-      "published_at": "2026-12-04T04:01:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "PLD cuestiona nueva deuda pública que aprobó Cámara Baja",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVZOR3dia0RQeklkQzJoRURXZnBuUTBMR2cxN1Q1RmUtdHRXVFktR0MyMEhQckV0VkRIaHFlcUdFcVNVOE5Lb2RXWTJ5X3NtcHZpRlVRUXNjT2ZTa2RGbkhGNmJtcTNSbXBudTJIOWVhSUt4QXFLUHg2RnBLVnFacmFWSU5rNE55akZiRllQdkJxekh2R01XSmJtWnjSAZwBQVVfeXFMTy1WTkd3YmtEUHpJZEMyaEVEV2ZwblEwTEdnMTdUNUZlLXR0V1RZLUdDMjBIUHJFdFZESGhxZXFHRXFTVThOS29kV1kyeV9zbXB2aUZVUVFzY09mU2tkRm5IRjZibXEzUm1wbnUySDllYUlLeEFxS1B4NkZwS1ZxWnJhVklOazROeWpGYkZZUHZCcXpIdkdNV0pibVp4?oc=5",
-      "published_at": "2026-12-04T04:00:00+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
+        "economist_raul"
       ]
     },
     {
@@ -327,91 +156,6 @@
       "publisher_url": "https://elnuevodiario.com.do",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDBmMllPeDJCaDI0a3lwdGphRmgxSndYQ1dScURhV0tUQ0xqTFVnZE9zT0g0clRGcG1McWZsSG0xTFY3aUotM0pwUFVvaWdpUzBQQjdCeEllTDctdm4zc2xsY3l5QkpBMXhmczZHaDBNNWZJT3M3QS05YWRJRkRoUFpIalp5YlN6UERCRVBGazJnSl82X0hWYURlb1d3QTU0SjdmUUp1LXhXd2xXMzdvTmpRcVREWDBjM2dtYnZmNHV1eDA3LXFOb09WWkJEdTNWM1NvSEM0b2JQRlk?oc=5",
       "published_at": "2026-11-29T12:44:26+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
-      ]
-    },
-    {
-      "title": "jairon-severino-carlos-jose-marti-andy-dauhajre",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSGdEcG01NEYwZXlYQnhnbzR1OXkzclZxczZIdG9hRWk3Vzg2clhnc3lDMXJtMTI3OUZ2MDRla25YSUJtWW9kMDRvQ1FBU0IwRVFzVkJUUmp1MU9FVWJNd1Y3TTBURTFrNmcweU1KdFlZdUdDOFQ1dThfZXJPT2pDa21EWm5ucEtjNS1rVzBfcFhIVG5CMjVBZEZ5enZyTzhZZmktVUFTVlE2MmZqbTFwQURVLU9GTkZqZGJsZW1rYTNjQmZRQ2hpTWJfRGVkRVltd1lWVU1wbEd0S3NoaXR2Nw?oc=5",
-      "published_at": "2026-11-28T22:39:09+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
-      ]
-    },
-    {
-      "title": "Andy-Dauhajre-foro-economico-eldinero",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGQtYk9TemFqZkVwa1RPNGVYQ2puRXB0ODRJMENNNnQ2VUVvQ0VDWUdSMzNGdVJ6UzVKakZUUlItU3drYTVOb25NZWpXdlcyLXpEY2xvOXgtZjIzOFVUV0djNXJ5enpSSGhjTDg2bzUxQzRHa2UxdFlxUkRiZDNONGh4WGNtdHU4VnZpYkFfR1N4bV9DekFwSlg4RmpURnJQSFQ5TTFXZUxxR0hwOWx0S0ExcGlaaHAzU0xESGdtM1V6bjczLTE1aV9TQnR4ZDlyX3Fr?oc=5",
-      "published_at": "2026-11-28T22:38:57+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
-      ]
-    },
-    {
-      "title": "perdidas-acumuladas-del-sector-electrico-dominicano",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSzUwUy0wSVctWHdYYURmRVpkRERTck5OZV9vLTItNlNJU29mRkVDVU9RMG9zQ1J1MHg3Vjl2WHI4VkNlS1dTS0tKc3RlandPZThzaC1YcGk1MGplc0pTQ3UyVGpUYWdUaG51d2tKUHZqb2ExTG96cVo1cTJySHlqNkxtbkdMWUpZdDYxZ3VxNVh0UFFCMzZOS19yQXNsNER4UURGSEtXOXl0UUtkdEZGV0hDUTVvZlE2Q01pc0UxSnZ6bGdTR04xMjlwWUlmdmltbDhERXZKbmZMNE9FTnYxT2JNenJSQQ?oc=5",
-      "published_at": "2026-11-28T22:38:53+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
-      ]
-    },
-    {
-      "title": "Raul-Ovalle-foro-economico-eldinero",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2Y3WG1ySGJHYnFjaVZtd3FjaEpVTkhnTFpUei1MZmh5cHpQb1R2Mmc2d015TjRnay1qUXVwZnZfSl8wejBqOXJwMVIyMzU1Qm1NNjFCVlBvcW9pQUJ0Z2JOUThVQk4ySjJudmFybENQLU9hRkZEVE1xZDBFV0cxSEJLa0c4c0pvVXVZZmpuX2lyeElUbjZxUjJWSzBUUENBMzFHbE8wczBmZWdJMDNqRlpBX3lOSFB3TlFVSkM2dm1MWjNrQzRaeDlYSnFhdk9K?oc=5",
-      "published_at": "2026-11-28T22:38:08+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
-      ]
-    },
-    {
-      "title": "Amchamdr dialoga sobre inversión con congresistas EE. UU.",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTG1BbFNZaTRWTjFPWjNIcE1aZC1aUGNmMXhTd1JPSjN2Umdyc3BZR20wemFHNTE2VDhCeW5oOG5DYUZhc0VkM0VLX2NTZUNZSEh5MFVwcTg1bjQ2R2NPMndGV1daUlZiTGtYSnJaYnFwcnhfdWYxbDhnLVpPNWpBMEYtTUtucnFXcmplcTlqTVV6Q3JCNDdVTUJCczd4Wm1DcVE?oc=5",
-      "published_at": "2026-11-28T04:00:00+00:00",
       "topics": [
         "opinion"
       ],
