@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-06T11:52:52+00:00",
+  "checked_at": "2026-12-06T18:47:32+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,27 +24,58 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     }
   },
   "items": [
     {
-      "title": "The Canadian Brothers Ensnared in a Pharma Drug-Importation Sting",
+      "title": "Empleada de famosa farmacia denuncia despido injustificado tras broma con un exhibidor de chocolates: VIDEO",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPM0RiVUpNUUpJT0FjeUFDUGxOcjYxckVnYjJ3TXJsZW9ESEVTOHNjSWQyTEZXM3NzUmh4clpramRCeDhmakd2T1VHRTlRd2hjUFRQYzBCWVViRnFkR0RONThEMlN5LWtEbnBzMDhsRFdCeUdwUFhXYXpHUWQ5blFweHhqSENERUVXUlFfY1g0elBBUUdGRC1JUGE4eEZwT2pWb0lkNVFDQmJldTdVUDVlbXBXbW13ZGpXa3g2NVdOSGV6V0RnazdqNmlMSHF6VXJhX1MxR0VJd050NVZwZ3JXeEdDa3p6cU1TaGNXNXFqSQ?oc=5",
+      "published_at": "2026-12-06T17:24:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "“Lo quiero ya”: joven denuncia que la despidieron de una farmacia por llevarse un cartón de la basura para dár",
+      "publisher": "MILENIO",
+      "publisher_url": "https://amp.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVkZ4eWVpVEluMU5RUkR0RGJPOUZpLU02SVFRbDhTWXB0N2x5RTBOb2Q0S0xHVG9NVFFIZUh3X2JiUFAxeUotaHQ0SXhzMXMtUE5KeUhFenRnN2l1RkRYT2JTSXQwd1A5ZHFsVXZUdmY5QXk1Yk8zbW9YMUFwbEFsS2tBcE8zeTFiRkpNWWp2SDVQb3hjMjFPZE9qeFNhVUXSAZ8BQVVfeXFMTlZGeHllaVRJbjFOUVJEdERiTzlGaS1NNklRUWw4U1lwdDdseUUwTm9kNEtMR1RvTVRRSGVId19iYlBQMXlKLWh0NEl4czFzLVBOSnlIRXp0ZzdpdUZEWE9iU0l0MHdQOWRxbFV2VHZmOUF5NWJPM21vWDFBcGxBbEtrQXBPM3kxYkZKTVlqdkg1UG94YzIxT2RPanhTYVVF?oc=5",
+      "published_at": "2026-12-06T14:29:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "RFK Jr loyalist as acting FDA chief is ‘bad sign’ for political meddling, experts say",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWDZ4RHRGTHJtQkZtaXJaYUJwT3lwREI3X19SLVRYNE9VUWJ0UGxIaEF6NGFRY19PZW03bzNJNmFqMWVvTUU1RFhHYkZpN2JhQXk3X2FRZWNQTjdkc3l5VG9obVRYSnd6aHVycjJsOWI3OFhoX2J1dExwaWtCSWxkZUJ3?oc=5",
+      "published_at": "2026-12-06T14:02:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "The Canadian Brothers Ensnared in a Pharmaceutical Drug-Importation Sting",
       "publisher": "WSJ",
       "publisher_url": "https://www.wsj.com",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xOUhTYXVOcEpHU1JYaUtvRTBVOEktRDl6X0R6bXg4dXplNkxCU2N6aU11ZVBMbzl5Z1UzbjdkTHhCUk5MNU51TkFoTThIZmttWWRrRW9LSVFKR190TndYT2k4U1R4UDB2RklGRjA3Vm5RN0ZqMEFZQg?oc=5",
@@ -62,6 +93,16 @@
       "published_at": "2026-12-06T09:23:52+00:00",
       "regions": [
         "mexico"
+      ]
+    },
+    {
+      "title": "Windlas Biotech Ltd (WINL.BO) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05YWxncHNKRXBVQ0Q1eXk4RE01VW85MkZYUVVyQzlBUV9mTks0a2YzeG5SZjhVQko4cjgyNkNjdlhwdXdhWTNOVmxtQ1BHRlZfUVc0NWs1b3RXUkJLcmRZdWhnZjhsckZLLWFZMA?oc=5",
+      "published_at": "2026-12-06T06:40:24+00:00",
+      "regions": [
+        "usa"
       ]
     },
     {

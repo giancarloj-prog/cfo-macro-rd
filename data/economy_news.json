@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-06T11:52:51+00:00",
+  "checked_at": "2026-12-06T18:47:31+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 4
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,116 @@
     }
   },
   "items": [
+    {
+      "title": "La inflación interanual en República Dominicana se situó en un 4,91 % en noviembre",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVBSQ0hDLUhHZnRtU2lLbzBsV3FvNC1IMUhpTmVFUjYtMXc0M3RFYTM0VDRDeWlsQnNHV1EyTzRweUEyVE5vdmZpUmhLb2ViVlQtUUtuMGlwOF9OT2xYU01mLUFzWlhzVjVXWlktOXVpMVZJWUkzXzdiWFpPeWV3MjlMY2Q1MG1jY24xbHNvR05pUHdzLUppUkd1cklKZkROc2Rn?oc=5",
+      "published_at": "2026-12-06T16:38:17+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "El doble sueldo inyectará RD$170,000 millones a la economía dominicana en diciembre",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmRaWENEcmlkeWl2a05BYUktWVBPYURpeVVxV0YyRzJaSUNIVXdUUjZ6TlFObHlOWkZUeTlXNUJwU0oxRmdCRzRJS1VmYnZVakhXaUswNTdkQ2FLbVByUGZGS3NzUXZrSjlSUFIwN0swTU96cUhnazlaWFdIbGlBbGF1VGgxN0FPZ2hhOGt2QkhNZW0xbzMxVlBQc0h1YTJaV09OR0Rn?oc=5",
+      "published_at": "2026-12-06T16:22:01+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "¿El Gobierno tomará más deuda? Hacienda explica qué significa ampliar el límite de emisión",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOanhuYTZfVXRhcGFlY2s2OTJZWUdYNEUxeG1JV3hTdUlBc25OVDVTbnFnSnFIVkhUazI5bjNpbkFvWnVyR2dwdXp3ak1xVmpIbHdRVTdFRDN5UVlERkJ5U01GS2QxRVBpcE9VVHRDc1hLa2lvV1dZY3RNRG85ZzFpZmJFeDVkY0YzZDQtSTR3THBiT2trc3dTS01TazBOOTdzWDM1dEY3WTNQOUJnaFpfMnR30gG3AUFVX3lxTE1DLWxsQThfV2JtME9hUjRFVkZaUDYyY1dudWhCY3RCaGlkSEJYbmR6QWYwLU9mbGZxRnNsRE9CYWxiYmhYbmJqS09VQU0tbUZ1eHR4YzB6LVRQdUt4T0VTbGZuallGV0lYemRfVjQ4dzY0eThlamN6WHpCSWJZWTYxVmdrbnlSa2RsTVBKZWIyeThoZU9tdUpNTEhGcmE5Z3Qwb3ltUHdZUnlrUHo4RHZ5UUpzaEFUcw?oc=5",
+      "published_at": "2026-12-06T15:23:34+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Sillas ergonómicas, acceso a baños y botiquines: los cambios acordados para empleadas de bancas de lotería",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT280TDNiU3dhR2tRYi15SHVzOGlFMHpSbmh0VjJJOWRQRGhWMnlVNW5WM3Rqamt5V0hONGhsU0Z1X25nWnFrTlFURjBWYmE1RzdzcUhnYk1McENZcEJGWU9HTXQwbGVhNXhKUUNvT0RvSnVZRGRrVkZDbm9mOXBDZWtmeXlhcUJSVEU5UmdXZnZ4WlEwQUhCWVpqM3JOWHBBNUhnR09Ndm15eTRwMi03bkozYlhoZXJsNTVGOVpaaDRndGNf?oc=5",
+      "published_at": "2026-12-06T14:32:59+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "La inflación se modera en noviembre y regresa al rango meta",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNemVsSFFSTkphdS12OTREamI4b0JEVGVDMHpDZEI2TGNCY3ExY1FzQ2NlUFM0dEVJdVpXeDg5d2hBMWpZSS11bl9ZcW9XM1JGZExXeDhtTTZySXJyU002UFktM0k1RVNVYkpxeGlHV095a29RQ1V4MEJfSmNKQ2t1UGs0UVhQSS16WUw2Rk9hVjhNWTUyVC1aWE9MU2NyYWJDNW9JbWN2cWVMX0p6RXAxS2xBQmZxX1dGLUHSAb8BQVVfeXFMTW5FM0tFLXg3QTdQRE5DZFB1c1BmUlRUTmhSR1JhZDhrSXJ3R1Y2WUZZVFBPY3N3VHhDcE9OWVFZdmhnSHhLX0FCby1sbmdQUDlhTmFQYW5fLUI1S19EOXVoV2gxVWFsUkNCelZZVWNycnpISklMclU4X2JxWGRZTER3SkJHd0tfWFVrNnZfQlhJSTY2U1hGWEVOdS1GY3ZVUmczVWF6cWpTUmFsQ01uUmF4NTN4V1R4T2QxU2VKWVU?oc=5",
+      "published_at": "2026-12-06T14:12:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "¿A cómo estará el dólar este domingo 6 de diciembre? Estas son las tasas del Banco Central",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmVpNWFsLU1xaGU2RGdTcnZyZU9FWnF4ZTZLdU01TklqcjhCMVZVTVl6bWFkNTBSSVU0WlB4M2wzUnY2c0x6OTJpZkNDdDhUQUZ2RlBsZ3pjSHpicVJsQS1QZGRyU25QYjFIeTM3WDNORC1oMzlSaXB1ZUFVRW10bTZRZ1FIeEN2bDVJOGJ4d0ZibTItbjFVZWtKQ2Rzd9IBowFBVV95cUxPbmZHTWtEMFM1S3NtX0FHY1htM3lrZU1NQXhhTktBeEhhY3NEMmI5UUJHQzlYYlNGbExTbFpaMGpzdDNBcGJzVnpiN3F0NGxwdlBOckVnSXZEendzQVJ6MHE0ZE1tdUt6ODZ0VENuemlfZnhwOVk5bWNiUkw2ci1Kb2lwQnVUOF9kUW9yQmU2U3dQb3RfdjdnTjlxeWszNUdQLXI4?oc=5",
+      "published_at": "2026-12-06T14:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Inflación retorna al rango meta con 4.91 % en noviembre",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX1E5d3oyZVNWOFNsNmkxNENsTjh3TjZEVm1tb0x4WDFBNVJKY2NnRXg1bjFYTk9fSXFSTkdMSlhGeHdOWWN2ajM2OXZFeW1zUm5WejBUSUtmQXhGb0MyRmpPR1A3WWk4SlRVMTI3SkQyTnM2X2xJYmlCbUhTZjRKcUZJZm41a01tZkJLQkdoVkpfUVhzcnVXd1cyYmoyQdIBngFBVV95cUxNX1E5d3oyZVNWOFNsNmkxNENsTjh3TjZEVm1tb0x4WDFBNVJKY2NnRXg1bjFYTk9fSXFSTkdMSlhGeHdOWWN2ajM2OXZFeW1zUm5WejBUSUtmQXhGb0MyRmpPR1A3WWk4SlRVMTI3SkQyTnM2X2xJYmlCbUhTZjRKcUZJZm41a01tZkJLQkdoVkpfUVhzcnVXd1cyYmoyQQ?oc=5",
+      "published_at": "2026-12-06T13:00:02+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
     {
       "title": "Raul-Ovalle-fue-el-orador-invitado-a-un-encuentro-organizado-por-la-Asociacion-Cibao-en-Santiago",
       "publisher": "Periódico elDinero",
