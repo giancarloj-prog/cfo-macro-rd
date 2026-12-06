@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-05T18:51:19+00:00",
+  "checked_at": "2026-12-06T01:02:41+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "fiscal": {
       "ok": true,
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "finance": {
       "ok": true,
@@ -41,14 +41,14 @@
       "count": 0
     },
     "securities": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+val",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_andy": {
       "ok": true,
@@ -61,8 +61,8 @@
       "count": 1
     },
     "economist_juan_ariel": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Juan+Ariel+Jim%C3%A9nez%22+OR+%22Juan+Ariel+Jimenez%22)+after:2026-11-27+b",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economist_raul": {
@@ -71,17 +71,49 @@
       "count": 2
     },
     "economist_jose_luis": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22)+after:2026-11",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economist_nassim": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Nassim+Alemany%22)+after:2026-11-27+before:2026-12-06&hl=es-419&gl=US&ceid",
+      "ok": true,
+      "error": null,
       "count": 0
     }
   },
   "items": [
+    {
+      "title": "Presidente Abinader entrega edificio de la DGII con capacidad para 840 vehículos en Gazcue",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVlwcXV3RDRHY2FqNTdRZkpmY0xUVWYtcHpoT3dESC1CNjBtb1ZKMXFUeTJsUUVFSUxxb0tTMnNSU0lJRFpmU29FaVpOZ1pWSXlVbENQR2U1Qm9Oa1d5bzVISGVRcDFRZHVPSTFfN1VKSXNEenB5c2M5MG1ocTY2WFJQMmZnajFmSFQzSDdWMU94c3l1WFIxaHNWYUtwc25kYW5uaXAyWTYtcDJBbUZBWWhlaUpjbGdUUGVzWQ?oc=5",
+      "published_at": "2026-12-05T22:55:57+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "El problema de la caída de los precios del petróleo y la inflación dominicana",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY09HSC12cFBudi1QcDNfSUJ0Y182dENubnoxQllxazJHbGNuSmNObFRvam5OLWEzdDAySGd1cEZIaGtJMzFQdUg2elNDQ25fU0xzaWN2bDNEa1Y0VDNsWUM3Z0ZMaE5kdU9Ib1ZPcHlCUDFlX3F5YkR6NnNpU1ZsWUc5MWVqYWlUdE5ZQ3VfMUctTjhtNG0tTm5aYmdhYmJpdTdaVHV5Sk1id0E?oc=5",
+      "published_at": "2026-12-05T20:52:01+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
     {
       "title": "RD presenta una baja de su deuda externa por debajo del promedio mundial, según informe del Banco Mundial",
       "publisher": "El Dia.com.do",
@@ -96,6 +128,21 @@
       "economist_match": null,
       "searches": [
         "economy"
+      ]
+    },
+    {
+      "title": "El empleo formal superó al informal en 2025",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTEZ0TnBhNnZzTE1CVER4cWRiNk1WRzFTNjM5Y000WFM0eV9GYmxEMlVFZ1pvYXQ3NmFCZVRmZ2FHUVR2X0pucjRXa252dW1LYWtkZWxtbFB1REJlZjVzMDhtX3RPVWZzX3NjYVFLd3FSM2FVVkFKdzJEN1BIWVQtT05JRktQQU9zbnlxc21Sd2I5QQ?oc=5",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
       ]
     },
     {

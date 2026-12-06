@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-05T18:51:20+00:00",
+  "checked_at": "2026-12-06T01:02:41+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,7 +24,7 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "usa": {
       "ok": true,
@@ -34,15 +34,25 @@
     "europa": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 6
     },
     "global": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Abiopharmadive.com%29++after%3A2026-12-04+before%3A2026-12-07&hl=en-US&gl=US&ceid=US%3Aen",
-      "count": 2
+      "ok": true,
+      "error": null,
+      "count": 3
     }
   },
   "items": [
+    {
+      "title": "Realizan jornada de vacunación con módulo drive thru en avenida Lincoln en Monterrey",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS2JzTHBJNEtKaFNrNDBTTVhfTGc3UE56UndkejlzU3hLbjVoMkZUVnhfRy1iUUF0NzFiVHdQUDZ3MDNDcDdmVjVHOTR0dTd3YzZHaWhEREw0TVkzUDhjalItSWxnQXZva1NvQWMtMzVXcF83SWVMQ0RHUG53blkxOVYtRmFVVS14d3lFSHFsRjhFNDdTTDIwNTFkMW3SAZwBQVVfeXFMT216TkJ2WmtNQXlPN3ZCNWRHaWx1c1poZHdydERUZlJjRVU5R29KR2RCdU1LdHY2TXNyOUYzLS1YMmJwajZPTzlJc1A1Nmt5ZEN2akxNX0p2QTdBUy1BNi1RQVlKQUIyM2hWX2EzZ3QtZFplUUJJNThYMlduMVlxaDFOVFhkZlB2QW9FTkdfVUZKZXdocGU3ODY1SENn?oc=5",
+      "published_at": "2026-12-05T22:19:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
     {
       "title": "A Drug Conviction Haunted Billie Holiday. Trump Just Erased It.",
       "publisher": "The New York Times",
@@ -66,11 +76,12 @@
     {
       "title": "Eastbourne drug-drive arrest after car hits parked vehicles",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1VW9GcFkxWGJVaFU0VDV6QUJKaWc1SU1DcWY1U3RfVTl1d3UweTJaYzBvckdhUFlEOC1tS0FBem5XMlBNSWotRnkzdVRPVi1zSDdjeXFKMlhNY1Z4QXc?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jN3RicDJ0MElaUEltZDBHbEFqNFYxV055bF9DMEZoMUgtM21Cb1hZNTJEb2FHalJ2N3lNb3dmcjdOc1ZveGZRSk0zR25oZGdxWVVza2JidXpYNVE?oc=5",
       "published_at": "2026-12-05T11:47:04+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     },
     {
@@ -100,6 +111,16 @@
       "publisher_url": "https://markets.ft.com",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZE1WS2QyNUU1ekluSFpKS2htcnIyT2FYOUxzUVFoTHRRWU8yYWw0REZRbXF6X1RieW05Nm8tTTl6OFlBdkNxMEZQdm5yaEstdEpnMXdsbEJOQkZldWU1N2RQZTd2OENyNEpCM0xEYjFYRlAzZkYzLXdudU9DMjdBTXlDbDBHR2dmVUNKOEpXcGs4eWZnMW5qS0ZKZ3JEeURxRW1aem53?oc=5",
       "published_at": "2026-12-05T07:17:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records",
+      "publisher": "DW.com",
+      "publisher_url": "https://www.dw.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5",
+      "published_at": "2026-12-05T05:40:40+00:00",
       "regions": [
         "europa"
       ]
