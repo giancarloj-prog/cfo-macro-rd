@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-06T01:02:41+00:00",
+  "checked_at": "2026-12-06T07:49:32+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "fiscal": {
       "ok": true,
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "finance": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -58,7 +58,7 @@
     "economist_jaime": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_juan_ariel": {
       "ok": true,
@@ -82,69 +82,6 @@
     }
   },
   "items": [
-    {
-      "title": "Presidente Abinader entrega edificio de la DGII con capacidad para 840 vehículos en Gazcue",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVlwcXV3RDRHY2FqNTdRZkpmY0xUVWYtcHpoT3dESC1CNjBtb1ZKMXFUeTJsUUVFSUxxb0tTMnNSU0lJRFpmU29FaVpOZ1pWSXlVbENQR2U1Qm9Oa1d5bzVISGVRcDFRZHVPSTFfN1VKSXNEenB5c2M5MG1ocTY2WFJQMmZnajFmSFQzSDdWMU94c3l1WFIxaHNWYUtwc25kYW5uaXAyWTYtcDJBbUZBWWhlaUpjbGdUUGVzWQ?oc=5",
-      "published_at": "2026-12-05T22:55:57+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "El problema de la caída de los precios del petróleo y la inflación dominicana",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY09HSC12cFBudi1QcDNfSUJ0Y182dENubnoxQllxazJHbGNuSmNObFRvam5OLWEzdDAySGd1cEZIaGtJMzFQdUg2elNDQ25fU0xzaWN2bDNEa1Y0VDNsWUM3Z0ZMaE5kdU9Ib1ZPcHlCUDFlX3F5YkR6NnNpU1ZsWUc5MWVqYWlUdE5ZQ3VfMUctTjhtNG0tTm5aYmdhYmJpdTdaVHV5Sk1id0E?oc=5",
-      "published_at": "2026-12-05T20:52:01+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "RD presenta una baja de su deuda externa por debajo del promedio mundial, según informe del Banco Mundial",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaHlhM3VSWFF4emJKTWlTLVNHV3ZtUHZDOE10UU1ZTmM5ZENCZjJPdGJ5MnJWYzJHWk5SSHVRY1RmLWFNNEpMaGVMZU5uQjYwa1Fvc1FLTW1MMWR0TzV3MGdOa1V6eHY4SzhxcFd1aWNkOHFINmNyRjY5V19OQm10UU9kZVVlelF4SW9QNXZyTDJwYjd1aEUxaFo5M2hjUkRyOGIyZ2NoUjZFcjlmelpuVjYzZ3JCV0NvNGtPcE9qSFZCZjJS?oc=5",
-      "published_at": "2026-12-05T16:50:18+00:00",
-      "topics": [
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "El empleo formal superó al informal en 2025",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTEZ0TnBhNnZzTE1CVER4cWRiNk1WRzFTNjM5Y000WFM0eV9GYmxEMlVFZ1pvYXQ3NmFCZVRmZ2FHUVR2X0pucjRXa252dW1LYWtkZWxtbFB1REJlZjVzMDhtX3RPVWZzX3NjYVFLd3FSM2FVVkFKdzJEN1BIWVQtT05JRktQQU9zbnlxc21Sd2I5QQ?oc=5",
-      "published_at": "2026-12-05T15:00:00+00:00",
-      "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
     {
       "title": "Raul-Ovalle-fue-el-orador-invitado-a-un-encuentro-organizado-por-la-Asociacion-Cibao-en-Santiago",
       "publisher": "Periódico elDinero",
@@ -194,57 +131,6 @@
       "economist_match": "search",
       "searches": [
         "economist_andy"
-      ]
-    },
-    {
-      "title": "Lo monetario, con reservas",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUhWOWV1YzhiNEdMX3BwZmh5a0xLZzBvOGtvbFFXaVBIMkJfV0JsY2FjaFk2SWNVZk53SGdmTElHeEFDSjhyYjFhTXQ4SDVueFFMV0ZEY0lFV1ZWRGROaXExVGhtaGl4LV9KSXRvcXB4QW5wR3hqRlpJcXNwZ2Rnc1BhYVRUMy0yVVRSQkZoekpUSXg0Z2d5bzU1X244Qksxb0NSekNPM21rTG0zZVdiUE1jR1HSAboBQVVfeXFMT29HR1lLaDVJSFE4ME5IR2hPZjlueFZNWUsybkRabVl2bWxCQ3lsQ0lMajZ1cWlZNmtsMWVXaDQwdWFVZ1k5LXdaN0p4UkZwNmN1dVBjLWZCb1pDZXZyekRFb3FqLXdDTzJZZkM3NERVUi1PSDRPU0NOUko4ZlRCeml2MXlhOGlxRkp5dzZNbU1TUzJCMFdzUGNuNGdlMWJXNmp6SHgyRWRHN0lFd3o2dFdtQVNPVXVoVWJn?oc=5",
-      "published_at": "2026-11-30T03:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "jaime"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_jaime"
-      ]
-    },
-    {
-      "title": "Director de la Escuela de Economía Pucmm considera acertado el consejo de Pepín Corripio respecto a subsidios",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNajlSQ3FBU3FPOVB5Y2RSLTA3djFXNWtDVnk3QUk0TUVUQVJ1Q2JEdFpQcmZibThsSGlKVHpOa1FyWmlwa1kxZDRRZ3d1UGVJOTYzLUtqcnZicVhKYy10VjZXMERNWjZoeFBsckFGR0hhLWlKYmV5X29hNTVTS3pkVl9aTl9iQXJxRll2ckNGYWlOSjk4WkREN3Q2WDBjV1lGX2M5NkpITXI2eHhta3pMa2EwRWlnWElNVl9RZnpwZVpQOXQzUVVidnR6QWpVNFpqeUN5Tjdn?oc=5",
-      "published_at": "2026-11-29T12:49:26+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
-      ]
-    },
-    {
-      "title": "Director de la Escuela de Economía Pucamaima considera acertado el consejo de Pepín Corripio respecto a subsidios",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDBmMllPeDJCaDI0a3lwdGphRmgxSndYQ1dScURhV0tUQ0xqTFVnZE9zT0g0clRGcG1McWZsSG0xTFY3aUotM0pwUFVvaWdpUzBQQjdCeEllTDctdm4zc2xsY3l5QkpBMXhmczZHaDBNNWZJT3M3QS05YWRJRkRoUFpIalp5YlN6UERCRVBGazJnSl82X0hWYURlb1d3QTU0SjdmUUp1LXhXd2xXMzdvTmpRcVREWDBjM2dtYnZmNHV1eDA3LXFOb09WWkJEdTNWM1NvSEM0b2JQRlk?oc=5",
-      "published_at": "2026-11-29T12:44:26+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
       ]
     }
   ],

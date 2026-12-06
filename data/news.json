@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-06T01:02:41+00:00",
+  "checked_at": "2026-12-06T07:49:32+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,12 +19,12 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "usa": {
       "ok": true,
@@ -34,106 +34,23 @@
     "europa": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 0
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     }
   },
   "items": [
     {
-      "title": "Realizan jornada de vacunación con módulo drive thru en avenida Lincoln en Monterrey",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS2JzTHBJNEtKaFNrNDBTTVhfTGc3UE56UndkejlzU3hLbjVoMkZUVnhfRy1iUUF0NzFiVHdQUDZ3MDNDcDdmVjVHOTR0dTd3YzZHaWhEREw0TVkzUDhjalItSWxnQXZva1NvQWMtMzVXcF83SWVMQ0RHUG53blkxOVYtRmFVVS14d3lFSHFsRjhFNDdTTDIwNTFkMW3SAZwBQVVfeXFMT216TkJ2WmtNQXlPN3ZCNWRHaWx1c1poZHdydERUZlJjRVU5R29KR2RCdU1LdHY2TXNyOUYzLS1YMmJwajZPTzlJc1A1Nmt5ZEN2akxNX0p2QTdBUy1BNi1RQVlKQUIyM2hWX2EzZ3QtZFplUUJJNThYMlduMVlxaDFOVFhkZlB2QW9FTkdfVUZKZXdocGU3ODY1SENn?oc=5",
-      "published_at": "2026-12-05T22:19:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "A Drug Conviction Haunted Billie Holiday. Trump Just Erased It.",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObUNPX001eENiN3MwWXRHS283RVdLMWgzOHBvN1hEYWhBSno0ZmhTdHJLTTFGajBsdkxocnZqRWRiYktaZTY4MHJUanAydHZPM0l1bzVkNnlMRkJKNkZ5MjZ3cWs3TGRicWlVdUNKZWhpelQzYTdPQ2ZGbFZFbTBXUDQycDk?oc=5",
-      "published_at": "2026-12-05T14:49:00+00:00",
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "publisher": "CNBC",
+      "publisher_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LTW44RlNhVnBSM3g3LWJhZmtOZVZJeEVDU1FMbzVpV2o4Zm5NWC01UUUtTDM0TWtOMDM0YTl3Q0RVeWNiQmQzUlVITjUyb2g5eXFEbzV6UG4xNEdKZ0VGWkJmbG9DOENJeWJ0ZzhDdWQ5cXkwLW8ta1FYVTZQZ9IBgwFBVV95cUxQQ2FOU1dfcWdTSGlQZVpUamd6bmVvbXlpYk50SVU4WlY4TnlSeUV5clpWclp2dFIyWGdqdnlqSFFVa19iU0wzWVBQTWJYaFJYNE0tU2Z2SEM2MmZoNEhhM3loSFpEOWIwMjJRNVlrMGhNTEZLUlhTVXZ4cmQybFdfOUpJZw?oc=5",
+      "published_at": "2026-12-06T06:00:01+00:00",
       "regions": [
         "usa"
-      ]
-    },
-    {
-      "title": "Así puedes vacunarte en las vacaciones de fin de año: opciones, horarios y puntos disponibles",
-      "publisher": "La Hora",
-      "publisher_url": "https://lahora.gt",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOblQyMmprTWxvV1VQendXNGpDcnJGWVM2YzJQUy1tSmZLWm8zb0pndXdsWHUxV3ZJa0lET2ZTZzJZcmdXdURreFo4VUVCaHY1S3E4QmZodFdXUC1qc1RHUFQxS2RlcnZjOFhuSW41LVVReGhuVVc2SXBHVFhIclRMSTNfTW90QTJIaWozalphYmxmMlVyN1JXM3VucGp1OGFpN2Z3Slp1SXBLOXVsd0w1V2JLcldUUWJyNHVfdDAzZ0FUM3RxX2pPaXZsUzE5RXU2RXlxMnh4bzc?oc=5",
-      "published_at": "2026-12-05T13:48:58+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "Eastbourne drug-drive arrest after car hits parked vehicles",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jN3RicDJ0MElaUEltZDBHbEFqNFYxV055bF9DMEZoMUgtM21Cb1hZNTJEb2FHalJ2N3lNb3dmcjdOc1ZveGZRSk0zR25oZGdxWVVza2JidXpYNVE?oc=5",
-      "published_at": "2026-12-05T11:47:04+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "No dedicated funding for Jersey's drug and alcohol strategy",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XV0RDaWh4R0RpenJ1SHNVQ3FHcHo1cFhwYUhodi1iTU1lYktPWUxPbU1YX1gxZUZjZHRLVWRmRVNwNWRmZ2NTT3Z6cGM4NWtaUUh1cEw1WEstY2twcEE?oc=5",
-      "published_at": "2026-12-05T11:18:02+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Former drug user backs Bradford campaign on nitrous oxide dangers",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZWWcyV1ZEYXZqcmxMaXN3dVl6cUtVRGZ5VXRkbzAwdDdtNlZmbURKZkRyWXoxM0tYR1YxeVhucnRmOWhsTmprWGhMSlhneGhnMkNjWWd5c1NxWjg?oc=5",
-      "published_at": "2026-12-05T09:32:14+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Dr. Reddy's Receives U.S. FDA Approval for denosumab Biosimilars SYBDENSI™ and FIDONCY™",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZE1WS2QyNUU1ekluSFpKS2htcnIyT2FYOUxzUVFoTHRRWU8yYWw0REZRbXF6X1RieW05Nm8tTTl6OFlBdkNxMEZQdm5yaEstdEpnMXdsbEJOQkZldWU1N2RQZTd2OENyNEpCM0xEYjFYRlAzZkYzLXdudU9DMjdBTXlDbDBHR2dmVUNKOEpXcGs4eWZnMW5qS0ZKZ3JEeURxRW1aem53?oc=5",
-      "published_at": "2026-12-05T07:17:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Ebola: Vaccine effort brings hope to DR Congo as infection numbers hit records",
-      "publisher": "DW.com",
-      "publisher_url": "https://www.dw.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yZFRkNklwWjN2RlZSWmM3SWg3VVhvcmhUTHRaRzRYQ05pazZTR01Bb0E4NVBxTDd2Xy1jdFlPLVpKd183Y3VMMXFDQS1RaUJndF9ieFZmMHd0eUMzMzhGV3QtRUFRTGsyV1U0bEJOVl9ma1Vh0gF0QVVfeXFMTWFkTHRjMG4yWmw3TVNpUWNyc1RIQWIydzNyU2VGRFotMExBNkJvZll1U1IzX2thRHNuVjQ5UWY1UllSZW44cVpEeThRQkk1ZDdPRVdIYjBDWWUzbGN4ZUt6ckJUbTA2ZGh3aTh0em9sNEZiWUU?oc=5",
-      "published_at": "2026-12-05T05:40:40+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "UK pharma bill set to fall despite deal with Trump to spend more",
-      "publisher": "Financial Times",
-      "publisher_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnJOQ1hDeElZY0pJWHV3cmY4U1pISWt4VjdRZTZyUmdhaGYxV0M2VDlsQlREcDFyUk1KTE9YNFU0QU5uNDRfVHdzWlVjNER1TzkzYV9wX1FVdkhfYmI1NDNXLWlSSm5TLVA3UHRrQi01Z05qUUtNcWFzeGc1TVJicFFaWlg?oc=5",
-      "published_at": "2026-12-05T05:01:15+00:00",
-      "regions": [
-        "europa",
-        "global"
       ]
     }
   ],
