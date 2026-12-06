@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-06T07:49:32+00:00",
+  "checked_at": "2026-12-06T11:52:52+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,12 +24,12 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "europa": {
       "ok": true,
@@ -39,10 +39,31 @@
     "global": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     }
   },
   "items": [
+    {
+      "title": "The Canadian Brothers Ensnared in a Pharma Drug-Importation Sting",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xOUhTYXVOcEpHU1JYaUtvRTBVOEktRDl6X0R6bXg4dXplNkxCU2N6aU11ZVBMbzl5Z1UzbjdkTHhCUk5MNU51TkFoTThIZmttWWRrRW9LSVFKR190TndYT2k4U1R4UDB2RklGRjA3Vm5RN0ZqMEFZQg?oc=5",
+      "published_at": "2026-12-06T10:30:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Cupón Farmacias del Ahorro: hasta 70% en Diciembre 2026",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnI0QTNHaVkxbzBYemh6MWZfVjFvT2prNlU0SS1VVE54UHpiU196eTlBVS1zWk0wM3FNbXhrSWlxLXZLZkVjejZ0allBM2w4SFBlSE9BVEJybUVoYWdtRXJsMFlKYi1VNWtaY3gyVUVJQ0w2cmZIc21fRmxPOTBpRUJB?oc=5",
+      "published_at": "2026-12-06T09:23:52+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
     {
       "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
       "publisher": "CNBC",
