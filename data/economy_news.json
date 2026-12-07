@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-07T01:17:14+00:00",
+  "checked_at": "2026-12-07T08:34:23+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 0
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "economist_andy": {
       "ok": true,
@@ -58,7 +58,7 @@
     "economist_jaime": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economist_juan_ariel": {
       "ok": true,
@@ -83,135 +83,28 @@
   },
   "items": [
     {
-      "title": "Gobierno de Abinader, el que menos ha endeudado al país",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTY4aE8zUTlmMGxKTVZ3Y1haXzQtSm9KelpnWFhrSFpFUGthRF9Yc2RXQmJJNVJmdVhrTDJWYXFfZ3NKVDczdF9oUFZWa1Z1cGRKRFNxZDZDbHZMNDFtMXpRSlJEbS1Nbnh3RGdBa2ctZHhKTnNRajhveDYzcnhiVGpDclRROU1MemVwVQ?oc=5",
-      "published_at": "2026-12-06T23:15:35+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Economistas del INTEC cuestionan las exenciones fiscales y reclaman revisar quién paga los impuestos en RD",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPamV5V2d1MlhRdDlWY2llWkMxT2hDQnNRZ3J3TFgybjZ6NnlzYXUtQ1BjMlhkNHE0R3JZRnVaZG5jSFZWbWxGa1p5MlF3ZTdTekdnR0htZFFiVHlPd3dpMi1yVGtES3p1ZURiRFNncEZZN3ZBWnktTEZ5dDBxR1lpaDBDUFNEalFRUHJWUmZoc2F1blZDTFJkRmx2SEVhQ2h3elp5a2VDVEdTSE9TWHpKcW50ZzN2a0g1QmRmYkd1WE5lbnRxdmJBNFp4WW1JWVJPNHNtcVRVNHR6eHRveExqN1RzQTfSAeQBQVVfeXFMT2pleVdndTJYUXQ5VmNpZVpDMU9oQ0JzUWdyd0xYMm42ejZ5c2F1LUNQYzJYZDRxNEdyWUZ1WmRuY0hWVm1sRmtaeTJRd2U3U3pHZ0dIbWRRYlR5T3d3aTItclRrREt6dWVEYkRTZ3BGWTd2QVp5LUxGeXQwcUdZaWgwQ1BTRGpRUVByVlJmaHNhdW5WQ0xSZEZsdkhFYUNod3paeWtlQ1RHU0hPU1h6SnFudGczdmtINUJkZmJHdVhOZW50cXZiQTRaeFltSVlSTzRzbXFUVTR0enh0b3hMajdUc0E3?oc=5",
-      "published_at": "2026-12-06T22:00:03+00:00",
-      "topics": [
-        "dgii",
-        "fiscal",
-        "opinion"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Hacienda eleva a RD$477,435 millones el límite de emisión de deuda pública",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLWpDc2VWZzJvUU1IRThHY3J2UDlKSXI5cXE3cW9pUVhYbDBJVUQ4WFl3OThlNDZRWHlnSC15UlRJZ2JqSW9yWVdpRlZsUDBVSDdqZlB6NGVPQkxvSmtpODJiSlRsb0NqeEJVejA0ZVBCQlA5Q2RmYnNFQ0VKUGZ0eEpsZlVtN0RFMTIwSFJWYWhLRzJFWURDa05nNkNzNW01WEJ1bVdkNnN5MTk5SV9jZkp3cklNR3fSAbcBQVVfeXFMUC1qQ3NlVmcyb1FNSEU4R2NydlA5SklyOXFxN3FvaVFYWGwwSVVEOFhZdzk4ZTQ2UVh5Z0gteVJUSWdiaklvcllXaUZWbFAwVUg3amZQejRlT0JMb0praTgyYkpUbG9DanhCVXowNGVQQkJQOUNkZmJzRUNFSlBmdHhKbGZVbTdERTEyMEhSVmFoS0cyRVlEQ2tOZzZDczVtNVhCdW1XZDZzeTE5OUlfY2ZKd3JJTUd3?oc=5",
-      "published_at": "2026-12-06T21:00:34+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "La inflación interanual en República Dominicana se situó en un 4,91 % en noviembre",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVBSQ0hDLUhHZnRtU2lLbzBsV3FvNC1IMUhpTmVFUjYtMXc0M3RFYTM0VDRDeWlsQnNHV1EyTzRweUEyVE5vdmZpUmhLb2ViVlQtUUtuMGlwOF9OT2xYU01mLUFzWlhzVjVXWlktOXVpMVZJWUkzXzdiWFpPeWV3MjlMY2Q1MG1jY24xbHNvR05pUHdzLUppUkd1cklKZkROc2Rn?oc=5",
-      "published_at": "2026-12-06T16:38:17+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "El doble sueldo inyectará RD$170,000 millones a la economía dominicana en diciembre",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmRaWENEcmlkeWl2a05BYUktWVBPYURpeVVxV0YyRzJaSUNIVXdUUjZ6TlFObHlOWkZUeTlXNUJwU0oxRmdCRzRJS1VmYnZVakhXaUswNTdkQ2FLbVByUGZGS3NzUXZrSjlSUFIwN0swTU96cUhnazlaWFdIbGlBbGF1VGgxN0FPZ2hhOGt2QkhNZW0xbzMxVlBQc0h1YTJaV09OR0Rn?oc=5",
-      "published_at": "2026-12-06T16:22:01+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "¿El Gobierno tomará más deuda? Hacienda explica qué significa ampliar el límite de emisión",
+      "title": "Banco Central deja en 5.50% anual el precio del dinero",
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOanhuYTZfVXRhcGFlY2s2OTJZWUdYNEUxeG1JV3hTdUlBc25OVDVTbnFnSnFIVkhUazI5bjNpbkFvWnVyR2dwdXp3ak1xVmpIbHdRVTdFRDN5UVlERkJ5U01GS2QxRVBpcE9VVHRDc1hLa2lvV1dZY3RNRG85ZzFpZmJFeDVkY0YzZDQtSTR3THBiT2trc3dTS01TazBOOTdzWDM1dEY3WTNQOUJnaFpfMnR30gG3AUFVX3lxTE1DLWxsQThfV2JtME9hUjRFVkZaUDYyY1dudWhCY3RCaGlkSEJYbmR6QWYwLU9mbGZxRnNsRE9CYWxiYmhYbmJqS09VQU0tbUZ1eHR4YzB6LVRQdUt4T0VTbGZuallGV0lYemRfVjQ4dzY0eThlamN6WHpCSWJZWTYxVmdrbnlSa2RsTVBKZWIyeThoZU9tdUpNTEhGcmE5Z3Qwb3ltUHdZUnlrUHo4RHZ5UUpzaEFUcw?oc=5",
-      "published_at": "2026-12-06T15:23:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdGhIcmdWZmNlTllTSEFuNU1OQlBtSnVzRkpJVUNTZUVuRHFFdXlndXJvVVpEMThvTFBSUHJmc1RVaTJ6WlU4SFM3M3Q5N3R3U3FVUGxCNFBQTHhjbW1ZX25FZE5OUDZNYnZmMHJtRWM0UUxadjlzZzE3dzAzY3d2SmJaVHBCSTNiT2VJ0gGQAUFVX3lxTE5JaWlMaEl6djlNblJTa3l2OTZoa3JpbmtzUVdIWE83ckxHUzFFWUEwRUpDNVlnQmQ5SzQ4c2ZYbk11RjFRY2xUeEpEaTJmN3lYdWhHQ3lnel82bEhzZC1iVjdER1BUNk44QnlMT3hQck5PWHB6NE9hWHdIdS02R0NQcWk0QWFfQnZzRmJLU3VEQw?oc=5",
+      "published_at": "2026-12-07T04:05:00+00:00",
       "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Sillas ergonómicas, acceso a baños y botiquines: los cambios acordados para empleadas de bancas de lotería",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT280TDNiU3dhR2tRYi15SHVzOGlFMHpSbmh0VjJJOWRQRGhWMnlVNW5WM3Rqamt5V0hONGhsU0Z1X25nWnFrTlFURjBWYmE1RzdzcUhnYk1McENZcEJGWU9HTXQwbGVhNXhKUUNvT0RvSnVZRGRrVkZDbm9mOXBDZWtmeXlhcUJSVEU5UmdXZnZ4WlEwQUhCWVpqM3JOWHBBNUhnR09Ndm15eTRwMi03bkozYlhoZXJsNTVGOVpaaDRndGNf?oc=5",
-      "published_at": "2026-12-06T14:32:59+00:00",
-      "topics": [
+        "bcrd",
+        "economy",
         "finance"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "La inflación se modera en noviembre y regresa al rango meta",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNemVsSFFSTkphdS12OTREamI4b0JEVGVDMHpDZEI2TGNCY3ExY1FzQ2NlUFM0dEVJdVpXeDg5d2hBMWpZSS11bl9ZcW9XM1JGZExXeDhtTTZySXJyU002UFktM0k1RVNVYkpxeGlHV095a29RQ1V4MEJfSmNKQ2t1UGs0UVhQSS16WUw2Rk9hVjhNWTUyVC1aWE9MU2NyYWJDNW9JbWN2cWVMX0p6RXAxS2xBQmZxX1dGLUHSAb8BQVVfeXFMTW5FM0tFLXg3QTdQRE5DZFB1c1BmUlRUTmhSR1JhZDhrSXJ3R1Y2WUZZVFBPY3N3VHhDcE9OWVFZdmhnSHhLX0FCby1sbmdQUDlhTmFQYW5fLUI1S19EOXVoV2gxVWFsUkNCelZZVWNycnpISklMclU4X2JxWGRZTER3SkJHd0tfWFVrNnZfQlhJSTY2U1hGWEVOdS1GY3ZVUmczVWF6cWpTUmFsQ01uUmF4NTN4V1R4T2QxU2VKWVU?oc=5",
-      "published_at": "2026-12-06T14:12:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
         "economy"
       ]
     },
     {
-      "title": "¿A cómo estará el dólar este domingo 6 de diciembre? Estas son las tasas del Banco Central",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmVpNWFsLU1xaGU2RGdTcnZyZU9FWnF4ZTZLdU01TklqcjhCMVZVTVl6bWFkNTBSSVU0WlB4M2wzUnY2c0x6OTJpZkNDdDhUQUZ2RlBsZ3pjSHpicVJsQS1QZGRyU25QYjFIeTM3WDNORC1oMzlSaXB1ZUFVRW10bTZRZ1FIeEN2bDVJOGJ4d0ZibTItbjFVZWtKQ2Rzd9IBowFBVV95cUxPbmZHTWtEMFM1S3NtX0FHY1htM3lrZU1NQXhhTktBeEhhY3NEMmI5UUJHQzlYYlNGbExTbFpaMGpzdDNBcGJzVnpiN3F0NGxwdlBOckVnSXZEendzQVJ6MHE0ZE1tdUt6ODZ0VENuemlfZnhwOVk5bWNiUkw2ci1Kb2lwQnVUOF9kUW9yQmU2U3dQb3RfdjdnTjlxeWszNUdQLXI4?oc=5",
-      "published_at": "2026-12-06T14:00:00+00:00",
+      "title": "Banco Central de la República Dominicana celebra la Navidad",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2I1MlFIZWJGdmhxR3J4Y0ZXVUJuWUFRMDV3eEVFNUNKMHhLTmx5V2JKeXJsVVE5cm1uN3lfWWdGbV9KTXdiX3pIaFBvVVRwM2xBdEZyTW13ci1Ea2pxNzhDdzMtdFpaNU9WNHhEVWd5YXF0Y1hCaE1LRHBNUHZxbkFOYlBXY241UE1rbzhOd0VudHhVWHFMbTVKb9IBoAFBVV95cUxPOGJrRnYwX2lxWXVnTFAyX3d4QllJaG02UmdaSDQxNF80bDlXc3plVF95QW1QUWYzNU4zRVRJQ29RQ3Blb21fU3NsbDlCUFFHelJ3bnFEZkJVZG1IazF2a0g2V3A5TnpNUS1aLTNZenB5cm1KRlRKUjdlRS1yNmZzWTVBdzZTX0lyTjAwU0ltcWRCbTJsb3FBUFdUQkVYb2Nf?oc=5",
+      "published_at": "2026-12-07T04:00:00+00:00",
       "topics": [
         "bcrd",
         "finance"
@@ -223,20 +116,38 @@
       ]
     },
     {
-      "title": "Inflación retorna al rango meta con 4.91 % en noviembre",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX1E5d3oyZVNWOFNsNmkxNENsTjh3TjZEVm1tb0x4WDFBNVJKY2NnRXg1bjFYTk9fSXFSTkdMSlhGeHdOWWN2ajM2OXZFeW1zUm5WejBUSUtmQXhGb0MyRmpPR1A3WWk4SlRVMTI3SkQyTnM2X2xJYmlCbUhTZjRKcUZJZm41a01tZkJLQkdoVkpfUVhzcnVXd1cyYmoyQdIBngFBVV95cUxNX1E5d3oyZVNWOFNsNmkxNENsTjh3TjZEVm1tb0x4WDFBNVJKY2NnRXg1bjFYTk9fSXFSTkdMSlhGeHdOWWN2ajM2OXZFeW1zUm5WejBUSUtmQXhGb0MyRmpPR1A3WWk4SlRVMTI3SkQyTnM2X2xJYmlCbUhTZjRKcUZJZm41a01tZkJLQkdoVkpfUVhzcnVXd1cyYmoyQQ?oc=5",
-      "published_at": "2026-12-06T13:00:02+00:00",
+      "title": "Las micro superpoderosas",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DN1hTblFTTHNIbU5NOVRYVFBYQk9PMG5IN1BZeEdXVERXWHE5N0pBXzE1RHo0b2gycDRjMmhWSjgxQzNhcjI4TWxzUUIyUlFTeEZJel9NdTFZbjZ0S05kMGpXMEdZWmxPeUpzSzlGdkMyZG9ndTA4SQ?oc=5",
+      "published_at": "2026-12-07T04:00:00+00:00",
       "topics": [
-        "bcrd",
-        "economy"
+        "opinion"
       ],
-      "economists": [],
-      "economist_match": null,
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
       "searches": [
-        "bcrd",
-        "economy"
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "Una tasa de interés que pocos aceptan",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkc3QURTSG9acG9TQ1U3WEtwM0p1bE1KekRoeXVGUXc1XzEtUzZ6Ny1vX2VDcmNITHFYVnhJVVhYYm5vdFV4aVFuUFVHczlJT09iOHBGQ0cyQ0lhLWlLcVpWVzFsUGJwcmlOS0dSR3E0MWJYbE1jc1VHWkZSbXM1ZDVDcDNock5qWDNkcjgtbDVWQ1cxTklEVG9JekxhcTMzNTZndnlSNnA0TWRVWnNZeUdrVU5zdjlSTGlhVXdoRdIBxAFBVV95cUxONkdVR3ExVGRQQlZlVjYya2stVzRDd0sxMGpyb1lBcU1SSDNDdTZSUmd3X1hnM1hkcmJid0FCOHZPbFFqUjJlcHBCMW1EcWxYUjJwMzRoUE5STzFINkE5eDU4T1haMk1rVVdUdTBFR2tEU3Y0eGpmaE43LUFDSm5vNFpsUzZWMUlpMUFXb0VNdE5VNWVfazA3ZjJNSHpzdTR1TG9PWU5GYWRzSUtSX1ZpWllKT251LUtjS0Z4VXNwZUVzbm1y?oc=5",
+      "published_at": "2026-12-07T03:00:00+00:00",
+      "topics": [
+        "finance",
+        "opinion"
+      ],
+      "economists": [
+        "jaime"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_jaime"
       ]
     },
     {
@@ -271,23 +182,6 @@
       "economist_match": "headline",
       "searches": [
         "economist_raul"
-      ]
-    },
-    {
-      "title": "Hacia una nación de propietarios",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmxTM19PVHRrQWpTN3Q0XzhmYVJ5aG1VQV9HT2dLYUJFSXZzbzQ4bGV2N3ZwTmNjN2h3WnVIQnNzM1JXUEkxYkVLRUJ6VVdJczdEckJhRDNDU21Fa1pxdFY0UGlEX2RubFoxRDdpOXJwaVRKbERFMFdHV2h3ZVN6a0JLWQ?oc=5",
-      "published_at": "2026-11-30T11:31:04+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
       ]
     }
   ],

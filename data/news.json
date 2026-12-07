@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-07T01:17:15+00:00",
+  "checked_at": "2026-12-07T08:34:24+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,27 +14,27 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 3
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 3
     },
     "global": {
       "ok": true,
@@ -44,31 +44,41 @@
   },
   "items": [
     {
-      "title": "Empleada de famosa farmacia denuncia despido injustificado tras broma con un exhibidor de Ferrero Rocher: VIDEO",
+      "title": "A Drug Conviction Haunted Billie Holiday. Trump Just Erased It.",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObUNPX001eENiN3MwWXRHS283RVdLMWgzOHBvN1hEYWhBSno0ZmhTdHJLTTFGajBsdkxocnZqRWRiYktaZTY4MHJUanAydHZPM0l1bzVkNnlMRkJKNkZ5MjZ3cWs3TGRicWlVdUNKZWhpelQzYTdPQ2ZGbFZFbTBXUDQycDk?oc=5",
+      "published_at": "2026-12-07T08:22:25+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Un invierno más sin Patria: Al menos 550 mdp gastados en la vacuna y es un fantasma",
       "publisher": "El Universal",
       "publisher_url": "https://www.eluniversal.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPM0RiVUpNUUpJT0FjeUFDUGxOcjYxckVnYjJ3TXJsZW9ESEVTOHNjSWQyTEZXM3NzUmh4clpramRCeDhmakd2T1VHRTlRd2hjUFRQYzBCWVViRnFkR0RONThEMlN5LWtEbnBzMDhsRFdCeUdwUFhXYXpHUWQ5blFweHhqSENERUVXUlFfY1g0elBBUUdGRC1JUGE4eEZwT2pWb0lkNVFDQmJldTdVUDVlbXBXbW13ZGpXa3g2NVdOSGV6V0RnazdqNmlMSHF6VXJhX1MxR0VJd050NVZwZ3JXeEdDa3p6cU1TaGNXNXFqSQ?oc=5",
-      "published_at": "2026-12-07T00:31:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTGZLQWhLVEM2SUFjcWFZOVpWZXphT3FWWXZzUXoyRkhCV1ZRQVpTSjNhMW5hMmtFYkZObWJXT0M3czdqT1lfZlFLRDlhaUhTR19xc2JBN3hxRWtETXdvbEhJUGFHRFpBcW1EWlJCTkh2QldMeEtNb09lVkt4VXpha1I1cnhnS1dlZmszOFRXNjAzd1hqamVnOW1IMlprem5YTEFYaEFkY0dTTkduamhJOUxUY2prd2EyS0UxTS1VdjNoUjctZXJERVU2aTdzdUVjZE5aS1BfOTVxVXdwS3lNYy1vQmhQUQ?oc=5",
+      "published_at": "2026-12-07T08:00:00+00:00",
       "regions": [
         "mexico"
       ]
     },
     {
-      "title": "Mabwell's Nectin-4-Targeting ADC 9MW2821 Meets Primary Endpoints in Interim Analyses of Two Phase III Clinical Trials – Company Announcement - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGxuVl80bFo3WUpPUXhQRmNQc2tUaTFuMlVNVEhKOEU1c3d3LV9Id1FUa3NoZ1k2SXl2SUdSYkYzSzZDbmZJWWM4elhUTmtOZjlxMV9FLUtGYlFJY0VQYTE1UnZ4SHNFSUVDMEJ6Tm12RWZoU1FvenBERjlPTV9rYTdxR3l3M0tjQ1RhWTBsQlM5ek5yMnBuXw?oc=5",
-      "published_at": "2026-12-07T00:06:20+00:00",
+      "title": "How memory shortages will impact the smooth delivery of clinical trials",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHQ2aHhhSGYxNWNmbWVzZUoyRnZaaVRqNy1kR1dJV2U2aHZaN1hsYkN5STJpaEVadVZoTjVrUllTdTQ4UzZXMjJweGxyTUk3eGlXR0ZzQWZrVmZoUGc3UzduNjVONV94Z1hJSXRpVk5MLUM2YjRuVWpxZzdfRHotVksyd2hiLUdjRzF4bzQyQWt4MmJGamRQeUVvSVdEQQ?oc=5",
+      "published_at": "2026-12-07T08:00:00+00:00",
       "regions": [
         "europa"
       ]
     },
     {
-      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTB6cGc1aHR3SklrVk1jM2g2V0JuRTJuRVVPWkRpWmQzMFJZNVdPYlhjNmtqall5T2dic1ktbHh6aWlLQklJbWNEaDYyaWRYaGh3ZUU5dXpxZHhHQk93ZUVNNjlQWkdCN3ZleEgtc1ZYbTA3bm10X0dtNTlfN0lTRTQ0N1d1RTU4NkpUUng4YklFU2NTYWpxdkJMUQ?oc=5",
-      "published_at": "2026-12-06T22:00:00+00:00",
+      "title": "India's Zydus Life to buy global rights to Richter's proposed copy of blood disorder drug Nplate",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNmxUclJTa0hORzJkaXVmYkYzbHNXRFprQjJZREVpRHYzYV9tbzZneHZ5QVJ4bnFzaVd4UWlGTGRNbWM1WVhJN3BXUTFKVXVyZnRFSklpNVBNYkNDWS1fa3Y4Sjk5SjM2VU1QcGM2czBpeHZhTmtFaUg1bU9uSTJkWi1aQUlfeHNkRXRVYTFxS21vWXp2ejJkUFF5UUtMbDl1a1R3Rk9rZkRmOHBqTjU2VzMzcmR5SndDS3hSMldYTWxUYzhfUUF0eS01X1VZMENZbDNIOGs5LUk3LWxPQzg4Ylo0aDM?oc=5",
+      "published_at": "2026-12-07T07:07:58+00:00",
       "regions": [
         "europa",
         "global",
@@ -76,66 +86,65 @@
       ]
     },
     {
-      "title": "“Lo quiero ya”: joven denuncia que la despidieron de una farmacia por llevarse un cartón de la basura para dár",
+      "title": "Marzam recupera farmacias de barrio",
       "publisher": "MILENIO",
-      "publisher_url": "https://amp.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVkZ4eWVpVEluMU5RUkR0RGJPOUZpLU02SVFRbDhTWXB0N2x5RTBOb2Q0S0xHVG9NVFFIZUh3X2JiUFAxeUotaHQ0SXhzMXMtUE5KeUhFenRnN2l1RkRYT2JTSXQwd1A5ZHFsVXZUdmY5QXk1Yk8zbW9YMUFwbEFsS2tBcE8zeTFiRkpNWWp2SDVQb3hjMjFPZE9qeFNhVUXSAZ8BQVVfeXFMTlZGeHllaVRJbjFOUVJEdERiTzlGaS1NNklRUWw4U1lwdDdseUUwTm9kNEtMR1RvTVRRSGVId19iYlBQMXlKLWh0NEl4czFzLVBOSnlIRXp0ZzdpdUZEWE9iU0l0MHdQOWRxbFV2VHZmOUF5NWJPM21vWDFBcGxBbEtrQXBPM3kxYkZKTVlqdkg1UG94YzIxT2RPanhTYVVF?oc=5",
-      "published_at": "2026-12-06T14:29:00+00:00",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUlBRHRBVEJ5cjFyMWVYTlcwT2V3anZtSjFpVlZkM3IyNi11bHVyQkdPS1hrQXJWQWFpQTdldXoxWVk5ZTJsc095amN0bXBscGh5Z0RqQmVKckFzQmJGVkhnWGNmeEp4bUV3THJ5ZkxyZVBodk93akJCa0lYUWphTDIwT2tfdHc5eUl3cWFkQUxKMlRZS0ctU3RR0gGaAUFVX3lxTE5zNHA1NWE1Nk9PZzZIb3lzRlpLSmVwMWVQRERjOTVRVk9ZUEQtTU81UTJGVTh2X3dIWk9leGRIVDdLb2VEeUdHTjEwVHc3djRxdGpTNzFGUW9NVTlyUkRYQ3pGRTlCU0NYYXVmek9tMk14U3dNQnBKOENSRnZ6TGozS2Y0WlBOckZ5bzZ4S240NnRqcWhudEQzZVE?oc=5",
+      "published_at": "2026-12-07T06:56:13+00:00",
       "regions": [
         "mexico"
       ]
     },
     {
-      "title": "RFK Jr loyalist as acting FDA chief is ‘bad sign’ for political meddling, experts say",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWDZ4RHRGTHJtQkZtaXJaYUJwT3lwREI3X19SLVRYNE9VUWJ0UGxIaEF6NGFRY19PZW03bzNJNmFqMWVvTUU1RFhHYkZpN2JhQXk3X2FRZWNQTjdkc3l5VG9obVRYSnd6aHVycjJsOWI3OFhoX2J1dExwaWtCSWxkZUJ3?oc=5",
-      "published_at": "2026-12-06T14:02:00+00:00",
+      "title": "Reciente en copagos medicamentos",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwZVNHLWNLTE9MNHZRejNUYWtFRU9STW9sTjE3RnZyOVZhNnZpRk52bHhCVUtIM3hvcFhlUy01c0ZVbFlYUTBKLUMzb3RQOVdwNE5nRFpZbk5wazk3aklsNERFdmVUT3d3RzRmdg?oc=5",
+      "published_at": "2026-12-07T06:06:15+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "The hidden cost of fragmentation in pharma manufacturing",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVl9vNlpJNUYzSFFyRFNlWkw1dkMtVVdESTJPdUZ4dl9ENEhLWjBhejZqN19za3dJc0JpbFd6QlpreDE0c205eElwYVBjQ1JXWEJ2VTRQSk52U2c0aXUySE55NXJkQlZjU2tjS1ZiY2ZDZ1BCX3FhYUQzVnlEdFN4eHdJUFF3Unh6aVNRcFdB?oc=5",
+      "published_at": "2026-12-07T05:02:54+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "How Blackstone became Big Pharma’s banker",
+      "publisher": "Financial Times",
+      "publisher_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0d4NDN6VDRlZHhFdVdnSTdfdlRNbHZKa1Q4N2Qtc3d0WWk1RVl5Z2puNlptM3g2ejE2cnRwRk9aS0NoY3NUMHZFWlFoVjN6VnpsY1phYUNfQ3hVOTZNN183QWc4alh4bk9GYWNTb3VYS2NPeGlSQ0R1cVdVZlc2aFBac2c?oc=5",
+      "published_at": "2026-12-07T05:00:15+00:00",
       "regions": [
         "europa",
         "global"
       ]
     },
     {
-      "title": "The Canadian Brothers Ensnared in a Pharmaceutical Drug-Importation Sting",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xOUhTYXVOcEpHU1JYaUtvRTBVOEktRDl6X0R6bXg4dXplNkxCU2N6aU11ZVBMbzl5Z1UzbjdkTHhCUk5MNU51TkFoTThIZmttWWRrRW9LSVFKR190TndYT2k4U1R4UDB2RklGRjA3Vm5RN0ZqMEFZQg?oc=5",
-      "published_at": "2026-12-06T10:30:00+00:00",
+      "title": "Estados Unidos explora inversiones en los proyectos del Canal y el sector farmacéutico",
+      "publisher": "La Estrella de Panamá",
+      "publisher_url": "https://www.laestrella.com.pa",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdHFieEt6d0ZVenZMLVpOZ00wSThZUWxxMk5WQVZlZHhUZGM4RUdqb0xUX0JJcUV5MEhBSkZHbDRsVzAyVGVaQV9TdktRNDBRc29LdlZkd0Y2VTBOSGtJeGtsdFFmdnRRalBqRzNNN3h3RWdtR2ZrMlpDTGMxUzBRa0R6N3BMSVpLZlZuYTFLdDYybGZ2VHd4eUtRaEM3cE0tdjVFcHN2Z01KajVTaWUyQlhFTkg0dFY4azNCRXFZUVNTZ21hVk1LZUFqaTFackZicklaQVlpb0lzMkXSAeABQVVfeXFMTjkyT2lrdWVOLUtRNHlGekFZTDRacmZVQ2RlSGxRZ0dGR2tramVmMVhraU5MVklkNkZOaHo0SnB1bVVoSk1mNmREdXFuZGJQc2F4QjZJY3VZUDI4OWVFRWF5VlhPVWtVY29xLW9ycnlUOUZyM01NRUV1Z1luVmt0TXZjTjlUTUxGbFdqQ2NpbW9lMVVTOFZpQXFXN3dyR3p4UFM0eEc3TnRTV3N5MkF6cUNfaFp6SWNlTld1OVl3UXBSNV9rNnhJamRMM3RISkpYUm9UdGttSHJ5b29pbVNIdUU?oc=5",
+      "published_at": "2026-12-07T05:00:00+00:00",
       "regions": [
-        "global",
-        "usa"
+        "centroamerica"
       ]
     },
     {
-      "title": "Cupón Farmacias del Ahorro: hasta 70% en Diciembre 2026",
-      "publisher": "El Universal",
-      "publisher_url": "https://www.eluniversal.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnI0QTNHaVkxbzBYemh6MWZfVjFvT2prNlU0SS1VVE54UHpiU196eTlBVS1zWk0wM3FNbXhrSWlxLXZLZkVjejZ0allBM2w4SFBlSE9BVEJybUVoYWdtRXJsMFlKYi1VNWtaY3gyVUVJQ0w2cmZIc21fRmxPOTBpRUJB?oc=5",
-      "published_at": "2026-12-06T09:23:52+00:00",
+      "title": "Cuba recibe 36 toneladas de medicamentos con el apoyo de la UE, ECHO y UNFPA",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdWFtREhOVlMxYnJtTHlNTF9idlR5bTRhQ1pzTHBzUzNFU2dIdm9QYmxQalVGSi1LdmlaLXhTank3UGdpZU5vcXM0cEg5TkVGS25oQUdfYlJQQ20yT2FQczVWQVJHMHlaeWVCMzAxV2c0S2ZMQ1JXeEdhNHJaMVlENGZkUkczc1hvdUF4emNmdVFJRTVsdnVLSDAyWEh2NmkzS1pDYWhzVko?oc=5",
+      "published_at": "2026-12-07T04:26:10+00:00",
       "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Windlas Biotech Ltd (WINL.BO) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05YWxncHNKRXBVQ0Q1eXk4RE01VW85MkZYUVVyQzlBUV9mTks0a2YzeG5SZjhVQko4cjgyNkNjdlhwdXdhWTNOVmxtQ1BHRlZfUVc0NWs1b3RXUkJLcmRZdWhnZjhsckZLLWFZMA?oc=5",
-      "published_at": "2026-12-06T06:40:24+00:00",
-      "regions": [
-        "europa",
-        "usa"
-      ]
-    },
-    {
-      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-      "publisher": "CNBC",
-      "publisher_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LTW44RlNhVnBSM3g3LWJhZmtOZVZJeEVDU1FMbzVpV2o4Zm5NWC01UUUtTDM0TWtOMDM0YTl3Q0RVeWNiQmQzUlVITjUyb2g5eXFEbzV6UG4xNEdKZ0VGWkJmbG9DOENJeWJ0ZzhDdWQ5cXkwLW8ta1FYVTZQZ9IBgwFBVV95cUxQQ2FOU1dfcWdTSGlQZVpUamd6bmVvbXlpYk50SVU4WlY4TnlSeUV5clpWclp2dFIyWGdqdnlqSFFVa19iU0wzWVBQTWJYaFJYNE0tU2Z2SEM2MmZoNEhhM3loSFpEOWIwMjJRNVlrMGhNTEZLUlhTVXZ4cmQybFdfOUpJZw?oc=5",
-      "published_at": "2026-12-06T06:00:01+00:00",
-      "regions": [
-        "usa"
+        "rd"
       ]
     }
   ],
