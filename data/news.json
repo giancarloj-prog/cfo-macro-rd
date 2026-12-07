@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-06T18:47:32+00:00",
+  "checked_at": "2026-12-07T01:17:15+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -29,28 +29,50 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     }
   },
   "items": [
     {
-      "title": "Empleada de famosa farmacia denuncia despido injustificado tras broma con un exhibidor de chocolates: VIDEO",
+      "title": "Empleada de famosa farmacia denuncia despido injustificado tras broma con un exhibidor de Ferrero Rocher: VIDEO",
       "publisher": "El Universal",
       "publisher_url": "https://www.eluniversal.com.mx",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPM0RiVUpNUUpJT0FjeUFDUGxOcjYxckVnYjJ3TXJsZW9ESEVTOHNjSWQyTEZXM3NzUmh4clpramRCeDhmakd2T1VHRTlRd2hjUFRQYzBCWVViRnFkR0RONThEMlN5LWtEbnBzMDhsRFdCeUdwUFhXYXpHUWQ5blFweHhqSENERUVXUlFfY1g0elBBUUdGRC1JUGE4eEZwT2pWb0lkNVFDQmJldTdVUDVlbXBXbW13ZGpXa3g2NVdOSGV6V0RnazdqNmlMSHF6VXJhX1MxR0VJd050NVZwZ3JXeEdDa3p6cU1TaGNXNXFqSQ?oc=5",
-      "published_at": "2026-12-06T17:24:00+00:00",
+      "published_at": "2026-12-07T00:31:00+00:00",
       "regions": [
         "mexico"
+      ]
+    },
+    {
+      "title": "Mabwell's Nectin-4-Targeting ADC 9MW2821 Meets Primary Endpoints in Interim Analyses of Two Phase III Clinical Trials – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGxuVl80bFo3WUpPUXhQRmNQc2tUaTFuMlVNVEhKOEU1c3d3LV9Id1FUa3NoZ1k2SXl2SUdSYkYzSzZDbmZJWWM4elhUTmtOZjlxMV9FLUtGYlFJY0VQYTE1UnZ4SHNFSUVDMEJ6Tm12RWZoU1FvenBERjlPTV9rYTdxR3l3M0tjQ1RhWTBsQlM5ek5yMnBuXw?oc=5",
+      "published_at": "2026-12-07T00:06:20+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTB6cGc1aHR3SklrVk1jM2g2V0JuRTJuRVVPWkRpWmQzMFJZNVdPYlhjNmtqall5T2dic1ktbHh6aWlLQklJbWNEaDYyaWRYaGh3ZUU5dXpxZHhHQk93ZUVNNjlQWkdCN3ZleEgtc1ZYbTA3bm10X0dtNTlfN0lTRTQ0N1d1RTU4NkpUUng4YklFU2NTYWpxdkJMUQ?oc=5",
+      "published_at": "2026-12-06T22:00:00+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
       ]
     },
     {
@@ -102,6 +124,7 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05YWxncHNKRXBVQ0Q1eXk4RE01VW85MkZYUVVyQzlBUV9mTks0a2YzeG5SZjhVQko4cjgyNkNjdlhwdXdhWTNOVmxtQ1BHRlZfUVc0NWs1b3RXUkJLcmRZdWhnZjhsckZLLWFZMA?oc=5",
       "published_at": "2026-12-06T06:40:24+00:00",
       "regions": [
+        "europa",
         "usa"
       ]
     },

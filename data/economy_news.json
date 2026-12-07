@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-06T18:47:31+00:00",
+  "checked_at": "2026-12-07T01:17:14+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -28,7 +28,7 @@
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     },
     "dgii": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,53 @@
     }
   },
   "items": [
+    {
+      "title": "Gobierno de Abinader, el que menos ha endeudado al país",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTY4aE8zUTlmMGxKTVZ3Y1haXzQtSm9KelpnWFhrSFpFUGthRF9Yc2RXQmJJNVJmdVhrTDJWYXFfZ3NKVDczdF9oUFZWa1Z1cGRKRFNxZDZDbHZMNDFtMXpRSlJEbS1Nbnh3RGdBa2ctZHhKTnNRajhveDYzcnhiVGpDclRROU1MemVwVQ?oc=5",
+      "published_at": "2026-12-06T23:15:35+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Economistas del INTEC cuestionan las exenciones fiscales y reclaman revisar quién paga los impuestos en RD",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPamV5V2d1MlhRdDlWY2llWkMxT2hDQnNRZ3J3TFgybjZ6NnlzYXUtQ1BjMlhkNHE0R3JZRnVaZG5jSFZWbWxGa1p5MlF3ZTdTekdnR0htZFFiVHlPd3dpMi1yVGtES3p1ZURiRFNncEZZN3ZBWnktTEZ5dDBxR1lpaDBDUFNEalFRUHJWUmZoc2F1blZDTFJkRmx2SEVhQ2h3elp5a2VDVEdTSE9TWHpKcW50ZzN2a0g1QmRmYkd1WE5lbnRxdmJBNFp4WW1JWVJPNHNtcVRVNHR6eHRveExqN1RzQTfSAeQBQVVfeXFMT2pleVdndTJYUXQ5VmNpZVpDMU9oQ0JzUWdyd0xYMm42ejZ5c2F1LUNQYzJYZDRxNEdyWUZ1WmRuY0hWVm1sRmtaeTJRd2U3U3pHZ0dIbWRRYlR5T3d3aTItclRrREt6dWVEYkRTZ3BGWTd2QVp5LUxGeXQwcUdZaWgwQ1BTRGpRUVByVlJmaHNhdW5WQ0xSZEZsdkhFYUNod3paeWtlQ1RHU0hPU1h6SnFudGczdmtINUJkZmJHdVhOZW50cXZiQTRaeFltSVlSTzRzbXFUVTR0enh0b3hMajdUc0E3?oc=5",
+      "published_at": "2026-12-06T22:00:03+00:00",
+      "topics": [
+        "dgii",
+        "fiscal",
+        "opinion"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Hacienda eleva a RD$477,435 millones el límite de emisión de deuda pública",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLWpDc2VWZzJvUU1IRThHY3J2UDlKSXI5cXE3cW9pUVhYbDBJVUQ4WFl3OThlNDZRWHlnSC15UlRJZ2JqSW9yWVdpRlZsUDBVSDdqZlB6NGVPQkxvSmtpODJiSlRsb0NqeEJVejA0ZVBCQlA5Q2RmYnNFQ0VKUGZ0eEpsZlVtN0RFMTIwSFJWYWhLRzJFWURDa05nNkNzNW01WEJ1bVdkNnN5MTk5SV9jZkp3cklNR3fSAbcBQVVfeXFMUC1qQ3NlVmcyb1FNSEU4R2NydlA5SklyOXFxN3FvaVFYWGwwSVVEOFhZdzk4ZTQ2UVh5Z0gteVJUSWdiaklvcllXaUZWbFAwVUg3amZQejRlT0JMb0praTgyYkpUbG9DanhCVXowNGVQQkJQOUNkZmJzRUNFSlBmdHhKbGZVbTdERTEyMEhSVmFoS0cyRVlEQ2tOZzZDczVtNVhCdW1XZDZzeTE5OUlfY2ZKd3JJTUd3?oc=5",
+      "published_at": "2026-12-06T21:00:34+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
     {
       "title": "La inflación interanual en República Dominicana se situó en un 4,91 % en noviembre",
       "publisher": "El Dia.com.do",
