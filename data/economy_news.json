@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-07T08:34:23+00:00",
+  "checked_at": "2026-12-07T23:53:10+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "finance": {
       "ok": true,
@@ -48,12 +48,12 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_jaime": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,66 @@
     }
   },
   "items": [
+    {
+      "title": "Exportaciones dominicanas de bienes alcanzan US$13,304.1 millones entre enero y octubre",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWlsZGhIVmlGbGFFRU0yWExFaFN3V0FCSWFfUnROWTBTV3lPRVpmbVpRWFc2eWxkeGJYa09nejg1UnA4c2pqeUl0ZFhOQkxpZHl5LUllaWZ2ZUlpa1UwZ3QzZ183cjNKdnlzTnJlTE1qMW9FQjE2Ni1EcHA3bUExQ29JY1FQZXFmaEpkVEN6WWxBRFNWS1NSSHdIMXFlVTY5WXFseGk1VHhBX1c3bHQwYkpqb2czTEhFRnZr?oc=5",
+      "published_at": "2026-12-07T21:24:42+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "La paradoja de la focalización: Menos pobreza monetaria, pero padrones de subsidios que no son bien enfocados",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQW9iSEtWd2hKbUpEdHp0Y0lnOEVkbE81aEp2aXFTUWFZZVFOME9wZngxeXhKNlZldThQazAwcW44Sk9mUG9kSXhfekE4SExrcm5FRDhrdDdMaDhrUXpCSUhuWXhWYlpITkZqNFdGTWNmSGFQYVFZekR5NnBMNWxIOEVqcU1pRGZyWjF4TEU3TXRhWlVKbFJMR1RyTV9JbDl2NDhVUi1VdHVVeng3eFc2bUxQbTRuOWVlQTZHbmVhSUlRbS05OWxnSGtiVW9YcmZxaTh3?oc=5",
+      "published_at": "2026-12-07T20:51:24+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "DGII 360",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjUGxETm0tYm5QalZrWGNiVHF3dzNXams4Y0c5LTlGTS11TjZRTW5xaGducmtSd1MwTlhTY2dsSFZ5N2NsZUhPYi1hRWlDdUZCV3V0Q0NHZFpFV0sxZ282OW1B?oc=5",
+      "published_at": "2026-12-07T19:57:35+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "La política fiscal en una economía abierta",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0w1ejRxbVlPMWdxTldiQlIzaHRfZnBnNUg2MF9SazhWbU93MDFyM2JydV9jdXFWalFGRFJYWG5ENkxIQ1RCeGNtZG40WVFBVXF6NmtBaG9ydHplSl8wTkFWejgtR0xjTkM0VC14TzdCVk56cWh6a1M5eV9CazJuMnN30gGCAUFVX3lxTFBDTDV6NHFtWU8xZ3FOV2JCUjNodF9mcGc1SDYwX1JrOFZtT3cwMXIzYnJ1X2N1cVZqUUZEUlhYbkQ2TEhDVEJ4Y21kbjRZUUFVcXo2a0Fob3J0emVKXzBOQVZ6OC1HTGNOQzRULXhPN0JWTnpxaHprUzl5X0JrMm4yc3c?oc=5",
+      "published_at": "2026-12-07T16:00:05+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
     {
       "title": "Banco Central deja en 5.50% anual el precio del dinero",
       "publisher": "Hoy Digital",
