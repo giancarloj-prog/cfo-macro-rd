@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-07T23:53:10+00:00",
+  "checked_at": "2026-12-08T11:03:03+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -28,17 +28,17 @@
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -48,12 +48,12 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economist_jaime": {
       "ok": true,
@@ -63,7 +63,7 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economist_raul": {
       "ok": true,
@@ -83,88 +83,11 @@
   },
   "items": [
     {
-      "title": "Exportaciones dominicanas de bienes alcanzan US$13,304.1 millones entre enero y octubre",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWlsZGhIVmlGbGFFRU0yWExFaFN3V0FCSWFfUnROWTBTV3lPRVpmbVpRWFc2eWxkeGJYa09nejg1UnA4c2pqeUl0ZFhOQkxpZHl5LUllaWZ2ZUlpa1UwZ3QzZ183cjNKdnlzTnJlTE1qMW9FQjE2Ni1EcHA3bUExQ29JY1FQZXFmaEpkVEN6WWxBRFNWS1NSSHdIMXFlVTY5WXFseGk1VHhBX1c3bHQwYkpqb2czTEhFRnZr?oc=5",
-      "published_at": "2026-12-07T21:24:42+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "La paradoja de la focalización: Menos pobreza monetaria, pero padrones de subsidios que no son bien enfocados",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQW9iSEtWd2hKbUpEdHp0Y0lnOEVkbE81aEp2aXFTUWFZZVFOME9wZngxeXhKNlZldThQazAwcW44Sk9mUG9kSXhfekE4SExrcm5FRDhrdDdMaDhrUXpCSUhuWXhWYlpITkZqNFdGTWNmSGFQYVFZekR5NnBMNWxIOEVqcU1pRGZyWjF4TEU3TXRhWlVKbFJMR1RyTV9JbDl2NDhVUi1VdHVVeng3eFc2bUxQbTRuOWVlQTZHbmVhSUlRbS05OWxnSGtiVW9YcmZxaTh3?oc=5",
-      "published_at": "2026-12-07T20:51:24+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "DGII 360",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjUGxETm0tYm5QalZrWGNiVHF3dzNXams4Y0c5LTlGTS11TjZRTW5xaGducmtSd1MwTlhTY2dsSFZ5N2NsZUhPYi1hRWlDdUZCV3V0Q0NHZFpFV0sxZ282OW1B?oc=5",
-      "published_at": "2026-12-07T19:57:35+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "La política fiscal en una economía abierta",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0w1ejRxbVlPMWdxTldiQlIzaHRfZnBnNUg2MF9SazhWbU93MDFyM2JydV9jdXFWalFGRFJYWG5ENkxIQ1RCeGNtZG40WVFBVXF6NmtBaG9ydHplSl8wTkFWejgtR0xjTkM0VC14TzdCVk56cWh6a1M5eV9CazJuMnN30gGCAUFVX3lxTFBDTDV6NHFtWU8xZ3FOV2JCUjNodF9mcGc1SDYwX1JrOFZtT3cwMXIzYnJ1X2N1cVZqUUZEUlhYbkQ2TEhDVEJ4Y21kbjRZUUFVcXo2a0Fob3J0emVKXzBOQVZ6OC1HTGNOQzRULXhPN0JWTnpxaHprUzl5X0JrMm4yc3c?oc=5",
-      "published_at": "2026-12-07T16:00:05+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Banco Central deja en 5.50% anual el precio del dinero",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdGhIcmdWZmNlTllTSEFuNU1OQlBtSnVzRkpJVUNTZUVuRHFFdXlndXJvVVpEMThvTFBSUHJmc1RVaTJ6WlU4SFM3M3Q5N3R3U3FVUGxCNFBQTHhjbW1ZX25FZE5OUDZNYnZmMHJtRWM0UUxadjlzZzE3dzAzY3d2SmJaVHBCSTNiT2VJ0gGQAUFVX3lxTE5JaWlMaEl6djlNblJTa3l2OTZoa3JpbmtzUVdIWE83ckxHUzFFWUEwRUpDNVlnQmQ5SzQ4c2ZYbk11RjFRY2xUeEpEaTJmN3lYdWhHQ3lnel82bEhzZC1iVjdER1BUNk44QnlMT3hQck5PWHB6NE9hWHdIdS02R0NQcWk0QWFfQnZzRmJLU3VEQw?oc=5",
-      "published_at": "2026-12-07T04:05:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Banco Central de la República Dominicana celebra la Navidad",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2I1MlFIZWJGdmhxR3J4Y0ZXVUJuWUFRMDV3eEVFNUNKMHhLTmx5V2JKeXJsVVE5cm1uN3lfWWdGbV9KTXdiX3pIaFBvVVRwM2xBdEZyTW13ci1Ea2pxNzhDdzMtdFpaNU9WNHhEVWd5YXF0Y1hCaE1LRHBNUHZxbkFOYlBXY241UE1rbzhOd0VudHhVWHFMbTVKb9IBoAFBVV95cUxPOGJrRnYwX2lxWXVnTFAyX3d4QllJaG02UmdaSDQxNF80bDlXc3plVF95QW1QUWYzNU4zRVRJQ29RQ3Blb21fU3NsbDlCUFFHelJ3bnFEZkJVZG1IazF2a0g2V3A5TnpNUS1aLTNZenB5cm1KRlRKUjdlRS1yNmZzWTVBdzZTX0lyTjAwU0ltcWRCbTJsb3FBUFdUQkVYb2Nf?oc=5",
-      "published_at": "2026-12-07T04:00:00+00:00",
+      "title": "La circular de la Superintendencia de Bancos, del 40 % tiene un ganador que nadie supervisa",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1VIdm5ObEg1bDIxZEEyQ2FmcW90b2lvUTQ5Y3ZkUmhTXzZIM1VlOVAwSnBlcm5kd1I4aEpWeUFqeVRZdi00bldKU01mQzNndTRHNW9FZkJuQ2EzbURaWl9mWlptUUY3LUdMTU9iT0kwLTVWdlFjbTJZcVhMUDB0eEdSZnBpLW4tbWdWOUJvOXZVcEJva0M0SEUxeXIzOWlieWRzMnNHRlotaURmWDV5S0ZPQXViMW1aTGgxWkJjbWcwam9qUS1yYW9WLWzSAcwBQVVfeXFMT1dVSHZuTmxINWwyMWRBMkNhZnFvdG9pb1E0OWN2ZFJoU182SDNVZTlQMEpwZXJuZHdSOGhKVnlBanlUWXYtNG5XSlNNZkMzZ3U0RzVvRWZCbkNhM21EWlpfZlpabVFGNy1HTE1PYk9JMC01VnZRY20yWXFYTFAwdHhHUmZwaS1uLW1nVjlCbzl2VXBCb2tDNEhFMXlyMzlpYnlkczJzR0ZaLWlEZlg1eUtGT0F1YjFtWkxoMVpCY21nMGpvalEtcmFvVi1s?oc=5",
+      "published_at": "2026-12-08T07:00:06+00:00",
       "topics": [
         "bcrd",
         "finance"
@@ -172,7 +95,85 @@
       "economists": [],
       "economist_match": null,
       "searches": [
-        "bcrd"
+        "bcrd",
+        "finance"
+      ]
+    },
+    {
+      "title": "El Cibao generó el 80 % del crecimiento económico en 2025",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMFlMbkxfOGFTWTZUWG50S3J1dWpGWE5nS1hPODFNSERSeHhhQWktZVlpUlUxeTNobVZFbGE5U0swdV9ENG15b2JHb2R0dkFYd3FRU0xqTVpJQWp2WXpfUEZXY2V2eXNyOWY1SWtCa0lyenExWTBtaVctSFJ0QW5PTDVTS1NrT28ydkZJdnROZTZpNTRneWNLLUFkSXNwYk9uRFZ6OWJ5dnFEaDhpZnN3dC0xclY5QnU0Q3VJQ3JKSdIBvwFBVV95cUxPMFlMbkxfOGFTWTZUWG50S3J1dWpGWE5nS1hPODFNSERSeHhhQWktZVlpUlUxeTNobVZFbGE5U0swdV9ENG15b2JHb2R0dkFYd3FRU0xqTVpJQWp2WXpfUEZXY2V2eXNyOWY1SWtCa0lyenExWTBtaVctSFJ0QW5PTDVTS1NrT28ydkZJdnROZTZpNTRneWNLLUFkSXNwYk9uRFZ6OWJ5dnFEaDhpZnN3dC0xclY5QnU0Q3VJQ3JKSQ?oc=5",
+      "published_at": "2026-12-08T04:01:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Subsidios y dispendio",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NWmE5Q1U4OW1BZ0hpTmk3Vnd1MlhHR3lkOTV6ODhGQ1UxUENCNVJ2ZDVEY3gwWmhRRFl0X3BnSjUyYzdQQVVWYXo2WG9CRGZzLUZiYi1n?oc=5",
+      "published_at": "2026-12-08T04:01:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "La deuda externa de RD crecería con moderación",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmRBQzV5a2ZvUHdmeWNTaS1kVV9TNVpzY1RmandZbkhMSjZOdjJLOE1oQ0Rzbkp5WXEwVFVzSUw5cU5pbDJ1RW9wN3BsNWU0VGxlc3VZZXhWdGkyV1p1aERSRHNZTmlzbG9hZmViS0VDWkI2cldwTkhRRms0d2JBWUs0WmdLTjdX0gGIAUFVX3lxTFBWZEFDNXlrZm9Qd2Z5Y1NpLWRVX1M1WnNjVGZqd1luSExKNk52Mks4TWhDRHNuSnlZcTBUVXNJTDlxTmlsMnVFb3A3cGw1ZTRUbGVzdVlleFZ0aTJXWnVoRFJEc1lOaXNsb2FmZWJLRUNaQjZyV3BOSFFGazR3YkFZSzRaZ0tON1c?oc=5",
+      "published_at": "2026-12-08T04:00:00+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "La deuda pública y los límites del alivio fiscal",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWkJ3eTFQSFBjV3JXY2xkTE5WVnBMVzNTWTNmMHdyRmVTa3F0bFdmWW9ibkc1MzZPaWc3a0ZYV0IzNmpRRDRMcnpWVTF0UnczWUJCQUo5dG1IYTZveTAydkh0aWdRYUxSck9Dc1pia09oQjhtcmtCWmZ4b05YZXRJWE40bE5DT1piU3VZZ2lheE5rZVZXNUQ2Rg?oc=5",
+      "published_at": "2026-12-08T04:00:00+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "¿Se le retiene el 27 % de ISR al salario de Navidad de un empleado extranjero irregular?",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTkJuZ1NDT3FEWjZObUNjeDhjSUwxTGRNZS1kRDRNZEVzNnRSTS1GMzdUVDF0cmRsbFU4YTRFdDNlMnhTS2ZmTi1DTDBRUktUeEZfd0w2WGdQUDZUNjFDNnUzNmFKUXZwLUxtY2R6eUJBZkhzOXVJYkVfQzJndEZ5eGY1R0xqenhOdWpyaTBRMFo3NTdmQkpudXA4Q3FuQ1pkWjF0VHRBamxtWTN2NS12V19TTXRfTGJUZFJRYjU1akFQeWJydmVCd0hNNDEtQlU4c0x4Y25hT1lEaUXSAdsBQVVfeXFMTU5CbmdTQ09xRFo2Tm1DY3g4Y0lMMUxkTWUtZEQ0TWRFczZ0Uk0tRjM3VFQxdHJkbGxVOGE0RXQzZTJ4U0tmZk4tQ0wwUVJLVHhGX3dMNlhnUFA2VDYxQzZ1MzZhSlF2cC1MbWNkenlCQWZIczl1SWJFX0MyZ3RGeXhmNUdManp4TnVqcmkwUTBaNzU3ZkJKbnVwOENxbkNaZFoxdFR0QWpsbVkzdjUtdldfU010X0xiVGRSUWI1NWpBUHlicnZlQndITTQxLUJVOHNMeGNuYU9ZRGlF?oc=5",
+      "published_at": "2026-12-08T04:00:00+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
       ]
     },
     {
@@ -208,6 +209,24 @@
       "economist_match": "search",
       "searches": [
         "economist_jaime"
+      ]
+    },
+    {
+      "title": "Juan Ariel Jiménez dice \"es una reforma fiscal\" el plan anticrisis del Gobierno",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakxkRURTZHhiT1FZRlVTRXVrSVM0RVB6Zm9zVkszcFlYUUNQNUhTQ2JHdlNuT3dkSlAxeGdCaVdkb1lWZWN0Mmk2cEU2cXpKREcwTmg1eXcwN0U2cE5Xc0E4UVVLT0dtc041YmlHTDV3bjBmeU5hVmxwTXRWTWtlY1JBNjZ0Rl9idEExck1sV2pCWHk1aHEwQ3FqNGlYS3RVaTZQNml4MNIBrAFBVV95cUxNSkxSaWxlQ0lDLVk5MzlrWFRpNkh6WWVHazc3NUQySzdNUXpkWENRUnpWY0Q2SExCYVdZY1YxS2lYcm9TbzdOVm83UlpNM0hEZGFYR2k2OE1ZS1JhNDBocE5GcjFnX05nQzJrMnNRTVRYdHFSUWFHWjNXTnFublIzenlNdDdnQ1dDTWdHQWpjd01JYzZMZVNjSVdacVVfOW03bTlYd2NkZ0FUdEhn?oc=5",
+      "published_at": "2026-12-06T16:19:00+00:00",
+      "topics": [
+        "dgii",
+        "opinion"
+      ],
+      "economists": [
+        "juan_ariel"
+      ],
+      "economist_match": "headline",
+      "searches": [
+        "economist_juan_ariel"
       ]
     },
     {
