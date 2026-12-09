@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-09T06:50:06+00:00",
+  "checked_at": "2026-12-09T11:42:36+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,8 +12,8 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aelcaribe.com.do%29++after%3A2026-12-08+before%3A2026-12-11&hl=es-419&gl=DO&ceid=DO%3Aes-419",
       "count": 0
     },
     "centroamerica": {
@@ -27,22 +27,75 @@
       "count": 0
     },
     "usa": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Awsj.com+OR+site%3Acnbc.com+OR+site%3Anytimes.com%29+%28FDA+OR+US+OR+USA+OR+%22United+States%22+OR+American%29+after%3A2026-12-08+before%3A2026-12-11&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 2
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     }
   },
   "items": [
+    {
+      "title": "GSK partners Oxford University on new drug hunt",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEN0t0bTVOaW5tRVhhb3RNTzhyR1FtYTJoczRscVgzSjAzUm1UY2M4cHJPUGRoWGhVTlJwdFpzeTZ6SmVIY0tzU2V4M2NUQ2xpTDlKd2dsODgzMVFDeG1aMU53YlNXckJsM05YQmxDT1NTemJQb2lMZHhZbjdSUjg?oc=5",
+      "published_at": "2026-12-09T11:07:01+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Drugs, music and male prostitution: inside the long-lost documentary on the Ramones",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LNWJISWdKNjdDbzRXTThyR3hXVVlmZTFtQUZZU0FfYWpndHpDOTdNNUlwbl9ST0JCY0trbjRnRmlJcnUwN1ktV1VpUldraTFaVHF4LThMU1FmeWZMNk80WG5SLURpbTVEMTBhYkRnMG9sYVdaUm83dW13?oc=5",
+      "published_at": "2026-12-09T10:02:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Breakingviews - COMMENTARY: World will pay price for Chinese drug addiction",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaE5XcUJNRXRHa2VONXlCSHN6Rkk5Ykk5QzZvYlBIbUd4cGprOHktSjhFYUE4VFRzZWF1ZVhzTWlWak01WF9rUkpPMjM1U3FPQ0FuOHdPU0dZTmdqRTNqalN5TUNtWXpYZkp5blJ5OVJwX1lnXzRlUGFXUDFtU3FjUm40NlBSMDJVVWtVdDMyWVFrZnhEcjZkdDRXa2M2Z3Vnc1NVYlM3TQ?oc=5",
+      "published_at": "2026-12-09T09:49:49+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOEw4YV84TlNiUWV5VlpEUlR3a2t0SFN2NVBreXlIdlhHSGhSekdRdVVEUXpNMnJmbzZZLVhCUTJTb3pSeUt5WTRJejFZMUd2WmZQcTI0YVZrWjlyc3FfSmlTX2k1OE9qR0ZpaTYzR0Z3aXpCNzAzNUdWZHZRRk84X0ZXQ0U4TlpHU1E?oc=5",
+      "published_at": "2026-12-09T09:32:19+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Targeting the ‘dark genome,’ Enara raises $117M for new cancer drugs",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWXRwTHdScTlvY3VwVmJCMDI0czlpWUUzY05kakRjRlhXUldPenFBWUZCNkVETzVsVk0xQkhrNFJuclpVazR3RWU4M3l3NWQwUkVNYkhqVEttdWFzd09zbEl6bGg5bWNqZ2VJWmFKQm44VUtFaERwemlDU1c3U3FGdlA3ZW0xMXk3dlBCRA?oc=5",
+      "published_at": "2026-12-09T08:11:03+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
     {
       "title": "Artificial Intelligence use in medicine",
       "publisher": "BBC",

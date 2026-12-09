@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-09T06:50:05+00:00",
+  "checked_at": "2026-12-09T11:42:35+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -46,9 +46,9 @@
       "count": 0
     },
     "economy": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportacione",
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -71,17 +71,32 @@
       "count": 2
     },
     "economist_jose_luis": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22)+after:2026-12",
       "count": 0
     },
     "economist_nassim": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Nassim+Alemany%22%29+after%3A2026-12-01+before%3A2026-12-10&hl=es-419&gl",
       "count": 0
     }
   },
   "items": [
+    {
+      "title": "La Superintendencia de Bancos advierte a la banca sobre retos del 2027",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFo2RVk4MFBDRjNiN2c0bXhuUXRfR2ZFUHpwWHRKLUQ5emVucU9sSUtNUHMyUG9reERyd3VSWDI5SjRWQlJIVDU4RWUzWEdsVWNqOTQ0eDJUMHVyMUJrc2pQQ1VsQzNkNi01WkZlZmFPLUZaaFpPSzRNVjBfR0Y3ajh5OHNaQkdHd1pucmhKZUxiMDJwZzAzZklTLW5IMDEtUlh4RXV5V1BWQklMYjItV3hlcTJIUTc5ZGJuRVB5UlVPeTR3eUVJN1F3RdIB0AFBVV95cUxOejZWeGFBelBTaGstODFWWWNIdmZuTXZsZ2JsMzRhdDZlX0tBN1RTNUVmUEwzbGxIVURqQjlvMmQ4aU9rbFU5T1lEMmp1YlVYRXBpUVQ5ME4tb0tHZWRhT1F4LTloVFdycTZQZGctb0poSklKN2VyUVJkdzFtaFZBb2hHZk9iSHhJdnJ2ZDJYQ3BCcjdBY283S2NpQVJLQVREYTNIVVh2M3Nqa2tfUTdyOWM1MF83ek5pRk5WMklENTEwamREVmFxQVdVU0xrSmJw?oc=5",
+      "published_at": "2026-12-09T04:04:00+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
     {
       "title": "Envío remesas promedió US$645 mensuales en2024",
       "publisher": "Hoy Digital",
