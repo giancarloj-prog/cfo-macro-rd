@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-09T11:42:35+00:00",
+  "checked_at": "2026-12-10T00:58:22+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     },
     "fiscal": {
       "ok": true,
@@ -33,12 +33,12 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "securities": {
       "ok": true,
@@ -46,9 +46,9 @@
       "count": 0
     },
     "economy": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportacione",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 5
     },
     "economist_andy": {
       "ok": true,
@@ -71,17 +71,159 @@
       "count": 2
     },
     "economist_jose_luis": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22)+after:2026-12",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economist_nassim": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Nassim+Alemany%22%29+after%3A2026-12-01+before%3A2026-12-10&hl=es-419&gl",
+      "ok": true,
+      "error": null,
       "count": 0
     }
   },
   "items": [
+    {
+      "title": "CMI cierra 2026 con aportes al empleo y la generación de energía renovable en RD",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSGhfM1VraHZLaFpXaXFXVS04V1Exb3hZazRJVlNqT0EzdXpHc0xFNzZiQzZFYlNodmZjdEJSZlkyb0hTYzFjRjUyT0R6QkE2dEhxYlNaTEJyLUdzSVY1ZFZvM2NtemZLR0JRdmM3LWZlSEtyYVdyUGxENWhPQTVJOEI2bFlRMUVXTWlPc2kzYlFsZlo4TGF5OGlrY1VMM0dqeE84cA?oc=5",
+      "published_at": "2026-12-10T00:15:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "La IA podría reducir hasta 20% los costos de la banca mundial, estima McKinsey",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT2hhLWpURHp2Z0lUSEhYbzdaUFYxcWF3NExjQk16eTBnQjhqYnQ0RzkxVERGOHRCdWctU21vYXJNYk5fOFFqdGlvLWhLeTU5ejZFeG1qTkd4aDFzalA5U2RaNGFOT29fVElOTGJHVlBvRDNWaFNEUWtfTlFZVnBIYXFpUy0wQjYwN3NVYlBoS3ZaUXdJN0kwU0N3dXZxWmI3Qk1zUmhKb0RWeW03?oc=5",
+      "published_at": "2026-12-09T20:21:28+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "BCRD pone en circulación las obras Análisis de la Coyuntura Internacional y el Informe de la encuesta de remesas e inclusión financiera a dominicanos no residentes 2024",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOU1B2QzhJeTR5d25RV0dOay1Cc28tRnRXdUFNSEZ6X0pIQ3VMN3haazhKS1FEdHRVMDQ3Qmgtb0JWTjJmZ2RPQUg5WTdOWXM4dHpNMTJUUkstajhrLTRUZHJsSW9hR3NiaHhEdnN3MFJHa25TbHJ4U1RpZ3pxQVBwSS1PcnhleEVOZVZKTzZPREpFbTBXd1ZBRjB4SDFINFZHUFFUZGpKX0d6aklXTmdBSENQWHE5TzJ0bTRNdlRlN2FnbkRydEFXZ0MxZUJiZ3hfcEZxN2ZaSHFaZXYxZVFoQXpsa0VTSkswSjJRUERnRy1TNUtIZEpLQ1UyNWJ4YU1SeXVrOXNCYklnaXdTQlVLa0tmV1hQXzFfcmxfZ19ucm1RaHJPMzY4?oc=5",
+      "published_at": "2026-12-09T19:16:17+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "opinion"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "Incentivos fiscales dirigidos a empresas innovadoras",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNU03Mm1DVkhtQk9tYi1VTzAwUnJxM1FtczdtSHlkT1RQSzhfck5POFVfMVI3NktBOGktcUtMWnBVT2JUYmZxUVdPbVBEYUVtYVNQTmhVMDFXM2s3clpCUnhVTi10ZlhoWWV3OGpkdl9LeDRKLUtFRF95TUFBdXRhQUpGOGZwa2JaWEVwbQ?oc=5",
+      "published_at": "2026-12-09T17:26:28+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "El 58% de la población económicamente activa de México carece de crédito hipotecario",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlptYlJxamtHVnljUkdEVXVydFZzaEVFZlA3N0tRS3lWU0lWZlRzUnRLOVpuMmJPM3BfaUFHZWNNcWJrVGJDYUMzX2p3SW4tR3VCMUdyOU1tTXpkdlpOQWtHMm4tYk02YWRvVmh6Wnl1ZUpVUC1tSTZWNk1kdkRZbzMyVkRrUXk1dXp0RWV3b1VLY3dNZjFYa1Vkc2FaZGJDSEZwdFRIa3gzQ01LVG9yZmlQT0ZaUQ?oc=5",
+      "published_at": "2026-12-09T17:04:24+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "BCRD proyecta crecimiento superior al 4.5 % y remesas por más de US$ 12,600 millones en 2026",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWRabzJjbW1ET19Lbk1Bdy11N2xhbmh4UEZmaGhBR0JDdGJ1ckRCY3N0Sm9PTzdfcFF5dGcxVzg5Ym1iUHZra0dNSEpRSUNBSlV6VmUxTl9tVEl5OWtWRm5WUW5xVzM5MWVDTmJEaVBXSVA0aklGaXB3WWVkYTRtMUl4Mk5rYnBjWVYyZEJlNDlrT3RxS0lNRHFpY0RscDJuZDZ3bFBEZ0p1dDRHTDRldlBUQ2dsNl95QlBEcWNyaVNwcmYyNmJxU29kRknSAcwBQVVfeXFMT1lkWm8yY21tRE9fS25NQXctdTdsYW5oeFBGZmhoQUdCQ3RidXJEQmNzdEpvT083X3BReXRnMVc4OWJtYlB2a2tHTUhKUUlDQUpVelZlMU5fbVRJeTlrVkZuVlFucVczOTFlQ05iRGlQV0lQNGpJRmlwd1llZGE0bTFJeDJOa2JwY1lWMmRCZTQ5a090cUtJTURxaWNEbHAybmQ2d2xQRGdKdXQ0R0w0ZXZQVENnbDZfeUJQRHFjcmlTcHJmMjZicVNvZEZJ?oc=5",
+      "published_at": "2026-12-09T17:00:18+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "BCRD presenta estudios sobre economía internacional y remesas de dominicanos en el exterior",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3lhVUJEQktEYUd2UEUtSWI4dEY0MlJTSkU2ZHdjTXR2YzFOS0o3bmxUb0ZkMHBFaElDb3UzNEFTWm9ULXJPU09UTlRpb3RjemVHYWNTanJ3YkhqbUlDbGZqMTJPZ1lUd1M4WlFnZnFTZFVoSGNHMkVVa0FodjEwc2F5ZGpuRDRsS2pVSlhpOW8xZW5VUGFWZW1kaEtMUDVqMERnWUVlZjVmRzVNMnJxVXBIRDhUaF9QMzZza2VR?oc=5",
+      "published_at": "2026-12-09T16:21:21+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "Pagar impuestos no es cosa de juegos",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjJMSUR3Um85aDhORGVJUENQM2FDZlp3cDNJUUVmbFRXMmZ3N256dTEyTmZxN1JzSVQxTWdsU01kSmlnc2haTGxjSGlQX1pReDU0LXlIZTgzc1FoUmxNMG9makh1NUdZT2ljak82Q083SlRxb0I5cEpQUUpSay01b2tMdmNhTTBF?oc=5",
+      "published_at": "2026-12-09T11:44:42+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "La Superintendencia de Bancos advierte al sector sobre retos del 2027",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFo2RVk4MFBDRjNiN2c0bXhuUXRfR2ZFUHpwWHRKLUQ5emVucU9sSUtNUHMyUG9reERyd3VSWDI5SjRWQlJIVDU4RWUzWEdsVWNqOTQ0eDJUMHVyMUJrc2pQQ1VsQzNkNi01WkZlZmFPLUZaaFpPSzRNVjBfR0Y3ajh5OHNaQkdHd1pucmhKZUxiMDJwZzAzZklTLW5IMDEtUlh4RXV5V1BWQklMYjItV3hlcTJIUTc5ZGJuRVB5UlVPeTR3eUVJN1F3RdIB0AFBVV95cUxOejZWeGFBelBTaGstODFWWWNIdmZuTXZsZ2JsMzRhdDZlX0tBN1RTNUVmUEwzbGxIVURqQjlvMmQ4aU9rbFU5T1lEMmp1YlVYRXBpUVQ5ME4tb0tHZWRhT1F4LTloVFdycTZQZGctb0poSklKN2VyUVJkdzFtaFZBb2hHZk9iSHhJdnJ2ZDJYQ3BCcjdBY283S2NpQVJLQVREYTNIVVh2M3Nqa2tfUTdyOWM1MF83ek5pRk5WMklENTEwamREVmFxQVdVU0xrSmJw?oc=5",
+      "published_at": "2026-12-09T04:04:00+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
     {
       "title": "La Superintendencia de Bancos advierte a la banca sobre retos del 2027",
       "publisher": "Diario Libre",
