@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-10T00:58:22+00:00",
+  "checked_at": "2026-12-10T14:38:01+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,22 +23,22 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 2
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 6
     },
     "economist_andy": {
       "ok": true,
@@ -63,7 +63,7 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_raul": {
       "ok": true,
@@ -83,45 +83,47 @@
   },
   "items": [
     {
-      "title": "CMI cierra 2026 con aportes al empleo y la generación de energía renovable en RD",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSGhfM1VraHZLaFpXaXFXVS04V1Exb3hZazRJVlNqT0EzdXpHc0xFNzZiQzZFYlNodmZjdEJSZlkyb0hTYzFjRjUyT0R6QkE2dEhxYlNaTEJyLUdzSVY1ZFZvM2NtemZLR0JRdmM3LWZlSEtyYVdyUGxENWhPQTVJOEI2bFlRMUVXTWlPc2kzYlFsZlo4TGF5OGlrY1VMM0dqeE84cA?oc=5",
-      "published_at": "2026-12-10T00:15:00+00:00",
+      "title": "De presidenciables a candidatos a cargos menores",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQll3T09qR21CdC1ncURJYTRoSEFxY1BfNkllRTdxTVAyZW5BcENlZTNUcWFfdVpadHI5WE9oN21SV1BLU19BTXZYUHFCc3d0NW5qck5CUGIwNXY5ZTJEbkVLMHo4N0NYT3JwRk40NHYwODRnZjNiaE9GQnRzM19xZVdYTkxqcFRXcHlBT25Ebjk?oc=5",
+      "published_at": "2026-12-10T11:55:57+00:00",
       "topics": [
-        "economy"
+        "opinion"
+      ],
+      "economists": [
+        "juan_ariel"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_juan_ariel"
+      ]
+    },
+    {
+      "title": "Un gigante de 107 mil millones financiado con migajas fiscales (II)",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU3c2QlFDZHE0RjEzR3RlY0ZMMzZ6anA0SlJxUFVaalN1Sm1lQ0ZqVG9SVTNPc1JJTnhGc1NMc3dicTNZZTZseGpONmdIc2RxdTVhRGQ1Mzg1QlZ5dzM1b09UOFcyWVBDeEJjbHRBSFVRZ2lmQkZoeVZCLUlNdlViVXBESW9IMDJnYUduOV9LWXFOdDE0cS01R05KTEZvVGVtVTZodl9YN1IyVmNp0gGsAUFVX3lxTFBTdzZCUUNkcTRGMTNHdGVjRkwzNnpqcDRKUnFQVVpqU3VKbWVDRmpUb1JVM09zUklOeEZzU0xzd2JxM1llNmx4ak42Z0hzZHF1NWFEZDUzODVCVnl3MzVvT1Q4VzJZUEN4QmNsdEFIVVFnaWZCRmh5VkItSU12VWJVcERJb0gwMmdhR245X0tZcU50MTRxLTVHTkpMRm9UZW1VNmh2X1g3UjJWY2k?oc=5",
+      "published_at": "2026-12-10T09:30:46+00:00",
+      "topics": [
+        "fiscal"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "economy"
+        "fiscal"
       ]
     },
     {
-      "title": "La IA podría reducir hasta 20% los costos de la banca mundial, estima McKinsey",
+      "title": "Reservas netas del Banco Central dominicano crecen un 2.8% interanual",
       "publisher": "Periódico elDinero",
       "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT2hhLWpURHp2Z0lUSEhYbzdaUFYxcWF3NExjQk16eTBnQjhqYnQ0RzkxVERGOHRCdWctU21vYXJNYk5fOFFqdGlvLWhLeTU5ejZFeG1qTkd4aDFzalA5U2RaNGFOT29fVElOTGJHVlBvRDNWaFNEUWtfTlFZVnBIYXFpUy0wQjYwN3NVYlBoS3ZaUXdJN0kwU0N3dXZxWmI3Qk1zUmhKb0RWeW03?oc=5",
-      "published_at": "2026-12-09T20:21:28+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "BCRD pone en circulación las obras Análisis de la Coyuntura Internacional y el Informe de la encuesta de remesas e inclusión financiera a dominicanos no residentes 2024",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOU1B2QzhJeTR5d25RV0dOay1Cc28tRnRXdUFNSEZ6X0pIQ3VMN3haazhKS1FEdHRVMDQ3Qmgtb0JWTjJmZ2RPQUg5WTdOWXM4dHpNMTJUUkstajhrLTRUZHJsSW9hR3NiaHhEdnN3MFJHa25TbHJ4U1RpZ3pxQVBwSS1PcnhleEVOZVZKTzZPREpFbTBXd1ZBRjB4SDFINFZHUFFUZGpKX0d6aklXTmdBSENQWHE5TzJ0bTRNdlRlN2FnbkRydEFXZ0MxZUJiZ3hfcEZxN2ZaSHFaZXYxZVFoQXpsa0VTSkswSjJRUERnRy1TNUtIZEpLQ1UyNWJ4YU1SeXVrOXNCYklnaXdTQlVLa0tmV1hQXzFfcmxfZ19ucm1RaHJPMzY4?oc=5",
-      "published_at": "2026-12-09T19:16:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbmluQkhJMnlZUTBLSV9PcmVEeXR0Uko5dlJkb1ZpeHZSRk10Rmo0a29ueVVrWWFwVkVldjJpTWpQNzF1eTlNa0FreXVaRW8wazNQaGsxRlN0TG1xVGl3U3U0TTlzWnhWaUJ2VTU5ZlBMbzUtR3hRUGU2MjN5U0I0ZTB5LThHQ0R4Zkd0LUsyak9fOHE4MDlIRlVZS0loeXhhVlE?oc=5",
+      "published_at": "2026-12-10T05:42:54+00:00",
       "topics": [
         "bcrd",
         "economy",
-        "opinion"
+        "finance"
       ],
       "economists": [],
       "economist_match": null,
@@ -131,26 +133,26 @@
       ]
     },
     {
-      "title": "Incentivos fiscales dirigidos a empresas innovadoras",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNU03Mm1DVkhtQk9tYi1VTzAwUnJxM1FtczdtSHlkT1RQSzhfck5POFVfMVI3NktBOGktcUtMWnBVT2JUYmZxUVdPbVBEYUVtYVNQTmhVMDFXM2s3clpCUnhVTi10ZlhoWWV3OGpkdl9LeDRKLUtFRF95TUFBdXRhQUpGOGZwa2JaWEVwbQ?oc=5",
-      "published_at": "2026-12-09T17:26:28+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "El 58% de la población económicamente activa de México carece de crédito hipotecario",
+      "title": "¿Cuáles variables omite la reducción de la pobreza monetaria?",
       "publisher": "Periódico elDinero",
       "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdlptYlJxamtHVnljUkdEVXVydFZzaEVFZlA3N0tRS3lWU0lWZlRzUnRLOVpuMmJPM3BfaUFHZWNNcWJrVGJDYUMzX2p3SW4tR3VCMUdyOU1tTXpkdlpOQWtHMm4tYk02YWRvVmh6Wnl1ZUpVUC1tSTZWNk1kdkRZbzMyVkRrUXk1dXp0RWV3b1VLY3dNZjFYa1Vkc2FaZGJDSEZwdFRIa3gzQ01LVG9yZmlQT0ZaUQ?oc=5",
-      "published_at": "2026-12-09T17:04:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3ZXYUNDVG1hRjcwa01aS19zT1BQN3l5UWw0cFkzTWVWSHlTUWVqN1ZZR0ZVbW8tbC0xendkRjF4TjZQZzdzNkRGQUsyVkxNRTh3MHJFckxRakUtT2dFRzQ5YWZ5QTNxM082bW8yc25WS2Z6cDB1UVkyTEtQZWJyRTdLbGJEWnBodmZpRVJLVVhIa0x0Y0E?oc=5",
+      "published_at": "2026-12-10T05:42:54+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Hogares y consumo, con la mora más alta en la banca dominicana",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS2ZMRFYzYkNtOFJMa2JWTEtEdDBFdVRYTERaaWVUQmdCZ1BSY2FwbVFEaDVQaG9TRC1EaC12WklrX0dQQk04Z0RXTnkyTDhrVXQtUUpzLWtYWWRiUUduRGxNekY0d3ZHcFBNbTRsTWUxNnk2cWZVQk1RSWNkUGVWN3BNNkI5OGJ6djFuYm0wZHlYRnJMOFd3Ng?oc=5",
+      "published_at": "2026-12-10T05:42:54+00:00",
       "topics": [
         "finance"
       ],
@@ -161,90 +163,56 @@
       ]
     },
     {
-      "title": "BCRD proyecta crecimiento superior al 4.5 % y remesas por más de US$ 12,600 millones en 2026",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWRabzJjbW1ET19Lbk1Bdy11N2xhbmh4UEZmaGhBR0JDdGJ1ckRCY3N0Sm9PTzdfcFF5dGcxVzg5Ym1iUHZra0dNSEpRSUNBSlV6VmUxTl9tVEl5OWtWRm5WUW5xVzM5MWVDTmJEaVBXSVA0aklGaXB3WWVkYTRtMUl4Mk5rYnBjWVYyZEJlNDlrT3RxS0lNRHFpY0RscDJuZDZ3bFBEZ0p1dDRHTDRldlBUQ2dsNl95QlBEcWNyaVNwcmYyNmJxU29kRknSAcwBQVVfeXFMT1lkWm8yY21tRE9fS25NQXctdTdsYW5oeFBGZmhoQUdCQ3RidXJEQmNzdEpvT083X3BReXRnMVc4OWJtYlB2a2tHTUhKUUlDQUpVelZlMU5fbVRJeTlrVkZuVlFucVczOTFlQ05iRGlQV0lQNGpJRmlwd1llZGE0bTFJeDJOa2JwY1lWMmRCZTQ5a090cUtJTURxaWNEbHAybmQ2d2xQRGdKdXQ0R0w0ZXZQVENnbDZfeUJQRHFjcmlTcHJmMjZicVNvZEZJ?oc=5",
-      "published_at": "2026-12-09T17:00:18+00:00",
+      "title": "Festival Presidente 2026: dinamizador de economía dominicana",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ1V2c09ZWVdWTk55T0hyMTZHWjdNeVZBLS1XYmR4bFFZS1JXcWNCS0xjZ2M4empUY0NIcnJqT2NiMjdqRjJqdWt2cVZJTHZvVWF3WHBJRWQtcm9pMlJKREl0SnlTNU5rbjh4SXdzbHZFemJnWm9qREtVUWp0cmczMVZGZHV6UGRxNy0yUXRaS2lqbjk2a1E?oc=5",
+      "published_at": "2026-12-10T05:42:54+00:00",
       "topics": [
-        "bcrd",
         "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "bcrd",
         "economy"
       ]
     },
     {
-      "title": "BCRD presenta estudios sobre economía internacional y remesas de dominicanos en el exterior",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3lhVUJEQktEYUd2UEUtSWI4dEY0MlJTSkU2ZHdjTXR2YzFOS0o3bmxUb0ZkMHBFaElDb3UzNEFTWm9ULXJPU09UTlRpb3RjemVHYWNTanJ3YkhqbUlDbGZqMTJPZ1lUd1M4WlFnZnFTZFVoSGNHMkVVa0FodjEwc2F5ZGpuRDRsS2pVSlhpOW8xZW5VUGFWZW1kaEtMUDVqMERnWUVlZjVmRzVNMnJxVXBIRDhUaF9QMzZza2VR?oc=5",
-      "published_at": "2026-12-09T16:21:21+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "Pagar impuestos no es cosa de juegos",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjJMSUR3Um85aDhORGVJUENQM2FDZlp3cDNJUUVmbFRXMmZ3N256dTEyTmZxN1JzSVQxTWdsU01kSmlnc2haTGxjSGlQX1pReDU0LXlIZTgzc1FoUmxNMG9makh1NUdZT2ljak82Q083SlRxb0I5cEpQUUpSay01b2tMdmNhTTBF?oc=5",
-      "published_at": "2026-12-09T11:44:42+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "La Superintendencia de Bancos advierte al sector sobre retos del 2027",
+      "title": "Exportaciones per cápita: la República Dominicana frente a América Central",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFo2RVk4MFBDRjNiN2c0bXhuUXRfR2ZFUHpwWHRKLUQ5emVucU9sSUtNUHMyUG9reERyd3VSWDI5SjRWQlJIVDU4RWUzWEdsVWNqOTQ0eDJUMHVyMUJrc2pQQ1VsQzNkNi01WkZlZmFPLUZaaFpPSzRNVjBfR0Y3ajh5OHNaQkdHd1pucmhKZUxiMDJwZzAzZklTLW5IMDEtUlh4RXV5V1BWQklMYjItV3hlcTJIUTc5ZGJuRVB5UlVPeTR3eUVJN1F3RdIB0AFBVV95cUxOejZWeGFBelBTaGstODFWWWNIdmZuTXZsZ2JsMzRhdDZlX0tBN1RTNUVmUEwzbGxIVURqQjlvMmQ4aU9rbFU5T1lEMmp1YlVYRXBpUVQ5ME4tb0tHZWRhT1F4LTloVFdycTZQZGctb0poSklKN2VyUVJkdzFtaFZBb2hHZk9iSHhJdnJ2ZDJYQ3BCcjdBY283S2NpQVJLQVREYTNIVVh2M3Nqa2tfUTdyOWM1MF83ek5pRk5WMklENTEwamREVmFxQVdVU0xrSmJw?oc=5",
-      "published_at": "2026-12-09T04:04:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZlYtdWdZeFRlaGFvaG9Sd2FyZ1lRbURVVXd0MTJaWmc2UVcwRXdXOVkxMC1JQU5kcHpFb0JHLVc2RjZTTDQ5R3NrdUg3eHg3OVJyTW9TVEVialBneVdpYjBqRWNqTl9kcTF5WTRyWHR1Skowek92TzRSSW5zNXhpS25rMVZJVkZhREwzaHl4cDYxWGNjSHB0YnROM2Z4dGJZSU1oOU9kR1N2cnYtSHdHVzhPeVJ5WVRvUWhzVFpaR2oyN2JMWHJ5VldMM3JBTTDSAdQBQVVfeXFMUDl0dVl3UlJyb2xndTBHYUpBQU9FTHg1czZWZkF2NTI0ektPXy1RcTFlelpSYU5EWjBvZ2xObGN3dmFhSGZBeW96STZ2ci1wRDRCczdCTUFybnpNNjFiMmNSQTk1OUp3TTl0YUVNelRCNl9HZURNTUV5UWV5dkVQbUVYSm03N3pmVHY5Yk5VMlBFY0FFTkc0dV83eURyazljLVJyR1lKOHJPam5hU3FoVHRkanBTUVVqOEEyaWZFZ0szckMzMFNic0hlZTluZVo4a2UtNEI?oc=5",
+      "published_at": "2026-12-10T04:40:53+00:00",
       "topics": [
-        "finance"
+        "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "finance"
+        "economy"
       ]
     },
     {
-      "title": "La Superintendencia de Bancos advierte a la banca sobre retos del 2027",
+      "title": "La República Dominicana exporta desde sangre y preservativos hasta desodorantes",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWFo2RVk4MFBDRjNiN2c0bXhuUXRfR2ZFUHpwWHRKLUQ5emVucU9sSUtNUHMyUG9reERyd3VSWDI5SjRWQlJIVDU4RWUzWEdsVWNqOTQ0eDJUMHVyMUJrc2pQQ1VsQzNkNi01WkZlZmFPLUZaaFpPSzRNVjBfR0Y3ajh5OHNaQkdHd1pucmhKZUxiMDJwZzAzZklTLW5IMDEtUlh4RXV5V1BWQklMYjItV3hlcTJIUTc5ZGJuRVB5UlVPeTR3eUVJN1F3RdIB0AFBVV95cUxOejZWeGFBelBTaGstODFWWWNIdmZuTXZsZ2JsMzRhdDZlX0tBN1RTNUVmUEwzbGxIVURqQjlvMmQ4aU9rbFU5T1lEMmp1YlVYRXBpUVQ5ME4tb0tHZWRhT1F4LTloVFdycTZQZGctb0poSklKN2VyUVJkdzFtaFZBb2hHZk9iSHhJdnJ2ZDJYQ3BCcjdBY283S2NpQVJLQVREYTNIVVh2M3Nqa2tfUTdyOWM1MF83ek5pRk5WMklENTEwamREVmFxQVdVU0xrSmJw?oc=5",
-      "published_at": "2026-12-09T04:04:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2Jsc1VOUko0UG1VTnF6VHN3OHhnbF9pZTdIajNQRnRkNWs0emRCdkh3NVJ0bmpRUktpMThUSURiRFh4bTdKNENsSmpxemcwZkhmckhBVVRNQTdzZnAxVXMyaUJQdkRQc19IY0xabTBkUnlKdnNRTm9IWFctVmprNm1oMFBBbmdzenp0d29IUHpoTXBCMmd0aFlMdmhHUnJzWkNSSGF3LVlOZ3ZXbzhnWWRBSUNBdVBiMXFUSk5RYzEwdFdxSXfSAcsBQVVfeXFMTmlWSDlrLVltbGp3ajdSYWZlVW1SREp4WkNKMjN2c0hiMU54bmhGbXhEYWxUUTJkUTdHQllLQmV2Q2ZrenRJX0hMcTVLWURUXzFXeXdMdy1ITWk2d2JBc1FDdVhZc3FGbWRQZy1QbTNGbklvemxGVFh1OTU4RGM3Sm41bU9RTDVTRzkzblU0a3R1UG5TbUtiZTQ3a0hsYWd3RlcxMWtmMXBQTmVLWUR3blgwQm1UMkxBWTl4ckpZOGo5Wkd5WEtTUUxXcmc?oc=5",
+      "published_at": "2026-12-10T04:01:00+00:00",
       "topics": [
-        "finance"
+        "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "finance"
+        "economy"
       ]
     },
     {
-      "title": "Envío remesas promedió US$645 mensuales en2024",
+      "title": "BC: inflación finalizará 2026 en rango meta y PIB crecerá un 4.5 %",
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUdBNlpPajUtUzhWazRPOU5oZEFqa3JqQk1BRlhhZVItXzZ6VHlIZmtuUExUa0VxYUEtYjFIbnRxcVFkdEQwZEp6cGt0dFluMHUzRjJseUZLWFBFaGcyYXBVRl9sckN1YjdtcG9telFlLTFyTEhfaTU4X0h3OUlQckhtY3lzNHp5REFETHRma9IBlAFBVV95cUxOTFk1ZnRyR25pT01ZV3F6YWFlcXExeF96LUljMHRoQldXbjNYOU1sUHQ5VXF6WFRvZ3pFQnZ3M3pRdWd6bHlFbE8tbVdwdW1QT1E5MXFIMU8zcVY1NTVYQTZ2ZEJiS0hEZy12Z2kyUnBYRkxXRlBiY3RkanZ6NHN3cFFsWVM0M0tyOFN6WEZwNnRkTG9o?oc=5",
-      "published_at": "2026-12-09T04:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYWpUZEY3c1RZcG56OUxlSUJZUHlGc1NsV3NzVGtaeDNPUlBXdlZkNUhSb3U1TGQxREFuTW9KRlhHbEY4Z3JoYWppV0hxb1hNMUZYUDJHeEoxYmZWZFFURXB2VzZLSGhsaDN1ZVp3ZFQ3cklqMHpHOC1NM0pVSmV3cUppVVRSRmJScDFYYlgxcEJfUFVLNjMzRWg0UEzSAaIBQVVfeXFMT085c2J1R3R6VE1mbTljdVZNVjJsbEpjMjVEcGYyNU9SWXNiVHdCQ0JVYzdCSDRnSEJzdEU2R1ByWWRkRzUtUjA0MDNQQjBPNzJva08tVkVtbTZQM1M3MGZiemd4SkFheUVhNVpvRk9MS285ajJxS29PdXlsal9TVmJvOERueUxiQzQybmRMSUtSNEt6dG1HRTZJNkNxeFlYSHRn?oc=5",
+      "published_at": "2026-12-10T04:00:00+00:00",
       "topics": [
         "bcrd",
         "economy"
@@ -254,6 +222,38 @@
       "searches": [
         "bcrd",
         "economy"
+      ]
+    },
+    {
+      "title": "¿Cómo afecta la degradación de los manglares a la economía dominicana?",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcFE4LU16TG5XXzlUbDQtZzJCX0xna05vcDhqWXRfYklkTGRZeS1qajBwSXJEOXRSdXZ5SGVJcTJkMXA1Sk1MVkdmU2FmV2xzbnBDamNQTXkzVGIzVzBwQnhVZDZuME5JT1Y3blVjcjYyQjZMNXpNeGFWN0VsTlRuUHFodnlUSG5MVDk4VWhnRVVNUGxTRW00Sk1oNVpTR1Fod3hGNjY0dW9OUTUyNkFLRHNhZWlDM00wWHc?oc=5",
+      "published_at": "2026-12-10T04:00:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Vimenca se expande en la región norte",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBINjR2bzctLTB6VGxKMG90SWlua25yUExJTXRWRzJlSHFyODlnWlQ0cHBxaHFmelh0MEZLWFRSX0Q5UjNoRzdPR1VBMmFJRW9HLUpPYzhrc1RSanlaclhnVUFCLTZhemM3OHJTSk94b0dsMHkwUU1XQtIBfkFVX3lxTE8ySkd4V2Y2S1VDWlNDTVZ0eW40aDRJTVozWVVQUWV4M0s5NjE5ckxoZms2aENLX1ZWdDdxWlVINWREem9YQllUWVRqNkpYRjlkeHJiSUdINDBiLV9EX0k1TlpSQlZCcnNqMk9UcjJHMnhuaW1iSVRtVzNZcXRtUQ?oc=5",
+      "published_at": "2026-12-10T04:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
       ]
     },
     {
