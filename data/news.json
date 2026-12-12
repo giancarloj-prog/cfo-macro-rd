@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-12T03:26:46+00:00",
+  "checked_at": "2026-12-12T14:57:21+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,534 +14,106 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 1
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 16
+      "count": 2
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 26
+      "count": 5
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 18
+      "count": 3
     }
   },
   "items": [
-    {
-      "title": "Hombres armados asaltan farmacia en Monterrey; se llevan 480 mil pesos en efectivo",
-      "publisher": "Milenio",
-      "publisher_url": "https://amp.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdi0yUTB4NFRza3lrX3RUTjNIbWd5MXpSaGJmMEFzamNLT1JxcE5NVlBmS0pWOFZFd241OHRkWVpQQkhrdWFxalpkRkh1Qm5BU3UwcXhMdlZfQjVSUlYzd0N1dk9OanZId3hlTWpDejRYTzl0ajVZc2NrZFpaNVJrdnlzTXQ2aXcxdkhid09kbnpiQnhsWl9v0gGXAUFVX3lxTE52LTJRMHg0VHNreWtfdFROM0htZ3kxelJoYmYwQXNqY0tPUnFwTk1WUGZLSlY4VkV3bjU4dGRZWlBCSGt1YXFqWmRGSHVCbkFTdTBxeEx2Vl9CNVJSVjN3Q3V2T05qdkh3eGVNakN6NFhPOXRqNVlzY2tkWlo1Umt2eXNNdDZpdzF2SGJ3T2RuemJCeGxaX28?oc=5",
-      "published_at": "2026-12-12T00:05:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Ferrero Rocher y Farmacias Guadalajara: cómo capacitar a los vendedores para responder ante crisis",
-      "publisher": "El Economista",
-      "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMTZMMHk3cWtkRF9ocE9aTXlweWxRTHVfUWhwcW8xRW5kQWVxaF9zX053QVNIcVIzR0VkQjBic0paSVlkWTI2TXVDUjM2V1dJOFltSVRlU2IzMVM0bnBiVTBCTVJoZTdCWjlveW00THlsRF9xWVpjS0xHNzlJSUhjUzNDbU04WUVNZHJXZEMxV3hZaE91MEM2YmhGMDM3dDJ0anZNdDktWGs4aldTc18tTnJhZ2JlU2hJYlRHSFBVYklPLU1KcThvcG5Bb0pQNWZVb1NZM0FXbE_SAd4BQVVfeXFMTjF5ZURSRVBlcDU5cjAxbm42SWFsTGdBSEdQN0ZkbVFxSUVCYlpnTEFvTVE3SHJhakswWUJfbGxEODVkZXgyQl9rc1NJNWhHaFk1bW1FZHNLSnhFREdPWVJHSUJ6bllfaURGQlk5Tk5wdzNHblhkdWhRYWNYZjVMZE5idnNXakowSzBURVlic0R0ZG1XMXdNcmlDLUd4VUo2Wm53MHFvSGJXQ0FFOFF0SE1UWU05LUxNdWt4RkRmQTNuM0xQNkU2MTAwX05GSE9OTUYtOU1kOVh2dEY0djB3?oc=5",
-      "published_at": "2026-12-11T23:45:59+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmNJbEVDSW1mbDY2V0xsdEpIM2VHN0xJNC1jQzJmcGhvVXJuYmdYQWJPbGplWFljdVMxOVp6Q0lrNzFCRk9oTW5qa3lCT3FqZG1BQW8xVFRwbzFxRHRfcngzMzI1aEpXUzBuVkIxQllKN2RVcXE0d0V6X3JhUzVoMm9SdDNRbE44VVZyckh6c050bTU3N09tdC1GcGlHUjJ6b3hnTlRjclp2Nk01ZGdOeFZLWlhnNVFl?oc=5",
-      "published_at": "2026-12-11T23:23:05+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "BioMarin's POMBILITI® (cipaglucosidase alfa-atga) + OPFOLDA® (miglustat) Receive U.S. Food and Drug Administration Approval to Expand Treatment to Adolescents 12 Years of Age and Older With Late-Onset Pompe Disease – Company Announcement -",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVjlTdmxPb3FMemsyc0UxLVRfT3c0ZVI4SGo5eGVXeC1xb19iZ1Qtc0xIQ0FfTjJ1STg5UjJuQUFoSHZidTBQSF8xcnNVM0pYazJzcDJvalFNclByWGN0TjZqMzMyYWRRdERuNHBzbkpWdWJmSE9GU1Y3WjE0cjd1TWhzY2loWFBhMURNTldfbm1ORExRWk9ycg?oc=5",
-      "published_at": "2026-12-11T22:15:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Kairos Pharma, Ltd. Announces NYSE American Notice of Noncompliance with Minimum Stockholders' Equity Requirements – Company Announcement - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjQ4SHVtT3R1enVncE03RTdTOURIOWhaN2JTVFhWZ3YzNFlHRXZ3cV9tX0JEZ3V6T01LXzU2Zmw2blJGYTRrNDF2MTEzSGEtNXRGN2hZNFQ2bGZRdXFFOFZWOXB4MmFya0lhZjVNOFMwMWZhdDFhQWc5aE5pUlNfNkxrZ3EzSEY0VU9IS3pEbUQySkpqVnpJamMzQVdiZ09VX2dMTDVR?oc=5",
-      "published_at": "2026-12-11T22:10:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "publisher": "CNBC",
-      "publisher_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUNWbXBKNmFIa1dkWEhMRHB1RGFfZXBtX2dXRVpLNTVoRXVyU0JsTG94cXc5blNFcTZFakM1eWUtM2JvTUJpcTFNZ3d0cU84RW9mbkxfNTNWTlVlT1AwQUJoVmdwWEZzZm1ZOXBOVTRNMHhnYlNoa3dvaGdvUFdKYzFvajjSAYoBQVVfeXFMTm1qeTZUSTBuY0JVazJ2QVVHMkt4ZkdqVW41MHJPd25KeVNKeTJJSDRtTGZBbGMxSzRQdFZBYlp4N2x4RWtNOFFYS0pZa25Fb3Z4Q1VaZ3R0VVJuMUUybDVabnVCVnNhaE1Pdl9LZ0RGTk5Xam1MVnVYemZpcmtwTjVZVkVVZU4wNXhB?oc=5",
-      "published_at": "2026-12-11T21:43:06+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Alejandro Franco pasó de vender medicamentos a preparar la primera fábrica mexicana de chips",
-      "publisher": "Expansión",
-      "publisher_url": "https://expansion.mx",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYkFMbEU4WnhleVJUeVdSTzc3QWxURTV0YTJhMDJfZmVvQXd4ODlHcV90SlJ3N0xDVldkYmJhYnhLajFidWd1UTQwY21lZE96VUdGLS1WQ1B2UnZMSzlsdzh1NE1SS0ZIWjFxY3Z5cFBHRlBCbW9wcU16Z0pxeUJzblJUTGVOdFNHcVpB?oc=5",
-      "published_at": "2026-12-11T21:23:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
     {
       "title": "Rethinking Oncology Innovation: Genmab's Integrated R&D Model",
       "publisher": "Fierce Pharma",
       "publisher_url": "https://www.fiercepharma.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lBdDVNUzRtNVFBbmpnM1dXMFpULWtmS29ZRHA1dkhOdmxuNHJVNzBGYko3RHNnOGRrSHpqOVBQdkp5ZEFhdG44bFZVQ2MwQ21CZ1poTFBtaE83eENyckM0d2ZwaXBmSmtKSVdaYmp4NFpsMDkxZE5walVvMVNXemYyV2paVUFPNkhwbGZsSmFiUzdBSWxIRVd6cHF1UQ?oc=5",
-      "published_at": "2026-12-11T21:16:14+00:00",
+      "published_at": "2026-12-12T13:37:40+00:00",
       "regions": [
         "global",
         "usa"
       ]
     },
     {
-      "title": "Diagnósticos exprés y medicamentos sin control: paciente revela modus operandi de Rosa 'N', falsa psiquiatra d",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYldqNkxxMUM1WEczNHA1NE1UVUs2cFB0QjJRa2c0SHdvN3Vtanh2XzBSbkZib2tPQUFkcThfTURpeXBkaGt2U1N4UEhwQ2ZEMWdMM29FelUyNUF0NDRBVWdDczFaNmk1TXdtM3ZrblNRcHVIc0JxaEJZOG8xWTc3eGpuR0wzYXdYSGtjdzNrdmZ1bEJ4NHZ5Y3NiNUoxdDAyN2fSAaIBQVVfeXFMT3ROMHYteEc0N0k3SFNNZW1vVlBKZ2RRRTdycFFFSVpNZ2RMWWZ6TndVNWJRUDBYWi1xVW14M28yelJHVEhZTlRfU3hfSnVHUTZxcTRYR2dzbFNqWEszVEp6aHZDUWtLM2xDUXduR3hFXy00NVA5MU9SRWVCTGpVSTZuSUoyZ3hPZlRRN0JmQkNxbWhsNGx6M2QyeDdEclp4Z213?oc=5",
-      "published_at": "2026-12-11T21:00:00+00:00",
+      "title": "J&J blood cancer drug combo shrank cancer in all patients in small study",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5",
+      "published_at": "2026-12-12T13:36:09+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Mercado ilegal de medicamentos en México genera ventas por más de 38,500 millones de pesos al año",
+      "publisher": "El Economista",
+      "publisher_url": "https://www.eleconomista.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZld2am5rcU9pVEQ5eHZuVVl5cVBYaUxkbkZnbklkcjlQazdoSmJpZllQaUJFblBGSVNBZVVvc1hacXRCLW5JcUhscWZtS0ZOXzBPXzhCY0xNQUZUeW5mNmVHVk9Gd2JaMjJKQVZtT01sSGExV2MyS3lBR3NwRFZkZWxkUjFyUkhMcEV6SGxibHAxTU5TTW1VRlFwVDFuV1hTMG9zREJORFZjMjFSN2Y1U1lhbnB5aGVPX3VHRTVWWGJEX0NXdmFsSjk1Q2VxcXpCVEHSAdcBQVVfeXFMUFpWMGl4a2NqMWFEY1l2ZXJGdlktWTNWaXRNekFLYTIxUTRVSkpEQ3ZNS1N2YjZWbngyanBrQTktRldzazRxMUwxdGh0WmVnaFoxSDduaE9PbVd4N2xsMFZZR0Y1ZFRRdEFPRjNEWDUtVEx4UzhaSDhLWEo4WDJYa2NBNVdUaG5CYzBHemdnREd4QnQ0c0pXNDlFS1VXSV83WUQwSXZWQ0VYeHpiOV80cmQxZjYzMG5WTExndkhhZFNjcnRFVHhvWW5wMFVuaHVhOWFQY3Z4anc?oc=5",
+      "published_at": "2026-12-12T12:02:17+00:00",
       "regions": [
         "mexico"
       ]
     },
     {
-      "title": "Hay fallos persistentes en registros de medicamentos de la CCSS, advierte Contraloría",
-      "publisher": "CR Hoy",
-      "publisher_url": "https://crhoy.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWNZUV9udFNXZFU1eVhmZ0Q1THZhaHRPNHk4WWJxSzlIZzgxOGZyYmJKTWdGd1MyZzJFUUt2bnNiWHU5eUV5NVg1c3dMSk56VE9CN0loV0RhV1hXWEp4RzRrbkxJWGZCTDJfUG9mYzlNYXA4YVZZVklGSHRsdjBmWkl3bHhJNGp4em9BVVhfVldrYUxBZVp4VG44aVdzN1VzbFVKTjZLWFBscGFwbHQw?oc=5",
-      "published_at": "2026-12-11T19:13:25+00:00",
+      "title": "Opinion | How Should a (Carjacking, Drug-Dealing) Person Be?",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMW5STGNpRHdSdmd3VXJjc1UzQmdWQzlTR0FzdjZocTFaQkt5S3c4WGR5eHZBRERlXzY1dDc5ZGJfTldQQ2NoMHUtNkd4cVVDd2JjNHh3WUpZMW5odHVuOHZVZ2xSZWluN21WZExEN292b25PZklnVWd0ME5JS2J2OQ?oc=5",
+      "published_at": "2026-12-12T12:00:10+00:00",
       "regions": [
-        "centroamerica"
+        "usa"
       ]
     },
     {
-      "title": "Three U.S.-Listed Drug Developers Win Positive Opinions in Europe on the Same Friday – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEFKMmNrNnRxNk5zbElTODc5SXNWbE13cWJUUDF6T3hxaTlwVldZTUFWUU1GRE1PX3lEajI1Y3Zzc2Q4T2VMTzhmLXJvTk9rdHFZZW1sdVpyZGhpUzdFVzZqb0lMc0NfbjlyaTgwTUttMlBwT1VuX2xjWjR5RVpBb1o3dnpKWWJNUl8wUGNtZUFzU1Q2dGhzbg?oc=5",
-      "published_at": "2026-12-11T18:13:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Weight Loss, Grip Strength and RNA Editing Data Gave Biotech a Busy Wednesday – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVXRJY0hyRWxkempDd1Fya3owU0wzcWJtcFlhOVdjUkp4ZVctQ1V6a0huUjlMeWJhd2lVM3JhQnJvOXhVd0dwYzhVTXJsUW5vMzZJT1REZHN2TDlYdUtfZkp0djBNMENjcWl4SEpsdTVZSUtCbG1MeHN0U3NKUE9EZ21YU2lTaWZBNHBmYlFtd2RJZDlxRS1vdw?oc=5",
-      "published_at": "2026-12-11T17:55:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Switzerland considers drug pricing changes to protect pharma sector, tackle US pressure",
+      "title": "Herantis Pharma Oyj (HRTIS.HE) | Stock Price & Latest News",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb0VBQm5JTTY2MjV3S3UyTWRoNU9PTHlxOGNONDRuWWJ6cTFXVEczaUF2ZXFreEhiVzE2LUkxQlJGQ2lmYndQeVFIMjJVUzd1Z0VaMGNHNmxET01RSDZ5Z2RSOU9XZUVMTzRBTl91em1URTlkNlJ2Nk56eWFKSzUtdHRGNENCNTUzaEdaM1R1cnl4X2ozNnZTR3VVSjZ4Z2tVN2FzeVhOeXNQOXJ0bFROQUlEd2otVFVlYkM5SEVEWQ?oc=5",
-      "published_at": "2026-12-11T17:49:49+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "The Biotech Growth Trust PLC - Transaction in Own Shares – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTVhLRTBHbDlra1JZcy15VnVWZnNaY1VudkNlNktVazVvdmJSUk5FejBndU5hR21ZUnB4MHlPMVZ4bGQzM2hlb2tPX0lXZEN5RW10b2tyWVkzbWlOU3JMbi1LYVdYMzNKS1YtQk1kck9IcC1CYWp1UVJ4U1plXzFWZlVrcWUxc3pxTEhMQ1dlN2RmaWNz?oc=5",
-      "published_at": "2026-12-11T17:39:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsd0xlWUtTT1hyb054NzJOeVg0eEhKeDJrU3hyQ1BidWlxZWVrNTZSWDA5LU0xcjVGcWNpQ2haT3Q4QnZOX01UYWFmRnhHRl9nUExqa2l3b0FrcDR0X2djeWFQbWJEWGJfdW44Mk93?oc=5",
+      "published_at": "2026-12-12T11:47:26+00:00",
       "regions": [
         "europa"
       ]
     },
     {
-      "title": "US military kills two in Pacific strike on suspected drug boat",
-      "publisher": "Euronews.com",
-      "publisher_url": "https://www.euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUFneW9iN0c0LVJGRXBzelNhNGNVOFhPbmpTZ0FHM3NsUDdSTUFwNDE0V1ZLV3M2dnJlSjFmcGRyQUNxRHBuNDNqeG9UYWpENE9fT21pemhLaDAteWdOWlY1T1Q3UjdDMEdQbTdRWDdvRXZfRVdqVkx0UGlpZkZscFk3N1Z1dVdvQUI2ZzdBOVFlRURoNWNFU0JQM0Q0bEk?oc=5",
-      "published_at": "2026-12-11T17:14:46+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Trump’s drug pricing push ripples across Europe as UK weighs rebate overhaul, Switzerland mulls reform",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY1RnR3lkUE9pdlN4cklnaEtyM2NRVzZsTDJmb3loQ1ZhSE5peDVnTEVYdWo4TnFQMDRCWGVPOFdlWFdUeVpkMElYVzFoXzVodF9nbkQ0ckFETms0dzZSWEt6OXp6c2RsVE5wMHFlODZUTGNzY21fMVhfWUh1NXl4MU5DTHpxOFlvNlRtWEl0bWxSLVlwYTRNWDNhdFNuTzdqU2dXZ1RGY2FncF83Nno5Mg?oc=5",
-      "published_at": "2026-12-11T16:42:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Latest US military strike on a boat accused of smuggling drugs in the eastern Pacific kills 2 people",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1B5Rl9YS2dBVkphOVY3MHJoRGpnWmhXenJPUUtXLTl4MnlsYXhqMzlIZWVsLW8xcVdFYUlDb1NPVFdNU1BzaVJqQlRQaUt6cl81MkVodlVCdHdpb2FjaGlfVTNRV0hVRUJIbl91a3VVeFBSdHhSV29ENEJ2eXh0aHpHYXU0RXlNZl9xSk9SMXUzbnZJSGx1OFlXbl94NDBLR1l0X3Jwai1COXptV2l5RGxzTjc?oc=5",
-      "published_at": "2026-12-11T16:31:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Un fármaco contra la leucemia podría ayudar a vencer la resistencia de un cáncer de huesos",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUDc3OUdrRF9SNTJJQVJnSkNUb1MwU2N5eVpacU1xLUgtR1FXZ0tXZG52R0tJYVZmNUJtd1B1MjBuRW5aQ1BrU0VsQ1NPUTdkUDhlek1GNE52UUIxYnp5WjFTMVN4cElqOVEtQVRjRnVkRExYaWJyQXdwMzBiRWdfbjRMdHhaSjFXNjBSN3hTX2M4dFdlTVRtZktoQ0ItM1ZlMmhMdElQMER4VnPSAbABQVVfeXFMTVRpaERHeFphRktiT1NhNDVqSmdXVTJQV3oxQ3VDemlXbWtwMl82N3dEU3Z3Tk5wM3E4bHBZSjdncjI4a2RocmQ0N1pIekVLV3R6TENMNF9JR1pIODBkdy1wblF4UnJyLVJqQnpRbmdab01XVWtXMzQyc0wyTHBIQlJ4MTluX3RvakFuVVdWZE5ROGlZUmhUbXAzRVBEdjNmdEl4YkJkajFjNjMycUVJNk8?oc=5",
-      "published_at": "2026-12-11T16:01:53+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "FDA delays Corcept Cushing syndrome review after bruising prior rejection",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzcyWkxTS0ZFWTlzRU5XTFVob0lsbEJQcHpDRmFGMTF2elR6UW5nMmNCd00zZXlka00yTmtUMWxXSVRGTmNCOGJLMWZIaWo5QmZHZ0tEUnBORE1ld05kVlExYXRHOUduN2tlSm5MR2ZCeUxkaHJMRk5MTGxBM3VOSWRtS19YMlg1M01MZnNLcXQ1aThjcHE4bkFqUFk3aXZBYXhtcXY0c2stcnp2bWc?oc=5",
-      "published_at": "2026-12-11T15:38:42+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWmNGQnlDaHRDUlN1ck04Mm5MUGNsbndIdmlIeVZ1NGRWa25jODlDcnZUemx0algzT214YjZ1V0stcVg0U2hsOGpFcEl1MDVmX2pJNkJkZ3k5SUxCUzdVRGswVm45V1kwNWhIUDc1NzZ2eDZOSXRucW44MEhVVG5wajJKMk5sakVhU21rcnhaTmhxWmdQRmlmcW5WQmxWWmVoWGdiVGRUR2NFU3E0RndLTTI3ZDIzaktiRWU3S1d4Y1EtRVVzcFU5VlJUaXRrNDFGeXBrSE52aEc5dFdQc0E?oc=5",
-      "published_at": "2026-12-11T15:33:36+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "EXCLUSIVE: UK weighs cutting drugmakers' repayment bill to spur investment",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSi13ek9lMXRaT0d5Q1ZoM0FJanVFNWI4dFhaVnVsLUt3OXpwa2h1LTA4TTJqTllGN19BQ2EtMjJwa3Vpa1ZkbFV0MEhwWF9Ea0tJY0JVVHJ3T3BrWEdYLVQ5R2xyd2JHd3cwZmg4a0hMUVphd3ptamZrZVhfTmVEZDFPLWNkZ0kxTUd2VXlKUEVxMV9VMmx2SnpneGk5M3ZQNDhV?oc=5",
-      "published_at": "2026-12-11T15:10:01+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Novakand Pharma Announces Results of Rights Offering and Provides Update on Ongoing Operations",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV2RrcC1XZzJVOW5YQVlSWEl5bTFkcFo0V0UxNldhNmJJWGRMYl9YYmlKWlBpTFBkZm1WaXQ3ckREd1E5VC1GSGlOR05IM1Z3VU1DVTBUaXcwT2FRLW1qOEJ5cWRXVS13c1Z5M2M4TllrckloeEViYTdLU1lzLUlyOWh1a09BdGxTN04wSEVtRTFxYUdQT0VTZkItd0RxZ1VkRmN5akh2MWd0RFpoZEZWam1udDZVaDNTRlNZ?oc=5",
-      "published_at": "2026-12-11T15:05:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+      "title": "Volunteers sought in Weston for dementia hallucination drug trial",
       "publisher": "BBC",
       "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jdmxfYnBTT3ppVmdPWm14dWNEN3VaRDN5STA0Sk9udFdUZXZQaEJmZ1JzYkxITVQtVVJfOWJmSW1rUF9zc1dQS3Z6bG9KRkdQTDdrczV3LUNfYWM?oc=5",
-      "published_at": "2026-12-11T14:55:06+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PUE4yQm5LeElacC03MTJUVW9Ed3lSaC11dzZzM2lJcDVCZnJyUGREX3Z0eHo3c3Y0X1lHWEJzRGdpcjRGSUFOR3k2eVVyd1pFaThCSFJIV1lVY1U?oc=5",
+      "published_at": "2026-12-12T07:40:16+00:00",
       "regions": [
         "europa",
         "global"
       ]
     },
     {
-      "title": "Xspray Pharma received confirmation that NerPharMa submitted its written response to the FDA according to plan",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVFXRUF1ZGJTV2M4WjNDOWJaTHJneWt2ajMxXzZXX3MyWGtZa3Z3OWxna2FpZGFfNVZDckdvd3l0QjdsRG41cThNYV9SVHk0dWkxenNPdlR4dkNqX3k5bHFHdmhEX3c1My04azlJRFlIbEVRdzVCUFZIc19mOE5mRjgyMnRwcE1GOHpyakFsQnZwQnRoTlZzdTdpVV81UXRkYmROQk9fOTFleV9sZ2FUODZDQTJXNXljaHc0?oc=5",
-      "published_at": "2026-12-11T14:55:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "A legacy of bloodshed plagues Mexico’s ‘war on drugs’ 20 years later",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdndSc2N4eXhrVnA3X3F3YTlxSXowSmVvQXFQa2NQTnMzZTZhUksxZWR6QlNCN2I4S1Z2OWNUNlkzcko1UWEtUkpGOGc5VG94STBrYkx6UnQ2QVd3ZlFBb1dkNTZmZXFVNTUwZ2Y0X1JROFpYVDVfVDZEV0NsRjBaNFBVQlo5STBqc3NKUkIzWTBpU0NnSzA0UG9JTmdFNHdackl1Q21GRFljcGg2TWZUYWthNXo1VnFaeUE?oc=5",
-      "published_at": "2026-12-11T14:37:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFVORFptMlNWdDJDUGVUQ0JBdlV4TUFzNm8yeDQ5S29yY0JYWkRSVHJYM2t6bFA5WWxITVZuQUUwOGZWRmowMC1uVFBEeDhleVNwX1I3NFNEQjAtMHpON2dhRjdhcTdnSEhLMktfNk1Nd05DaElweWM5SUZNX1B4eUFuZ1RqTU1KenUzR0JsMXYzaU5i?oc=5",
-      "published_at": "2026-12-11T14:32:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Pharmalittle: We're reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHNJb2VWS3pKZHpmRDJnZGlGR1A1M1hUdGJMbkJRZnVlOUtTLUJ2djlCcGcybmxtY0tnajhnR0hzMVl1UXJqTVllbVFHYkEwQUV4TWpabEpveEVOQmFtTXZXd3BWOE1EdjI3M1MyQkRtSXBNTXhmY0ZqUzc0elh3RkdGWXNseGFPajludmd3ejVudXM1emRLT2VSZFVtQTU4OWdyb0lzckxJdTZwMUtUTjFVOA?oc=5",
-      "published_at": "2026-12-11T14:25:06+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmVjdGVDc0NZdGlnekFEa2hyZ3pFTmZRTXdHSk55Z2xBN2NsSlVPTlJoNFg4ekx0SVRza2FHcE0zMWNjV2JpTTBtdmZ6d3JFcFotSWU1NnlZTm51MkY1ckNualJqZjJ4M2tEMjB5OXQ4RXVuU2tpdEF1RFMwbnhZX0VSN1JuRHZCV3U1WHg3aHB6ZUt0TUl2Sg?oc=5",
-      "published_at": "2026-12-11T14:04:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSnExU0hBNDdaa1Nvd1FKc1lxNXdNOUhaRm9iY2EyMDBHdTB1V1Z4XzhsQzNLZ0IxcGY0UkZ0ZTJudThIbXNmLWE4UUV1NVk5R1Z1eUQtUW54UFp5ZnZpTFNvX2lON3JwdXRDMnE0WGJGSHJzTkFVUjlBeGFJR29BemF6X25pLWp0XzJuOV9MZ1pwbE5kSEdRbmhrYw?oc=5",
-      "published_at": "2026-12-11T14:03:59+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Niroda, a well-funded pain drugmaker, debuts with a plan to challenge Vertex",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmRpMnhpRGVmb0x4TEs4dWVUb0F1MG9rQkFnMkh6RDZmLXE4QTVoRGs0RDhsVnJuY1pDVHlXZzBWTVVva2RJak5GV2V3RkVwM01FLWcyRGthb0V1V0RaZlV1Wmp0NlJpVjVUa1lqUnNHVWIwUDRmLVQzOEdBN2JFREdjOVpQVzZFcGFibDFzb2FBMkk?oc=5",
-      "published_at": "2026-12-11T13:07:31+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Corcept Receives Extension of FDA Review Period for Its New Drug Application for Relacorilant to Treat Patients with Hypercortisolism – Company Announcement - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDRrQW9zbHg5NjgyTlVaZi0yclpNbW1oUURhR2h4VVZ1ZTF5MkdCczVLV01UQ0ZTUVBWZGJPTTFhazhkQS1BOHV6bllkZmw1Zl9YN2dKRkxrUm01dG1XY0NqSS1TQzJJSDktVUY4UF9YOVktZW9CVGNwVmJYNWNRNk9sSTVibzhSYURTenliYXppaEhVMllyOWgzanBzdlc5MWh6SktB?oc=5",
-      "published_at": "2026-12-11T13:00:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Fierce Pharma Asia—Tension over Treasury’s China policy; Sobi, Ribo’s $4.4B pact; Sac-TMT’s TNBC win",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEtPWlh1Y3dlQjRaM0JWUUtZY2FoVEJQQ1VIX2EtT1U0VTBzVXlaREViN3IxajZ0azdKMFBUaktoaG41UmVDUzFBTDdpbk9NOE00Q1NJb1g2cE51eFNnT0Zqc3hMV2t1RUp1Y0RtVkJURFVyVzMyUlUzYkM3X3hwOTJLNFV2bk1oLUJhTVl3WkR2NzdaXzdmSjlXTDg1TFlIeWJBSTFyTUJvOUd3Wmc?oc=5",
-      "published_at": "2026-12-11T12:30:18+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "This week in charts: the year in biotech M&A and IPOs",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTXdMNndCbXdyVDhGV1pTSTVPdlFXYWhJQXdpYnJfREY5TTFmVjNpeWlGNHhrUlRGVzFqdlhvVUdYMEhoNW85bXJnV3JVYWZWZVJRNWViM1ktNmY3V2JrbVFOTjhkb1Z5Sk83cW1OTWJ6bzJ3Y3J3eWF5WmM2T3hFUGtWM0pyVXRGSXF6VEJfajZMdFhPUkZBcEdR?oc=5",
-      "published_at": "2026-12-11T12:02:56+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "When a cyber-attack puts medicine supplies at risk, will your response plan hold up?",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDNFQnlSbU1zTFNJUmtsVURTLTNoWjZVX0IxX0lwWTVOS2UxQTlBYjJGOW5hckVHc1VEUGJwY0gtb1lzdURESGxxYmE5YmVpdTFoT216Q2tPMk01T0p2b3pabHVVLXRtbEpFLTNHR25wemhsTDFlUE13N1JCTldoZU40aHdIeU1QcG9wMGdXSGJhVUc4ajhrQW5OOV9qY3VZZGExd1NET29WWms?oc=5",
-      "published_at": "2026-12-11T12:00:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Milton Keynes drug driver killed man fixing his vehicle's tyre",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMTW9MZmZZVXdzb196NDFOUC0yc1BvYU1HM3R4QmhSSElXM0RMM3BvQUUtQ2RkcVp2R3Jjb2FwU1NBZ3hLTmttc1Axc3Z5YXVGQmRDa191bWRVUDg?oc=5",
-      "published_at": "2026-12-11T11:36:29+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGJqSTdXQWRPSXY2MnpmUXBvRkdaX3I3VW1kTDhmVHU4am9jbVU4WWNhb1cyYm5XdlVFcFNsRkNaQ0pHZUstYVgtb1hGTVp4ZGtFMlFocVVtRFppd0tKUzM0Mml0dV9tc0lhVlpBQlYybHk0cVpzajNLVmhRcUxzTW5RbU94amxLZWROVEYyZG5VS1loTFhtNTZEXzhyZ25QNlE?oc=5",
-      "published_at": "2026-12-11T11:33:44+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "How the EU plans to prevent medicine shortages",
-      "publisher": "Euronews.com",
-      "publisher_url": "https://www.euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWQ3bWlIZGd0aV9GcHNCb3IxTnZnRGN2bEtyVVBydktSWUQ3OUQtdG00UDBlYjVZLUJJdUJ0QlVDUVVkdnlNYTh3Z1BCYk5QSjladzFEVTJHMXlmSC1NSnlibWEyTFlWY1gwVlBjM0hqeTk1THlNekstSEt2cHl3M3lENDIzXzFTSlBvXzFscTJsQzNXWFd5MGxja1Z1TkQ0WVRka2RabjVGYy1yWWV1eVNYNzJoMkE?oc=5",
-      "published_at": "2026-12-11T11:25:49+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Is the UK planning to slash pharma's NHS rebate bill?",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iYWRTNzByaE04Tmk3WFFzVENRVld3TElPWjlQNnhaUDJ2LVAwNjlmeHJYTUY2anAyd2dBRnRvdXJwQk5YemtQeVloUXRrMUNxbXJ1Z2RDTWYyMU9NWXZTaXlnRjZZa2MtOXBtaFE3N0JZa3pxSERudDkwRQ?oc=5",
-      "published_at": "2026-12-11T11:11:14+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Which biotechs have raised new VC financing this week?",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZFBQYlJfTkVTeWJFZGYwRFhZMkRJdndhU1lET0pHb0hTN3hjVEF4c2RicjFxNEdDOG1IcnVRa2NpU1ZWQlBwY05DWVBhcERkZUFJaDBxN04yektmUjkwd0QwYTR6c0M2VzFKOHg1eFJyY25KLTN2QmRLNWY2SDJJRmxWcDZpbWM?oc=5",
-      "published_at": "2026-12-11T10:20:59+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "El MICM y el CECCOM destruyen 52.7 millones de productos ilegales, como medicamentos, cigarrillos y alcohol",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMW9HV0ktTGpiaXFzWmpaeEpjOE4tcXMtdzVLY3AyTkdPVkk4Yjl2Q2xSOUpaR2dzQzliMXFhZjl6T0tOd0E0UFRhSnM0QzIwOGNDSFBza2xTTUh3QUIzSk8ycGhMTUtINlZab0ZqTEZaVjFndk53RHJ6bGxnYkZZSUdBdFNDcXltREtaUW8yamZ2eUZBUDdDZ3pkUjl3NTdMTEJ2NDJmNmtDRS1ZNjlLTm0xQVhoWXpmbXl2X1BHNFRUSEJxeW9HbmxpZWxMRnpOX1MyekxZYjN2d1haZlhOLVkxR1pUd9IB5gFBVV95cUxPMW9HV0ktTGpiaXFzWmpaeEpjOE4tcXMtdzVLY3AyTkdPVkk4Yjl2Q2xSOUpaR2dzQzliMXFhZjl6T0tOd0E0UFRhSnM0QzIwOGNDSFBza2xTTUh3QUIzSk8ycGhMTUtINlZab0ZqTEZaVjFndk53RHJ6bGxnYkZZSUdBdFNDcXltREtaUW8yamZ2eUZBUDdDZ3pkUjl3NTdMTEJ2NDJmNmtDRS1ZNjlLTm0xQVhoWXpmbXl2X1BHNFRUSEJxeW9HbmxpZWxMRnpOX1MyekxZYjN2d1haZlhOLVkxR1pUdw?oc=5",
-      "published_at": "2026-12-11T10:00:50+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "From prediction to performance: How data and AI are reshaping pharmaceutical launch planning",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3dpZmVSNEh1ZjdGdk1FNk5xcmlvT0JabkswQThodDBOcm1jZE05SlY4RUlyT2xOa2lVX0Ewb2lLcVNMMUJJczRsTkR3Tm80eWxjWmlmTDZoM0czQXZGamdwVjdmTlFPaFpXTVFMYW9FMWxkSEc0aGljWWNUZ1ZXTjZZVGtQY2xueXhEVWo5OGUzbURDeEUyQXRJR3ZveFc3VWhOTGZZYTlfeXNDeTFfMU9IRm51MnBNUVh1YlBUdTlIQQ?oc=5",
-      "published_at": "2026-12-11T09:30:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "LEAP HR: Emerging Biopharma West",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Gb2Z4ZVJQWElDb1p5YW1MZGFYNXdiZmFSOW5RQ29KYVNnTUlTU3RNWERRcEZlc1drVEFUclEzWE9uZ2EzZHFCaG1hcGtRQWVOMmxTWUNuZzBWNWpsLUhEMGtrNGJmX2xUUmZzckgwWU5jVXBBbmNfUDlmdUw?oc=5",
-      "published_at": "2026-12-11T08:19:40+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "SynAct Pharma’s Nomination Committee ahead of the 2027 Annual General Meeting – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEtiSklBMVRQbENTaUgtN1d3UHlQVkNNNmdZMFB3Y2NNV2hGS3N6alN0ME9JVU1kUE5PdmZJNVBXOWhjeEliYl9MSGRkTjlZeF94aWxYdVI5WFJoQWU0Mkt5Mkh1SlpMcTVSZUtiX0JHZlF1U0toWWlBRU8wbHQ0UE5tbXNmMkdGMmJhTkhjNXJ1bEJxWTQwdnNFcFBLQ0NBMnoyYXNqcFRCWEZRZFY5YTk0ZFhPYjZXRVl3?oc=5",
-      "published_at": "2026-12-11T08:15:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "SynAct Pharmas valberedning inför årsstämman 2027 – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbThpRk9Qa29fZTNfNU5PcFBkd0s5U285blBYSG1uTGVGdUxBZE5UMS1OYW95d0xzZXNNdlFwZk41MmwyVW1iRklYVV9aTEFQc3UwM21WcGJXc0U4YWQ5MGVMdFZHdDA3SHU0c0RWRk1PRjNzMnRZUWFlM1RFYlZIenJ1X2ZmMWFza1hmTExVTkx4TmhydTZyZGJIZUVEYjZDZl83WXBjV1NMS1JMd1J5UFVQd0w5RWtEUHdN?oc=5",
-      "published_at": "2026-12-11T08:15:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Health Canada Accepts Henlius' New Drug Submission for Four Serplulimab Indications for Review",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU2V2ckVqR1RPelluWElWMkRFTzRXT0xGRUFUVG9ROVpkbHZOYTM3VEN6YmNnSzYtYThJSGJOUXBJVVVhV3V3a0NuOTdZWW5zamNhUElOWkI0Znd6ZWFEbXZKVElHNi1vdFRaY3hVMElubTh5SXRNaUQ3aTU5R2VOXzRHeHlUejlxaGhHXzlIZEppSFlxdUE?oc=5",
-      "published_at": "2026-12-11T07:50:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Gatitos, chocolates y farmacias",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZTZZYjRaYmF4T0dyRFMzblhlT2VTSTA0Nk5Tb1ZJVWhsNEVsS3FSMDMzZlJBdU5oUjlBZU5TRmFiVWxudDdXWG5Jc19QazRLMFBIVDBhTGV0Wk1IemltMFFzcGluNzZvYU1SVXg4TTRCRDNlWXd1ckdfcVdUNU5CejV1eVpyYmdkSzA2TnlKdk1STlRQMFB5d9IBmAFBVV95cUxNRzEzMU9VckdxLUFNQVJ2aVBCYlhLWFRLaFh4ZnpwVXREaFUzeVNEMzJwSHdtQlJIMHJtR08wZzN2TEFGVXh1azBVRVVlb2xOOGR0d2c2RjZsTzFESFNuaUdld1c0NmxWelZLeDBNSklnczdMbUtuOVR3Q2Z1b2xlOU1rZmIzQmFKWDFaei04RUY3eEJyQVY1Rw?oc=5",
-      "published_at": "2026-12-11T06:51:01+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Brazil’s escalating ‘war on drugs’: the legacy of transatlantic slavery? – podcast",
+      "title": "Weight-loss drugs could trim £100m from UK festive food and drinks sales",
       "publisher": "The Guardian",
       "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXlQWGhmMGhCMDF3NUtRc1RGUDhlT0dYa1Bnclo4ZC1GMDVVNUhMM2NmTWQybTNLOTd4bXZKTURsU2tGTS1DeUNiWDZmVkhqQ1Rxb043ZjNkZjJvZWFUQmhwRFlGU3FFLXdweTZiZ01VM1M1cmFNX2dVeVQtM2xXSV9hRTZDdWxYQ3Y4UlAwUWw4VTUydEFoZFFSWE5acHc5WEE0WGhrLVBPM2VpUXRoMXVCellMRXBkc2o2RTZmcWhGOEU?oc=5",
-      "published_at": "2026-12-11T05:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzd1VnNSZ0QyRHNGdUNseVhTNHMzbWhKZFQzNW9qSnRwM0FGbEdkV3VYZzVGVS1Xcm1Cd3B1Si1aZGhoY3NUQlI0YmV1QmpXb2llWHdrdG1zcV82dEpHTndBX21QX3dxT1BhVHJFUXdCRE1nTmF6enF1UlVvVFY2a0VRcTVIclpfY1ZZYU1xZmFYQ0lKYWtYOVFHT1JmT2xlRWtF?oc=5",
+      "published_at": "2026-12-12T06:01:00+00:00",
       "regions": [
         "europa",
         "global"
-      ]
-    },
-    {
-      "title": "¡Sin bajar del auto! Tampico tendrá jornada de vacunación en la Laguna del Carpintero",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmJfbkFUcG5yaEhBOEhLOFRkY3BoWmZ0VXdmVDAtbUZobnVUVjJZWDZfT1NCa0xvc1EyU21iLTNyS1QwckZ4ckhBNFBjZzFoWnk3MFF1S1BUQl9fTzVlNnlCYWR4SjFBTFJmTXRoRzk4dkJqREhLWUlwSjROeFE2OXh5R0Q3Z1ZZYjRjT284bERrNXI5Z3fSAZYBQVVfeXFMTzRmdG1JbXhNZHBic2dGNmVabzlUV3hvYmJKYnRpaVEyWDh2OEFZaVVCZ0xOS04wdHhvOFo1bUMxSEE4Y0pPcmdZSkxFTXdKQUN5cFpFdU1vTnZlRjgtRFlmMDNSNmVzQl9fblRBUVd0czNzdWZIQzkzY1NuMTM2WGc4RkdYYnM1elljYjBpQWdvdXZpeDd3?oc=5",
-      "published_at": "2026-12-11T04:07:00+00:00",
-      "regions": [
-        "mexico"
       ]
     }
   ],

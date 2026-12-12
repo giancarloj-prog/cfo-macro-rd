@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-12T03:26:44+00:00",
+  "checked_at": "2026-12-12T14:57:20+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,22 +23,22 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 0
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "economist_andy": {
       "ok": true,
@@ -83,11 +83,44 @@
   },
   "items": [
     {
-      "title": "Rolando Guzmán presenta en Intec su libro “Economía Monetaria”",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb0RrRVVzVEZJQUFMWUhacnR6cnpjU2E3NjI2a3d1UFdza3VNN0lJeWl1SEJXUnQ3bXhfTzBxVEl0eUxvblkteXcxRUloUDdWX0FvVk8ybzV2NDZocVpEZWNhaFNYZTZsemVYcHlMM3I5V1ZtSW5BaXoxQ1BuNWRHdDlxTlFLTzN2QmNxMTJYZXh3SFItaFpB?oc=5",
-      "published_at": "2026-12-11T21:18:31+00:00",
+      "title": "Rolando M. Guzmán presenta libro sobre política monetaria y desafíos de los bancos centrales",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM1QzQVhkaDY1Um5kWW1ZVlpUMnVZZzhVSjRmX2RUNEFtbmpfYVFwR2loR1V6eVl1ZGJjb0VNcmVYTlBYT2JyXzhUNGdZeFg4V2dYeXhEMXJ5eF9vWC1iVWNLczRMNDNvbTZSUkNZZnBYS25idXpNYkIyR1hfWDRiQlU3NnlPVFVnQ0x6dHlNMmd1MElObWRzUUlYUW9VbTBwVGFjcmVhMGpBdDlCM3p5Wk90Q19mLV94UURzRzhDSmEzZ3U1WjR1NnViX1pqcjVo0gHQAUFVX3lxTE4zVDNBWGRoNjVSbmRZbVlWWlQydVlnOFVKNGZfZFQ0QW1ual9hUXBHaWhHVXp5WXVkYmNvRU1yZVhOUFhPYnJfOFQ0Z1l4WDhXZ1h5eEQxcnl4X29YLWJVY0tzNEw0M29tNlJSQ1lmcFhLbmJ1ek1iQjJHWF9YNGJCVTc2eU9UVWdDTHp0eU0yZ3UwSU5tZHNRSVhRb1VtMHBUYWNyZWEwakF0OUIzenlaT3RDX2YtX3hRRHNHOENKYTNndTVaNHU2dWJfWmpyNWg?oc=5",
+      "published_at": "2026-12-12T12:00:42+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Exportaciones de mango dominicano enfrentan nuevos desafíos por restricciones fitosanitarias",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS0FoQnhIOU10OFZJN1U4VnJNdFppVEp2NEY1VEMydVZMRDlIVEhKcGtncFRzVGdOWk1xVXRRZURPYU1xclZpQkZuMS1uNnp3SmFWSFRIZXYxeU94ZUNZMlJEYzNaY2RlRTZoS1ZZZll2aEpLcUF4REdIWS1jNlVhVFdUWWdpM1E5aGFZWUp5XzEyU013U04xa1dQQWFKVWZTd1QyRVBkMmtRaGZ1bmFXSUREVDgwbnlzaWVnYjR6bVpMczZQajhfVTN3NFZ6TmpqeFHSAdIBQVVfeXFMTUtBaEJ4SDlNdDhWSTdVOFZyTXRaaVRKdjRGNVRDMnVWTEQ5SFRISnBrZ3BUc1RnTlpNcVV0UWVET2FNcXJWaUJGbjEtbjZ6d0phVkhUSGV2MXlPeGVDWTJSRGMzWmNkZUU2aEtWWWZZdmhKS3FBeERHSFktYzZVYVRXVFlnaTNROWhhWVlKeV8xMlNNd1NOMWtXUEFhSlVmU3dUMkVQZDJrUWhmdW5hV0lERFQ4MG55c2llZ2I0em1aTHM2UGo4X1UzdzRWek5qanhR?oc=5",
+      "published_at": "2026-12-12T08:00:05+00:00",
+      "topics": [
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "title": "La deuda que no aparece en la foto",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12cWpXU1JtUEJ4dEp6NkNMaUliRkFyNllvaTRDSkNDUXI0a1psQ1IzVUxuWjh3dFVwakhiZ2g0WlFSNkRFVVdNWTRQbnM4OEpUbGVzTlpHZngyTjNBM3BPNXdOMHROajgxSUHSAW9BVV95cUxPUnJhNEJzNmtVQmI0dmVtSDFWR0JzMU5UczVSb2lDSHh5OHROLWVpM3pIOGJYVWI4cE01Skk3dWY4S0psY1Y4TFpQaEprNVBQcXN3ckdGenNrdENlVFRpVnBmOUo2Tnl1ZUlhVHBGYlk?oc=5",
+      "published_at": "2026-12-12T04:05:00+00:00",
       "topics": [
         "bcrd"
       ],
@@ -95,224 +128,6 @@
       "economist_match": null,
       "searches": [
         "bcrd"
-      ]
-    },
-    {
-      "title": "Abinader proyecta crecimiento económico de 4.5 % y US$ 5,300 millones en inversión extranjera",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWpRMGxRV09CX05jNGNMQlZCQ2NKQXN4LUdpaXN0TW5PTW1iZ1JmT3pUeEJqbkdxWVFDako1LXZyYVFneGcxeWxrLVExTUN6YkZSSlZDRzR5Y1NYNU1vZXRBVUZZNGVnTGI0UnZpOUt0VVVVb2Yza0tKNzlJYzNya0VpQ3ZnOFNDRnpjYS04UW5wRXlOaDVIa3Z4UnJNQTAwaHc3cFNvaEZSQ0ljWktZbXZTOVBjcjhzeHpBbjFlVzNDQnFhTnJKQW00XzUwd9IBzgFBVV95cUxOUWpRMGxRV09CX05jNGNMQlZCQ2NKQXN4LUdpaXN0TW5PTW1iZ1JmT3pUeEJqbkdxWVFDako1LXZyYVFneGcxeWxrLVExTUN6YkZSSlZDRzR5Y1NYNU1vZXRBVUZZNGVnTGI0UnZpOUt0VVVVb2Yza0tKNzlJYzNya0VpQ3ZnOFNDRnpjYS04UW5wRXlOaDVIa3Z4UnJNQTAwaHc3cFNvaEZSQ0ljWktZbXZTOVBjcjhzeHpBbjFlVzNDQnFhTnJKQW00XzUwdw?oc=5",
-      "published_at": "2026-12-11T18:00:54+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "¿Qué cambiará en el negocio de los vehículos? La apuesta de la DGII",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPby1sSlRwOVFvaE4xVHZjdkpzMkZzTk1QcGRpWWd1V2J1NHNVSkgwWHZfMC14c0tZdjd3TFIyYlpCTVAzb2lLVXd6a0JtallBcUczWk9uUDc3eGZ5dDBZMVd2cW5GVGxpYm5taE90UlhydFVDcVh2b2YtMF9NaDJtdE9JUDNLWjjSAYwBQVVfeXFMTzJaY01uY19XMnF4WjZxMktvM1VfMlExaEpOaUpLXy1hTU1nUnJxVFBqMVQzalJSbE9HbU56czJOWm1IRmJKTzBqeG51Q3gxa1BTZ0ltcVNrUGlpWmRXS3hDRlpjTm5qR3E4THBYSXZoYWE3elVSYUpVeTVlcFhOTVVuYUdPWEJBQzlDeUU?oc=5",
-      "published_at": "2026-12-11T15:33:35+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "DGII resalta garantías del Gobierno para la expansión del sector automotriz en RD",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR0x3bll1V0N1WHBlUl8tY2M2UXRWTExkRmZMYW5zN3M2WUpwNlB5MmJCRzcwVmJmUVBseE5LOXkxbW5jUE04VUJ6bWk4TW9XTTdiLWh2WEtmOUk3YW1yZzRuS0Nkb1NxT1BFVTVOcDFMaDhQeU45U1I3c3haM3FFNFJnckJTd25zOUFYaHU1MmtZRjRiZ1A3MnZycThtQWhoOTJWcG1GMmdWSkxHYldaaA?oc=5",
-      "published_at": "2026-12-11T15:14:45+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Selinée Méndez propone un régimen fiscal especial para el arte y la cultura en RD",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMHQzN0lWY3FfM3lrbWlhQkltTDlVd29tc0dtY0NSRkQxd3E3Vjk4OWZXaTVTbm9FWWRyRENsS2c5c0dnc0JXY3NBNF9RQzJPVXhyR1hyNFg2d0VmeUx5ZzhGSzRmckR6WkNSTnFqRk1hX1VzZzhVNjdYSmZQUXhPWWRsRzJtSkVaZVVUNzctcHVwaGJSdVVMVlNicHExRmg2R0ZSU19LaU1DQ0MwbHFNUG1hUWhPWGtGUWMybU1SMUdkb3dyUWFTUFNjdjnSAdIBQVVfeXFMUHhjTzZGM2hvQjItNlF0LWk2b2dqbHlMRFJkVm04MGpHUHNveWhfY1lrX3BvTnhNakJ0VVcxVGYwcllvUVRySWJFUkplNmlsS2Zxa0REaEpjcXlRa1BDZkJMREhzU0UtYUtqNHcyMENnampuc2FVenU0QmlxMG1FTVFPODVELXd2R095OXVZUXd0YUxqWndkU1ZtNGdCZEw4MmZ6ZVlUMjZfN1dyZThiUFk5alhScTNaNmJqdWw5cUx0M052Tk9iRm1sVHVpWnptN0Vn?oc=5",
-      "published_at": "2026-12-11T14:57:00+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Rolando M. Guzmán, director del periódico Hoy, presenta libro sobre teoría y política monetaria",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRF9YcV9ITVhLWUMtVURqaDZqZGFEZFdlbGFDbFl1Ukh4SEU5WGtqX2MwRmJoOUozRW9NaE1SN0thcVZTNU41ZGhqRXFVNVhyV3pGb0xYdmEybnkxT0hDWXZBNVI5d0RWOS0yb2pHLWl0R2ZKbld5ME13bm1nYTZmV1J2cDZVUkxHR2lMeFlPbmREdTdSeDltTUxzZGd5d0RyanFKTlZTSnczelFSdTlfSzhLV0Y?oc=5",
-      "published_at": "2026-12-11T14:05:45+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "finance"
-      ]
-    },
-    {
-      "title": "Activos del sistema financiero dominicano casi se triplican desde 2019 al alcanzar los RD$4.59 billones a septiembre 2026",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbFJ5cHhGeTNtN3BRTk0tRGVxdy1hekxNcHFNaFlTWkg0QWozbHVqWEFDbmRjS0Z3RjNzYnp1MDlEMzYzTl9LUGZiR1JKV3UtNGcwb2stVVdIa25jM3dpc0VfY0VIZTg2bERZOTNrSWJOejQ2T1BZeFR5UkMxTTB1R254TFlBaXBEWE1JeHVPclN2WW1LOUtIX1l3NWotOUVkeGU0eFAxc0pFTURNN2lfbjBmVkpkUmFaaU1xYUtCZXRnVWkwTFFCWU9yUmxULWtPUEEtdmNwcldmMmVTd2VGaDQtSEYySWs?oc=5",
-      "published_at": "2026-12-11T13:08:20+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Cuando la estructura devora la escena: radiografía de un presupuesto que se agota antes de encender la luz (III)",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZzJlbU1vVHhYWllXYUVTeFVhcWJBUVVyM2E0M0lEaTZoZ0liUVlHRFlLNVIwd185emdNVXJUMC1oZFhSNmRHTEJCQm0tUEd5WXVGQkxwU1ZmYnV5RDFRbGVFRXBIYkYwRkNPbEdfNlVUdWFnVXAyZHBud0xOWkpaU2l4Mk0tV2JUcERsalNrbjBMQVpFRVAxZV8zVG9FY09fWjZYbmRtdHBkTDFFMTlWekZwRUxReGVPOG5ReU1kWFBoNFdnU1ZNZkYxOTh3R0xYQUxFNTFpVTJzSlMxNXRYOC1QU3ZzZUHSAecBQVVfeXFMT2cyZW1Nb1R4WFpZV2FFU3hVYXFiQVFVcjNhNDNJRGk2aGdJYlFZR0RZSzVSMHdfOXpnTVVyVDAtaGRYUjZkR0xCQkJtLVBHeVl1RkJMcFNWZmJ1eUQxUWxlRUVwSGJGMEZDT2xHXzZVVHVhZ1VwMmRwbndMTlpKWlNpeDJNLVdiVHBEbGpTa24wTEFaRUVQMWVfM1RvRWNPX1o2WG5kbXRwZEwxRTE5VnpGcEVMUXhlTzhuUXlNZFhQaDRXZ1NWTWZGMTk4d0dMWEFMRTUxaVUyc0pTMTV0WDgtUFN2c2VB?oc=5",
-      "published_at": "2026-12-11T09:30:36+00:00",
-      "topics": [
-        "bcrd",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Brasil 'bono panda', aprovecha bajas tasas de interés chinas",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGtITDhxNHhpZzFtdGxtbkJaeTFBWDgyVF9RV3dac1RwZ2IyemV3WVJhdUJzUmR5bG9mWWRUMmRad001SWdnRWh4UWtlOW52ZDBVb3F0RFg2d0dUdjhGMktfZGxROHhEc0ZmNnc1U05GSGJkSGlGak1WY3MwN2JfNXFYRmItaTVUOGZhNnVIRWlPNS1pS3NiOTJHWG1Gb1FRUEZr?oc=5",
-      "published_at": "2026-12-11T08:59:35+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Felipe Larraín propone modificar la regla fiscal dominicana y crear un consejo autónomo",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ1lBQXBCZERWc29ic1VFbWl1SmtUUHFueEh4UTdPV2pHWEZXamZMZVBUZFFGWGk5NmJYRktTR3d3LU11S1JiM0xfN0h2R0tXRWhvS3k5N0MxVlZZeUtqZ05DYllnQUtVTUJnZ1R1Z3JmZGd6Qmk1RXl6c2I5M2x3bjU2VGFYa3VlWU5oV2xEYVphUXYxR09RaTBRU3VHdGJNcllScVhhdXpOajhXWWxfSTFFeTJwdmdKaTBJR2R3eUFJaDFqTnlMUdIBzgFBVV95cUxNZVA1VEhnX3QwVFNsdk44VHFVeTFtNWxCZk1PTnBQVlNLdmlkR1BWTUt6b0tZbEk4eEk5bzBmZ3VXcDdHUnEzQW02eVM2aE55RW1vSHA0dUQzWWRVQ2pFcnVvSy1EWGE0WXhQRlRMMEoxTmVfRk5FdUE3NjNtZGxrUU1wUlFaWXZqQ0ZpaXo4SHI5dkxCa2RPOHY1c1JiR0tXcDIzY1dOSjFfWi1hS2hwUFFHLWJBVWd5ZkVLYnZMQjRpRjQ3TFYxSGlxem8xQQ?oc=5",
-      "published_at": "2026-12-11T04:01:00+00:00",
-      "topics": [
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Exministro de Chile propone fortalecer la administración fiscal de RD",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDJIdC03T25xdFlyenZBSU4xenhBZkljZzctN1NlOXNjU2ZXVmc3b0ZIV1NoWEtVRTU1MG5rNElnRHRjeW5fazFIbndJa2hDNjEyelhwTHhXSHp5bmV0QmZEYzFmUjJpWHFtUF84QzI1SXQxcjgwRWdfRW0zNzBTUnotdzdfOGJTeE1Lb1owRHBlQWNHU0hqZTg0WE9MQndXN2xCQ25JV3FqTDN3MDk1ei1Pb1E2QdIBuwFBVV95cUxNYVlWZl8tc3ZEVXgwbTRwbk42MTV0RU9YM2VQdDR3MTVEdFd0ZGpWa1lmQUdXOUdablFQYk9qVXhLaktjUlFJcVlMWFJHTGNfczN2WjR3RnU3Z1pHVnBiZUppR0hBVVFyWS1oQWc0VkZ5eWNyUG1xTXRDTEljLWtKbG8wRmFfQ28tQzdMMWxtUmJQek52S1QyUC0ydDZBS3lhUWR3dnZudm5PRkUtN0NtdVcxVW42RC1CVE1N?oc=5",
-      "published_at": "2026-12-11T04:00:00+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Trabajan en reforma de la regla fiscal del país",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSHhfZTBnRThQaWVKWDlETnVycXpPeC1SdUU5ejRJZGxVVGN3djdtWklGSmdvUXVhSngyTFJReFlpZWhyZGRWa1pISHBHOGxyRlpnOWFMQjNGekJ3MGpPY21lSlNkbnR0ZFhqN29GLVNNTlVVR0tMQ0lDbEtvQXk1edIBhgFBVV95cUxOQ25xdlpHbFBoRjVpY1ZYU2QySS1pVW9xMWhzRUdONVdHOW42NEwtdGlJTFA3SzBWSlpzSnY2U2FFNnFWUF9kblVpVXhjWEhSay00Zk16Q2Z2d2xKSnNnd003S08zOW14Q0RicVVOUmU3SnBnc3pQdzdOMHlBbXAyNGpRV0pSUQ?oc=5",
-      "published_at": "2026-12-11T04:00:00+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Un exministro chileno propone crear en RD un consejo fiscal autónomo",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTkxDUXdhQ0pHZzczLUFXZnNWYXBQdkJGNVBBbElrbDVyN2hkUXpSQ3dwZmxxeW1PTTZjQm9PaVoyZ0ZZMWVWSEFzZXhlYTNqQlktUHFWUmREN3BTM2lZY2FKMWhvR09fY29laDVtY0hSeDlTR2pJbEF2QnB6NHlSMmFYVGZiZlZSVEpicVF5clBhMWk3dUpIZjgyd3ZVNmZFdW1xc0xraWhzTDNrQ3FzVEt3RQ?oc=5",
-      "published_at": "2026-12-11T04:00:00+00:00",
-      "topics": [
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "DGII recaudó RD$70,764.0 millones mes de noviembre",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWtQbGpWdkU2UjduWk13QTctanFKdkVYakpKSFlQYS1NdVUwVFE0VDV0M2hYY1pCRUVLVWxVY0ZSQVc5UVpXMnI1UVdrN28xTl81VS1FN1pKUWhEVzBnZ3lud2N4eENHX3BBRHFHakEzUEFEWENyTVRLSGQ4OHF1RHRtTkNEM1JlbnYzZHl6OEJfUdIBlwFBVV95cUxQWVRZWHgwbmZlZ1RfOV9kNlB1aHlES3FBSjlQV2dUMk1Rdlc2T19mQ3d3WUFMSGtHOWRVOEJWcl9kck5rSUR2b0xpS1laT3BzSUV4MUJDN0YzbWs5QXpTd3pvd0VYNlkwcUtFRFZtNEdJc0h2eWtLUVBxZ2xVRHNDSzJSQ0VRc1dZUXgzTEpZOWpTd2RZdzc0?oc=5",
-      "published_at": "2026-12-11T04:00:00+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Fortaleza y solidez financiera del sistema dominicano",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcURRRVdZcTAwTTN1Q18xMTVHQjJlQktsSDl4eENPdDlUNUtVN3hiLVRmemp2TmtfTEk1TjladDdtbi1FcUdydU1YRmtuSFVLUGlGT1pKWDA3b0VOSExoNGlQU0FFbmZhaVJ3Mmd2MTNnVlhYN29FOGxuRkFmTlZRR0NHTWd5UWVjeC1oUk5zMVQ5Z9IBlwFBVV95cUxQNlhteHJISGI5Y2xGNHh4Sk5TSElTcGttLVZLS2ZFQkY3OFIzNVNsTFpWOG9XTU9CSzBzT0FoZUFFbEp0TmZpSmF6cF9LM0VXdzlOS3VpbHRnazlvMjgtdmxVRi1Ib1phdUZ0MGlYZXVONms5X29qejFCSHFMbmFybVdhTkwyZzZTY3VTbHJvWllKWDFPbHBJ?oc=5",
-      "published_at": "2026-12-11T04:00:00+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
       ]
     },
     {
