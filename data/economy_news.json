@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-11T15:24:29+00:00",
+  "checked_at": "2026-12-12T03:26:44+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "fiscal": {
       "ok": true,
@@ -48,17 +48,17 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_jaime": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_juan_ariel": {
       "ok": true,
@@ -82,6 +82,51 @@
     }
   },
   "items": [
+    {
+      "title": "Rolando Guzmán presenta en Intec su libro “Economía Monetaria”",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb0RrRVVzVEZJQUFMWUhacnR6cnpjU2E3NjI2a3d1UFdza3VNN0lJeWl1SEJXUnQ3bXhfTzBxVEl0eUxvblkteXcxRUloUDdWX0FvVk8ybzV2NDZocVpEZWNhaFNYZTZsemVYcHlMM3I5V1ZtSW5BaXoxQ1BuNWRHdDlxTlFLTzN2QmNxMTJYZXh3SFItaFpB?oc=5",
+      "published_at": "2026-12-11T21:18:31+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Abinader proyecta crecimiento económico de 4.5 % y US$ 5,300 millones en inversión extranjera",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWpRMGxRV09CX05jNGNMQlZCQ2NKQXN4LUdpaXN0TW5PTW1iZ1JmT3pUeEJqbkdxWVFDako1LXZyYVFneGcxeWxrLVExTUN6YkZSSlZDRzR5Y1NYNU1vZXRBVUZZNGVnTGI0UnZpOUt0VVVVb2Yza0tKNzlJYzNya0VpQ3ZnOFNDRnpjYS04UW5wRXlOaDVIa3Z4UnJNQTAwaHc3cFNvaEZSQ0ljWktZbXZTOVBjcjhzeHpBbjFlVzNDQnFhTnJKQW00XzUwd9IBzgFBVV95cUxOUWpRMGxRV09CX05jNGNMQlZCQ2NKQXN4LUdpaXN0TW5PTW1iZ1JmT3pUeEJqbkdxWVFDako1LXZyYVFneGcxeWxrLVExTUN6YkZSSlZDRzR5Y1NYNU1vZXRBVUZZNGVnTGI0UnZpOUt0VVVVb2Yza0tKNzlJYzNya0VpQ3ZnOFNDRnpjYS04UW5wRXlOaDVIa3Z4UnJNQTAwaHc3cFNvaEZSQ0ljWktZbXZTOVBjcjhzeHpBbjFlVzNDQnFhTnJKQW00XzUwdw?oc=5",
+      "published_at": "2026-12-11T18:00:54+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "¿Qué cambiará en el negocio de los vehículos? La apuesta de la DGII",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPby1sSlRwOVFvaE4xVHZjdkpzMkZzTk1QcGRpWWd1V2J1NHNVSkgwWHZfMC14c0tZdjd3TFIyYlpCTVAzb2lLVXd6a0JtallBcUczWk9uUDc3eGZ5dDBZMVd2cW5GVGxpYm5taE90UlhydFVDcVh2b2YtMF9NaDJtdE9JUDNLWjjSAYwBQVVfeXFMTzJaY01uY19XMnF4WjZxMktvM1VfMlExaEpOaUpLXy1hTU1nUnJxVFBqMVQzalJSbE9HbU56czJOWm1IRmJKTzBqeG51Q3gxa1BTZ0ltcVNrUGlpWmRXS3hDRlpjTm5qR3E4THBYSXZoYWE3elVSYUpVeTVlcFhOTVVuYUdPWEJBQzlDeUU?oc=5",
+      "published_at": "2026-12-11T15:33:35+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
     {
       "title": "DGII resalta garantías del Gobierno para la expansión del sector automotriz en RD",
       "publisher": "El Nuevo Diario",
@@ -134,7 +179,7 @@
       "publisher": "Periódico elDinero",
       "publisher_url": "https://eldinero.com.do",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbFJ5cHhGeTNtN3BRTk0tRGVxdy1hekxNcHFNaFlTWkg0QWozbHVqWEFDbmRjS0Z3RjNzYnp1MDlEMzYzTl9LUGZiR1JKV3UtNGcwb2stVVdIa25jM3dpc0VfY0VIZTg2bERZOTNrSWJOejQ2T1BZeFR5UkMxTTB1R254TFlBaXBEWE1JeHVPclN2WW1LOUtIX1l3NWotOUVkeGU0eFAxc0pFTURNN2lfbjBmVkpkUmFaaU1xYUtCZXRnVWkwTFFCWU9yUmxULWtPUEEtdmNwcldmMmVTd2VGaDQtSEYySWs?oc=5",
-      "published_at": "2026-12-11T13:03:11+00:00",
+      "published_at": "2026-12-11T13:08:20+00:00",
       "topics": [
         "finance"
       ],
