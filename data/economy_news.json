@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-13T02:04:59+00:00",
+  "checked_at": "2026-12-13T13:38:07+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
@@ -63,7 +63,7 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_raul": {
       "ok": true,
@@ -83,111 +83,49 @@
   },
   "items": [
     {
-      "title": "Menos nacimientos, mayor presión fiscal: el desafío de las pensiones en República Dominicana",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVgxakh1TW1hLTBVQ1RVaWFjQldLamdOemFkVkNIeW9LT3dtcG5GdEFHWTExejlkeGxRR2dONHdGWWpoak9SNklQeG4wNWNhRUZEaG5aVlE5ejJYOGY0Q3hxU1NWV2kzcXBuWEhCNHRxbDlEekJpdGd6ejZoRG1zRjliQmNQcHZCYVdqQW9ibmNSNTJHRllrVlpGTXU0c0I0enFrOWliYzZKTldjaE5pdVFFVEdvOFUyaUNiUFd4NHkwYXZiYTRBYnlUaVhwM03SAc8BQVVfeXFMTkFYMWpIdU1tYS0wVUNUVWlhY0JXS2pnTnphZFZDSHlvS093bXBuRnRBR1kxMXo5ZHhsUUdnTjR3RllqaGpPUjZJUHhuMDVjYUVGRGhuWlZROXoyWDhmNEN4cVNTVldpM3FwblhIQjR0cWw5RHpCaXRneno2aERtc0Y5YkJjUHB2QmFXakFvYm5jUjUyR0ZZa1ZaRk11NHNCNHpxazlpYmM2Sk5XY2hOaXVRRVRHbzhVMmlDYlBXeDR5MGF2YmE0QWJ5VGlYcDNN?oc=5",
-      "published_at": "2026-12-12T20:00:02+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "La deuda pública y los límites del alivio fiscal",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWkJ3eTFQSFBjV3JXY2xkTE5WVnBMVzNTWTNmMHdyRmVTa3F0bFdmWW9ibkc1MzZPaWc3a0ZYV0IzNmpRRDRMcnpWVTF0UnczWUJCQUo5dG1IYTZveTAydkh0aWdRYUxSck9Dc1pia09oQjhtcmtCWmZ4b05YZXRJWE40bE5DT1piU3VZZ2lheE5rZVZXNUQ2Rg?oc=5",
-      "published_at": "2026-12-12T18:00:00+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Más allá del sol y la playa: el turismo como motor de la economía dominicana",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWQyTHBaRUlvUEZ0M3YxS0VRdk9JOTRaWXNkaEpGRzNLalhISEhnaEhJVDFMak9RTFdnRFYtNUhTalViS3VvYkI3QjhzZTI0bTI1SUN6NDA1Tm5QeVJnODl4LTBickdKM0l1djlfUkZrSHdEckVqMjFldzhhUzJmTFM4ZEoxUVBhOTRHRXBuRmdxQ3dRbGxkUjFXSzhFckxjZkNTeEJRNW8?oc=5",
-      "published_at": "2026-12-12T15:22:45+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Asociación de Mocanos recauda fondos para financiar actividades culturales de 2027",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWhwVVdXUGNFRGl0MmpiazFraGxfLXNRNDdPOXMwMkJKRy03SS1wWWQtcG95V2JsNnEzN3RpZmp0Y01mQzVSX3dzaVl3ZjNyaFMtNUJseG5ZOTZNZHpNNDFvZ0NXbXBuM0JLRWM5M0xad0ZTbFRxNW5HY0ZzWU1uajY5dVpTU2tTOGRnVkNHeEIwZzlmSWRpZnpvTFJFMUlpbnV0Q2p0aDJXWVp2LXloLWNwcmVjLVhiWE9tZURIcEJjMWF4?oc=5",
-      "published_at": "2026-12-12T14:00:27+00:00",
-      "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Rolando M. Guzmán presenta libro sobre política monetaria y desafíos de los bancos centrales",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM1QzQVhkaDY1Um5kWW1ZVlpUMnVZZzhVSjRmX2RUNEFtbmpfYVFwR2loR1V6eVl1ZGJjb0VNcmVYTlBYT2JyXzhUNGdZeFg4V2dYeXhEMXJ5eF9vWC1iVWNLczRMNDNvbTZSUkNZZnBYS25idXpNYkIyR1hfWDRiQlU3NnlPVFVnQ0x6dHlNMmd1MElObWRzUUlYUW9VbTBwVGFjcmVhMGpBdDlCM3p5Wk90Q19mLV94UURzRzhDSmEzZ3U1WjR1NnViX1pqcjVo0gHQAUFVX3lxTE4zVDNBWGRoNjVSbmRZbVlWWlQydVlnOFVKNGZfZFQ0QW1ual9hUXBHaWhHVXp5WXVkYmNvRU1yZVhOUFhPYnJfOFQ0Z1l4WDhXZ1h5eEQxcnl4X29YLWJVY0tzNEw0M29tNlJSQ1lmcFhLbmJ1ek1iQjJHWF9YNGJCVTc2eU9UVWdDTHp0eU0yZ3UwSU5tZHNRSVhRb1VtMHBUYWNyZWEwakF0OUIzenlaT3RDX2YtX3hRRHNHOENKYTNndTVaNHU2dWJfWmpyNWg?oc=5",
-      "published_at": "2026-12-12T12:00:42+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Exportaciones de mango dominicano enfrentan nuevos desafíos por restricciones fitosanitarias",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS0FoQnhIOU10OFZJN1U4VnJNdFppVEp2NEY1VEMydVZMRDlIVEhKcGtncFRzVGdOWk1xVXRRZURPYU1xclZpQkZuMS1uNnp3SmFWSFRIZXYxeU94ZUNZMlJEYzNaY2RlRTZoS1ZZZll2aEpLcUF4REdIWS1jNlVhVFdUWWdpM1E5aGFZWUp5XzEyU013U04xa1dQQWFKVWZTd1QyRVBkMmtRaGZ1bmFXSUREVDgwbnlzaWVnYjR6bVpMczZQajhfVTN3NFZ6TmpqeFHSAdIBQVVfeXFMTUtBaEJ4SDlNdDhWSTdVOFZyTXRaaVRKdjRGNVRDMnVWTEQ5SFRISnBrZ3BUc1RnTlpNcVV0UWVET2FNcXJWaUJGbjEtbjZ6d0phVkhUSGV2MXlPeGVDWTJSRGMzWmNkZUU2aEtWWWZZdmhKS3FBeERHSFktYzZVYVRXVFlnaTNROWhhWVlKeV8xMlNNd1NOMWtXUEFhSlVmU3dUMkVQZDJrUWhmdW5hV0lERFQ4MG55c2llZ2I0em1aTHM2UGo4X1UzdzRWek5qanhR?oc=5",
-      "published_at": "2026-12-12T08:00:05+00:00",
-      "topics": [
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "finance"
-      ]
-    },
-    {
-      "title": "La deuda que no aparece en la foto",
+      "title": "Festival Presidente deja huella en la economía dominicana con miles de empleos",
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12cWpXU1JtUEJ4dEp6NkNMaUliRkFyNllvaTRDSkNDUXI0a1psQ1IzVUxuWjh3dFVwakhiZ2g0WlFSNkRFVVdNWTRQbnM4OEpUbGVzTlpHZngyTjNBM3BPNXdOMHROajgxSUHSAW9BVV95cUxPUnJhNEJzNmtVQmI0dmVtSDFWR0JzMU5UczVSb2lDSHh5OHROLWVpM3pIOGJYVWI4cE01Skk3dWY4S0psY1Y4TFpQaEprNVBQcXN3ckdGenNrdENlVFRpVnBmOUo2Tnl1ZUlhVHBGYlk?oc=5",
-      "published_at": "2026-12-12T04:05:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFhveGJIZW9Uby1QMk1oODJnNlg1WXRiRFBKUF9QQlQ0ZHZpZjFaMmUtNF9VOWlUS1pDUllZM3JDNlFNWEhadi1yRklVb1pvQ18zX0oySE9IMFFkMVJibWc5UUNtSFFvbzFWOGllN29RMW1mdVpQcTdlSmxTcXkxZ3VjZktRT0YtZ3p2ckllUXpWN0JLaFpTT1ZHckpNa2VqSXdyY21fOFBJZ9IBrwFBVV95cUxQSHIzdGpicGFxdUJYLXNPUFZtRXF4aFhxQ2NBVlZXSVlDVE14TDRVamMtSVY4ZGJjN1B4cWhTY2lFZENET2pHak5EQW1URGtFcFdEU2lQdmtpZ2k5azNiM0FicjdhejVfdVNRcXA1YlZPREtaTzBsQjZsZkV1cHlTWDBuMGlzZFd3VXdQV1hSLW93dkJiTVU3TXhiOWJfbTlSeUpSUm9MZ2hRa0NhVlBZ?oc=5",
+      "published_at": "2026-12-13T12:00:07+00:00",
       "topics": [
-        "bcrd"
+        "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "bcrd"
+        "economy"
+      ]
+    },
+    {
+      "title": "Los impuestos a los más ricos ganan terreno en el mundo: ¿llegará el tema a República Dominicana?",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXptM2g1cHRHQmxVSDQ0T25JOG9qSXBvTmdnQnpqdVdBZFg4TXBTaUhXcmxWR1lKTnBTaDFmd2ZLM0tOOFhvTk5ST25vUXZ1ZUxIcF9IZEtDMTFwVzVRcUhDUVY5U2d5T1NPcTd3endFeWtpMmNMcFh6ZHkzdV9zellEaVVKaHppWTVLUDdkMHdHVjVPM29hdnYzYVRUblViUjRiaVFPdmp0VS1LY0xyYlNCUjJ5and2R2lqSG11MDhoQzdpN1l0VXpfTUsxMGtWcmdSVmljeGdZeDZIYjhyOQ?oc=5",
+      "published_at": "2026-12-13T10:00:09+00:00",
+      "topics": [
+        "dgii",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Más allá del ajuste fiscal: la necesidad de replantear la política fiscal",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHFrV1MwLUJlcGdiRV93aDIwaWtNWGNSTGVIQ2tHNVNVSWRfQU5ja1EtOWlLOWdwQklIaGlYejhodVh1QndqdjdERGNFQk54dmNmU2pYRktzODRUcmE5cFhSaFlYb3lDaVRBWEYxWTVmai13MlBDbmlDakxRSGp3TTYyQXNOQlRrOEE3Q1J6aGdRY0kzYVd0RnA0ONIBoAFBVV95cUxOTHg2TDUzSFNaRGpTMUZVMk8xTGVYeGZxTGlNTEN5Ykd4aFVsZkl0cjBMb0dlUVFEbURCSUlPSGp3V0ZGV3h4VDExUDhRa0tsVWlLb29yRjFoOWNUeWhKQ3dDUUpNSTJLUFFKWm1Pb1ZaVHhBYWZGNHItNC1IUlNBVTBibnZ3Q3pPcWVyYTJ4UU5LOEdQUTZoR1d1YjIzYnZR?oc=5",
+      "published_at": "2026-12-13T04:40:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
       ]
     },
     {
@@ -291,42 +229,6 @@
       "economist_match": "search",
       "searches": [
         "economist_andy"
-      ]
-    },
-    {
-      "title": "Una tasa de interés que pocos aceptan",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkc3QURTSG9acG9TQ1U3WEtwM0p1bE1KekRoeXVGUXc1XzEtUzZ6Ny1vX2VDcmNITHFYVnhJVVhYYm5vdFV4aVFuUFVHczlJT09iOHBGQ0cyQ0lhLWlLcVpWVzFsUGJwcmlOS0dSR3E0MWJYbE1jc1VHWkZSbXM1ZDVDcDNock5qWDNkcjgtbDVWQ1cxTklEVG9JekxhcTMzNTZndnlSNnA0TWRVWnNZeUdrVU5zdjlSTGlhVXdoRdIBxAFBVV95cUxONkdVR3ExVGRQQlZlVjYya2stVzRDd0sxMGpyb1lBcU1SSDNDdTZSUmd3X1hnM1hkcmJid0FCOHZPbFFqUjJlcHBCMW1EcWxYUjJwMzRoUE5STzFINkE5eDU4T1haMk1rVVdUdTBFR2tEU3Y0eGpmaE43LUFDSm5vNFpsUzZWMUlpMUFXb0VNdE5VNWVfazA3ZjJNSHpzdTR1TG9PWU5GYWRzSUtSX1ZpWllKT251LUtjS0Z4VXNwZUVzbm1y?oc=5",
-      "published_at": "2026-12-07T03:00:00+00:00",
-      "topics": [
-        "finance",
-        "opinion"
-      ],
-      "economists": [
-        "jaime"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_jaime"
-      ]
-    },
-    {
-      "title": "Juan Ariel Jiménez dice \"es una reforma fiscal\" el plan anticrisis del Gobierno",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakxkRURTZHhiT1FZRlVTRXVrSVM0RVB6Zm9zVkszcFlYUUNQNUhTQ2JHdlNuT3dkSlAxeGdCaVdkb1lWZWN0Mmk2cEU2cXpKREcwTmg1eXcwN0U2cE5Xc0E4UVVLT0dtc041YmlHTDV3bjBmeU5hVmxwTXRWTWtlY1JBNjZ0Rl9idEExck1sV2pCWHk1aHEwQ3FqNGlYS3RVaTZQNml4MNIBrAFBVV95cUxNSkxSaWxlQ0lDLVk5MzlrWFRpNkh6WWVHazc3NUQySzdNUXpkWENRUnpWY0Q2SExCYVdZY1YxS2lYcm9TbzdOVm83UlpNM0hEZGFYR2k2OE1ZS1JhNDBocE5GcjFnX05nQzJrMnNRTVRYdHFSUWFHWjNXTnFublIzenlNdDdnQ1dDTWdHQWpjd01JYzZMZVNjSVdacVVfOW03bTlYd2NkZ0FUdEhn?oc=5",
-      "published_at": "2026-12-06T16:19:00+00:00",
-      "topics": [
-        "dgii",
-        "opinion"
-      ],
-      "economists": [
-        "juan_ariel"
-      ],
-      "economist_match": "headline",
-      "searches": [
-        "economist_juan_ariel"
       ]
     }
   ],

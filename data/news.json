@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-13T02:05:00+00:00",
+  "checked_at": "2026-12-13T13:38:08+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,159 +14,140 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "centroamerica": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aprensa.com+OR+site%3Alaestrella.com.pa+OR+site%3Alaprensani.com%29++after%3A2026-12-12+before%3A2026-12-15&hl=es-419&gl=MX&ceid=MX%3Aes-419",
       "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 8
+      "count": 6
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 6
     }
   },
   "items": [
     {
-      "title": "Lyell Immunopharma Presents Updated Second-Line Ronde-Cel Clinical Data at ASH 2026 Demonstrating High Rates of Durable Complete Responses in Large B-Cell Lymphoma – Company Announcement - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGN6Mjd5WkNvTk1KMC1GWXNWS09ENG14aEV2Q3VPODRiZkZ1dE1sWDNrVHhOV3k0T0t2NVYtUDBpTk82OFZhM2c5VlVBdVdxeU8waG11NHhaRjNLWk1vXzNwY3VoOXVFSnJPTENrYVRwcl9ONThDSEt2SDdHVGFBNjQ3d05tVm9RT2NWNlFsbm9SeElfUGlv?oc=5",
-      "published_at": "2026-12-12T22:30:00+00:00",
+      "title": "Alerta por el fármaco sin receta más usado que podría dañar tu salud intestinal",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWtzX3BMb011dDBwSUpXcUJxX081LVZfYldPMW50d0dfNVFCXzFYQ3hNYm43SU9sbkdEampZT2V6VnVhSnZLTG1fd2l6ZXBaSHc2MWxHd2FidnVZQmpqVmRqQmdSb0VDY09jNWRibnJYRk5IQ3VHa1k4WUU1Um5kbm5KTjJWZG5BN01oV09uajhGUXpoM2FMSmtoUUUtS1N1UEFYbU5QSWw0b1RUNmpXNEY2YmxfME5OUmxnR3lHdw?oc=5",
+      "published_at": "2026-12-13T13:00:00+00:00",
       "regions": [
-        "europa"
+        "rd"
       ]
     },
     {
-      "title": "Dr. Simi peregrina a la Basílica de Guadalupe y redes reaccionan: “En todos lados menos en la farmacia”",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1ZVOWtucnlXZnZlT3BkMlVIOUhud0R6cTQ1TDBEWXMwTGdINzJwcEp1MUU1S2VCRkFuUWphY1FpWE9QRWFoa3V6dVZvRFpKR3dmTmlvOWFUejVXeFNRWldJY2RmTXgzZ3JNZktyblJyaEN5Y0gxNXJQV0ZtY2VVa0JWVGcxVHJuLUptWGw2d1BwY0dWUVHSAZYBQVVfeXFMTmxmZ2dhZWZGOFRraXpzVkFLclMyRjVWX3RKdmtfMlFzRU9SMkJKTUJSc056TURFeDBvTmtuZzhJX0VoRVNzcUZuMU1Udl9TRC1wWmhjNlhmU202NHB5cFl2aTlDOVQwT1hvaXYzLUh2TnlBT280OE9YZzNtM2tYZUxxSk11V05mNjY3amdFWWxOMjJ1VHB3?oc=5",
-      "published_at": "2026-12-12T19:25:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Disc Medicine Presents Updated Positive Phase 2 RALLY-MF Data of Selcodebart in Anemia of Myelofibrosis at 68th American Society of Hematology (ASH) Annual Meeting, Demonstrating Robust Hematologic Responses Across Patient Subgroups – Compa",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMzh4ckhJeGFDR1BfRFdQTzItdzVhcW83T2xvTU1DcXluZi1QUzRqcXhyWWxqNGRtdjRGLUd1SmRNZFhYRUxfVGZhS1o4SDl4bnBTYXk1SVFYVWRrLTdISGw0amFmc1F6Wmo1dFY5MXhOdHUteVQ3MTZjZTNZRmVoQ3M0RGVQSm1Wb1RzOVZtcXlPSXpNUWIw?oc=5",
-      "published_at": "2026-12-12T19:15:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "STAT@ASH: Medicine’s Bleeding Edge",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54S3EwRW13UWdOZmMzTlVVX2FQLUJ2cUV3eVdYMHNWV0ZxdjVzLXlPdFh3VmQ0a25mSkRoNUdTQWJFaTNtWTE1WUhSNzdjUlUyREN3TEY0bk9NcV9hcEV2SWx4WU9JcWc?oc=5",
-      "published_at": "2026-12-12T19:11:12+00:00",
+      "title": "A New Era Is Coming for Psychedelic Drugs",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkJfX2tvdXk0UlJVRWxQZUpiTV9qbW11VGRpSnR1NWtwXzV1aGZXX3NyTmhrRzFrTkJKVlRfc0hHTGYweU5TR0gwMFZVT3JaVDFyWGlrZU1Nc2V6bU5xTEVONzhBOHExU0ZZOU1xOVlqVHNXLUtsWXo2NC1kbWQtRlNtRGlLNlBMemJkQ3RjUUxLY0lzdHVQVUViTkphXzNXNldMZTJkNF9zVVhDVFhxX3JWZnJEYzFtTEE?oc=5",
+      "published_at": "2026-12-13T11:00:00+00:00",
       "regions": [
         "global",
         "usa"
       ]
     },
     {
-      "title": "Legend Biotech Announces New CARVYKTI® Data Reinforcing Durable Outcomes in Earlier-Line Multiple Myeloma and Informing Strategies to Optimize Patient Care – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ204SkJUWnZaT3JPVUF6Q2o2MzlxR0pQTnBOcHB6bXBZWDBQT21vbDJKeTB1ZDFHcUZ3OTZ1eHVySTZtSGdVQU9xZnV5a3UtWkdFSUVPM2JreG1vVzZDSDdzOU9mYVZFM2tuT202cGlwN1VyeDhSS3V0Y0NNeFBLSThiYUtxYXByMTMtNVJBMUl0YWpvRWxv?oc=5",
-      "published_at": "2026-12-12T19:00:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Rethinking Oncology Innovation: Genmab's Integrated R&D Model",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lBdDVNUzRtNVFBbmpnM1dXMFpULWtmS29ZRHA1dkhOdmxuNHJVNzBGYko3RHNnOGRrSHpqOVBQdkp5ZEFhdG44bFZVQ2MwQ21CZ1poTFBtaE83eENyckM0d2ZwaXBmSmtKSVdaYmp4NFpsMDkxZE5walVvMVNXemYyV2paVUFPNkhwbGZsSmFiUzdBSWxIRVd6cHF1UQ?oc=5",
-      "published_at": "2026-12-12T16:42:10+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Pediatras recomiendan nueva vacuna para bebés antes de que viajen, incluso dentro de EU",
-      "publisher": "Forbes México",
-      "publisher_url": "https://forbes.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3F6LW1vRnhFZ2txSTNXOHQ4QVRCYWZtRXk4NU0ySnJFSFBoQmszYnF4VEVwSFBJazE2SGxWZHZlYTVPSUJmcmZ5dFQ2bEY1dVNCaktGOGstMjJtRDVCc0NaQUV2RWgzMUl2Y284Q2x2TlRaZUJTWEd1N2NjYU1XMXowXzhDdFZodEstVWk3NlVnVVViWlo1NzFxSTJNR3ZqcmU2NDBxb3pWZExKbUE?oc=5",
-      "published_at": "2026-12-12T16:33:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "J&J blood cancer drug combo shrank cancer in all patients in small study",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5",
-      "published_at": "2026-12-12T13:36:09+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Mercado ilegal de medicamentos en México genera ventas por más de 38,500 millones de pesos al año",
-      "publisher": "El Economista",
-      "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZld2am5rcU9pVEQ5eHZuVVl5cVBYaUxkbkZnbklkcjlQazdoSmJpZllQaUJFblBGSVNBZVVvc1hacXRCLW5JcUhscWZtS0ZOXzBPXzhCY0xNQUZUeW5mNmVHVk9Gd2JaMjJKQVZtT01sSGExV2MyS3lBR3NwRFZkZWxkUjFyUkhMcEV6SGxibHAxTU5TTW1VRlFwVDFuV1hTMG9zREJORFZjMjFSN2Y1U1lhbnB5aGVPX3VHRTVWWGJEX0NXdmFsSjk1Q2VxcXpCVEHSAdcBQVVfeXFMUFpWMGl4a2NqMWFEY1l2ZXJGdlktWTNWaXRNekFLYTIxUTRVSkpEQ3ZNS1N2YjZWbngyanBrQTktRldzazRxMUwxdGh0WmVnaFoxSDduaE9PbVd4N2xsMFZZR0Y1ZFRRdEFPRjNEWDUtVEx4UzhaSDhLWEo4WDJYa2NBNVdUaG5CYzBHemdnREd4QnQ0c0pXNDlFS1VXSV83WUQwSXZWQ0VYeHpiOV80cmQxZjYzMG5WTExndkhhZFNjcnRFVHhvWW5wMFVuaHVhOWFQY3Z4anc?oc=5",
-      "published_at": "2026-12-12T12:02:17+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Herantis Pharma Oyj (HRTIS.HE) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsd0xlWUtTT1hyb054NzJOeVg0eEhKeDJrU3hyQ1BidWlxZWVrNTZSWDA5LU0xcjVGcWNpQ2haT3Q4QnZOX01UYWFmRnhHRl9nUExqa2l3b0FrcDR0X2djeWFQbWJEWGJfdW44Mk93?oc=5",
-      "published_at": "2026-12-12T11:47:26+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Volunteers sought in Weston for dementia hallucination drug trial",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PUE4yQm5LeElacC03MTJUVW9Ed3lSaC11dzZzM2lJcDVCZnJyUGREX3Z0eHo3c3Y0X1lHWEJzRGdpcjRGSUFOR3k2eVVyd1pFaThCSFJIV1lVY1U?oc=5",
-      "published_at": "2026-12-12T07:40:16+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Weight-loss drugs could trim £100m from UK festive food and drinks sales",
+      "title": "Weight-loss drug patients seek treatment for ‘Ozempic breast’",
       "publisher": "The Guardian",
       "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYzd1VnNSZ0QyRHNGdUNseVhTNHMzbWhKZFQzNW9qSnRwM0FGbEdkV3VYZzVGVS1Xcm1Cd3B1Si1aZGhoY3NUQlI0YmV1QmpXb2llWHdrdG1zcV82dEpHTndBX21QX3dxT1BhVHJFUXdCRE1nTmF6enF1UlVvVFY2a0VRcTVIclpfY1ZZYU1xZmFYQ0lKYWtYOVFHT1JmT2xlRWtF?oc=5",
-      "published_at": "2026-12-12T06:01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTGFrTUYzT3lJRFRyRzI2TE9vM3luNzBqTTVlWm5lNDVUckF4X0syNnRSajQ2Sks5bzJoSlVjeVZPRS0xQnBrY3dKX0JCYmJMRXBMcUVwaFVnRTRfamdCWHJRb0hBamgweUd3NVdaWTFwcWR3YTZMOFVJb29wdUhrWjdIbjJMbldsMjdNNk5MSTlTZlhaYUxVaEhFS1RyMjNHZC1aVTdGOXE?oc=5",
+      "published_at": "2026-12-13T10:00:00+00:00",
       "regions": [
         "europa",
         "global"
+      ]
+    },
+    {
+      "title": "Black Bird Biotech Inc",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54Y2stZDI4WTBGR0RXenpQVnRrMEdJUEpCcUNEb2llSGlSQlF5LWc0T2xOdjk5bjNJNnNWNnJRWmU5cXRfQ09DazhvWnU1MzdfN3FqbmZTUVFHQmlTNm40eVpRdGg5QQ?oc=5",
+      "published_at": "2026-12-13T09:25:54+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Charité oncologist reports major progress in bowel and pancreatic cancer therapy",
+      "publisher": "Euronews",
+      "publisher_url": "https://www.euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFhNa3hqbmt4dzlMeTlzUTlhcTU5YWpFLWlBMzhjYWNUcVhUblBSYmVNNHFrUzd3QzN1NE5mTjF3VEUzc1M0NFpINFZnSUVIZ0hsR3lncjZ1OE5aaE1pMUJFRUZDZzVHX0VJSHI3RkVaU2l4WmdYWkJlTjI2dUVxNDRVbW5IbENHTmEwSFBMTFdJTFhsRFJ0dXVYT0N2MFBlUUZyYWJvbVNucnlTUS1ZZDJUYTR6VEk?oc=5",
+      "published_at": "2026-12-13T07:06:25+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGpTaDZNRXFhZmhoSmJxWkxZMngtSHM3a3UtR19XQkZmNGZ6dENRV0ZLVF9WdnhkODRVaWhUZlBwLUpIdWVUMExWcHJzVV9jMk0zTXNoYVBMdlJjUHp6SGo4VU81NGpaZmpNQXlKVW5NWnhndHJqZFFfWXFnc0lvc1VtbHhDVGpQYjFEVk1EOXNMQ2ZqaHdtUGZuQ0FrdjJmZ3ZfTVk3dXpPMUVCSDRXbjh5YVFjLVBCbENRb212TGdScnVNLWVON2ptSG8?oc=5",
+      "published_at": "2026-12-13T06:05:08+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+      "publisher": "Financial Times",
+      "publisher_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQXBDME1nRWkwb2N3RE0ySGZFMFl3ZUgzNDVSVXlQUUN6N1hBUU1CZENRTU8wVlBCX2JYV2JxVjFlVTBHZEFYVHhMQkZCVWFkT2paQnNkSURJMDM3TWN4VXNqNzZ4YVFMNmpQUWRjUWFlMElnR3dMeWN0LVR6dl9PTFZwZy0?oc=5",
+      "published_at": "2026-12-13T05:12:17+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "‘La guerra se terminó’: Farmacias Guadalajara indemniza a tiktoker tras polémica por exhibidor de Ferrero",
+      "publisher": "El Financiero",
+      "publisher_url": "https://www.elfinanciero.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMHRjWlJvOXFmM2pvN01IODdLYk5SZVB1XzNRZ3F6UWNpeUI0X3RrYzd3QXpRak9SeGhVdzhXTHFSLVVWSEpZNWFSY3pjeVlCQ0piLWRsRnpvajhwY0M3VHNjNDFkbW5YNkZjYTlZNEVRMGNWakdUS05UcVJldlg3VDk1dlRuQkZ4LXdidXZib21Dd3UyU2JtMU5qdlZHYUJTaFdaTFFZUWNidGI1MTUyNkVwSHdWMDItaVNVajNoZld3ajlIRHZDcmhJSWtfbzFBZFRacGJRZWpCNHZiMW1sZC11ck5NMVJZeG9LbzN3?oc=5",
+      "published_at": "2026-12-13T04:22:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Verrica Pharmaceuticals Inc. (VRCA) Stock Price Today - The Wall Street Journal",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hMFRFQm02WmJwalJobE1EOW5ONXNwNlJVd1N4RTFZdHh2OVFNVGVOZnRvc01MMHM2TkdyT2xLR180NGx1MTR5elJtMDN6c05vZXc0UQ?oc=5",
+      "published_at": "2026-12-13T04:14:06+00:00",
+      "regions": [
+        "global"
+      ]
+    },
+    {
+      "title": "A 20-year-war on drugs continues to see Mexico bleed",
+      "publisher": "EL PAÍS English",
+      "publisher_url": "https://english.elpais.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXByY2VSSnIxaHFXR0N6cExxdzFTa1o3ZjVwX2RtYS1zZGdmVC0wQ2dsTGFFN3ltaVUwSmRvSldhT2dRMGx4eW5aMDNXUGlxVUgxdWhhUFY1VnhRUmU2SXlSV2FnaXZScm9XbGM2U3RGUGRVQS1sZFg5M0NHdWdOUmd2SWw2SC0tV1JiaTlLS2pmNEJTamVLSXJvamNHbEVRVGdybDdkemlxTkI1OGc?oc=5",
+      "published_at": "2026-12-13T04:00:00+00:00",
+      "regions": [
+        "europa"
       ]
     }
   ],
