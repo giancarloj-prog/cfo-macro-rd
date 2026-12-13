@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-12T14:57:20+00:00",
+  "checked_at": "2026-12-13T02:04:59+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "securities": {
       "ok": true,
@@ -48,12 +48,12 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_jaime": {
       "ok": true,
@@ -82,6 +82,66 @@
     }
   },
   "items": [
+    {
+      "title": "Menos nacimientos, mayor presión fiscal: el desafío de las pensiones en República Dominicana",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVgxakh1TW1hLTBVQ1RVaWFjQldLamdOemFkVkNIeW9LT3dtcG5GdEFHWTExejlkeGxRR2dONHdGWWpoak9SNklQeG4wNWNhRUZEaG5aVlE5ejJYOGY0Q3hxU1NWV2kzcXBuWEhCNHRxbDlEekJpdGd6ejZoRG1zRjliQmNQcHZCYVdqQW9ibmNSNTJHRllrVlpGTXU0c0I0enFrOWliYzZKTldjaE5pdVFFVEdvOFUyaUNiUFd4NHkwYXZiYTRBYnlUaVhwM03SAc8BQVVfeXFMTkFYMWpIdU1tYS0wVUNUVWlhY0JXS2pnTnphZFZDSHlvS093bXBuRnRBR1kxMXo5ZHhsUUdnTjR3RllqaGpPUjZJUHhuMDVjYUVGRGhuWlZROXoyWDhmNEN4cVNTVldpM3FwblhIQjR0cWw5RHpCaXRneno2aERtc0Y5YkJjUHB2QmFXakFvYm5jUjUyR0ZZa1ZaRk11NHNCNHpxazlpYmM2Sk5XY2hOaXVRRVRHbzhVMmlDYlBXeDR5MGF2YmE0QWJ5VGlYcDNN?oc=5",
+      "published_at": "2026-12-12T20:00:02+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "La deuda pública y los límites del alivio fiscal",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWkJ3eTFQSFBjV3JXY2xkTE5WVnBMVzNTWTNmMHdyRmVTa3F0bFdmWW9ibkc1MzZPaWc3a0ZYV0IzNmpRRDRMcnpWVTF0UnczWUJCQUo5dG1IYTZveTAydkh0aWdRYUxSck9Dc1pia09oQjhtcmtCWmZ4b05YZXRJWE40bE5DT1piU3VZZ2lheE5rZVZXNUQ2Rg?oc=5",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Más allá del sol y la playa: el turismo como motor de la economía dominicana",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWQyTHBaRUlvUEZ0M3YxS0VRdk9JOTRaWXNkaEpGRzNLalhISEhnaEhJVDFMak9RTFdnRFYtNUhTalViS3VvYkI3QjhzZTI0bTI1SUN6NDA1Tm5QeVJnODl4LTBickdKM0l1djlfUkZrSHdEckVqMjFldzhhUzJmTFM4ZEoxUVBhOTRHRXBuRmdxQ3dRbGxkUjFXSzhFckxjZkNTeEJRNW8?oc=5",
+      "published_at": "2026-12-12T15:22:45+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Asociación de Mocanos recauda fondos para financiar actividades culturales de 2027",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWhwVVdXUGNFRGl0MmpiazFraGxfLXNRNDdPOXMwMkJKRy03SS1wWWQtcG95V2JsNnEzN3RpZmp0Y01mQzVSX3dzaVl3ZjNyaFMtNUJseG5ZOTZNZHpNNDFvZ0NXbXBuM0JLRWM5M0xad0ZTbFRxNW5HY0ZzWU1uajY5dVpTU2tTOGRnVkNHeEIwZzlmSWRpZnpvTFJFMUlpbnV0Q2p0aDJXWVp2LXloLWNwcmVjLVhiWE9tZURIcEJjMWF4?oc=5",
+      "published_at": "2026-12-12T14:00:27+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
     {
       "title": "Rolando M. Guzmán presenta libro sobre política monetaria y desafíos de los bancos centrales",
       "publisher": "Acento",

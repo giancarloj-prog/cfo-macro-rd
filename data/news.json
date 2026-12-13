@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-12T14:57:21+00:00",
+  "checked_at": "2026-12-13T02:05:00+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,34 +24,95 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 8
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 5
     }
   },
   "items": [
+    {
+      "title": "Lyell Immunopharma Presents Updated Second-Line Ronde-Cel Clinical Data at ASH 2026 Demonstrating High Rates of Durable Complete Responses in Large B-Cell Lymphoma – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGN6Mjd5WkNvTk1KMC1GWXNWS09ENG14aEV2Q3VPODRiZkZ1dE1sWDNrVHhOV3k0T0t2NVYtUDBpTk82OFZhM2c5VlVBdVdxeU8waG11NHhaRjNLWk1vXzNwY3VoOXVFSnJPTENrYVRwcl9ONThDSEt2SDdHVGFBNjQ3d05tVm9RT2NWNlFsbm9SeElfUGlv?oc=5",
+      "published_at": "2026-12-12T22:30:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Dr. Simi peregrina a la Basílica de Guadalupe y redes reaccionan: “En todos lados menos en la farmacia”",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1ZVOWtucnlXZnZlT3BkMlVIOUhud0R6cTQ1TDBEWXMwTGdINzJwcEp1MUU1S2VCRkFuUWphY1FpWE9QRWFoa3V6dVZvRFpKR3dmTmlvOWFUejVXeFNRWldJY2RmTXgzZ3JNZktyblJyaEN5Y0gxNXJQV0ZtY2VVa0JWVGcxVHJuLUptWGw2d1BwY0dWUVHSAZYBQVVfeXFMTmxmZ2dhZWZGOFRraXpzVkFLclMyRjVWX3RKdmtfMlFzRU9SMkJKTUJSc056TURFeDBvTmtuZzhJX0VoRVNzcUZuMU1Udl9TRC1wWmhjNlhmU202NHB5cFl2aTlDOVQwT1hvaXYzLUh2TnlBT280OE9YZzNtM2tYZUxxSk11V05mNjY3amdFWWxOMjJ1VHB3?oc=5",
+      "published_at": "2026-12-12T19:25:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Disc Medicine Presents Updated Positive Phase 2 RALLY-MF Data of Selcodebart in Anemia of Myelofibrosis at 68th American Society of Hematology (ASH) Annual Meeting, Demonstrating Robust Hematologic Responses Across Patient Subgroups – Compa",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMzh4ckhJeGFDR1BfRFdQTzItdzVhcW83T2xvTU1DcXluZi1QUzRqcXhyWWxqNGRtdjRGLUd1SmRNZFhYRUxfVGZhS1o4SDl4bnBTYXk1SVFYVWRrLTdISGw0amFmc1F6Wmo1dFY5MXhOdHUteVQ3MTZjZTNZRmVoQ3M0RGVQSm1Wb1RzOVZtcXlPSXpNUWIw?oc=5",
+      "published_at": "2026-12-12T19:15:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "STAT@ASH: Medicine’s Bleeding Edge",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54S3EwRW13UWdOZmMzTlVVX2FQLUJ2cUV3eVdYMHNWV0ZxdjVzLXlPdFh3VmQ0a25mSkRoNUdTQWJFaTNtWTE1WUhSNzdjUlUyREN3TEY0bk9NcV9hcEV2SWx4WU9JcWc?oc=5",
+      "published_at": "2026-12-12T19:11:12+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Legend Biotech Announces New CARVYKTI® Data Reinforcing Durable Outcomes in Earlier-Line Multiple Myeloma and Informing Strategies to Optimize Patient Care – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ204SkJUWnZaT3JPVUF6Q2o2MzlxR0pQTnBOcHB6bXBZWDBQT21vbDJKeTB1ZDFHcUZ3OTZ1eHVySTZtSGdVQU9xZnV5a3UtWkdFSUVPM2JreG1vVzZDSDdzOU9mYVZFM2tuT202cGlwN1VyeDhSS3V0Y0NNeFBLSThiYUtxYXByMTMtNVJBMUl0YWpvRWxv?oc=5",
+      "published_at": "2026-12-12T19:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
     {
       "title": "Rethinking Oncology Innovation: Genmab's Integrated R&D Model",
       "publisher": "Fierce Pharma",
       "publisher_url": "https://www.fiercepharma.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lBdDVNUzRtNVFBbmpnM1dXMFpULWtmS29ZRHA1dkhOdmxuNHJVNzBGYko3RHNnOGRrSHpqOVBQdkp5ZEFhdG44bFZVQ2MwQ21CZ1poTFBtaE83eENyckM0d2ZwaXBmSmtKSVdaYmp4NFpsMDkxZE5walVvMVNXemYyV2paVUFPNkhwbGZsSmFiUzdBSWxIRVd6cHF1UQ?oc=5",
-      "published_at": "2026-12-12T13:37:40+00:00",
+      "published_at": "2026-12-12T16:42:10+00:00",
       "regions": [
         "global",
         "usa"
+      ]
+    },
+    {
+      "title": "Pediatras recomiendan nueva vacuna para bebés antes de que viajen, incluso dentro de EU",
+      "publisher": "Forbes México",
+      "publisher_url": "https://forbes.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX3F6LW1vRnhFZ2txSTNXOHQ4QVRCYWZtRXk4NU0ySnJFSFBoQmszYnF4VEVwSFBJazE2SGxWZHZlYTVPSUJmcmZ5dFQ2bEY1dVNCaktGOGstMjJtRDVCc0NaQUV2RWgzMUl2Y284Q2x2TlRaZUJTWEd1N2NjYU1XMXowXzhDdFZodEstVWk3NlVnVVViWlo1NzFxSTJNR3ZqcmU2NDBxb3pWZExKbUE?oc=5",
+      "published_at": "2026-12-12T16:33:00+00:00",
+      "regions": [
+        "mexico"
       ]
     },
     {
@@ -61,7 +122,9 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5",
       "published_at": "2026-12-12T13:36:09+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global",
+        "usa"
       ]
     },
     {
@@ -72,16 +135,6 @@
       "published_at": "2026-12-12T12:02:17+00:00",
       "regions": [
         "mexico"
-      ]
-    },
-    {
-      "title": "Opinion | How Should a (Carjacking, Drug-Dealing) Person Be?",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMW5STGNpRHdSdmd3VXJjc1UzQmdWQzlTR0FzdjZocTFaQkt5S3c4WGR5eHZBRERlXzY1dDc5ZGJfTldQQ2NoMHUtNkd4cVVDd2JjNHh3WUpZMW5odHVuOHZVZ2xSZWluN21WZExEN292b25PZklnVWd0ME5JS2J2OQ?oc=5",
-      "published_at": "2026-12-12T12:00:10+00:00",
-      "regions": [
-        "usa"
       ]
     },
     {
