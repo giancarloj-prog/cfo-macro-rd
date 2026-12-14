@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-14T01:58:50+00:00",
+  "checked_at": "2026-12-14T14:30:40+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "fiscal": {
       "ok": true,
@@ -33,12 +33,12 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,12 +48,12 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 4
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "economist_jaime": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "economist_jose_luis": {
       "ok": true,
@@ -83,11 +83,92 @@
   },
   "items": [
     {
-      "title": "Festival Presidente generó más de 5,000 empleos y dinamizó la economía",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWE5VeHIyZnFfTXRtYndEUDg0MThxNnAtZ3hVQkt5SXVBWC1rVU1VQ0c3NG16WXZyWkNCa0pLbXBRWkRsdERPWGdUUlpyalkyaVU4YlFkMzYwY0FySGZsZ3pFc3FxNFZoRHczUXFZRGF0RzNiN1JULVlEb2NZeEE1LWd5X2JuYzB4dHRkalFseWFDQlpIdk1XMk4wS2Zlc1E2ZnhZ?oc=5",
-      "published_at": "2026-12-13T22:21:27+00:00",
+      "title": "Contribuyentes están a tiempo de aprovechar la amnistía fiscal",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXJ5eWszcHhrNk9TVGI4ZVVPUVZRbWx1dVhidTdFaWstRDVTTzh5S1ZXbVk0STRaY19oUkFERUtadEJWZnkwNmttTmhNYm5Oc29DUGFKZzZGWjkxRHd3YWlGSFZuaTAwbUFqRU1nVFg3bElJQ05aMEMycFo3VTluR21HT01CNlBJcDRKRA?oc=5",
+      "published_at": "2026-12-14T04:01:00+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Banco Vimenca celebra desayuno en Santiago",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jd3cwLVZMdzh6Q3hscHRScmhHMTZpYmJJY0w4N3ZkamhOOG1aU1VGclBEQlhtMjBHTUNfd1JDMWhIc1Z6S1BaaG1PMXhXSWUyRGhESHM0SGFQT3c0TnFrUjRhejJxekpDN01ORmIyMkRaQQ?oc=5",
+      "published_at": "2026-12-14T04:01:00+00:00",
+      "topics": [
+        "finance",
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
+      ]
+    },
+    {
+      "title": "Una brújula para dilemas de la política monetaria dominicana",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZXBGQjk5R2Q4YnU2MlR5MkFyR2NNZXVnUERHcWNiWU5jTFlPRGRGdWFRMGRfMDAwOTd0UnRfc1puam9VZzhsQUNTY2pFcng5MHFQTnM2eVZRUFU3RUlYemMteXdweVNqNFRnQWl3TWdvWjB6OTFhVUJMYndzZUVXUjEzNUxhaTRUQmhkSlhaQdIBlAFBVV95cUxPYUhHYlA2Zl9VcEljeWJFUi1HZWhieFpiWU1WUkNKaGhQS3FBZDNqNGFGTFpBZGFuWGdtcFBkbHZFaHBqdlhTNElvODZSU29pS29QcFRVeDYxdS00TUMwNWFwTDFlYUl6M29RQmMyMllXdDVqWFhNYy1GYk9MdXVkSFcyWFdBWGd0aVRZSGpZOTZ6Z0l2?oc=5",
+      "published_at": "2026-12-14T04:00:00+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "La tasa de política monetaria",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zal9Ic0Z5Ukx0cWdEUUQ2MnAxc1BxUVZyb1RSbUp1azV6NTJmQ1lkcW9uTTBfZ25mUHhTOHpUOXFjSllCalJCaURQYXI5NlI0UjlRcFZEYlhiY3hvZ3RteW9DRmd6aER1ajFEcDBvaHjSAXZBVV95cUxOZ181VTVPeWlqYTdYUXlFQnd2YVZXSHI3UElRdWx5LXRDMjlNS3FJRnZiT01RcVpGbFhHVlFRYy13Tm9kSjRXQWZQYmNzVllJeHVBc0xsTURIdmxkenJrdDRFSWFla1YtSzRFVUtlUTBndjJqT09n?oc=5",
+      "published_at": "2026-12-14T04:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "BCRD informa las remesas suman US$11,613.3 MM",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGc4QUxGWWRTUWh6LS1vX1duUVFoendDc05GMldrTEJhc1NfZFZfU2VXRS1mVHpmV1A1ODZmdmZyMzBPenlkRXpkdFNpUVE3d2xNalBHdmtGbTNWMGxOU2tZNXNYcDZuVFdWUUhiRFc2bGIxTVpIS0pkaWliZmtlWnp6Z2FtQUk1dW5EbVR2c0tYUQ?oc=5",
+      "published_at": "2026-12-14T04:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Remesas aceleran crecimiento y superan US$11,600 MM",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVW1vc3FWMzBwWERQRjVuYzBreVNGeDJIVExfV2w5am1sQnNJMmJ2ZTNHWFBWNjVWaVdzdzBiZm4yc2x6UkRvNkYtVHl1dDFLdFVBMHhmWXNtNGtvVlQ5UERKX056UUg4SldvaUIyVG5zel9pMW1qdFNKYkhJMVh6dWo4bjZRQVJyZVdmMFJZLUF3Ymlv0gGaAUFVX3lxTE1WMlNYUExDWVZNbkZzRnRwMjRpRXB3eThKdmtXMVljdU9MdFRSVWxXSjJON1pzUU1hLVcxeFI0MkVCd1B0RXQzZHJEaS1JRWdRTHVNXzZ1eVBoSDBwQ01QT3YwcHZsR0wycWxGcVZJamZMNnB1NHAyWUk0bXctM09fcW40aFlmSmhPMXBjdFhvLW9RSFhLVEJJM3c?oc=5",
+      "published_at": "2026-12-14T04:00:00+00:00",
       "topics": [
         "economy"
       ],
@@ -98,10 +179,42 @@
       ]
     },
     {
+      "title": "Instituciones financieras refuerzan alianza",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnhDd2NqNWNGN1VFLUJvbWxGRnc1Skp4RERtTDd4RDJGZGI4UTZ3a19FOHE2VEppTHJmVi1QSmVnQ0ZwUlZabFF0X3RRNGN4SnJ3YTVleENTVFVqaU1UcmRiRzIxM254WjJDM0NEeDlNOVl4N1Q1WFJzMGt5NGNocC05WVpCcVoxenBrTW9pWnU?oc=5",
+      "published_at": "2026-12-14T04:00:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Las EDEs en su telaraña",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uUGZYd1NRLUNQdHdhMkNMVFA4SlljX1dPVFVnTTNCOVpha2djdjZ1MW9jUHIwM25Lei1DMXVnbjFRSnFMSXRJWHNTQTg3WDN0RmdFY0pQV2w1TDNBWVYyM2FOR0wyWlhMeHdaY2pHUENIcWdOZkF3?oc=5",
+      "published_at": "2026-12-14T04:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
       "title": "Gonzalo, Domínguez Brito y Francisco Javier se reúnen con Danilo Medina en ambiente fraterno",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1BKNUNrNS1ibzY0cHB4NWVtenpISVQ3ejV1Z2YwazZkaE5KWFdBRmFyNnNJdzlwNEdBRmNwcGhPQU9tYjNlQ19GeDlJdXRpMkxsa1VkbE5QcVVlQkpfcEZGRlgtQmF0ck4tcDNaeVd6ZkpnY3lFRm5WWVo5ak9XWlZsM0xfbWVmUmwxMmJXWjl4S3I0YTNrd3Y2a3RDSDNhVHpEOGNORURBaWN3Y1ZJLXVuRXVnNXlaTHlRbU1md2wxU1XSAcgBQVVfeXFMT3cxY2JyYjlIVDRLSzNpRmJRWS1KQUpRZGVKaUV3YXhDckk5ZGRlWkZjSWpJYUFFZW1GS1JrblVWdzRCWTFOT1BHNmUtYVAzaU9EY0hmOXktMEpfV0FzUzE4STl3aVFzMjIwbFBYaHVESUp6Qll2cDNpWkFzN3hGMXJJMDJNYXpWUTlWT2o0M3piOGNVcjN1MFB5NFBVT3dMLUVER0xrQjk4eEVXdmVyRVJsMmNpdE01d2g4cmROTWxkV3lFU2JOUXU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1BKNUNrNS1ibzY0cHB4NWVtenpISVQ3ejV1Z2YwazZkaE5KWFdBRmFyNnNJdzlwNEdBRmNwcGhPQU9tYjNlQ19GeDlJdXRpMkxsa1VkbE5QcVVlQkpfcEZGRlgtQmF0ck4tcDNaeVd6ZkpnY3lFRm5WWVo5ak9XWlZsM0xfbWVmUmwxMmJXWjl4S3I0YTNrd3Y2a3RDSDNhVHpEOGNORURBaWN3Y1ZJLXVuRXVnNXlaTHlRbU1md2wxU1U?oc=5",
       "published_at": "2026-12-13T20:43:00+00:00",
       "topics": [
         "opinion"
@@ -112,136 +225,6 @@
       "economist_match": "search",
       "searches": [
         "economist_juan_ariel"
-      ]
-    },
-    {
-      "title": "Salarios en empresas formales aumentaron 6.7 % en 2026, pero persiste brecha entre hombres y mujeres",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZy1tVzkybFAtMl9MaDYwVGs3OXlyN2pWanh3R1ZBWVpZTDFvUU9KMjhQNzRyUmFJb3BmLWpTT2FBRW00VDcxUHdURHJscnBMemh2VFRxR1E0WU5ROXVLdlFGWTVQMWlVUWlZd29fdzl3TWExc3ZyMW16THVWQmJfb1lhYzF4OHdpV180dzVQaS1QZGlvbEJZaWdvYnNDLXlwdXNtWTItcy1sM2RFb3ltZUQxN0VhRFlsNmJ3RUFEVDhOV1I5LUJBSmsyTWJwTGVXSG1aSGE5VnnSAdgBQVVfeXFMTmctbVc5MmxQLTJfTGg2MFRrNzl5cjdqVmp4d0dWQVlaWUwxb1FPSjI4UDc0clJhSW9wZi1qU09hQUVtNFQ3MVB3VERybHJwTHpodlRUcUdRNFlOUTl1S3ZRRlk1UDFpVVFpWXdvX3c5d01hMXN2cjFtekx1VkJiX29ZYWMxeDh3aVdfNHc1UGktUGRpb2xCWWlnb2JzQy15cHVzbVkyLXMtbDNkRW95bWVEMTdFYURZbDZid0VBRFQ4TldSOS1CQUprMk1icExlV0htWkhhOVZ5?oc=5",
-      "published_at": "2026-12-13T16:00:04+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Empresas en República Dominicana aumentan 5 % y empleo formal crece 4.1 % en tercer trimestre de 2026",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzdMa1dIbHdNOVdFQWhFbVE0dVQxR2NtVnN5dzVMM04xRzJhWGNncjNvS2NmdWZsZTg1YlJrS0FSUnA0SVdoZnFXS09SZVc5VVNUYk5scDNVNkFvZThKenlxampqVm5LTTVPMzREMkVHMGxWa3pCWWU3V0ZTZDhWcENNbVUwZUg2WkFNNm5vZmFidXZZcUJ4ckQyUnJhUkNjN3c4THRZQlh2VVFtQUxoSktiSVBVaDJjWl9n?oc=5",
-      "published_at": "2026-12-13T15:34:10+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Remesas superan los US$11,600 MM en 11 meses y crecen 7.9 % en RD, según Banco Central",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFppcmltVzZFQTRFV3Z5SjRsTEM5LWMwN3c4anp3bjhhcXlxcS1IOThUZmFrcW1zdzVLODVWUlJaWG0yU0VUMVZxd0lRQzZ0b3FscDE3Nml3SWRDSEZ2WGQ4UDRqZWMwc2J0VVlDcG9nZm1pZk5adVozQlNiNmdXU3lCbmtmdllBUnhWSjZ5SnlmMDhYSmJlTWdxQ3NDVWVFclc1bkY4QWRyQ21uV01Yeg?oc=5",
-      "published_at": "2026-12-13T14:08:14+00:00",
-      "topics": [
-        "bcrd",
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "Remesas alcanzan los US$ 11,613.3 millones en 11 meses de 2026",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPckVSSm5NTVlmVVR6WnNIVUgyd1h0SWpRQWlwU3RfWGlxczZ4S24yT0JEbzBZY2RWc0g5ZEU5elVnT1hhSUJaRlZtVGhwQk1qTW9PcWR0OEN6OGJnNWk3YUt3ekdxbDdJVjhGSFVCNzkyMllxeHBCRkRrNWtoTnpuZGhCU21VeDY2aXowYVAzeGx5QXNqN01ob0xZUjFBVUVNSFlja1VQQdIBpwFBVV95cUxPckVSSm5NTVlmVVR6WnNIVUgyd1h0SWpRQWlwU3RfWGlxczZ4S24yT0JEbzBZY2RWc0g5ZEU5elVnT1hhSUJaRlZtVGhwQk1qTW9PcWR0OEN6OGJnNWk3YUt3ekdxbDdJVjhGSFVCNzkyMllxeHBCRkRrNWtoTnpuZGhCU21VeDY2aXowYVAzeGx5QXNqN01ob0xZUjFBVUVNSFlja1VQQQ?oc=5",
-      "published_at": "2026-12-13T14:00:32+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "República Dominicana cerraría el año con ingresos por remesas superiores a US$12,600 millones",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEwyVWdkLWpwRjlZem1TYlJGVElZTV82aHptTzlqVmxBalpTSFE5c3FPREdNSUlBTnc4dDBJZjJqcFN2dmgydkFGYW1JejdhS3VtOHQ2VVd6VXRZdU5jYUVaOWFYSEp6b0hGMXdZbUNablFNMG91ZmpUcVNvZk9wdFN4V1FybW4zTHdQaVZQQ2NXU0sxNjVic3N3MWM2ckxkbUhVbHZwd2tCdjhKeEFOQnpn0gG3AUFVX3lxTE5HazFMMzNySU9oUHQ4QjRoNDBrNGtHLVRYamgzemgwQ1FQY0FURFJ1YzAxMGhZa0thTzQ3UFgzWDdwZGt2YUJmc0luS2lqN1pHZ3NOSnhhdWt4Q0ZrQVQ0RXA5X3Nub0VwRXBKWXdNZXg0bnpjOTg1c3lXcHFic19oWnJ2MVljSk5XTGw1Tl9HQ0V3YTh4Q2ZSb2J1ckhMQVkxVFpDWDNvTUFWcEdLMHJkbzBNZXMyVQ?oc=5",
-      "published_at": "2026-12-13T14:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "Festival Presidente deja huella en la economía dominicana con miles de empleos",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFhveGJIZW9Uby1QMk1oODJnNlg1WXRiRFBKUF9QQlQ0ZHZpZjFaMmUtNF9VOWlUS1pDUllZM3JDNlFNWEhadi1yRklVb1pvQ18zX0oySE9IMFFkMVJibWc5UUNtSFFvbzFWOGllN29RMW1mdVpQcTdlSmxTcXkxZ3VjZktRT0YtZ3p2ckllUXpWN0JLaFpTT1ZHckpNa2VqSXdyY21fOFBJZ9IBrwFBVV95cUxQSHIzdGpicGFxdUJYLXNPUFZtRXF4aFhxQ2NBVlZXSVlDVE14TDRVamMtSVY4ZGJjN1B4cWhTY2lFZENET2pHak5EQW1URGtFcFdEU2lQdmtpZ2k5azNiM0FicjdhejVfdVNRcXA1YlZPREtaTzBsQjZsZkV1cHlTWDBuMGlzZFd3VXdQV1hSLW93dkJiTVU3TXhiOWJfbTlSeUpSUm9MZ2hRa0NhVlBZ?oc=5",
-      "published_at": "2026-12-13T12:00:07+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Los impuestos a los más ricos ganan terreno en el mundo: ¿llegará el tema a República Dominicana?",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXptM2g1cHRHQmxVSDQ0T25JOG9qSXBvTmdnQnpqdVdBZFg4TXBTaUhXcmxWR1lKTnBTaDFmd2ZLM0tOOFhvTk5ST25vUXZ1ZUxIcF9IZEtDMTFwVzVRcUhDUVY5U2d5T1NPcTd3endFeWtpMmNMcFh6ZHkzdV9zellEaVVKaHppWTVLUDdkMHdHVjVPM29hdnYzYVRUblViUjRiaVFPdmp0VS1LY0xyYlNCUjJ5and2R2lqSG11MDhoQzdpN1l0VXpfTUsxMGtWcmdSVmljeGdZeDZIYjhyOdIB4AFBVV95cUxQbXptM2g1cHRHQmxVSDQ0T25JOG9qSXBvTmdnQnpqdVdBZFg4TXBTaUhXcmxWR1lKTnBTaDFmd2ZLM0tOOFhvTk5ST25vUXZ1ZUxIcF9IZEtDMTFwVzVRcUhDUVY5U2d5T1NPcTd3endFeWtpMmNMcFh6ZHkzdV9zellEaVVKaHppWTVLUDdkMHdHVjVPM29hdnYzYVRUblViUjRiaVFPdmp0VS1LY0xyYlNCUjJ5and2R2lqSG11MDhoQzdpN1l0VXpfTUsxMGtWcmdSVmljeGdZeDZIYjhyOQ?oc=5",
-      "published_at": "2026-12-13T10:00:09+00:00",
-      "topics": [
-        "dgii",
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "finance"
-      ]
-    },
-    {
-      "title": "Más allá del ajuste fiscal: la necesidad de replantear la política fiscal",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHFrV1MwLUJlcGdiRV93aDIwaWtNWGNSTGVIQ2tHNVNVSWRfQU5ja1EtOWlLOWdwQklIaGlYejhodVh1QndqdjdERGNFQk54dmNmU2pYRktzODRUcmE5cFhSaFlYb3lDaVRBWEYxWTVmai13MlBDbmlDakxRSGp3TTYyQXNOQlRrOEE3Q1J6aGdRY0kzYVd0RnA0ONIBoAFBVV95cUxOTHg2TDUzSFNaRGpTMUZVMk8xTGVYeGZxTGlNTEN5Ykd4aFVsZkl0cjBMb0dlUVFEbURCSUlPSGp3V0ZGV3h4VDExUDhRa0tsVWlLb29yRjFoOWNUeWhKQ3dDUUpNSTJLUFFKWm1Pb1ZaVHhBYWZGNHItNC1IUlNBVTBibnZ3Q3pPcWVyYTJ4UU5LOEdQUTZoR1d1YjIzYnZR?oc=5",
-      "published_at": "2026-12-13T04:40:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
       ]
     },
     {
@@ -337,23 +320,6 @@
       "publisher_url": "https://eldia.com.do",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NWmE5Q1U4OW1BZ0hpTmk3Vnd1MlhHR3lkOTV6ODhGQ1UxUENCNVJ2ZDVEY3gwWmhRRFl0X3BnSjUyYzdQQVVWYXo2WG9CRGZzLUZiYi1n?oc=5",
       "published_at": "2026-12-08T04:01:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
-      ]
-    },
-    {
-      "title": "Las micro superpoderosas",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DN1hTblFTTHNIbU5NOVRYVFBYQk9PMG5IN1BZeEdXVERXWHE5N0pBXzE1RHo0b2gycDRjMmhWSjgxQzNhcjI4TWxzUUIyUlFTeEZJel9NdTFZbjZ0S05kMGpXMEdZWmxPeUpzSzlGdkMyZG9ndTA4SQ?oc=5",
-      "published_at": "2026-12-07T04:00:00+00:00",
       "topics": [
         "opinion"
       ],

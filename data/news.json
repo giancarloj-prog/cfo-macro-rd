@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-14T01:58:51+00:00",
+  "checked_at": "2026-12-14T14:30:41+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,7 +14,7 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "centroamerica": {
       "ok": true,
@@ -24,169 +24,251 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 9
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 9
+      "count": 12
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 10
     }
   },
   "items": [
     {
-      "title": "El cuerpo no olvida: estrategias para mantener el peso tras dejar los fármacos GLP‑1",
-      "publisher": "El Economista",
-      "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaWNmY2hHdkFrSmFXa01UMmM3UzAyLW02OTUzcHJUYjA3TjRXOHZSRVVMdUZGNzFVREt4Z2JLX0NmTERyNGJ3elIyeFdWUE5PY3JTWTNlRWRBRFcyVm8xc2NiN0xOZjRBc0kzY2pPMjhZbzE1ZU9ab21oZklsYWFxRVhYQUpDVVBpVHNSeGlVbm1NdFhQelpjTVR3SzJjSllSLUtGOHBDbmlucFM1NjAzWjktY1B0N3FnSXBVUmpYQWY?oc=5",
-      "published_at": "2026-12-13T22:56:38+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Arranca Campaña de Vacunación contra VPH en Guanajuato; suman más de 2 mil dosis aplicadas en 2026",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaU5SUHd4dEZzOFlVVzUxbDZiMFVXbUZ6RmFhQkRvaDJIeXJEVFpUdTJEZEo0RlZIQjF0SGFjMVEwcnIxVm0zSjJuOVFiUHAxQl84VlEtMXpBeDNBMkdiWnZtalQ4TXo5WUVSTzNUaFBNNEY2LWFxZVdwZGRtRzhmM01pcE82M2UyMi1GeHg0SnVQbGPSAZMBQVVfeXFMT1ZzaWNTWkhYVDRjTWxNc0FEVHdpVklnNEFkbl9YTDgzeHN0c3RvbVFMMF85bTliS0FyS3MydGxocE1pb3QyX1RZa0drMXdlT1drOUFJYUpsaEg1dmtoYzhpdnFJYnc1OS1qUlFKMVBFVEZfT3dKVkxqSUhhOU5Tc1NaLXBaTHZEdVZMb3did1ZfZ0Rn?oc=5",
-      "published_at": "2026-12-13T20:21:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Researchers identify potential way to tackle cancer drug resistance",
-      "publisher": "Euronews",
-      "publisher_url": "https://www.euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHdlVVdtbVI2YVN6djdJOU15RXp0ajdKU3lackk3VEx6T1pXTFpJT3ZXWjhuUjN1U1BSNFpVMVZsR0lFQW9iU1JOUDAzNGVTeXY5dVB4c1F6RzJHSW83ODdIMFVDMngtM0NoNlR5LUxtVlkwWndyOTl5RkV1TU5xUkxUckR0MVRDM1NwbXZMcGI3cmQwS2ZSWmJIRlZiYUtYWUhLbk1YN05OdjZ5WjFoc25RYWpqT0lmSVk1SnVoYnJVZ1M2?oc=5",
-      "published_at": "2026-12-13T16:48:44+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Pledges to change rape investigations and support due to 'industrial' drug-assisted abuse",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wV3J2UUZ0MlRNOTVlV2w3dXhDV1ZHa0kxSWpJWjlPVUx2RlppT2wxOEUzbWFKVmxfRVJvcVljZ2l3SXBNdDBta0hhMklWNDBlWkNtRG4xQTJ1REE?oc=5",
-      "published_at": "2026-12-13T15:47:28+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Alerta por el fármaco sin receta más usado que podría dañar tu salud intestinal",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWtzX3BMb011dDBwSUpXcUJxX081LVZfYldPMW50d0dfNVFCXzFYQ3hNYm43SU9sbkdEampZT2V6VnVhSnZLTG1fd2l6ZXBaSHc2MWxHd2FidnVZQmpqVmRqQmdSb0VDY09jNWRibnJYRk5IQ3VHa1k4WUU1Um5kbm5KTjJWZG5BN01oV09uajhGUXpoM2FMSmtoUUUtS1N1UEFYbU5QSWw0b1RUNmpXNEY2YmxfME5OUmxnR3lHdw?oc=5",
-      "published_at": "2026-12-13T13:00:00+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "Solara Active Pharma Sciences Ltd (SOLA.NS) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VSnJ1WkZFRE94THk1cXVlRGRMb3luZllTbUFUOTFpUjF3T0E2ZzlWN3hSTVRLNU8zTUF1bGJkYTdBOEE4M0NNVUF4d0VhWHRadVo2N3hwZHJMRV9yTDZ3d0hYSkFqaVNUVER6Xw?oc=5",
-      "published_at": "2026-12-13T11:57:27+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "A New Era Is Coming for Psychedelic Drugs",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkJfX2tvdXk0UlJVRWxQZUpiTV9qbW11VGRpSnR1NWtwXzV1aGZXX3NyTmhrRzFrTkJKVlRfc0hHTGYweU5TR0gwMFZVT3JaVDFyWGlrZU1Nc2V6bU5xTEVONzhBOHExU0ZZOU1xOVlqVHNXLUtsWXo2NC1kbWQtRlNtRGlLNlBMemJkQ3RjUUxLY0lzdHVQVUViTkphXzNXNldMZTJkNF9zVVhDVFhxX3JWZnJEYzFtTEE?oc=5",
-      "published_at": "2026-12-13T11:00:00+00:00",
+      "title": "Rethinking Oncology Innovation: Genmab's Integrated R&D Model",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lBdDVNUzRtNVFBbmpnM1dXMFpULWtmS29ZRHA1dkhOdmxuNHJVNzBGYko3RHNnOGRrSHpqOVBQdkp5ZEFhdG44bFZVQ2MwQ21CZ1poTFBtaE83eENyckM0d2ZwaXBmSmtKSVdaYmp4NFpsMDkxZE5walVvMVNXemYyV2paVUFPNkhwbGZsSmFiUzdBSWxIRVd6cHF1UQ?oc=5",
+      "published_at": "2026-12-14T13:52:07+00:00",
       "regions": [
         "global",
         "usa"
       ]
     },
     {
-      "title": "Weight-loss drug patients seek treatment for ‘Ozempic breast’",
+      "title": "Humberside Police arrest drug driving suspect twice in one day",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TaEFpd2p4d1l5Wi1kRDFkWlRITU1hakswRTZpYzFqTnl2YzVlTzlJeDVRbmlBMVlYalVUbVU0czl4VHNLX3poZXRyNHFmNjhOUFFIdWV3NXpEczBaUUE?oc=5",
+      "published_at": "2026-12-14T13:35:36+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Hiring the right biotech CMO: Why company stage matters more than a resume",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXZEN3AwVGozUUFZcm94Wjh1bzJfT0tjSjFsXzMwV0t5Ry1kamE4RVdaWDRpZ25DQU9BaW1wLTNBcXQ3djVSQTBEZ0dJSy1HWXdhRjQ2RDhNMF83VEFZSkM1aERJVFdsUkxrRExBT3NpN1BUUjhHek9iRTJGZ1RRUHI1OWtud080OERUYlN0NDNTTUFW?oc=5",
+      "published_at": "2026-12-14T13:32:25+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Bristol Myers' next blockbuster hopes dented by stroke drug trial failure",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbl9xN2ZwUVlJVnl3Z0FiMGtHYkMteTRXeVVaVnBYWmhQYkwxeDRWd1gyUllXZTNnYW4yTmVER2k5d01RVTBvd2hkSFNEOVhGSlJfbmxsMnE1U1pKdk5wckw3c3d3ZDB4QXRZaGNmVzhUb0VMM2t4QWttZFYzY01ZX0Y4QU9JZklZRFBiaHhhUmZ6T1BKNnB2VlRYVGsyMEpaX1ZuaTRCX3hBckhCaDVoTmJPcGhPMEFWSkRxWFNZTHpaT2lCMkNyNkQ2bFJ4dw?oc=5",
+      "published_at": "2026-12-14T13:32:13+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Europe rebuffs Merck KGaA's rare disease drug amid slate of approval endorsements",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMFVuc29YOUk4UGtXOExyYW15SUhidEFQeTBZTDRpY2Zrd21mSndPaVJmUFZLbE4wMnNKeVdraENqaGhZaFFXZjZhTVU2U1pHUW52azhlYTdWNHFNbGxISy0yb3hpOV8wM1ROOFVxTE5hTENobzdkdjh1Nzc3OEotUVpOSWY1UmVVRER2d0JlVGZMYWtyOFdMVTY2VXVXN250WGROMTM0M0pyazhVaXRGTXl1ZmlSdkFNYjVLaW1hRQ?oc=5",
+      "published_at": "2026-12-14T13:23:06+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Making precision medicine work for every patient",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX3V0NWZ6YU96NlJCeDFYZjZVM0VBeEFGWXpocUF2QXVaMWZDS1lDRW80QkdHMERNTHlsSUJGTExuWnJWWDA0djhHUXFBQW9EbGM5RUR5TDVqMkVkYVd6U3N2Q1otamI1c2RvMGlLVDM4cHQ5ZVJ1SDVmSzFVNEJ6S0RoTWhWVTJvejMw?oc=5",
+      "published_at": "2026-12-14T13:00:00+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONkVFUjhKQjZwRWhvQ1hZaU5Bam5nSXBzVTR6b3NCQVB4STduSGZYMFNreDlGZ3FpTTItWnBSZTJlcXJHcllGaWxJRlVWVDM3ZTEyeDJkY1VPWHR3ZzJILUhaUHRwRS1GaXZ4U0VpMUpXRWd3NWZvODRMZ3Zob0JyNjJR?oc=5",
+      "published_at": "2026-12-14T12:55:56+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHY4U1l3dmFEdWlIZTlremhmZ3VxQzlUWnlId0NYT2s2NmxsUWh1dVNaR1VXMVdoUzgzZlNnclViLVFTQXFhTkd4Y1hGcVFlUHk0Ty1nWnNMNnZybWJHYUNrTWJPQ2RVTHV1T21zX25fckNnN0pnZjhYVlh2OUpXa0N6RF90ZG1OWjgtZkV4N1RqcDFh?oc=5",
+      "published_at": "2026-12-14T12:36:00+00:00",
+      "regions": [
+        "global"
+      ]
+    },
+    {
+      "title": "EyePoint's eye drug trials to proceed unchanged after safety review",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFN6VzhqQjVsSE5SUTdkTHFSakxZVVlaZnpPNkRpSHZtZDYxeUpDaVItemQ2elh2UF9mQXlTOVpwNElac05OVEhCU2FLSDBhS3dSZUIzWmpicWVnVzNGS1F0Y0E4MURVWndrNDNLMFhyTW5Nb1YxbEg5aWw4Y2c0Z2FJcWJCV2VXQ2pqMmV6NDFEMWNYUHp4MEF0QThZVzgzSElTZjhnbHRMN0x2c21zOXFHS3JONTQ?oc=5",
+      "published_at": "2026-12-14T12:26:01+00:00",
+      "regions": [
+        "europa",
+        "usa"
+      ]
+    },
+    {
+      "title": "Joanne Young says drug-rape campaign by husband and men ‘could happen to anyone’",
       "publisher": "The Guardian",
       "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTGFrTUYzT3lJRFRyRzI2TE9vM3luNzBqTTVlWm5lNDVUckF4X0syNnRSajQ2Sks5bzJoSlVjeVZPRS0xQnBrY3dKX0JCYmJMRXBMcUVwaFVnRTRfamdCWHJRb0hBamgweUd3NVdaWTFwcWR3YTZMOFVJb29wdUhrWjdIbjJMbldsMjdNNk5MSTlTZlhaYUxVaEhFS1RyMjNHZC1aVTdGOXE?oc=5",
-      "published_at": "2026-12-13T10:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeFFSQnRNMTZxUVpqUHI0UGlHc0dzN1VQeFFwbFNjOU1UaUVIZzRGdG9kWktnajlncTFiVm9vUWgxTndlQ1JuWXFrZi1NdjRwN25lU0hjQ0FYNUFBdjB5MlVVWnBKRFdPXzRWaElPVE9UT0tGclFueVpWUkZfSm5OWk5PZldZYTN1ajY2VDZ3?oc=5",
+      "published_at": "2026-12-14T12:08:00+00:00",
       "regions": [
         "europa",
         "global"
       ]
     },
     {
-      "title": "Black Bird Biotech Inc",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54Y2stZDI4WTBGR0RXenpQVnRrMEdJUEpCcUNEb2llSGlSQlF5LWc0T2xOdjk5bjNJNnNWNnJRWmU5cXRfQ09DazhvWnU1MzdfN3FqbmZTUVFHQmlTNm40eVpRdGg5QQ?oc=5",
-      "published_at": "2026-12-13T09:25:54+00:00",
+      "title": "Clinical Trials Round-Up: September/October 2026",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15VDRibUNienBvR1ZNZzFDenJwOThHc3pCU0ZCcWhHVEhYVXd3WEphcE1zOXFtQklqV1l1NFpCR2RjMzJuVDZVOGxNRHF5R2gtRlgyZmhxZ0I2MGNhSzJ1UmlKcnh1ZWRlNjBaa0ZMeFBVNjN0clowTDg2MA?oc=5",
+      "published_at": "2026-12-14T12:00:00+00:00",
       "regions": [
         "europa"
       ]
     },
     {
-      "title": "Charité oncologist reports major progress in bowel and pancreatic cancer therapy",
-      "publisher": "Euronews.com",
-      "publisher_url": "https://www.euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFhNa3hqbmt4dzlMeTlzUTlhcTU5YWpFLWlBMzhjYWNUcVhUblBSYmVNNHFrUzd3QzN1NE5mTjF3VEUzc1M0NFpINFZnSUVIZ0hsR3lncjZ1OE5aaE1pMUJFRUZDZzVHX0VJSHI3RkVaU2l4WmdYWkJlTjI2dUVxNDRVbW5IbENHTmEwSFBMTFdJTFhsRFJ0dXVYT0N2MFBlUUZyYWJvbVNucnlTUS1ZZDJUYTR6VEk?oc=5",
-      "published_at": "2026-12-13T07:06:25+00:00",
+      "title": "FDA clears first therapy for rare mitochondrial disease PDCD",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPck1lRlFYSmY2YXhpNUtlQXJZM05IRVU2cFpwblBaR3BFWDVXNjY1MjE3aVBPSUQwSGRzQ3AySWtPcE1WeFJ3cXRmbDlLWG1IanZkeGR1TjRYZ3dSRVFleDRkRkhkZUk2emR4MUFYb0V3VFZPeGpxb0laZWhZSzlOYmFVMmthRVJBXzhCNUJJVQ?oc=5",
+      "published_at": "2026-12-14T11:36:56+00:00",
       "regions": [
         "europa"
       ]
     },
     {
-      "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGpTaDZNRXFhZmhoSmJxWkxZMngtSHM3a3UtR19XQkZmNGZ6dENRV0ZLVF9WdnhkODRVaWhUZlBwLUpIdWVUMExWcHJzVV9jMk0zTXNoYVBMdlJjUHp6SGo4VU81NGpaZmpNQXlKVW5NWnhndHJqZFFfWXFnc0lvc1VtbHhDVGpQYjFEVk1EOXNMQ2ZqaHdtUGZuQ0FrdjJmZ3ZfTVk3dXpPMUVCSDRXbjh5YVFjLVBCbENRb212TGdScnVNLWVON2ptSG8?oc=5",
-      "published_at": "2026-12-13T06:05:08+00:00",
+      "title": "AstraZeneca nears deal to buy Rhythm Pharma that could value the biotech at $10.5B+: Reports",
+      "publisher": "CNBC",
+      "publisher_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTmVoM01tYmFDdHZpOVc2V05rVGdGV3Q4NnVFNjJFTEhuRnBOMUptSGd0dFlfVGtRYjJsekRoaU9WY2w5X25wZjRsS3hzcFhUYmVNcXVsS2E1SXRWUDI4T3Z4SEVVMWkzWUl0UzJrRGZLdnZVTUF5LXZvZFpYemZUOF9SUTEtYXZGcWdUSkxCNFBtVTM0MzVwNWhYVmJWYXJjTkozMGRkZnB5bzVwYm5mU1RNS1lrcmMxeW5vc194WnBnSmJDWm9NZW5tbWtLZWlETmZvZQ?oc=5",
+      "published_at": "2026-12-14T11:36:00+00:00",
       "regions": [
-        "europa",
+        "usa"
+      ]
+    },
+    {
+      "title": "Joanne Young: Drug-Rape Ordeal 'Could Happen to Anybody'",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55RWVyVW9CQ2xoMDQxRlNRdXd5dzZsU3ZTNHRIQXpEcEdBRHdKdDJhSENDSkRlTE1LZWVxUlMxSHNVN0RjZWlzOW1iT2dVYS1VRVJr?oc=5",
+      "published_at": "2026-12-14T11:28:28+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "The expanding role of testing in clinical trial design",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTk4YldrWFhXSkRsVTRVNUNTM0JjY0JLQjNYN3RiZ2ZlU2R3MjlHWC1pN3oyQWNyQlFqaXZKUHdyeE5xbUNwUXhpUnkxeXZCRTRjMFRyTEtzLUgzdTJRektORU1HRFpHZVFTM1QzTjBsN3JIa2JuOXMxN1lkMWpKN0VwY1hWaDV5UHNGUkdQbXZ6ZnpaOWFJdVpFaGdTQ28?oc=5",
+      "published_at": "2026-12-14T10:02:35+00:00",
+      "regions": [
         "global",
         "usa"
       ]
     },
     {
-      "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+      "title": "ZS on the state of oncology in 2026",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JWlpvQTlWUDIwTHlFOUVTV2NKTkM3cFdScjR3RkJxWlJtSnYta1ZSdE1veGVCZjhtN1kxWFNnb3BSWXNMNy1RZkNLblNLUmJ4Mm1ZaW82MlhMY3RaY2p1bGU5ZFVPa1k?oc=5",
+      "published_at": "2026-12-14T10:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Beyond Fentanyl: The New Face of America’s Drug Crisis",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aaUFvYlpOOEVRdnF2WUFhcWJXZm5SNlBnTWRfM1JJX0RkUFJvbXd6U0FsM210b1RmMVJzX1pUOUlQQjNwdlBMNjdhRlRyS1o2azlr?oc=5",
+      "published_at": "2026-12-14T08:52:37+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Dicot Pharma to present at the ESSM and AAGUS scientific congresses – Company Announcement",
       "publisher": "Financial Times",
-      "publisher_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQXBDME1nRWkwb2N3RE0ySGZFMFl3ZUgzNDVSVXlQUUN6N1hBUU1CZENRTU8wVlBCX2JYV2JxVjFlVTBHZEFYVHhMQkZCVWFkT2paQnNkSURJMDM3TWN4VXNqNzZ4YVFMNmpQUWRjUWFlMElnR3dMeWN0LVR6dl9PTFZwZy0?oc=5",
-      "published_at": "2026-12-13T05:12:17+00:00",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkluM0ZqX3VHaml4dVVrOENQZ1hXOVU1T2JlRHhSZFh2NEktUmRiRFBsUS1ucjNxMjBJdWtDTkpUWGo0YUozQWtTQ3pHNG4tSnl1UHhJMlJ2STJJOHg3Z1dXYTFYUWJvVnR6QnIzeWNLdFE0LTJuNnV3U2JBWVBNV3B1RGVtZ3dvd0ZucmRlVERab09zTmNVMnRGSzhRcmotWHozQWFuNkp6dlZYSU0tRXc0SGFUYnE4SmFV?oc=5",
+      "published_at": "2026-12-14T08:45:00+00:00",
+      "regions": [
+        "global"
+      ]
+    },
+    {
+      "title": "SABCS 2026 highlights expanding opportunities for DiviTum® TKa in drug development and clinical monitoring",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTGl5X3hwWUROZXUxS3dPbFBFYUxDdDRIcjVjX19BemJGQmFxalY1VEoxUWhUWDBfWHk3eW5ZLWw2bHNqSVg4a3VKMGtIZWVvV1BhQkdha0Ywd2JfZEF2cmgzOHBxSHVlbFVLQXFQY095d3VxSmEza3FWcEZpTWdVWDE1N0VxLU1nZGUxTUREdVVoUWJuMUxPblJlUlM1azdLVDh4SVFEcDZaQ2dBeDNia01RVm5ZS3pUQjlj?oc=5",
+      "published_at": "2026-12-14T07:00:00+00:00",
+      "regions": [
+        "global"
+      ]
+    },
+    {
+      "title": "LongBio Pharma (Suzhou) Co Ltd (1779.HK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5scktudGdteGwtamdoYVFndmtPSFdvU0ViVzdBWkh4ZUlzLWZvR0ZLMG9XaWpiMkZSbk1CLTRLMjdleVhWZTBVOTJkTHJ1Y3FrT0o3cFBjTzJXRzBzYmFySjFZakkxOG9i?oc=5",
+      "published_at": "2026-12-14T06:35:43+00:00",
       "regions": [
         "europa",
         "global"
       ]
     },
     {
-      "title": "‘La guerra se terminó’: Farmacias Guadalajara indemniza a tiktoker tras polémica por exhibidor de Ferrero",
-      "publisher": "El Financiero",
-      "publisher_url": "https://www.elfinanciero.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMHRjWlJvOXFmM2pvN01IODdLYk5SZVB1XzNRZ3F6UWNpeUI0X3RrYzd3QXpRak9SeGhVdzhXTHFSLVVWSEpZNWFSY3pjeVlCQ0piLWRsRnpvajhwY0M3VHNjNDFkbW5YNkZjYTlZNEVRMGNWakdUS05UcVJldlg3VDk1dlRuQkZ4LXdidXZib21Dd3UyU2JtMU5qdlZHYUJTaFdaTFFZUWNidGI1MTUyNkVwSHdWMDItaVNVajNoZld3ajlIRHZDcmhJSWtfbzFBZFRacGJRZWpCNHZiMW1sZC11ck5NMVJZeG9LbzN3?oc=5",
-      "published_at": "2026-12-13T04:22:00+00:00",
+      "title": "FDA Grants Rolling Review for IBT’s Drug Candidate – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU0U3NlQyWWd2eGI2Um52M0VMWnRBSlRHOGduQkRzOUJCa3YzTkh2eXZncUFLU3JkVXZETHhadkRvOHo5ZE0weEs5dEJLbjhpRjFuSHNqS3kwbWNWajUxbzd1blB1TFZfYmNRdTMzYVRxbl8wd2o4R2xoc250dXFEMWdISlQ1NWI3ZGR6RjBPc2ZaeHJSRTVIa0QwS01aTkJGZTVJREc0RGxmU3hvY3k2b0hUVHJVS0pMeHU0?oc=5",
+      "published_at": "2026-12-14T06:30:00+00:00",
       "regions": [
-        "mexico"
+        "global"
       ]
     },
     {
-      "title": "A 20-year-war on drugs continues to see Mexico bleed",
-      "publisher": "EL PAÍS English",
-      "publisher_url": "https://english.elpais.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXByY2VSSnIxaHFXR0N6cExxdzFTa1o3ZjVwX2RtYS1zZGdmVC0wQ2dsTGFFN3ltaVUwSmRvSldhT2dRMGx4eW5aMDNXUGlxVUgxdWhhUFY1VnhRUmU2SXlSV2FnaXZScm9XbGM2U3RGUGRVQS1sZFg5M0NHdWdOUmd2SWw2SC0tV1JiaTlLS2pmNEJTamVLSXJvamNHbEVRVGdybDdkemlxTkI1OGc?oc=5",
-      "published_at": "2026-12-13T04:00:00+00:00",
+      "title": "Joanne Young tells BBC her 13-year drug-rape ordeal 'could happen to anybody'",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FMFJpRExrN2wwRlBPTmtWSVFiVlpaMFdlMDlFQmNWeW9GVlVGNUtZRldrMWZzLUJMR0Q1OXZJamdxV3lwd05zaXpfQTdMeGowUmpIV0Vkbzc2QTA?oc=5",
+      "published_at": "2026-12-14T06:00:13+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     }
   ],
