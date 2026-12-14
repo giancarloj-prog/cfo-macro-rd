@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-13T13:38:07+00:00",
+  "checked_at": "2026-12-14T01:58:50+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "fiscal": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 6
     },
     "economist_andy": {
       "ok": true,
@@ -63,12 +63,12 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,120 @@
     }
   },
   "items": [
+    {
+      "title": "Festival Presidente generó más de 5,000 empleos y dinamizó la economía",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWE5VeHIyZnFfTXRtYndEUDg0MThxNnAtZ3hVQkt5SXVBWC1rVU1VQ0c3NG16WXZyWkNCa0pLbXBRWkRsdERPWGdUUlpyalkyaVU4YlFkMzYwY0FySGZsZ3pFc3FxNFZoRHczUXFZRGF0RzNiN1JULVlEb2NZeEE1LWd5X2JuYzB4dHRkalFseWFDQlpIdk1XMk4wS2Zlc1E2ZnhZ?oc=5",
+      "published_at": "2026-12-13T22:21:27+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Gonzalo, Domínguez Brito y Francisco Javier se reúnen con Danilo Medina en ambiente fraterno",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1BKNUNrNS1ibzY0cHB4NWVtenpISVQ3ejV1Z2YwazZkaE5KWFdBRmFyNnNJdzlwNEdBRmNwcGhPQU9tYjNlQ19GeDlJdXRpMkxsa1VkbE5QcVVlQkpfcEZGRlgtQmF0ck4tcDNaeVd6ZkpnY3lFRm5WWVo5ak9XWlZsM0xfbWVmUmwxMmJXWjl4S3I0YTNrd3Y2a3RDSDNhVHpEOGNORURBaWN3Y1ZJLXVuRXVnNXlaTHlRbU1md2wxU1XSAcgBQVVfeXFMT3cxY2JyYjlIVDRLSzNpRmJRWS1KQUpRZGVKaUV3YXhDckk5ZGRlWkZjSWpJYUFFZW1GS1JrblVWdzRCWTFOT1BHNmUtYVAzaU9EY0hmOXktMEpfV0FzUzE4STl3aVFzMjIwbFBYaHVESUp6Qll2cDNpWkFzN3hGMXJJMDJNYXpWUTlWT2o0M3piOGNVcjN1MFB5NFBVT3dMLUVER0xrQjk4eEVXdmVyRVJsMmNpdE01d2g4cmROTWxkV3lFU2JOUXU?oc=5",
+      "published_at": "2026-12-13T20:43:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "juan_ariel"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_juan_ariel"
+      ]
+    },
+    {
+      "title": "Salarios en empresas formales aumentaron 6.7 % en 2026, pero persiste brecha entre hombres y mujeres",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZy1tVzkybFAtMl9MaDYwVGs3OXlyN2pWanh3R1ZBWVpZTDFvUU9KMjhQNzRyUmFJb3BmLWpTT2FBRW00VDcxUHdURHJscnBMemh2VFRxR1E0WU5ROXVLdlFGWTVQMWlVUWlZd29fdzl3TWExc3ZyMW16THVWQmJfb1lhYzF4OHdpV180dzVQaS1QZGlvbEJZaWdvYnNDLXlwdXNtWTItcy1sM2RFb3ltZUQxN0VhRFlsNmJ3RUFEVDhOV1I5LUJBSmsyTWJwTGVXSG1aSGE5VnnSAdgBQVVfeXFMTmctbVc5MmxQLTJfTGg2MFRrNzl5cjdqVmp4d0dWQVlaWUwxb1FPSjI4UDc0clJhSW9wZi1qU09hQUVtNFQ3MVB3VERybHJwTHpodlRUcUdRNFlOUTl1S3ZRRlk1UDFpVVFpWXdvX3c5d01hMXN2cjFtekx1VkJiX29ZYWMxeDh3aVdfNHc1UGktUGRpb2xCWWlnb2JzQy15cHVzbVkyLXMtbDNkRW95bWVEMTdFYURZbDZid0VBRFQ4TldSOS1CQUprMk1icExlV0htWkhhOVZ5?oc=5",
+      "published_at": "2026-12-13T16:00:04+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Empresas en República Dominicana aumentan 5 % y empleo formal crece 4.1 % en tercer trimestre de 2026",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzdMa1dIbHdNOVdFQWhFbVE0dVQxR2NtVnN5dzVMM04xRzJhWGNncjNvS2NmdWZsZTg1YlJrS0FSUnA0SVdoZnFXS09SZVc5VVNUYk5scDNVNkFvZThKenlxampqVm5LTTVPMzREMkVHMGxWa3pCWWU3V0ZTZDhWcENNbVUwZUg2WkFNNm5vZmFidXZZcUJ4ckQyUnJhUkNjN3c4THRZQlh2VVFtQUxoSktiSVBVaDJjWl9n?oc=5",
+      "published_at": "2026-12-13T15:34:10+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Remesas superan los US$11,600 MM en 11 meses y crecen 7.9 % en RD, según Banco Central",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFppcmltVzZFQTRFV3Z5SjRsTEM5LWMwN3c4anp3bjhhcXlxcS1IOThUZmFrcW1zdzVLODVWUlJaWG0yU0VUMVZxd0lRQzZ0b3FscDE3Nml3SWRDSEZ2WGQ4UDRqZWMwc2J0VVlDcG9nZm1pZk5adVozQlNiNmdXU3lCbmtmdllBUnhWSjZ5SnlmMDhYSmJlTWdxQ3NDVWVFclc1bkY4QWRyQ21uV01Yeg?oc=5",
+      "published_at": "2026-12-13T14:08:14+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "Remesas alcanzan los US$ 11,613.3 millones en 11 meses de 2026",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPckVSSm5NTVlmVVR6WnNIVUgyd1h0SWpRQWlwU3RfWGlxczZ4S24yT0JEbzBZY2RWc0g5ZEU5elVnT1hhSUJaRlZtVGhwQk1qTW9PcWR0OEN6OGJnNWk3YUt3ekdxbDdJVjhGSFVCNzkyMllxeHBCRkRrNWtoTnpuZGhCU21VeDY2aXowYVAzeGx5QXNqN01ob0xZUjFBVUVNSFlja1VQQdIBpwFBVV95cUxPckVSSm5NTVlmVVR6WnNIVUgyd1h0SWpRQWlwU3RfWGlxczZ4S24yT0JEbzBZY2RWc0g5ZEU5elVnT1hhSUJaRlZtVGhwQk1qTW9PcWR0OEN6OGJnNWk3YUt3ekdxbDdJVjhGSFVCNzkyMllxeHBCRkRrNWtoTnpuZGhCU21VeDY2aXowYVAzeGx5QXNqN01ob0xZUjFBVUVNSFlja1VQQQ?oc=5",
+      "published_at": "2026-12-13T14:00:32+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "República Dominicana cerraría el año con ingresos por remesas superiores a US$12,600 millones",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEwyVWdkLWpwRjlZem1TYlJGVElZTV82aHptTzlqVmxBalpTSFE5c3FPREdNSUlBTnc4dDBJZjJqcFN2dmgydkFGYW1JejdhS3VtOHQ2VVd6VXRZdU5jYUVaOWFYSEp6b0hGMXdZbUNablFNMG91ZmpUcVNvZk9wdFN4V1FybW4zTHdQaVZQQ2NXU0sxNjVic3N3MWM2ckxkbUhVbHZwd2tCdjhKeEFOQnpn0gG3AUFVX3lxTE5HazFMMzNySU9oUHQ4QjRoNDBrNGtHLVRYamgzemgwQ1FQY0FURFJ1YzAxMGhZa0thTzQ3UFgzWDdwZGt2YUJmc0luS2lqN1pHZ3NOSnhhdWt4Q0ZrQVQ0RXA5X3Nub0VwRXBKWXdNZXg0bnpjOTg1c3lXcHFic19oWnJ2MVljSk5XTGw1Tl9HQ0V3YTh4Q2ZSb2J1ckhMQVkxVFpDWDNvTUFWcEdLMHJkbzBNZXMyVQ?oc=5",
+      "published_at": "2026-12-13T14:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
     {
       "title": "Festival Presidente deja huella en la economía dominicana con miles de empleos",
       "publisher": "Hoy Digital",
@@ -101,16 +215,18 @@
       "title": "Los impuestos a los más ricos ganan terreno en el mundo: ¿llegará el tema a República Dominicana?",
       "publisher": "Acento",
       "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXptM2g1cHRHQmxVSDQ0T25JOG9qSXBvTmdnQnpqdVdBZFg4TXBTaUhXcmxWR1lKTnBTaDFmd2ZLM0tOOFhvTk5ST25vUXZ1ZUxIcF9IZEtDMTFwVzVRcUhDUVY5U2d5T1NPcTd3endFeWtpMmNMcFh6ZHkzdV9zellEaVVKaHppWTVLUDdkMHdHVjVPM29hdnYzYVRUblViUjRiaVFPdmp0VS1LY0xyYlNCUjJ5and2R2lqSG11MDhoQzdpN1l0VXpfTUsxMGtWcmdSVmljeGdZeDZIYjhyOQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXptM2g1cHRHQmxVSDQ0T25JOG9qSXBvTmdnQnpqdVdBZFg4TXBTaUhXcmxWR1lKTnBTaDFmd2ZLM0tOOFhvTk5ST25vUXZ1ZUxIcF9IZEtDMTFwVzVRcUhDUVY5U2d5T1NPcTd3endFeWtpMmNMcFh6ZHkzdV9zellEaVVKaHppWTVLUDdkMHdHVjVPM29hdnYzYVRUblViUjRiaVFPdmp0VS1LY0xyYlNCUjJ5and2R2lqSG11MDhoQzdpN1l0VXpfTUsxMGtWcmdSVmljeGdZeDZIYjhyOdIB4AFBVV95cUxQbXptM2g1cHRHQmxVSDQ0T25JOG9qSXBvTmdnQnpqdVdBZFg4TXBTaUhXcmxWR1lKTnBTaDFmd2ZLM0tOOFhvTk5ST25vUXZ1ZUxIcF9IZEtDMTFwVzVRcUhDUVY5U2d5T1NPcTd3endFeWtpMmNMcFh6ZHkzdV9zellEaVVKaHppWTVLUDdkMHdHVjVPM29hdnYzYVRUblViUjRiaVFPdmp0VS1LY0xyYlNCUjJ5and2R2lqSG11MDhoQzdpN1l0VXpfTUsxMGtWcmdSVmljeGdZeDZIYjhyOQ?oc=5",
       "published_at": "2026-12-13T10:00:09+00:00",
       "topics": [
         "dgii",
-        "economy"
+        "economy",
+        "finance"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "economy"
+        "economy",
+        "finance"
       ]
     },
     {
@@ -126,6 +242,41 @@
       "economist_match": null,
       "searches": [
         "economy"
+      ]
+    },
+    {
+      "title": "Las micro superpoderosas: encuesta revela que el 57.4% de los microempresarios vive en sus negocios",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DN1hTblFTTHNIbU5NOVRYVFBYQk9PMG5IN1BZeEdXVERXWHE5N0pBXzE1RHo0b2gycDRjMmhWSjgxQzNhcjI4TWxzUUIyUlFTeEZJel9NdTFZbjZ0S05kMGpXMEdZWmxPeUpzSzlGdkMyZG9ndTA4SQ?oc=5",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "Banco Vimenca celebra desayuno empresarial en Santiago",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFYxUTR6Y004RzdweEVkQTNzLXlHUnNKX0R4Nmo4RHB5YTlVcTVWa0dHR3lwWHFkZnZjZmd0QnJlOHY0ZHAyYU1UMWxhR1dESzdwbkZmQVloeHRCVGNKSkJqcWpYQllJNDdvc3J2M013WW52QTc3WXBORW1RMVJhQ2J4T1VZalZxc2FOb1BfaTd3X2luWE9pV2oxYXBEYi1JUWtmSlJqeDBST3BrXzlwV1VfRk4yYXhsUXlCeXVMUdIBvwFBVV95cUxNOFYxUTR6Y004RzdweEVkQTNzLXlHUnNKX0R4Nmo4RHB5YTlVcTVWa0dHR3lwWHFkZnZjZmd0QnJlOHY0ZHAyYU1UMWxhR1dESzdwbkZmQVloeHRCVGNKSkJqcWpYQllJNDdvc3J2M013WW52QTc3WXBORW1RMVJhQ2J4T1VZalZxc2FOb1BfaTd3X2luWE9pV2oxYXBEYi1JUWtmSlJqeDBST3BrXzlwV1VfRk4yYXhsUXlCeXVMUQ?oc=5",
+      "published_at": "2026-12-10T13:46:00+00:00",
+      "topics": [
+        "finance",
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
       ]
     },
     {
@@ -186,23 +337,6 @@
       "publisher_url": "https://eldia.com.do",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NWmE5Q1U4OW1BZ0hpTmk3Vnd1MlhHR3lkOTV6ODhGQ1UxUENCNVJ2ZDVEY3gwWmhRRFl0X3BnSjUyYzdQQVVWYXo2WG9CRGZzLUZiYi1n?oc=5",
       "published_at": "2026-12-08T04:01:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
-      ]
-    },
-    {
-      "title": "Las micro superpoderosas: encuesta revela que el 57.4% de los microempresarios vive en sus negocios",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DN1hTblFTTHNIbU5NOVRYVFBYQk9PMG5IN1BZeEdXVERXWHE5N0pBXzE1RHo0b2gycDRjMmhWSjgxQzNhcjI4TWxzUUIyUlFTeEZJel9NdTFZbjZ0S05kMGpXMEdZWmxPeUpzSzlGdkMyZG9ndTA4SQ?oc=5",
-      "published_at": "2026-12-07T04:00:00+00:00",
       "topics": [
         "opinion"
       ],

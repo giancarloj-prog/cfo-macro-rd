@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-13T13:38:08+00:00",
+  "checked_at": "2026-12-14T01:58:51+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -17,32 +17,73 @@
       "count": 1
     },
     "centroamerica": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aprensa.com+OR+site%3Alaestrella.com.pa+OR+site%3Alaprensani.com%29++after%3A2026-12-12+before%3A2026-12-15&hl=es-419&gl=MX&ceid=MX%3Aes-419",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 3
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 9
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 5
     }
   },
   "items": [
+    {
+      "title": "El cuerpo no olvida: estrategias para mantener el peso tras dejar los fármacos GLP‑1",
+      "publisher": "El Economista",
+      "publisher_url": "https://www.eleconomista.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaWNmY2hHdkFrSmFXa01UMmM3UzAyLW02OTUzcHJUYjA3TjRXOHZSRVVMdUZGNzFVREt4Z2JLX0NmTERyNGJ3elIyeFdWUE5PY3JTWTNlRWRBRFcyVm8xc2NiN0xOZjRBc0kzY2pPMjhZbzE1ZU9ab21oZklsYWFxRVhYQUpDVVBpVHNSeGlVbm1NdFhQelpjTVR3SzJjSllSLUtGOHBDbmlucFM1NjAzWjktY1B0N3FnSXBVUmpYQWY?oc=5",
+      "published_at": "2026-12-13T22:56:38+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Arranca Campaña de Vacunación contra VPH en Guanajuato; suman más de 2 mil dosis aplicadas en 2026",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaU5SUHd4dEZzOFlVVzUxbDZiMFVXbUZ6RmFhQkRvaDJIeXJEVFpUdTJEZEo0RlZIQjF0SGFjMVEwcnIxVm0zSjJuOVFiUHAxQl84VlEtMXpBeDNBMkdiWnZtalQ4TXo5WUVSTzNUaFBNNEY2LWFxZVdwZGRtRzhmM01pcE82M2UyMi1GeHg0SnVQbGPSAZMBQVVfeXFMT1ZzaWNTWkhYVDRjTWxNc0FEVHdpVklnNEFkbl9YTDgzeHN0c3RvbVFMMF85bTliS0FyS3MydGxocE1pb3QyX1RZa0drMXdlT1drOUFJYUpsaEg1dmtoYzhpdnFJYnc1OS1qUlFKMVBFVEZfT3dKVkxqSUhhOU5Tc1NaLXBaTHZEdVZMb3did1ZfZ0Rn?oc=5",
+      "published_at": "2026-12-13T20:21:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Researchers identify potential way to tackle cancer drug resistance",
+      "publisher": "Euronews",
+      "publisher_url": "https://www.euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHdlVVdtbVI2YVN6djdJOU15RXp0ajdKU3lackk3VEx6T1pXTFpJT3ZXWjhuUjN1U1BSNFpVMVZsR0lFQW9iU1JOUDAzNGVTeXY5dVB4c1F6RzJHSW83ODdIMFVDMngtM0NoNlR5LUxtVlkwWndyOTl5RkV1TU5xUkxUckR0MVRDM1NwbXZMcGI3cmQwS2ZSWmJIRlZiYUtYWUhLbk1YN05OdjZ5WjFoc25RYWpqT0lmSVk1SnVoYnJVZ1M2?oc=5",
+      "published_at": "2026-12-13T16:48:44+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Pledges to change rape investigations and support due to 'industrial' drug-assisted abuse",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wV3J2UUZ0MlRNOTVlV2w3dXhDV1ZHa0kxSWpJWjlPVUx2RlppT2wxOEUzbWFKVmxfRVJvcVljZ2l3SXBNdDBta0hhMklWNDBlWkNtRG4xQTJ1REE?oc=5",
+      "published_at": "2026-12-13T15:47:28+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
     {
       "title": "Alerta por el fármaco sin receta más usado que podría dañar tu salud intestinal",
       "publisher": "El Caribe",
@@ -51,6 +92,16 @@
       "published_at": "2026-12-13T13:00:00+00:00",
       "regions": [
         "rd"
+      ]
+    },
+    {
+      "title": "Solara Active Pharma Sciences Ltd (SOLA.NS) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VSnJ1WkZFRE94THk1cXVlRGRMb3luZllTbUFUOTFpUjF3T0E2ZzlWN3hSTVRLNU8zTUF1bGJkYTdBOEE4M0NNVUF4d0VhWHRadVo2N3hwZHJMRV9yTDZ3d0hYSkFqaVNUVER6Xw?oc=5",
+      "published_at": "2026-12-13T11:57:27+00:00",
+      "regions": [
+        "europa"
       ]
     },
     {
@@ -82,14 +133,12 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54Y2stZDI4WTBGR0RXenpQVnRrMEdJUEpCcUNEb2llSGlSQlF5LWc0T2xOdjk5bjNJNnNWNnJRWmU5cXRfQ09DazhvWnU1MzdfN3FqbmZTUVFHQmlTNm40eVpRdGg5QQ?oc=5",
       "published_at": "2026-12-13T09:25:54+00:00",
       "regions": [
-        "europa",
-        "global",
-        "usa"
+        "europa"
       ]
     },
     {
       "title": "Charité oncologist reports major progress in bowel and pancreatic cancer therapy",
-      "publisher": "Euronews",
+      "publisher": "Euronews.com",
       "publisher_url": "https://www.euronews.com",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFhNa3hqbmt4dzlMeTlzUTlhcTU5YWpFLWlBMzhjYWNUcVhUblBSYmVNNHFrUzd3QzN1NE5mTjF3VEUzc1M0NFpINFZnSUVIZ0hsR3lncjZ1OE5aaE1pMUJFRUZDZzVHX0VJSHI3RkVaU2l4WmdYWkJlTjI2dUVxNDRVbW5IbENHTmEwSFBMTFdJTFhsRFJ0dXVYT0N2MFBlUUZyYWJvbVNucnlTUS1ZZDJUYTR6VEk?oc=5",
       "published_at": "2026-12-13T07:06:25+00:00",
@@ -128,16 +177,6 @@
       "published_at": "2026-12-13T04:22:00+00:00",
       "regions": [
         "mexico"
-      ]
-    },
-    {
-      "title": "Verrica Pharmaceuticals Inc. (VRCA) Stock Price Today - The Wall Street Journal",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hMFRFQm02WmJwalJobE1EOW5ONXNwNlJVd1N4RTFZdHh2OVFNVGVOZnRvc01MMHM2TkdyT2xLR180NGx1MTR5elJtMDN6c05vZXc0UQ?oc=5",
-      "published_at": "2026-12-13T04:14:06+00:00",
-      "regions": [
-        "global"
       ]
     },
     {
