@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-14T14:30:40+00:00",
+  "checked_at": "2026-12-15T07:44:54+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "fiscal": {
       "ok": true,
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "finance": {
       "ok": true,
@@ -48,12 +48,12 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "economist_jaime": {
       "ok": true,
@@ -83,18 +83,20 @@
   },
   "items": [
     {
-      "title": "Contribuyentes están a tiempo de aprovechar la amnistía fiscal",
+      "title": "El carro primero, la casa nunca",
       "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXJ5eWszcHhrNk9TVGI4ZVVPUVZRbWx1dVhidTdFaWstRDVTTzh5S1ZXbVk0STRaY19oUkFERUtadEJWZnkwNmttTmhNYm5Oc29DUGFKZzZGWjkxRHd3YWlGSFZuaTAwbUFqRU1nVFg3bElJQ05aMEMycFo3VTluR21HT01CNlBJcDRKRA?oc=5",
-      "published_at": "2026-12-14T04:01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQUG1EUDdCelBkdllGVnFDLXlQejl0RE40bDBldkZ2dWpQcmdpNjdqQU92bVpNQ1ZyUGtGd0lGSTlZUnZGb2RzS2RqZFdxOERLLTJwcFBKMFpzbm5yekNqb2Rn?oc=5",
+      "published_at": "2026-12-15T04:01:00+00:00",
       "topics": [
-        "dgii"
+        "opinion"
       ],
-      "economists": [],
-      "economist_match": null,
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
       "searches": [
-        "dgii"
+        "economist_raul"
       ]
     },
     {
@@ -113,84 +115,6 @@
       "economist_match": "search",
       "searches": [
         "economist_raul"
-      ]
-    },
-    {
-      "title": "Una brújula para dilemas de la política monetaria dominicana",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZXBGQjk5R2Q4YnU2MlR5MkFyR2NNZXVnUERHcWNiWU5jTFlPRGRGdWFRMGRfMDAwOTd0UnRfc1puam9VZzhsQUNTY2pFcng5MHFQTnM2eVZRUFU3RUlYemMteXdweVNqNFRnQWl3TWdvWjB6OTFhVUJMYndzZUVXUjEzNUxhaTRUQmhkSlhaQdIBlAFBVV95cUxPYUhHYlA2Zl9VcEljeWJFUi1HZWhieFpiWU1WUkNKaGhQS3FBZDNqNGFGTFpBZGFuWGdtcFBkbHZFaHBqdlhTNElvODZSU29pS29QcFRVeDYxdS00TUMwNWFwTDFlYUl6M29RQmMyMllXdDVqWFhNYy1GYk9MdXVkSFcyWFdBWGd0aVRZSGpZOTZ6Z0l2?oc=5",
-      "published_at": "2026-12-14T04:00:00+00:00",
-      "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "La tasa de política monetaria",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zal9Ic0Z5Ukx0cWdEUUQ2MnAxc1BxUVZyb1RSbUp1azV6NTJmQ1lkcW9uTTBfZ25mUHhTOHpUOXFjSllCalJCaURQYXI5NlI0UjlRcFZEYlhiY3hvZ3RteW9DRmd6aER1ajFEcDBvaHjSAXZBVV95cUxOZ181VTVPeWlqYTdYUXlFQnd2YVZXSHI3UElRdWx5LXRDMjlNS3FJRnZiT01RcVpGbFhHVlFRYy13Tm9kSjRXQWZQYmNzVllJeHVBc0xsTURIdmxkenJrdDRFSWFla1YtSzRFVUtlUTBndjJqT09n?oc=5",
-      "published_at": "2026-12-14T04:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "BCRD informa las remesas suman US$11,613.3 MM",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGc4QUxGWWRTUWh6LS1vX1duUVFoendDc05GMldrTEJhc1NfZFZfU2VXRS1mVHpmV1A1ODZmdmZyMzBPenlkRXpkdFNpUVE3d2xNalBHdmtGbTNWMGxOU2tZNXNYcDZuVFdWUUhiRFc2bGIxTVpIS0pkaWliZmtlWnp6Z2FtQUk1dW5EbVR2c0tYUQ?oc=5",
-      "published_at": "2026-12-14T04:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Remesas aceleran crecimiento y superan US$11,600 MM",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVW1vc3FWMzBwWERQRjVuYzBreVNGeDJIVExfV2w5am1sQnNJMmJ2ZTNHWFBWNjVWaVdzdzBiZm4yc2x6UkRvNkYtVHl1dDFLdFVBMHhmWXNtNGtvVlQ5UERKX056UUg4SldvaUIyVG5zel9pMW1qdFNKYkhJMVh6dWo4bjZRQVJyZVdmMFJZLUF3Ymlv0gGaAUFVX3lxTE1WMlNYUExDWVZNbkZzRnRwMjRpRXB3eThKdmtXMVljdU9MdFRSVWxXSjJON1pzUU1hLVcxeFI0MkVCd1B0RXQzZHJEaS1JRWdRTHVNXzZ1eVBoSDBwQ01QT3YwcHZsR0wycWxGcVZJamZMNnB1NHAyWUk0bXctM09fcW40aFlmSmhPMXBjdFhvLW9RSFhLVEJJM3c?oc=5",
-      "published_at": "2026-12-14T04:00:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Instituciones financieras refuerzan alianza",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnhDd2NqNWNGN1VFLUJvbWxGRnc1Skp4RERtTDd4RDJGZGI4UTZ3a19FOHE2VEppTHJmVi1QSmVnQ0ZwUlZabFF0X3RRNGN4SnJ3YTVleENTVFVqaU1UcmRiRzIxM254WjJDM0NEeDlNOVl4N1Q1WFJzMGt5NGNocC05WVpCcVoxenBrTW9pWnU?oc=5",
-      "published_at": "2026-12-14T04:00:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
       ]
     },
     {
@@ -214,7 +138,7 @@
       "title": "Gonzalo, Domínguez Brito y Francisco Javier se reúnen con Danilo Medina en ambiente fraterno",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1BKNUNrNS1ibzY0cHB4NWVtenpISVQ3ejV1Z2YwazZkaE5KWFdBRmFyNnNJdzlwNEdBRmNwcGhPQU9tYjNlQ19GeDlJdXRpMkxsa1VkbE5QcVVlQkpfcEZGRlgtQmF0ck4tcDNaeVd6ZkpnY3lFRm5WWVo5ak9XWlZsM0xfbWVmUmwxMmJXWjl4S3I0YTNrd3Y2a3RDSDNhVHpEOGNORURBaWN3Y1ZJLXVuRXVnNXlaTHlRbU1md2wxU1U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1BKNUNrNS1ibzY0cHB4NWVtenpISVQ3ejV1Z2YwazZkaE5KWFdBRmFyNnNJdzlwNEdBRmNwcGhPQU9tYjNlQ19GeDlJdXRpMkxsa1VkbE5QcVVlQkpfcEZGRlgtQmF0ck4tcDNaeVd6ZkpnY3lFRm5WWVo5ak9XWlZsM0xfbWVmUmwxMmJXWjl4S3I0YTNrd3Y2a3RDSDNhVHpEOGNORURBaWN3Y1ZJLXVuRXVnNXlaTHlRbU1md2wxU1XSAcgBQVVfeXFMT3cxY2JyYjlIVDRLSzNpRmJRWS1KQUpRZGVKaUV3YXhDckk5ZGRlWkZjSWpJYUFFZW1GS1JrblVWdzRCWTFOT1BHNmUtYVAzaU9EY0hmOXktMEpfV0FzUzE4STl3aVFzMjIwbFBYaHVESUp6Qll2cDNpWkFzN3hGMXJJMDJNYXpWUTlWT2o0M3piOGNVcjN1MFB5NFBVT3dMLUVER0xrQjk4eEVXdmVyRVJsMmNpdE01d2g4cmROTWxkV3lFU2JOUXU?oc=5",
       "published_at": "2026-12-13T20:43:00+00:00",
       "topics": [
         "opinion"
@@ -294,41 +218,6 @@
       "economist_match": "search",
       "searches": [
         "economist_raul"
-      ]
-    },
-    {
-      "title": "Banco Vimenca celebra desayuno empresarial en Santiago",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVVFtMGVVUGtXaWZSSFp5M2RrRC02REdzaEh3S1hwbkNQY0VZT0hCLUw4dXplUkoxWUZHcnFsd0VNeHl1SVc4TVpDallQdUVsckQyT295VlhUUHFFR1NCbjNYcV95WkhqRzFOcUNudHRQY3VOdlFGSkxrRmpwdWFpb0pQUmRaMFJTV3BUOQ?oc=5",
-      "published_at": "2026-12-08T14:45:38+00:00",
-      "topics": [
-        "finance",
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
-      ]
-    },
-    {
-      "title": "Subsidios y dispendio",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NWmE5Q1U4OW1BZ0hpTmk3Vnd1MlhHR3lkOTV6ODhGQ1UxUENCNVJ2ZDVEY3gwWmhRRFl0X3BnSjUyYzdQQVVWYXo2WG9CRGZzLUZiYi1n?oc=5",
-      "published_at": "2026-12-08T04:01:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
       ]
     }
   ],
