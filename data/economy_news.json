@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-15T07:44:54+00:00",
+  "checked_at": "2026-12-15T19:41:37+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,32 +23,32 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "securities": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 4
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,147 @@
     }
   },
   "items": [
+    {
+      "title": "Ministro Sanz Lovatón destaca desempeño de la economía dominicana en 2026 pese a choques externos",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc3lIUXFUR3cxVkM3ZWpFc1dQb1dranVRNGt3aGZtT1FtbnFibUIyZVRRYzBLU2RYeTFPSlNwdUtleFpRLXJMNkZZaDFwZ2k5S21YdFZVWEFFWWFkY3hDdENWSW4taEdmUmo2MWZEWFFoanFNbU9Wb2Q2T1pIUVE0VHk4cVc5Z2Y2QTA1RzZlajNvdzRRWUxSVVFqY1B6b2V3YWhwbVFfcjYtNUg2VUlYNk1pRkhSdzRJQUJISVdSNi1qVXhBSkE?oc=5",
+      "published_at": "2026-12-15T19:07:30+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Sanz Lovatón destaca crecimiento de 4.7% de la economía dominicana en 2026",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2J4TV81bWMzd0txSlREQnVzZ0h0QmNkWlZMV1AwUUViLU1GbDkwVUdqZENjWjVSbWxqS2lLXy1ydzM3OGtvbE84cXh6WDRyakFrRThtZU9kUVdjNDFYT2otWlZKaHNZUXgwcG9vellvLVI3MkRtaFRzZVJ3M3FEMnZJNGdwWjk5UGYxc2xCMWZUODNNRFNNbTVxX3BxeEJuQVhhQUpXaVZfZ1lrU0xiMjFYZVNfbUMw0gG4AUFVX3lxTE1PYnhNXzVtYzN3S3FKVERCdXNnSHRCY2RaVkxXUDBRRWItTUZsOTBVR2pkQ2NaNVJtbGpLaUtfLXJ3Mzc4a29sTzhxeHpYNHJqQWtFOG1lT2RRV2M0MVhPai1aVkpoc1lReDBwb296WW8tUjcyRG1oVHNlUnczcUQydkk0Z3BaOTlQZjFzbEIxZlQ4M01EU01tNXFfcHF4Qm5BWGFBSldpVl9nWWtTTGIyMVhlU19tQzA?oc=5",
+      "published_at": "2026-12-15T18:29:13+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "title": "3 claves que definirán el futuro de la banca global, según McKinsey",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmdHajhxQ0cwVEZVbmtGRGpTZEowcnQwT0pieUhnOENYNGF1QXkwWkRINE54dEdEVWJSWFc4emY5cVQzdlpETjZMaFZkNDVJU0JXQmc2ZkpHbERiN3VIOTBjQ1dUbTlnTTk2SEkwSDQ4VnVCbkpONjdiVXpOQWxDQmFscEZtb2lJOVAybDltWlZKUdIBlwFBVV95cUxNa1ZfZmp4RWZZcGpzakFDYlVoS2ZMeGdwblFUc1lBSEJjOWZRcmpJLVYwZk5KYW1panZXMzlCVmpZbFhSWjFkeDl6VmlYZVU1X1BKSmRUZkxDRE1yRVhnUHU1d0g2ZWtBM2FoR3ItcDNWa3dHbGdOVk5FVTRjSlg0aWdXQV9OTmF3cGhDOUNLdzk3OFNVUWxj?oc=5",
+      "published_at": "2026-12-15T18:27:48+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Sanz Lovatón destaca desempeño de la economía dominicana en 2026 pese a choques externos",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGRDSnVoWEtwQjNLTnNiSzVXTk1nV1VTMklSWll4dWNONERqOGtjaUlQNmhCTVo1TURqM0FKRzE5cjRONk9iY2Zncm1BdThPRHNVUTBkUVRqNHBDSWVLM3lVU0JCdUtCbDltUmFCQkJ2UlJoNXNGdm9ManZMV0FFNTB3OXFDWTRyaFpPWmpBblljcWVLdGZKWWYwbnFnQ2ExZnplR09DalpzNl9Ic21QaFNhODV4anNaRklrRg?oc=5",
+      "published_at": "2026-12-15T17:59:08+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Sanz Lovatón resalta aumento de exportaciones y crecimiento económico en 2026",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUFhxd2pFaEhKRjBPZWhabUNhSV9jM0p2Q0hSaVhYa3c0bDFDcmRCLTQ4Y3VPUFNDN2NRRFV1U3BYWDFqNzRvZ0o1akluMXp2bUdwVmxMOHduQVRBd0FadUwxUXpkQUg3SzdXUEc2VmJOdWNUaGJZcFV5RjBvY1ByUkJHRFhlbzRjQlJYRmpZSGN4VTdsd2VSSE5EUXNzSDZKNWxBTWhQX2J3VVU?oc=5",
+      "published_at": "2026-12-15T17:38:59+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Fusión de la DGA y la DGII: el verdadero desafío es fortalecer la fiscalización",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXJNVXFGYWh3SS1YQk9yOFB5cl85bXN2aXJVaDdZODNwS3pkZnRiZlNTWjkxX2xKRk96c0F4WThhaDZpSm1WSnE3U1lNT0JxT0ZWRmU3X0gxT0JSZU9GaXdIUjJ5VEtJRGZzQklPaG1iVTkxYW00aHFkSzB5MU8xUnlGSkp2NE9ZTkh2Z3lCNEU4OVhzaVJxUElheFA0NDhlMFo3dDAyQ0x3ZTU2?oc=5",
+      "published_at": "2026-12-15T17:34:10+00:00",
+      "topics": [
+        "dgii",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Inversiones & Reservas recibe reconocimiento por liderazgo en acceso al mercado de valores",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZVJHVm1FNEFPbGp2YVhrdjZLTEFJN29tcUNIaERXV3E4QUZobHdfdUEteGVfYXNLcWpmQUNOX1MzSzdPclRqTlBPaURKUnk4UXB3QzZwUFFzeFNWOERjVm1oTFJkSkEtaF8tOGFSNXJyeVdkempnUVdiVGpJZWlrVGxJR0hSNVJXYWlOd3pnQkt0SFBFV2lCRnh1eTZ0SXU1ZEZYSGhNTnljQWxRZk53b0Z6WS1vc1pjS0E?oc=5",
+      "published_at": "2026-12-15T16:49:51+00:00",
+      "topics": [
+        "securities"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "securities"
+      ]
+    },
+    {
+      "title": "La fiebre del oro de 2026: el metal que obsesionó al mundo y disparó las exportaciones dominicanas",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdEhoNFJLMkg0THBqNlVEa2xLc2d6cWhHUmg4NkV1dnJKY2d1dXRKcGZkaHIyZHllMzVtWkM3enRMYTVvb0Fvd1ZFOV82UUM3bXJNSi05QXNsNk52NzBmRmNKTnJjeXFfdmJEbVpiUVpCd1BWeVNWd3JIUWtYbWowd29ucERsYUZqMy10QlJnZUtCQTNJN1FfTHJsYmRENEpsbHVEYTVFXzNfOVNaeEppN2V3RmxISzRTbXhPMHRIS0lxMjFFQ3JnNG5rYml6QdIB0wFBVV95cUxQR2pLNXhVdzBTTUI1enByejBfN1U0RE02TzVoV0hlMmlFRlBESDBEUVZXVHo1TUtvWlJoZkQxSmhwTVJfTGh4YjU5UXpFSHpSRXBBYXBEd01Cd3BoZnZyYk9STHJzeElUWlRvSGNOWjZReXJuTGw3emtlOXpoa29GLS1qbDJMRlgtUDl0dmVvSDN4bnUyQ0Y5NVhWU1JpSzRVV2JDZEIzRnh4ZU5DV3FlZXlyUXlzTk9XQWJ3MWVhaU52U1pxNHItYy1od3dDWEFNMjVn?oc=5",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "¡RD$464 mil millones más! Gobierno lleva al Congreso nueva solicitud para emitir deuda pública",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2N0SEhnNmdOeWd6NHJyMFoxYm5NZ0FiNldsSThrRmZVNHlwRmFlSGRPWGU2a0U5NWtwUlJVWjBlRFV3a0ZuNm90R2tjenpXNW5TdzVYOHhUcVQ4M0lyY1gwTjA0Yk94QXV6aU1ha1RkOXlfNjlqdVNxdFBzeUJndnRpRzAxQmVQaGlzbkFicHBCV2Izc29Sd3pIaldGcC1CSnhESnpaRVNtSU1pSWppMm5uSmxpWjBrOXRxcHF3?oc=5",
+      "published_at": "2026-12-15T13:52:30+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
     {
       "title": "El carro primero, la casa nunca",
       "publisher": "El Dia.com.do",

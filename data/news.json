@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-15T07:44:55+00:00",
+  "checked_at": "2026-12-15T19:41:39+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,52 +14,399 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 10
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 19
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 10
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 16
     }
   },
   "items": [
     {
-      "title": "Rethinking Oncology Innovation: Genmab's Integrated R&D Model",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lBdDVNUzRtNVFBbmpnM1dXMFpULWtmS29ZRHA1dkhOdmxuNHJVNzBGYko3RHNnOGRrSHpqOVBQdkp5ZEFhdG44bFZVQ2MwQ21CZ1poTFBtaE83eENyckM0d2ZwaXBmSmtKSVdaYmp4NFpsMDkxZE5walVvMVNXemYyV2paVUFPNkhwbGZsSmFiUzdBSWxIRVd6cHF1UQ?oc=5",
-      "published_at": "2026-12-15T07:06:09+00:00",
+      "title": "FDA aprueba el primer análisis de sangre para detectar múltiples tipos de cáncer",
+      "publisher": "Forbes México",
+      "publisher_url": "https://forbes.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHNmcXFqYzRnYThGMkhlRlJtRGtpTUJScldTV1AwbXNRZEZidGNLazFucW8yODJzRnUxNzlOQ1BZdzktd21VazNTY0xHdVJ5am5sSzF6U1JRYzg4N2xtdXJKZVRCOGhxRnNTNlQ5SlpiWEpDQXNHTXV0TjZYUzUxV0tCYTQwVEpJd05HS0pFVHRHNHNDZFlHdUh1Z1JITFB6SDA5VzlB?oc=5",
+      "published_at": "2026-12-15T19:27:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3dyQ1J0Slc1MU90bGZUTHU0WV9XaWlOMkhta0w0MGZTNHF3d1Bla0NUTGM5bm1uSlBBSmlnUGxacF9kYUYzZTVUdDB6amxhUmlXRTRsMmRJVm8weFp5R3I4aTRmMWEzeUlvUVZDdHEtNUozclR3YnZTSUI3UU9Rd2xDcjdEZy04NUszY3EwbWthZDNOc05B?oc=5",
+      "published_at": "2026-12-15T18:57:26+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkYxbFc1VzJlSEVOS2ZJajFUNkNUbFc2VlFud3BGZ2dTZjJ5QkphVUV5X1hVaHhzY1dETUcyeVdydnN6enNSVE5qQTF4UDBXam1RaFpNa2tTS1dxZWljbXozMnhtMl82amIxSjFiTXZKY2kwNHhZYWc4R2JkOV9HMHF0RWxTeDVhOVU0UkoxbUc?oc=5",
+      "published_at": "2026-12-15T18:30:00+00:00",
       "regions": [
         "global",
         "usa"
       ]
     },
     {
-      "title": "India says US trade deal will benefit textiles, drugs, farm exports",
+      "title": "Salud llama a vacunarse contra covid-19 e influenza en invierno 2026",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRm8xeDhlWkg3bGlVU0ZaelZickZjclBnTElseFQ0MFYxcGxrZkxzQWp0b292MjBScFZvbUViYXBsaVZ3ak9zRS1sMVNUcUl5Mmx4ZFZOb0I1U21UNk5YVmtTeUxFanFUY1huZ3VRS2s0WlJmaS1xUGkyS0FlNkx1YlR4ZVhLUmE2VmhjbUlzMk9UTlUzNWRGNDFpNHhsWVBEeU0waNIBpAFBVV95cUxPV1RMSmk4cmVXRmg4SDMwQk03TGsydTA4T2Jzc1cxaG1tRVFYYmc3bm5qd1RBWTdrY18wcWJIaUNCZGdkcF9SS1BaNTg5UFpEdlI5anB4dkM3dXJKRkNrUlllR3dIVklVUlJCV3BmekpjNHYtN0VQYzNpTzh4T3RvaGp4NDhNWEsyQ1FzZnVEODViY3lqdGhIVUNkZXRIWkZjVnJYag?oc=5",
+      "published_at": "2026-12-15T18:14:15+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "AstraZeneca strikes $11 billion deal for rare obesity drugmaker Rhythm",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
-      "published_at": "2026-12-15T06:11:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
+      "published_at": "2026-12-15T18:01:11+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "FDA grants first approval to multicancer test for people 50 and older",
+      "publisher": "CNN",
+      "publisher_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XcFJmcWxnSXR0MVhBb2loaXVIeVNuQXZFdFJlaEo1M2ltVGxoVGZjXzk1VWxtQ2pqaDd3bVNQY0UwcmhReUZhdXdfY2V1MUNXQkMwM3lrR3lqZGxOaTZ5a3duTlJtQkljNy1GOGwxR1Jjeml3?oc=5",
+      "published_at": "2026-12-15T17:19:46+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRUVUanRpT2JfUGF4dkFjOTl2YVhhUEp3OEg5VU9ieF96Um9FYTZ2VXRxR0t0NWlMdG1lTVhfZFB5b3dPQ2xHMFBzeHlsZjR5SEVFQ25YMzhqOThiSWhsalE4NnBjUXFLTDJGd3NZU2taWTExNUlpYm9kZXBQeXI5LWJQcWoxNzB1QkdNeHRkRmFYNmlUa092NXNRcVcwdDRxU2lPd2VPVFY?oc=5",
+      "published_at": "2026-12-15T17:07:27+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: Zoetis set to be hit with EU antitrust charges over rival dog pain medicine, sources say",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOXzQzZEc1Y2pJVmtSVGVvaWZQYVVVYmxkb3JMZEZtR0Y1MVhxTlFnanZBZnhWVDZmaGJRTks5dkFwdUdMQWc1UGIyVEdYOFc2QXRiME5vSWVTVkZMRHd3OEV5Zl9OUXVzQXduSVd1dmE2UjVGMDIzYm1yMVp0cm00WHFKZUJKdnV6RTZWUlFIbW5XRTliWlczay0wYk5aRUloWGRXQ0h1QnV0VEs5RUc4d3RhaXNueGlDY3Noci0yMlhPdmhjQnpIdXh2V3h2Zw?oc=5",
+      "published_at": "2026-12-15T17:06:38+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "FDA grants broad approval to Grail’s cancer detection blood test",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMG9TTXpTNDhyb0g5R1hBV1RqUzlzTUdTN05uTmlGS05MOF9Wc2tUSzY4cExKRW9HRUVXbjVBS2MtMHpmMTRKTFhQbXF4dFhSVE1lMG5fRkN3a3d1akt2dTIyUFI2cS1GZHdtQmtRTmlDeFB6Mm5GaUx0OF8ySUh0MzRQbWlmWm1wRWVORFNHMV85OVNjb0xtQm5PWVpIS2kw?oc=5",
+      "published_at": "2026-12-15T16:47:25+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnhwLWNEU3RtZ2ZOQUMzci0zaGxXcnBEN01iXzI2OHhMM0RKTHU1eFMzYzQyU0ljNVJVS3MyMWdVN05xVjRYWmJaQVhNOV9jaWgxWkg2SUt1NXMwVktaRk1GV2ZUOEZBb0V3Ui1CVkxSYmtIU2IyV3lKTnFNYzU0cWx6R3BrZ2JmUTlUTC05SzZJMWJWQWxoSlZDY0RmbDU0NEtjRXlRZzZGbG5T?oc=5",
+      "published_at": "2026-12-15T16:46:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVJKeldVWkl4YWpXak0xNjFiY1ZRYU0xdGVtRWRtU2FlR0RHTG91WjRrMWdteERJd0daSnlrV1VYOG5WWk96X1ZVYVdqbXhwNGRUNkY0N3ZveTY4bFZvNl9MWXFZWnBWdDNkamc1ekZER2wyRV9QMkMxZzltaDlPazR1dE5QN1ZJdlcwRFJLUDVhb0FlcmNGeHg4aFFSS3RRU2NwajZHWVM?oc=5",
+      "published_at": "2026-12-15T16:32:07+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Alerta por rezago en vacunación invernal: México apenas alcanza 30% de la meta",
+      "publisher": "Expansión Política",
+      "publisher_url": "https://politica.expansion.mx",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTDAya0dYcnNOSGVFQ3hwcmdKbzRsdDBjVzMtMjBaaWNMVFVWdkxIaktPUF8yZ2FXYmRjR2pSZmJ2cjVSblkycHM4bkhQS1lUQzJsZXNyeVgxcTF1aTA3c0Frekp4bmpoYW8wYnEwMVVfVm1BVFBKS012NkRnRWNadWRVUFhwN3NDRGkzR2RFQdIBnAFBVV95cUxNaVdOb0x6SXgyMjdYYjROa2V4TXFHZGd2TWxINnNENVEyaThCVmk4bkN5N1pzNkpOVHJSalhZS3RTdzNDYXZtaUcwdC0taF9RYXRyUjZ5dEJxV3R2Z3VGZ3BxY3NrZ19BaHhkbjZSdGc3UUVhbEtWaEE1c2RLZk5weDBrN1BYdkhWckVOUHEtWFFKV1ozV0ViYl9WOWM?oc=5",
+      "published_at": "2026-12-15T16:31:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Merck's experimental drug shows mixed results in bowel disease, arthritis trials",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMm1nYUF6aWk3ZDNtbm9SZHRscGFiODc3TmpoRU16WUFxQ3NxM0hPU1Z5eEJfRFJ3cjRocGRJWXF6eGlUTmZOQmRZQzZEb2hiQW03R3ZINDNMVnNIZ0NYUndtUHpQRUJoelJ1bmNMX3RwYmR0aDI4RW0wVlIxRHlhYWlNcDlPWXBWdzlMNkZoNDNUTG1vRWZnVFAtOGpSTDNsUG1STnZkUE9jVnBxeHpNM2k2MFd5RkExLVNHU2o4aHFqVndscHNtbzhlZXhHRWVnMzZSUWpJNGZwMUFGY2ZRdTBVMU1RS0U?oc=5",
+      "published_at": "2026-12-15T16:29:27+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Novartis' Khondaya drug gets FDA approval to treat Sjögren's in adults",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLWJRcXNFcHFFRmRkdnZHQ2Q5dGJkVjU2VndiNFNMdGNyWHBSdmwyVzJPSXR6Q1R0QW1qSmRKbjVUXzBBM0Ywa2dobWo0TGxqVVlFRE9BMDhZM0NKSHh3ejJNVE94MTFxOUR4aFAtZ1NzdnpKNWhZUkdEdzRveFNQXzJRVl9TQzZCQ1AwTTk1b255M3VvNmFYUE1MVlFLVU9Jei0ydzE1bVF0bEJxWWhwN2lXU1pPYjFrNFpMQVpIRHZ5djRKTDhtaElaNzdJQQ?oc=5",
+      "published_at": "2026-12-15T16:25:01+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Salud llama a aplicarse vacunas contra covid-19 e influenza: \"Esta es la época más importante\"",
+      "publisher": "Milenio",
+      "publisher_url": "https://amp.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHBFRmh5S2I3aTZ6cG9Pa2RlLUhWcklxalZlSEFVUGtsYnV6bmJZVjU5VkVUaGdTNWdhUUdkUFJJTFpNN19VbVFLLUgwblEzYzh4MjEtaVQ4T0I1Z2RfTmNWd1VGTlRVcHB2Mm1OUXJEOG9kM2FQRnRmTHVvMmxBY0VWYWFuNEtT0gGIAUFVX3lxTFB4cEVGaHlLYjdpNnpwb09rZGUtSFZySXFqVmVIQVVQa2xidXpuYllWNTlWRVRoZ1M1Z2FRR2RQUklMWk03X1VtUUstSDBuUTNjOHgyMS1pVDhPQjVnZF9OY1Z3VUZOVFVwcHYybU5RckQ4b2QzYVBGdGZMdW8ybEFjRVZhYW40S1M?oc=5",
+      "published_at": "2026-12-15T15:54:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "AstraZeneca cierra acuerdo de 11,000 mdd por Rhythm, fabricante de fármacos para la obesidad",
+      "publisher": "Forbes México",
+      "publisher_url": "https://forbes.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ3lNSEktNUFHUTdEbHZCbGZJTUpVbGMzV0gwbngwYnRfdzc5dmtoVGU4eWJEWVl6N09fNml2RHNqdElXV3pxQllrem83Y0ZkZ09EMnUyZ1habXVnTzJGSTBQVEhhS0YyYl9pa1d1YmR4Ym1FOVBCc0daQkJTMWJ4Y3JVUlRkcE1kZlBuSklWd2JURVEyOVdScFBBUEJjNWxyelAxOGlFbF9VaTRzYnJZTVpwMA?oc=5",
+      "published_at": "2026-12-15T15:54:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Novartis wins first FDA approval for Sjögren’s in Khondaya—with a catch",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFpHZEU3bGxTUEIzU3pYcG4zTzJDM3o0UGcxcUg4MnIwdGV5Z0xaTlEzQVhhV04yRkhGVXlvdXl5TWphVXoxVlRXMm9YMnlQN0VNbDNncGNPWnEwRmZYa081Nlc0YWNUX0tTaWNGMnllZnB6NTFZaEJoMlFYcnltY1ZUUktBSHUtcGh1MlR6QmczMU1xY0Zv?oc=5",
+      "published_at": "2026-12-15T15:49:21+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Salud llama a reforzar vacunación ante temporada invernal",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdDBXdjljUWp1U3dycDNSS3huU3BzNk91V1RWNElyeHZqYzVBZFZFWVdELUlhY2dKNFViY1JMS1A4SUplaUIxSTBybFpjeFBUT0o3WXdIM0dpME5NUEJNMDNFZGYxMGpod1VNN2s5X0Fxdm1IamFwS0VpV2hwWXFodXhIcGJudEpSLUQ3SXdSLTRlMkVNaVlVVEJjR1pQdjdMelBDZ3dQbi1HSFQyb2FzUVExWkhWa0cxQjB1c2NjaU1CazQzcXZZbnBaX2wtSnRETFFkc01n0gHqAUFVX3lxTFA1cFZUR1pCdk5lNmp4a29rcTV2LUFqd2ZKTGR4M1htdkY4cWd6WFlxNGh3a1d0Z0tIdVh1TXN0SjJuSkoxNUlBSXlxeURYc3RQcTRXZkJpQmNHclhmY3Z4UzhKNkZNNm54ajFodjRDSVpBMXAxTFBkQkhNSjViU0wtTDFOdF9KTFV2WDFxSGlVM01fUHYtRkZIZjNWRjRMTlhLeHU5UnNmck9SYVdfMEt0NjlkV0ZsNERnUzloaXNQVEpsendIeE03WDZ0ZUZTdW1RTHE0bjFpMW9KZXFJTHRnNnN3OFFyZmM4QQ?oc=5",
+      "published_at": "2026-12-15T15:47:11+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Novartis drug cleared for severe autoimmune disease",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjVTZmtzRVNwLUVua2lFVjJ6Z1pYaVRWbURkVE1nWXl6THdSNnRQWWJ0NkVFYXAxUzE5TUxoLTBfVVR4cDduWGxaampMdlp3bWZlUWhhSEFpUEV2NVU5TDc5UzhGQTdCV3NVSWQ2YkNVNUJXUEFCQ3hleURqcXhKTS0yZXFRX1ZPVkVNUENDYmVSUmtaN29jWXFKNVF4Z3BYTTQw?oc=5",
+      "published_at": "2026-12-15T15:31:31+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "De $/.0 en la CSS a $/.57 en una farmacia privada: el costo de una receta incompleta",
+      "publisher": "La Estrella de Panamá",
+      "publisher_url": "https://www.laestrella.com.pa",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcElMSXc0dE5ENnczajN1bTIxR1d6MnpwQ3lMa0tidDBpYjY4YURMWVVhajE0TUhpdXlVT180Zmw3LUI0LTJrSEg3aFFzUlMyZGZJWnQ5bGh2VkpBOWJ5RFlrNmNubjdRZFhfR0t3bS1sQnQyRGxQRWtMcU9BcE1odmpyaDJydVFLVVE?oc=5",
+      "published_at": "2026-12-15T15:03:19+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Salud reporta abasto de vacunas contra influenza y Covid-19 para la temporada invernal",
+      "publisher": "El Economista",
+      "publisher_url": "https://www.eleconomista.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSVlVanNlNVVTcEo5U1BBRnByVmVLOVZ3M2xQZFhIaGdfcXpjdTdGMUkySmxlVHhlMFN4WDR6M0pFSFNjVnhMTVdUVE5RUmxxS0w5MGFxb280ZENRYUNJTGhJWnlaWGc3Wmxsb3I3SXJvbVRqM1dzRUFHeHlfQTl2RzhiV1hKVXZNX0RiZ1gtZEl4Zi1TaFBJLXZHSFZST2pyYTRHRnJ3cGo3ckRNYmtabTg3Y00wdW92NU14ODVYLU5ONzA2VVpr0gHMAUFVX3lxTE9pWlFHRC13aGx3R1JiQjdHaEliS3lEV0RIaklVYWZrSU8xME1sWnhES2lhMHlZU2tzQjQtMC15MDNIYmxLbTZzeUJVVjRjbmlMazhhOWVDcE5kS1Rac0RlMTNwZGh3Tmh3Z3JQRDNCcTgzRUQyOUhKcHJXZUZ1VkhJLVZzTk5DVzU4X0lNR1lRVmN4c3NwRnBEQ0d5dEhNUmNiZDNzZ3RSaWc3ZFBWU3FRMzhjQnZGcWpYeThWajVpMVVsVkRKeEVLbEZMeg?oc=5",
+      "published_at": "2026-12-15T14:55:12+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
+      "published_at": "2026-12-15T14:48:22+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Pharmalittle: We're reading about AstraZeneca buying Rhythm, a Bristol Myers setback, and more",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnVrZnlKZFhMZ0IzZ3dZbVNYT2ZSeFZ3cllMLU1DWWoyUU90SXNLMzdoRjZoSnFLVk5rX2xKb1cwY1NpNE1SRzktNlpnYWhBYVBIQzNSM1Y0bXVWWEUyM1k3cFVzY2JNN01aY2ZCajR3ckxLY2RGUmxCeS1sVVZmZldKS3JXaXcxRHdWUWJXYkdNRUw4d1Bua1AzS09teXVtMnY1QmJvSzVnVW5YMV9YX0tXcWhrV2FFaUE?oc=5",
+      "published_at": "2026-12-15T14:21:31+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Pair jailed for £1.5m drugs supply have sentences cut",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42MkJNOUY2aHJzVmZjemVGeW5zY2k5RE1iUFRueXdjUXdVNTJ0Vi05WnRGTTNQamxoNFdJOU82RUxJZlRrYXlEbGF6ODJFOXlaNEg5N3gzN0RIdm8?oc=5",
+      "published_at": "2026-12-15T13:51:27+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "ASH: Pfizer oncology chief lays out Elrexfio’s path to challenge J&J’s multiple myeloma dominance",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkpnZUNxVGVpQy1jOEVPS2N5VHRyME1MNkhpbnFiakpVN2w1dGI0aFRQQlFXaERKaE1EU3AtMktsTzJ2aDEtUFJjR19ndnQwRzA1cGVydE9qQzZ2RWNvRUV3ZUY2ZV9EOXE3cjVERDNLcUhpeGxuZzhidF96Q2QzM1lZcW1iTFhyUnhINXZZbG00Y0M0LWRYT2ZTV0tXNWRvcFFBclR5aXpTNEt5VFpFOEwxRWxqaEFyV1h3anBvUWI1Zw?oc=5",
+      "published_at": "2026-12-15T13:40:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Drug driver Steeve Sihlabo jailed for Pondersbridge crash",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02MEczMGQtVmtqNU1LOXFsR2JZOGRadE11aXo2bUZlcjM5OWlkQUZZa2VZTVp1SktPd1hZeDBUcV85ek1UVmg5TVN2WE9sRWY5ZE12U3pTVDNtRlk?oc=5",
+      "published_at": "2026-12-15T13:25:28+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Dupixent is a blockbuster drug. For a relative few, is it also risky?",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWxTalZjWXVSQ3RuUHB3NHFmX3hHUDYxalNtWHh6d1g2TjloZENxdTRBNFJUUDFFaUFWdWdxLTlsdjNtckRyNThTTlBpMnZzTEd1WUJKM2pmR0twYnpUVXYxY1dIXy1xY292UjFiei1RLVplSlJSZUlfcFlvblRiakJnRDd3NlZuMXhNTTRXMXBnSEdzOXdjTXR4bDV5eWNMcVVJRk4xbEdjYm1m?oc=5",
+      "published_at": "2026-12-15T13:11:28+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZWtyT3VOa1dLbTZHWkVGRU1uOTR5RWZzOWllYWZLdmcxNVEtdXdBcmVFWWpPUFVWYWw4bkQ4WEdVZ0hXY1pCd2Q1X3JuTGhWWVB2cFJJLXlubGJzMGdXUVB0dU9kWHZMS2p5VkpCSmJEV3pNQWQzQW0xUHY0YVJET3E1cmJrM1oySVRBd3MyMzdEVTA?oc=5",
+      "published_at": "2026-12-15T13:11:28+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemI1Sjh5NUJoanl2Y3A5OXpTdllwQ0s1LU93QWR0dGQyWHVta1RSTlJ2bk1fU2RTRVhsVVhyRFJJNzZTSHFEcjJ0dWdraExjTkV1R3dBczhXalc1blRaWE1XbkNWYW1yeTV1MHc4MEROMWJ5TkVaX2tjODg4dm11T1o4dkxWWEJNVUVzX0RqZ1FwMl9HWkpmZENHMmpTZw?oc=5",
+      "published_at": "2026-12-15T13:11:28+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "AstraZeneca comprará el fabricante de medicamentos contra la obesidad Rhythm",
+      "publisher": "El Economista",
+      "publisher_url": "https://www.eleconomista.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOUgtYWp3SC0taWFhVElWUV9rX2plcTNjLTFrbzNCYzFGY202YlIzTXR5aW9TOFFZZE04bFVEZmdndnlFbG1tdHdEdXNaMkwzcUI1REwzdE1xQm53UjhaSEk0bElnNEw5VmFuWDVTRVlqdlc2NlUyVzlmZnJ5TkcyeEVkR1lqWXNEUlIwX3h3ZnpMNTEtWm9fb2FlaEFFRkFZcEtkY25PSU5UOEtxS3N0a0VBZFBLUWhFZ1VEMUw3WdIBxAFBVV95cUxOM0h0d1o2aXlNMk5vSzMyZTU4TmJWUkhmeHdFWVVuWXJqWGhfc1paOHpCTkJaaGNrUXktYVEtTmNIN1dEcDdnVEtRNllDb1hkMnI2MkRkd1ZUa3RNNDVpWnBKOGZFZFNqbFBKUDZDZXdsRFJSVEtjZk5BaVh4VU12V2w2SndTNTlKVzVRY2ZtTmRzcTN2N1pSUjVqd3E4U05vaXdxVGFPTVAzUlBEVTdVOHU3cV9IaUU3TUhCV0szNFZSaW4t?oc=5",
+      "published_at": "2026-12-15T12:40:57+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "‘Hay vacunas suficientes’: Salud garantiza dosis contra COVID-19 y otras enfermedades",
+      "publisher": "El Financiero",
+      "publisher_url": "https://www.elfinanciero.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHluM1luV2JWNnN3NndYYlhsWXp1bGZuZzR0bDY3T1ZfVnVxMUlrZUFDUkZFeG5iQUtFdVJxOUNLT1JlYTd6MjJ2WEROZ3g0LXktZlg2OHllU1p6U1ctNk9TalEwbEVkeUQ5LWZ5bDMwYVkwZUJFZTRJWmZLQUR0STl1dGNSUW55NHJOcnlpM0pLdHVFWThDRUxGUEloa2xRdHY0UHJjaTdhWktudUxlRHpBQnBBZWZvNVFUVl93?oc=5",
+      "published_at": "2026-12-15T12:30:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Casi seis años para un medicamento innovador",
+      "publisher": "El Economista",
+      "publisher_url": "https://www.eleconomista.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObEhWcWtaUXgwVzJIRGNJZVFzaTE2ODRoYWxLQnVvS2VJUVRVR2ZXM2ZaWHhCVFJvak51R2M5cEx5THJVa2NfSzNaVXM1b1YwTG1mSHZHWkt3LWltZVdQMXZJRG14ekk0Q0Rta3BTTURPcUJsNUc3WVpHRWNwbHFjdDIwQjMySEhHYlM1aTF3U2tsdXFxVnFR0gGcAUFVX3lxTE9UeDRiWFZLMnRPMFFqUXRuY2tFbHozbUVZUXdVREhiS0F1VHgtbWE3Q3F3ZlMzVmpvbk1relhySlExMTMxU1RURE90SXlfQTBnTVI5bWhQT0gxWnJvTEVFdlhwQ3pSWkVVNjlXWUZneEYxRHAtMGloNTVpTFM4UHhweUZLMmkwdFg5a3piUEFhVFA3ZjN2X2dKUzZIRQ?oc=5",
+      "published_at": "2026-12-15T12:02:41+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Confounded by privacy protections, RFK Jr. is setting up new vaccine monitoring system",
+      "publisher": "CNN",
+      "publisher_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlpQN2xhck5uMjJHemp3RnhSYldUSC10RTlFRFZJMHhEaW5VQW8zMl9UQ0RWcW5pUUE1YXQ5Q2lReVFTYU9KcjJ6aGZWMVBwdHdRLU5LaXJneXlTSGZPbllCZEdJTGszZ1AyTnhXanE2M21mWVR0TmQ5SlRfalpyaENfWkh2dEhESmp6RTU3Ty0?oc=5",
+      "published_at": "2026-12-15T10:00:21+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
+      "publisher": "Financial Times",
+      "publisher_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmRtbkpLazNVZnNVbG9QS2huUE9KMjVXdnVTY2MwVF9yZkh6QmNHWDNqZlAxT2NnWEY5OUVGR3N6MC1OUEtIdm5XdHBlOFpySm0tTlNneTFRaFZoTTlTbk54bmVRN1VWWnUyRlFmTXJNNmYxSmF4Ykhoc1IzMlNhTEZFbmg?oc=5",
+      "published_at": "2026-12-15T07:59:51+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "STAT | Page 510 of 1293 | Reporting from the frontiers of health and medicine",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xSnJnWUhZdi0wNWVocUptamJROTU5MG56NE9HVXJQR1RSRFAxbEZmVUpaU1kyeTRKT3hEVl8xSDZZcHVLX0lfb2s5Q0J6WXd2eWRnMlc1MnJGT2k4XzdfNWFPaXVXRldp?oc=5",
+      "published_at": "2026-12-15T06:15:41+00:00",
       "regions": [
         "usa"
       ]
