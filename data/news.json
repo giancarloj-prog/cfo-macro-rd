@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-16T04:49:13+00:00",
+  "checked_at": "2026-12-16T11:51:03+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,8 +12,8 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:eldia.com.do+OR+site:elnuevodiario.com.do+OR+site:hoy.com.do)++after:2026-12-15+before:2026-12-18&hl=es-419&gl=US&ceid=US:es-419",
       "count": 1
     },
     "centroamerica": {
@@ -29,26 +29,77 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "europa": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Aeldiario.es+OR+site%3Apharmaphorum.com%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-15+before%3A2026-12-18&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 4
     },
     "global": {
-      "ok": true,
-      "error": null,
-      "count": 0
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Areuters.com+OR+site%3Aapnews.com+OR+site%3Acnn.com%29++after%3A2026-12-15+before%3A2026-12-18&hl=en-US&gl=US&ceid=US%3Aen; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Awsj.com+OR+site%3Aft.com+OR+site%3Abbc.com%29++after%3A2026-12-15+before%3A2026-12-18&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 1
     }
   },
   "items": [
+    {
+      "title": "The Galician drug trade, out of control: ‘It’s more active than ever’",
+      "publisher": "EL PAÍS English",
+      "publisher_url": "https://english.elpais.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnU2MGdEZF81R2xhZzg5ZHN3dmN0UWM2U1RZNENjd3RiazhHdW56akNfTWprVFkwa3kwdGVLSGQ1SGZhYnRXWlMtU3ZjSklaTEhYN3lpS2ZSS2tOVWVsSlZOZ2toc2p3ZmVEVWl3N1lnMTBBWWRab19mMUNrR3dPa1VnNkI1czZXNWpxTkE0eS12ZFVYd0tUZUF3NUcwRUtBSHlFQTFYaXJ3dEtzdzBlX1d2ONIBxwFBVV95cUxOVFI3NS1wdzN5NS1XS2xxRTY0TlJDT045QWRLVXhXd2ljYWN5Z21fc0Eyb1Y2MGkwY1haVDZhWUpuZUQ0T01ReW15RXRCeldOWHdYdjNaOV90eHZ1clIxZ1pNSkpPdVJnQWVvWnZuZV8ydG5ES1RHX3dqZnkxRGNwTUU5LU81R3I0U2ZpUVAzcUxBdWlyQ0hVa1VLVGNkYjBLWGRiWk1ScXpWaGpyNFBwM1ZoQXh3VWpFa2FfdlpnT1lOR3BLM3NV?oc=5",
+      "published_at": "2026-12-16T10:26:37+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "BBC News - Nobel Minds, 2026, Medicine and Chemistry",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMkFhZEZma2xDQ0tkT0JSc19aMWo1MDBIRmxobk9nOFkwbF96cDJhMVo5SU1RYVRpYk5qM09zb1MzU3hBc2V2TjNsRVQ0SlBRTk93?oc=5",
+      "published_at": "2026-12-16T10:22:42+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Best Biopharma CEO of 2026? It’s no contest",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTW8wSy12M2Z3bllvT3gxR3hxRXdqd3FhQXA3RGJZbnFVVXRxLWZHV0dJeFRQaEZVU3c5aHFoWFEzNW8wMXNyWkxGdFp3QjI0YzlOQWZZRFduUDJVT0ZtR2ZUWjdlYnFWQTZ3bEtpVVA1R0kxazRCWnpfRGZzd0x1Vl9mMms?oc=5",
+      "published_at": "2026-12-16T09:32:19+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "FDA grants broad approval to Grail’s cancer detection blood test",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMG9TTXpTNDhyb0g5R1hBV1RqUzlzTUdTN05uTmlGS05MOF9Wc2tUSzY4cExKRW9HRUVXbjVBS2MtMHpmMTRKTFhQbXF4dFhSVE1lMG5fRkN3a3d1akt2dTIyUFI2cS1GZHdtQmtRTmlDeFB6Mm5GaUx0OF8ySUh0MzRQbWlmWm1wRWVORFNHMV85OVNjb0xtQm5PWVpIS2kw?oc=5",
+      "published_at": "2026-12-16T09:32:07+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
     {
       "title": "Chinese medicine maker JPJ TCM falls in Hong Kong debut after $24 million IPO",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbl9iWi13bkVjZ3JpZThld3dVUUtRNFJlWkVlUjRYS3k5eVNFX3UtbXR5djNaRlBfNWhBVTM1TjRWOGJ4RWY1MnFSVndPWi1MaDM2OHI0aTVJVG1rcDUyeE1zRmhzT1VtSWRtOVdtNmVMcUpkdUhJZmhRZ2RlRnJRQThqMDRCOUJ3QnhsVjZMZ3lnVUQ5LWFPa1pkbTVHSDY2LXgwTU5SNkRMWlc2X3JKNDFqemtDTzhGRjVFVjNBWWFheGZlM2t5bzhmWXFJcF93cU52Y2NUMHN1MTdyTEE?oc=5",
-      "published_at": "2026-12-16T04:31:43+00:00",
+      "published_at": "2026-12-16T08:54:53+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Drugs costs pushing Norfolk and Suffolk health board into deficit",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51TkJkdlZPeklUQzdsMDVfU01DRTFWdkM1aXVmZDB2eGU2cllVd293ZHNtZGQ1ZUhRWDVlblhjbVVtZmptWE9maEpoRDFOZHNjelVJN19vRWNZaDdpQWc?oc=5",
+      "published_at": "2026-12-16T06:44:50+00:00",
       "regions": [
         "europa"
       ]
