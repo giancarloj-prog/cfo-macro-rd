@@ -8,15 +8,15 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
       "unit": "percent_range",
-      "verified_at": "2026-12-15T19:38:25+00:00"
+      "verified_at": "2026-12-16T04:45:31+00:00"
     },
     "treasury_10y": {
-      "value": 4.88,
-      "period": "2026-12-11",
+      "value": 4.86,
+      "period": "2026-12-14",
       "source": "Federal Reserve · H.15",
       "url": "https://www.federalreserve.gov/releases/h15/",
       "unit": "percent",
-      "verified_at": "2026-12-15T19:38:25+00:00"
+      "verified_at": "2026-12-16T04:45:31+00:00"
     },
     "ism_manufacturing": {
       "value": 55.5,
@@ -40,7 +40,7 @@
       "source": "Drewry",
       "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
       "unit": "usd_40ft",
-      "verified_at": "2026-12-15T19:38:25+00:00"
+      "verified_at": "2026-12-16T04:45:31+00:00"
     },
     "inflation_us_yoy": {
       "value": 3.7,
@@ -50,16 +50,16 @@
       "unit": "percent",
       "series_id": "CUUR0000SA0",
       "description": "Inflación general interanual · sin ajuste estacional",
-      "verified_at": "2026-12-15T19:38:25+00:00"
+      "verified_at": "2026-12-16T04:45:31+00:00"
     },
     "sp500": {
-      "value": 6984.58,
-      "period": "2026-12-14",
+      "value": 6893.46,
+      "period": "2026-12-15",
       "source": "Yahoo Finance · S&P 500",
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "unit": "index_points",
       "description": "Último cierre publicado · puntos del índice",
-      "verified_at": "2026-12-15T19:38:25+00:00"
+      "verified_at": "2026-12-16T04:45:31+00:00"
     },
     "wti": {
       "value": 84.21,
@@ -69,7 +69,7 @@
       "url": "https://www.eia.gov/dnav/pet/hist/RWTCD.htm",
       "description": "WTI spot · Cushing, Oklahoma · US$/barril · último dato publicado",
       "series_id": "RWTC",
-      "verified_at": "2026-12-15T19:38:25+00:00"
+      "verified_at": "2026-12-16T04:45:31+00:00"
     },
     "gold": {
       "value": 3689.6,
@@ -78,7 +78,7 @@
       "source": "Yahoo Finance · COMEX",
       "url": "https://finance.yahoo.com/quote/GC=F/",
       "description": "Futuros de oro · GC=F · último cierre diario · US$/onza troy",
-      "verified_at": "2026-12-15T19:38:25+00:00"
+      "verified_at": "2026-12-16T04:45:31+00:00"
     },
     "remittances_ytd": {
       "value": 10598.4,
@@ -91,56 +91,56 @@
       "verified_at": "2026-12-09T11:39:16+00:00"
     }
   },
-  "checked_at": "2026-12-15T19:38:25+00:00",
+  "checked_at": "2026-12-16T04:45:31+00:00",
   "source_health": {
     "wti": {
       "ok": true,
-      "checked_at": "2026-12-15T19:38:25+00:00",
+      "checked_at": "2026-12-16T04:45:31+00:00",
       "error": null
     },
     "gold": {
       "ok": true,
-      "checked_at": "2026-12-15T19:38:25+00:00",
+      "checked_at": "2026-12-16T04:45:31+00:00",
       "error": null
     },
     "remittances_ytd": {
       "ok": false,
-      "checked_at": "2026-12-15T19:38:25+00:00",
+      "checked_at": "2026-12-16T04:45:31+00:00",
       "error": "Falta acumulado de remesas con comparación del mismo período"
     },
     "inflation_us_yoy": {
       "ok": true,
-      "checked_at": "2026-12-15T19:38:25+00:00",
+      "checked_at": "2026-12-16T04:45:31+00:00",
       "error": null
     },
     "sp500": {
       "ok": true,
-      "checked_at": "2026-12-15T19:38:25+00:00",
+      "checked_at": "2026-12-16T04:45:31+00:00",
       "error": null
     },
     "fed_rate": {
       "ok": true,
-      "checked_at": "2026-12-15T19:38:25+00:00",
+      "checked_at": "2026-12-16T04:45:31+00:00",
       "error": null
     },
     "treasury_10y": {
       "ok": true,
-      "checked_at": "2026-12-15T19:38:25+00:00",
+      "checked_at": "2026-12-16T04:45:31+00:00",
       "error": null
     },
     "ism_manufacturing": {
-      "ok": true,
-      "checked_at": "2026-12-15T19:38:25+00:00",
-      "error": null
+      "ok": false,
+      "checked_at": "2026-12-16T04:45:31+00:00",
+      "error": "La fuente exige acceso interactivo; se conserva el último dato verificado; 404 Client Error: Not Found for url: https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=e8f5e8bf1155a791811ce5a983d6806ed2dad2a0d44025fa811528366d3bb670020f5bfb88d77f0a0436c0793f13d83ee218012d1e9e800140667461a6ed958d4a735d90d5283861c0ccdfd5e9f11d1d5c61864abffcc9a1487f665b99980dfa34afab1453e2e26615c2f21b42386244bcc95ae4bfeaba88d42ee05dd631dea3; 403 Client Error: Forbidden for url: https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-5-october-2026-ism-manufacturing-pmi-report-302925617.html; 403 Client Error: Forbidden for url: https://www.prnewswire.com/news/institute-for-supply-management/"
     },
     "ism_services": {
-      "ok": true,
-      "checked_at": "2026-12-15T19:38:25+00:00",
-      "error": null
+      "ok": false,
+      "checked_at": "2026-12-16T04:45:31+00:00",
+      "error": "La fuente exige acceso interactivo; se conserva el último dato verificado; La fuente exige acceso interactivo; se conserva el último dato verificado; 403 Client Error: Forbidden for url: https://www.prnewswire.com/news-releases/services-pmi-at-54-5-october-2026-ism-services-pmi-report-302928112.html; 403 Client Error: Forbidden for url: https://www.prnewswire.com/news/institute-for-supply-management/"
     },
     "world_container_index": {
       "ok": true,
-      "checked_at": "2026-12-15T19:38:25+00:00",
+      "checked_at": "2026-12-16T04:45:31+00:00",
       "error": null
     }
   }
