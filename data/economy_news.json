@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-16T19:59:18+00:00",
+  "checked_at": "2026-12-17T01:29:08+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,22 +23,22 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 6
     },
     "securities": {
       "ok": true,
@@ -46,9 +46,9 @@
       "count": 0
     },
     "economy": {
-      "ok": true,
-      "error": null,
-      "count": 2
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportacione",
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -61,9 +61,9 @@
       "count": 1
     },
     "economist_juan_ariel": {
-      "ok": true,
-      "error": null,
-      "count": 2
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Juan+Ariel+Jim%C3%A9nez%22+OR+%22Juan+Ariel+Jimenez%22)+after:2026-12-08+b",
+      "count": 0
     },
     "economist_raul": {
       "ok": true,
@@ -82,6 +82,84 @@
     }
   },
   "items": [
+    {
+      "title": "Mariotti Jr. señala que proyecto que aprueba deuda por RD$464,126 millones incluye referencia a consejo eliminado en 2025",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGpDSVMtREN3MTh5Mm1PeG04Y1RVUHotT2ZkVHZ6YmVRRk9vUW12OGpUU3lpTzJvT2pKMU9PTG01SVMxbXByVW54dDUyWHQ2TFVrQno1cTdmNzVYb092cUVkQ1h4aWp3U3NvT3haeXBRYmJwbVVBLWYtTDdkb0FyVmN5Q0s0NDhLZUZYZEpURW5GNjdCbW5sbGpZaENkM3FkVWgyZkpFam1BNnN1M051cDFBcnVFWTVKekRSaEpSNTJGendvRkdZMHF1SFdVWnF5WFpfcno5eGxDSXNvc3FfdzVB?oc=5",
+      "published_at": "2026-12-17T01:09:02+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Experto dice economía de RD está en buen momento, pero explica qué complicaría el panorama de 2027",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanJ3MVlmaVZrZ0FmZ0ZIMndnYnZWTWhWU2tTUFNKYk1OZ0RremlXbFRwWWNsSjBreUhFS0pMb28tYTZOWkotX0NxSjVDOWNNMllDUnMxSTJnbm1tSmtOUmdocmJPSUVXVFNuRUlDVG81WmFLRjNudUlsS01LSDdzZzZiUXR1bzdQUlp2cUt1T05rUdIBlwFBVV95cUxQR1BrandBbmxsMm5GcU1WZnVfUUEtLWJ4WjQwWHdxT2s3SVZ0aHpsSk52WkZqTk9ETlJOai1ibHBJS2FwS2lIVi1KRkdLV2tWbWIxV0RubWo3ODhxTjVQMzJaZWFuRkFtUVBvYUVKU3ZLQzE2Zi1jRWhuMy1mOFJDZmJFYkZZNjRhQmcwRVROWDZHMDFsc0U0?oc=5",
+      "published_at": "2026-12-16T23:08:42+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
+      ]
+    },
+    {
+      "title": "ANJE: La reforma fiscal es impostergable; no podemos esperar al 2028 para aprobarla",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUNjSjdDMllXRlAtWDVERm1abUozWmt0UWh1ajhwWFl3eGh1TmR5ZGtONjNtTzNWQkhyeGphZGZhR3VpOFAwbkFScVhWeEhtRlZiM3VsU2V3OWdUT2tHX3AxVWRheFF3NlhYaUVaZGhmX3VCZjF5amtYN2d0QlQ3dm1uRFduOUhURzdYUGJ3VEItb3dvaTJZa0dSOFhQNmliTkVib2xHMHM2SWlKSmNfeFIwTQ?oc=5",
+      "published_at": "2026-12-16T21:00:48+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Murió el economista y dirigente político Haivanjoe NG Cortiñas, estuvo hospitalizado por neumonía",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaUY2Sk1YdGtnVkZlV2VDVlBhOVNydU5HbDNvMjkzMXJvMWpTV096UU43Yy1CWG1kWXRGMGVCdFZSdWgxLWtQMnZKU2JRR3U0M0p3WjFDVF81WmdOaUp4cFQ4Y2VwcngyTnJGVGlpSmxzbXNEd1ktOHVZblRSYW92Z2hpYUs5aWxnendvV3puX1FMRC15ZUp2NTBjQkgwZl85SF9DUHlEUnpQUlpzX3pMT1gxZFhROXU5OGM3eElTOFNjc3gwcGNYUkF3V1Z0YnBtVkVKOUlvWnVHZ9IB2gFBVV95cUxNaUY2Sk1YdGtnVkZlV2VDVlBhOVNydU5HbDNvMjkzMXJvMWpTV096UU43Yy1CWG1kWXRGMGVCdFZSdWgxLWtQMnZKU2JRR3U0M0p3WjFDVF81WmdOaUp4cFQ4Y2VwcngyTnJGVGlpSmxzbXNEd1ktOHVZblRSYW92Z2hpYUs5aWxnendvV3puX1FMRC15ZUp2NTBjQkgwZl85SF9DUHlEUnpQUlpzX3pMT1gxZFhROXU5OGM3eElTOFNjc3gwcGNYUkF3V1Z0YnBtVkVKOUlvWnVHZw?oc=5",
+      "published_at": "2026-12-16T20:57:33+00:00",
+      "topics": [
+        "finance",
+        "opinion"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Mujeres concentran el 40.9% del crédito bancario; Independencia lidera con 50.5%",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMy1GdVI2YmlxMkgyVGZHZnJxeWw4aVhzYWNSQjR4YUlkdHVxV1VOODA5eElxcUc5WTliYUdoLW5kT2JLX0tZMlI0bHluMjg2d1lHTFdKQTlGSHpOSDc0LVFQVkt6RTY4aVJxMDQ3a3Q4dG9Dczg1THhIdzYwQVgzRlc5aGZ5SWNfX2JUbEZzMUJhMmd5NHJ1ek5mVTRhcmk2dzd5dmtQNFlxai1pYXc?oc=5",
+      "published_at": "2026-12-16T20:31:15+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
     {
       "title": "Medio Ambiente inicia orientación sobre fundas plásticas; fiscalización comenzará el 17 de febrero",
       "publisher": "Acento",

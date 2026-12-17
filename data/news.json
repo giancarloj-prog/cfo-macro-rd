@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-16T19:59:19+00:00",
+  "checked_at": "2026-12-17T01:29:09+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,7 +19,7 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "mexico": {
       "ok": true,
@@ -29,20 +29,96 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 18
+      "count": 20
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 16
+      "count": 15
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 9
+      "count": 16
     }
   },
   "items": [
+    {
+      "title": "GSK to acquire respiratory drug developer Clement Therapeutics for up to $1.4 billion",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnVINWVoM1N2OFQxeV9aNzZuZXQ2NkFaVUpSVVI3RXVlNllDVnRzT0ZBbkdWV1lMUGRiMHJJWklBRWo1blNLZUE3Y0RMeUhxRE96akhnNW1JUWJFaFNvclVfODdfX2hCTkhmYVV0eG02ZWEzcGVDSjNaYXhXZlkyeFdGU3lkUVJWcGR3SkY1OGNKSC03X1ZzSU03UFZaeXJPaUVYSHdrU2duSlFfZU5TREprNTVmUGNENzN5TThQRF8xRGFQanYxZA?oc=5",
+      "published_at": "2026-12-16T23:48:13+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmJHVWxmM0NBTW9LMXdwNEJaQ19zVXdPMkRBOGRTMlEzQ1JuUTlvNEdfLU1DUDdjSWZ0TkRaZU1kYzVNd3U0T241a1oxNjRqZ28wX3lxMjc1dWVXdlFtOUlTUDBoaG9HcVhGeVhtVzdZeGhPQUQ4NG9ZSVFnd3U0QW1GZjRYcUx5RTFwOEs0VTNZLVVVV1dZSDh3VjBjV1ZS?oc=5",
+      "published_at": "2026-12-16T23:30:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "TEMA Medicamentos",
+      "publisher": "La Prensa Panamá",
+      "publisher_url": "https://www.prensa.com",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YMmNXS0lBbzhLWjVGUTl3TnIwVTd2Sm9WRW5HaE1MUWxFWkdQakFNQnZIczFxTEh0SkFYalhyNkdtaGJkbERZTlJMckw5eldUUFczWVF3WQ?oc=5",
+      "published_at": "2026-12-16T23:01:43+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMTFFX2YzYjF1a0dMN2lOVDN6UjVnZ0NjbXRyd2pZR1VoQ1lhdTFOOFQ1RFdLbnloOE4wTThPOS1TRGRNS0F4WFNlMkxMejNQQ1NjR0RZQV9iQTRLQlJ2U2pMd2YxcVJFRXNEQVZxMmJkcUpYLUtXLWczMA?oc=5",
+      "published_at": "2026-12-16T21:19:07+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "GSK gains COPD drug in buyout of stealthy startup",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjJrNDBzb3VBcm5DOF9FTFY2NEVrckZyckJ6Ykg2eVF5YnhGVmV1N1hHY3JRWFZtNjJkTU5qTlc0TmN6T3VlaHgwRUhqVXFnN2pwSVZERVVQVXEzeWI4Y0IyRHdTQ3JXZ1NyejNFTWdtaWxRTXhVRlI0T0ZlYXYybGpsbGdqTmlJNzJXVExvQmZrUQ?oc=5",
+      "published_at": "2026-12-16T21:12:56+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "UnitedHealth restructures pharmacy benefit unit as sector scrutiny grows",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGt1RFNLbzZtS2FxWFJQRkdXQmVJUENxTFlzVGs5a1Rqd0FUbXFWNmcxWVhXU21pc0ZvTlU4WEpWTW13bGd6THpYV3BJNU1GWmRXN2NNaXZXOHh3MkVBRnlPajdUWXdkWFEzdkJtMkFkTU15dTlWV3RZWHlqZldzMW9kNUZ4S0tGdVRsWWQzNmlWSFJIVFFRSmRpaUdZb0M4NG1kd1JCWDFpMDNUWkhkNnhYX2xPRXJfNGc?oc=5",
+      "published_at": "2026-12-16T20:40:10+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Xenon rises on depression data for lead drug",
+      "publisher": "Pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PbGJNcnVuel9zdVl6R3hVbVZHN0NCd1ZvTXhNa0dlcUhTVHN5X0RtaEtsWjVUMnQzS2szZTlGbW51ak5keF9FRGRuX1JLZ1lHS1gxV3lYbGxXRHo2TWdPcWZoeE9QUEhERXVBS3B1NzZwVGpKcXc?oc=5",
+      "published_at": "2026-12-16T20:38:49+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
     {
       "title": "Drug rape husband says wife would not have consented to threesome",
       "publisher": "BBC",
@@ -50,15 +126,16 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50TVduVk5rcGVoaWVUYk44Tk9TMGZLU05ROFd3NTJfc3VuWThCVU5ZWnNSYmJUXzEyNjBFVGlzUnhkSnR0c0U1b3R6Z05WRkV0REozUldmLTJqRVE?oc=5",
       "published_at": "2026-12-16T19:27:11+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     },
     {
-      "title": "UnitedHealth to restructure pharmacy benefit unit in transparency bid",
+      "title": "Harmony Biosciences to pay up to $1.14 billion for epilepsy drugmaker Neurelis",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGt1RFNLbzZtS2FxWFJQRkdXQmVJUENxTFlzVGs5a1Rqd0FUbXFWNmcxWVhXU21pc0ZvTlU4WEpWTW13bGd6THpYV3BJNU1GWmRXN2NNaXZXOHh3MkVBRnlPajdUWXdkWFEzdkJtMkFkTU15dTlWV3RZWHlqZldzMW9kNUZ4S0tGdVRsWWQzNmlWSFJIVFFRSmRpaUdZb0M4NG1kd1JCWDFpMDNUWkhkNnhYX2xPRXJfNGc?oc=5",
-      "published_at": "2026-12-16T17:53:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEgwNUpkOWVaZ0lONFFvWHFnOG53eE5EQW4zSDFCYnZkeWlUNlhaQXZRUWppQnp0ZmJoVGZFQkk5OW1iQ1NqbXpoam11dUZoazJCWlBVdk9JWFFyOEI2ZUI3ZDBYTmcxbWVmTXhtbDFuMGNVTjdWQ3NPM00tS0ExSlpMcE5iVDhMdDZHRVVDTmE2Mk9XUEdXT1RSellFdnE5OXkxYXVHZTVkaGJIUGxDZFc0ckJSMUVsR0Zobmk2OA?oc=5",
+      "published_at": "2026-12-16T18:08:19+00:00",
       "regions": [
         "europa",
         "global",
@@ -78,21 +155,12 @@
     {
       "title": "Arrests as drugs 'worth millions' seized in raid",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92aW5uSW55UUdrZVItTUwyRlNTcDZId1Q1ak15bFBxYVY3eklZWXNMeUZ6alNlMU5UcE01aU40WTdHVlhybmF3RkFpeWVDVHhjOVlOdU9ONnVzZ3hlLVE?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tQ1JCRThoemxQTGZ5cW8tQkF1dm5YalpyVXM4QnNuRnhVaUlsN2FJMV91S1BfMU5hNFhQcjN1ZHgxdzM1SzdjQmNCOWlpR19vQTQ4X25wbHNKeXM?oc=5",
       "published_at": "2026-12-16T17:43:51+00:00",
       "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Nottingham dealer used child to top up drugs line phone",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BSXZpdVdnd015RDNYMW92ZFVkbmtNS2E5ZkFLOU5yUGU4QVVBbDd1VEt1NnA0X2pYTGVNbHZrQzFFVkV6SnF0S19LN2N6WGpaSFVETnJIQ2JFNG5SZFE?oc=5",
-      "published_at": "2026-12-16T17:27:55+00:00",
-      "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     },
     {
@@ -113,12 +181,13 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1lDSnlTVVhiVlo4QkpSUWV1N1A3XzJTOXRGcWJueTJuUkZiQ3JaQ0Y5UUtBc0NkYzd1dVJNZnFxYzFLNVdZOHZUdU5QcEwtRjBab00wY1FfaEo3SzJ4bmhldVNaaE1DRDJvNWhiUUtwUmRtMHlnSWw3RFdVQnNLNDlYRElmVHVXRjhVQmZ6bk5iWmFRcGhFcjRjLTFKRUNWdGNyZGM0TkcwRzh3ZG9jVS02VDZqZFVxeVNNaWZJbEZYLTlndlRiN0xR?oc=5",
       "published_at": "2026-12-16T17:12:20+00:00",
       "regions": [
+        "global",
         "usa"
       ]
     },
     {
       "title": "The capability & agility of the FSP model for clinical trials, with Phastar’s Graham Clark and Sarah Tucker",
-      "publisher": "Pharmaphorum",
+      "publisher": "pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHcwY3A4RVlRaG9EOWRkU2h4Y29YajV2TFJ3aWJGVUsyc0FXbXIyVzZ4YUZibVdseC1JbWJPeFZpdi1OSDM4NW1xbXgwSHNhbnFtN0M3N1FONmE4QjdMRUdFTGhXWFpiUk96LV9oZEZfZG1XTUhWZnQ4ZW5oc2V3cDhrTmg4MjM1ZFdjMjJYWV9MdUFjSDFTbkxaTnpIZUQxVWxnNlUySzlNV0sxVUV3dA?oc=5",
       "published_at": "2026-12-16T16:49:04+00:00",
@@ -127,18 +196,8 @@
       ]
     },
     {
-      "title": "Alkermes sleep disorder drug cuts daytime sleepiness, shares jump",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZHowWmNuM2lTOWQ0bmNfS3RzZjEwRjdCNGg4bEVRZERGRDRCV1pmSnRsN2g5T3JrZUZsWDN4RXVJYW9IVjZvX3dlZEk4VmloMHB6NjI2b3VLMUxrWl84alo5Z0ZRd0k3akw0Tm95czliZE9UQ0lzUC02TEFCbmlzQXN4aktqYTFVX1RDSHEwMnFVT2F1ZjRLTC1BcjQteW1mQmg0WG9yeGVvM1Z4NWRIM0RjdFpfMGhLeWwwWlU1ZXgzakRQZ2s4QUJOejd6Zw?oc=5",
-      "published_at": "2026-12-16T16:20:28+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
       "title": "Epilepsy biotech Neurelis set for $1.1bn+ takeover by Harmony",
-      "publisher": "Pharmaphorum",
+      "publisher": "pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXlzaHo4R3lLSndSQms0U0I2WVpEdGd5YWM0ZjBFdkxEekprRDdJN0dwQkVqT01ZRk1yYTM2b0FhZ052WERuUTlGNXZUSEhFcHlKa18wWTdpSDlCWlYzQjNWcEFBYVV4ZERzNmZiS0pnWEdEN18tMWY5WFdjMjNVcENuTWZmV2la?oc=5",
       "published_at": "2026-12-16T16:19:10+00:00",
@@ -147,13 +206,14 @@
       ]
     },
     {
-      "title": "Man appears to sleep through police drugs raid in Southsea",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45eXc5TUVDakJ5LWNXTkNXYjZMeHNXM050ZEo3em5UYkJVWVRMdFVxM2Vub2Y5X2VqQUtqOHlEbnVlbFVkTXJEX0Zuakh4RU4yODFyeDREQ3VTdVU?oc=5",
-      "published_at": "2026-12-16T16:16:15+00:00",
+      "title": "Irán denuncia que las sanciones de EE. UU. impiden el acceso a medicamentos",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnRhM3pPYlpoeFVKNS1KV2l4dE1OaHgzWVlzWk1uUjJPX29udE1hRFU4WmNZdVZsbWktTVJHcEpwcVFNVTNINDR2VnIxVTlHOWpKRkZCV2NwaTZVWXMyQjl3MUR4Vll0Y1V0TFdVUjE5aUlMcXdORXQ0aGVpRmV3bnFuZWhmLTFxLTVuWGhqNk5IQ1VibzhiWk4ySDJBZkZPM0p2TXh3?oc=5",
+      "published_at": "2026-12-16T16:14:21+00:00",
       "regions": [
-        "europa"
+        "centroamerica",
+        "rd"
       ]
     },
     {
@@ -189,17 +249,6 @@
       ]
     },
     {
-      "title": "Irán denuncia que las sanciones de EE. UU. impiden el acceso a medicamentos",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnRhM3pPYlpoeFVKNS1KV2l4dE1OaHgzWVlzWk1uUjJPX29udE1hRFU4WmNZdVZsbWktTVJHcEpwcVFNVTNINDR2VnIxVTlHOWpKRkZCV2NwaTZVWXMyQjl3MUR4Vll0Y1V0TFdVUjE5aUlMcXdORXQ0aGVpRmV3bnFuZWhmLTFxLTVuWGhqNk5IQ1VibzhiWk4ySDJBZkZPM0p2TXh3?oc=5",
-      "published_at": "2026-12-16T15:55:18+00:00",
-      "regions": [
-        "centroamerica",
-        "rd"
-      ]
-    },
-    {
       "title": "FDA presses Zydus for site remediation amid autoimmune drug rejection",
       "publisher": "Fierce Pharma",
       "publisher_url": "https://www.fiercepharma.com",
@@ -220,23 +269,11 @@
       ]
     },
     {
-      "title": "Harmony Biosciences to pay up to $1.14 billion for epilepsy drugmaker Neurelis",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEgwNUpkOWVaZ0lONFFvWHFnOG53eE5EQW4zSDFCYnZkeWlUNlhaQXZRUWppQnp0ZmJoVGZFQkk5OW1iQ1NqbXpoam11dUZoazJCWlBVdk9JWFFyOEI2ZUI3ZDBYTmcxbWVmTXhtbDFuMGNVTjdWQ3NPM00tS0ExSlpMcE5iVDhMdDZHRVVDTmE2Mk9XUEdXT1RSellFdnE5OXkxYXVHZTVkaGJIUGxDZFc0ckJSMUVsR0Zobmk2OA?oc=5",
-      "published_at": "2026-12-16T14:39:32+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
       "title": "Pharmalittle: We're reading about a GSK data licensing deal, the FDA user fee system, and more",
       "publisher": "STAT",
       "publisher_url": "https://www.statnews.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZm9fSlh1di1HVlNjV3pmWGtJb2tDbGowejVoQ2dnMEdNUkw1N2ZBTjFEbW94bFljdEtENGlmV25FZXhNVmRibTVYd3pERkVYMVBEMDdndUhDSVN3S1VLYVZNbHdYV2lwOUVSVHp2NVNlWnNJTmEybjRuM2dNSUNmUnozQV8xdFdyU0dnWlpYQkJUdGda?oc=5",
-      "published_at": "2026-12-16T14:37:37+00:00",
+      "published_at": "2026-12-16T14:42:15+00:00",
       "regions": [
         "usa"
       ]
@@ -252,22 +289,13 @@
       ]
     },
     {
-      "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMTFFX2YzYjF1a0dMN2lOVDN6UjVnZ0NjbXRyd2pZR1VoQ1lhdTFOOFQ1RFdLbnloOE4wTThPOS1TRGRNS0F4WFNlMkxMejNQQ1NjR0RZQV9iQTRLQlJ2U2pMd2YxcVJFRXNEQVZxMmJkcUpYLUtXLWczMA?oc=5",
-      "published_at": "2026-12-16T14:00:08+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
       "title": "Bausch Health doubles down on Vanda bid in wake of FDA snub",
       "publisher": "Fierce Pharma",
       "publisher_url": "https://www.fiercepharma.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnBrOU9hWWdaUTZUbUhpSHRQSU1lcjYzZHRSck5zUTlzRklEWEFtbFhISmE0UXBKT1Z1YmpDWEwzQW0yVVJmVmtjVFRuNjc1SHhObFdjdGRLb2oxQndCZW5UMXVyS1ljWkJTYU1yZXBHNEltcFdkSGFXU3Y0R3FPVF94dUQwVGFmZnFtWWh6eHRBUQ?oc=5",
       "published_at": "2026-12-16T13:55:00+00:00",
       "regions": [
+        "global",
         "usa"
       ]
     },
@@ -283,7 +311,7 @@
     },
     {
       "title": "FDA turns down Praxis' rare epilepsy therapy",
-      "publisher": "Pharmaphorum",
+      "publisher": "pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ucHlMOUlZRk9rUVA1LWFkM2tIYkNyUjZ2d2M4dW9NbFE1ZHN5NFAxOWJuSTUyRE0yckFGT2tXUEFjMW8wc2xhSHpLUWs5cWs4dkpZTnlqUXRRaW9iTm0wbDl3RjZ5bVJ5V3A3aW1yeE5DeWk2bE56N1BydmR6Zw?oc=5",
       "published_at": "2026-12-16T12:43:51+00:00",
@@ -314,18 +342,8 @@
       ]
     },
     {
-      "title": "BBC News - Nobel Minds, 2026, Medicine and Chemistry",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMkFhZEZma2xDQ0tkT0JSc19aMWo1MDBIRmxobk9nOFkwbF96cDJhMVo5SU1RYVRpYk5qM09zb1MzU3hBc2V2TjNsRVQ0SlBRTk93?oc=5",
-      "published_at": "2026-12-16T10:22:42+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
       "title": "FDA approves Grail's Galleri as first multi-cancer test",
-      "publisher": "Pharmaphorum",
+      "publisher": "pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjU5LVRwc19LRHVFRDdLdG53Smh1VHdOUF9NbGpLY1E0NHhPcEM4Sks0ZFptN2ZVQXJQTXdCV09aLTRjaWpCeFdoVlUwbDZkcFQwbE1IaFZBQ19WN2RYb3E5blFFT2d1WnFTZFBmT1VoZDE2QzZnbVJ4T1U5ZWhCUUk2OFpIMGxz?oc=5",
       "published_at": "2026-12-16T10:15:18+00:00",
