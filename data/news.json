@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-17T01:29:09+00:00",
+  "checked_at": "2026-12-17T06:07:58+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,393 +14,61 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 20
+      "count": 0
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 15
+      "count": 2
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 16
+      "count": 0
     }
   },
   "items": [
     {
-      "title": "GSK to acquire respiratory drug developer Clement Therapeutics for up to $1.4 billion",
+      "title": "PODCAST: World’s China drug habit risks painful withdrawal",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnVINWVoM1N2OFQxeV9aNzZuZXQ2NkFaVUpSVVI3RXVlNllDVnRzT0ZBbkdWV1lMUGRiMHJJWklBRWo1blNLZUE3Y0RMeUhxRE96akhnNW1JUWJFaFNvclVfODdfX2hCTkhmYVV0eG02ZWEzcGVDSjNaYXhXZlkyeFdGU3lkUVJWcGR3SkY1OGNKSC03X1ZzSU03UFZaeXJPaUVYSHdrU2duSlFfZU5TREprNTVmUGNENzN5TThQRF8xRGFQanYxZA?oc=5",
-      "published_at": "2026-12-16T23:48:13+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmJHVWxmM0NBTW9LMXdwNEJaQ19zVXdPMkRBOGRTMlEzQ1JuUTlvNEdfLU1DUDdjSWZ0TkRaZU1kYzVNd3U0T241a1oxNjRqZ28wX3lxMjc1dWVXdlFtOUlTUDBoaG9HcVhGeVhtVzdZeGhPQUQ4NG9ZSVFnd3U0QW1GZjRYcUx5RTFwOEs0VTNZLVVVV1dZSDh3VjBjV1ZS?oc=5",
-      "published_at": "2026-12-16T23:30:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "TEMA Medicamentos",
-      "publisher": "La Prensa Panamá",
-      "publisher_url": "https://www.prensa.com",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YMmNXS0lBbzhLWjVGUTl3TnIwVTd2Sm9WRW5HaE1MUWxFWkdQakFNQnZIczFxTEh0SkFYalhyNkdtaGJkbERZTlJMckw5eldUUFczWVF3WQ?oc=5",
-      "published_at": "2026-12-16T23:01:43+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMTFFX2YzYjF1a0dMN2lOVDN6UjVnZ0NjbXRyd2pZR1VoQ1lhdTFOOFQ1RFdLbnloOE4wTThPOS1TRGRNS0F4WFNlMkxMejNQQ1NjR0RZQV9iQTRLQlJ2U2pMd2YxcVJFRXNEQVZxMmJkcUpYLUtXLWczMA?oc=5",
-      "published_at": "2026-12-16T21:19:07+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "GSK gains COPD drug in buyout of stealthy startup",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjJrNDBzb3VBcm5DOF9FTFY2NEVrckZyckJ6Ykg2eVF5YnhGVmV1N1hHY3JRWFZtNjJkTU5qTlc0TmN6T3VlaHgwRUhqVXFnN2pwSVZERVVQVXEzeWI4Y0IyRHdTQ3JXZ1NyejNFTWdtaWxRTXhVRlI0T0ZlYXYybGpsbGdqTmlJNzJXVExvQmZrUQ?oc=5",
-      "published_at": "2026-12-16T21:12:56+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "UnitedHealth restructures pharmacy benefit unit as sector scrutiny grows",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGt1RFNLbzZtS2FxWFJQRkdXQmVJUENxTFlzVGs5a1Rqd0FUbXFWNmcxWVhXU21pc0ZvTlU4WEpWTW13bGd6THpYV3BJNU1GWmRXN2NNaXZXOHh3MkVBRnlPajdUWXdkWFEzdkJtMkFkTU15dTlWV3RZWHlqZldzMW9kNUZ4S0tGdVRsWWQzNmlWSFJIVFFRSmRpaUdZb0M4NG1kd1JCWDFpMDNUWkhkNnhYX2xPRXJfNGc?oc=5",
-      "published_at": "2026-12-16T20:40:10+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Xenon rises on depression data for lead drug",
-      "publisher": "Pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PbGJNcnVuel9zdVl6R3hVbVZHN0NCd1ZvTXhNa0dlcUhTVHN5X0RtaEtsWjVUMnQzS2szZTlGbW51ak5keF9FRGRuX1JLZ1lHS1gxV3lYbGxXRHo2TWdPcWZoeE9QUEhERXVBS3B1NzZwVGpKcXc?oc=5",
-      "published_at": "2026-12-16T20:38:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGZPMW1KekZkQ2dHWXVyUHM2WWpvRTNEYXVFQUxEbjVJQmtncXN6ZE1CWk5rLTJ6cXdQWGgwOXg0UE1jbnVqUWlMR0MzMHlLclJjZ2poUjBGNTZpcVhqZWRuYTdNWXFORG9VVkRuNFg4RkYtNWE5al9uNzZpUDZNNWRrNFhZZWhad1Y3SmNqMU1RSFhqMnhHODV5S1oxck5TWlBHTGpR?oc=5",
+      "published_at": "2026-12-17T05:21:05+00:00",
       "regions": [
         "europa"
       ]
     },
     {
-      "title": "Drug rape husband says wife would not have consented to threesome",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50TVduVk5rcGVoaWVUYk44Tk9TMGZLU05ROFd3NTJfc3VuWThCVU5ZWnNSYmJUXzEyNjBFVGlzUnhkSnR0c0U1b3R6Z05WRkV0REozUldmLTJqRVE?oc=5",
-      "published_at": "2026-12-16T19:27:11+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Harmony Biosciences to pay up to $1.14 billion for epilepsy drugmaker Neurelis",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEgwNUpkOWVaZ0lONFFvWHFnOG53eE5EQW4zSDFCYnZkeWlUNlhaQXZRUWppQnp0ZmJoVGZFQkk5OW1iQ1NqbXpoam11dUZoazJCWlBVdk9JWFFyOEI2ZUI3ZDBYTmcxbWVmTXhtbDFuMGNVTjdWQ3NPM00tS0ExSlpMcE5iVDhMdDZHRVVDTmE2Mk9XUEdXT1RSellFdnE5OXkxYXVHZTVkaGJIUGxDZFc0ckJSMUVsR0Zobmk2OA?oc=5",
-      "published_at": "2026-12-16T18:08:19+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Taxista el pierde control y se impacta contra farmacia en Gómez Palacio",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDViWXdOTVdEdkFNaGxDV0hCakJTTXRVSVQ5ZXRPcmV2T0kwUmU5ZlJkX0VXbERWSzNuWE5JOGEtT2hyeThUbDFrQjVnZThka3lnTWRPQ3JjYnBmZnlveFlxNDhDYndWUXdFRTlZYWRDLW1UWkttSEpKT214eHJXUnc3Vl9Ic3l5VFhQSUotRk1RSUpoLVhiVGs1bFNpRm15bXfSAaIBQVVfeXFMTVlSbHYtS29zS0hZNThyM0c4YVpNUFI5UmRNb1pnVjBrZGRiNEdEZFdjMkoxLXZmVnpCSkgwM0RPT0pRWW5NaF9kY0hpSkxrcS1rUWtxQ2Fqcll3akRfT0dBeXZkUVh6XzJYa2VpTlo3ajFtblZCVTBEeERfN1FyaU1OQlhGdXJCeDM0cWdyS21Yc1hFRjA5Q2FKX2JXemV5OXJn?oc=5",
-      "published_at": "2026-12-16T17:53:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Arrests as drugs 'worth millions' seized in raid",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tQ1JCRThoemxQTGZ5cW8tQkF1dm5YalpyVXM4QnNuRnhVaUlsN2FJMV91S1BfMU5hNFhQcjN1ZHgxdzM1SzdjQmNCOWlpR19vQTQ4X25wbHNKeXM?oc=5",
-      "published_at": "2026-12-16T17:43:51+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Alkermes pops on new data for sleep drug",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTXBQNXhsTnBsdUtvT1JTVjgtVGRQTTdDTF9MdGNhZ1RlUks5dEVTdmo5QzczclBWeWlnZ0R1OGVPMVE3NXJBY0hFVXZNdmQxMS1HZDJ4TkcyZUJucGFsNWF3bXNWTXRRYk1oOGYzODdlRU94N0VmNEgzY1pETmRRVG10WkxBNm11VkxBRnpuMzVkNDlLTUFOWFo4TjV0ZUoxWDcwVUstTnhHVUcwWS1DQ2xLQQ?oc=5",
-      "published_at": "2026-12-16T17:27:39+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1lDSnlTVVhiVlo4QkpSUWV1N1A3XzJTOXRGcWJueTJuUkZiQ3JaQ0Y5UUtBc0NkYzd1dVJNZnFxYzFLNVdZOHZUdU5QcEwtRjBab00wY1FfaEo3SzJ4bmhldVNaaE1DRDJvNWhiUUtwUmRtMHlnSWw3RFdVQnNLNDlYRElmVHVXRjhVQmZ6bk5iWmFRcGhFcjRjLTFKRUNWdGNyZGM0TkcwRzh3ZG9jVS02VDZqZFVxeVNNaWZJbEZYLTlndlRiN0xR?oc=5",
-      "published_at": "2026-12-16T17:12:20+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "The capability & agility of the FSP model for clinical trials, with Phastar’s Graham Clark and Sarah Tucker",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHcwY3A4RVlRaG9EOWRkU2h4Y29YajV2TFJ3aWJGVUsyc0FXbXIyVzZ4YUZibVdseC1JbWJPeFZpdi1OSDM4NW1xbXgwSHNhbnFtN0M3N1FONmE4QjdMRUdFTGhXWFpiUk96LV9oZEZfZG1XTUhWZnQ4ZW5oc2V3cDhrTmg4MjM1ZFdjMjJYWV9MdUFjSDFTbkxaTnpIZUQxVWxnNlUySzlNV0sxVUV3dA?oc=5",
-      "published_at": "2026-12-16T16:49:04+00:00",
+      "title": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2lOcF9Nam5DZ2djUUdXMHN0eTNpZ1l1Zm5aNEtaOXNJaVZvRUdUZEI4VW5kd29NbWhnem4xdWZhekxqR1pHREM2NDVfcVFLUG9FeU5jNVhLQWt3MjVVT1lPa0xSbFNGMG1yQ3M3dno5RWl5NHdRZXJEd3J5S1oyanNEdUN4dHIxNExFcmF5Z1hXWU4tRDJVMQ?oc=5",
+      "published_at": "2026-12-17T04:18:00+00:00",
       "regions": [
         "europa"
       ]
     },
     {
-      "title": "Epilepsy biotech Neurelis set for $1.1bn+ takeover by Harmony",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVXlzaHo4R3lLSndSQms0U0I2WVpEdGd5YWM0ZjBFdkxEekprRDdJN0dwQkVqT01ZRk1yYTM2b0FhZ052WERuUTlGNXZUSEhFcHlKa18wWTdpSDlCWlYzQjNWcEFBYVV4ZERzNmZiS0pnWEdEN18tMWY5WFdjMjNVcENuTWZmV2la?oc=5",
-      "published_at": "2026-12-16T16:19:10+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Irán denuncia que las sanciones de EE. UU. impiden el acceso a medicamentos",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnRhM3pPYlpoeFVKNS1KV2l4dE1OaHgzWVlzWk1uUjJPX29udE1hRFU4WmNZdVZsbWktTVJHcEpwcVFNVTNINDR2VnIxVTlHOWpKRkZCV2NwaTZVWXMyQjl3MUR4Vll0Y1V0TFdVUjE5aUlMcXdORXQ0aGVpRmV3bnFuZWhmLTFxLTVuWGhqNk5IQ1VibzhiWk4ySDJBZkZPM0p2TXh3?oc=5",
-      "published_at": "2026-12-16T16:14:21+00:00",
-      "regions": [
-        "centroamerica",
-        "rd"
-      ]
-    },
-    {
-      "title": "Harmony Biosciences strikes up to $1.1B deal for Neurelis, adding commercial epilepsy drug Valtoco",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNjMzTVJVcDgySkk0YUljc0J5dlpadDg0Z18xSGtIaXJOZzBuWU1IQVRKWEVtNU5iUGx4NGV3RUNKN3kxaGR4bXJjbjlMaGVJX0x6T21sZDE3Wi15eVV6ZWRkMDdIWjY2UHJ3LW94ckNPcTBoM1NTYm5wWEU0NkY2NFlmeVZSUjlZQVY1Y3VEUWhXcExYb1RSSjJON3FoRk1fMkstRktiS2RoRDhzcW8yMlRyMVIzbWxTelZpQnFR?oc=5",
-      "published_at": "2026-12-16T16:13:09+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSZHNSZ0dubTVSZGZLd3lBZEF4LXQ4cTRCSjIyVHJQNS1wNEVOeDVXbjQyVXQ2TEUzaXFrNDV2VnBhTGxwOTFCU1JiOTZIc2U5OVg5bi1SdElPNVNxYkFXZzczcWc0V05GXzZoeg?oc=5",
-      "published_at": "2026-12-16T16:12:16+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Xenon depression drug succeeds in late-stage trial, shares jump",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWWQ5bFFFb0NRdEU2bWRwTHIwYXZ3U3dxQ0k5SVNDY3l1MkxSMzZMa0QzdE5BWkJlUTJoeHFybHd6MmlTNGwyUzlNUUkybG9KenVUaDBKWEdCZVVZbTFrelNVakZtQXdRc2NzdEFzaVFXT09sWlgxVHNvY0dzeW9tWHNhWTVkSXNmRTUtYjdwNkFNZUNlQ1djeTEzbXZDTmgzQkk3UURJcHNUSFo5Ujg5THNIVDBVcnlVZ0NHMld6OUNnU2xsQkE?oc=5",
-      "published_at": "2026-12-16T16:01:43+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "FDA presses Zydus for site remediation amid autoimmune drug rejection",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaTdoMlM3bHd6U2RFeTFqYi1CTTlxN3NzeTlZY0M1TGhzOVVNb2I1Uk10eTg4Zl9DMldtbG9fRncxSXJzRENSMkxqMUVldS1aaVhaMzFvMkhlUEcyblozS05EQkNqT1RmYzhaOElHLUVodHdwVUNrV0NWQlNPMWc2d3BIQkxRS1N6ZzZaeXg1UHdvRUh3Qm9na0tiZzA3R0g2QWtV?oc=5",
-      "published_at": "2026-12-16T14:49:10+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Medicare’s obesity drug pilot is taking off, but unequally",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaXA5U2RqNjJmS3JRRzd0dkFTblpRbWkxUW5oNVcxVk1mOUliZWQ2RHBIaVJEbTZ1Y1VLbmZENnB0bTdERDdFQXp5eHpiY3d0Zk0tMVBtX1YtU1lTemIxREU1QmtMQXpuN2YtS2FRTXZJRkF4YjREWWpCaDJmZlk1WWdfdU93X0lYRGo3czhwRkgyT1hYMGU1WG4wWW41M2F5aFppT0lB?oc=5",
-      "published_at": "2026-12-16T14:42:20+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Pharmalittle: We're reading about a GSK data licensing deal, the FDA user fee system, and more",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZm9fSlh1di1HVlNjV3pmWGtJb2tDbGowejVoQ2dnMEdNUkw1N2ZBTjFEbW94bFljdEtENGlmV25FZXhNVmRibTVYd3pERkVYMVBEMDdndUhDSVN3S1VLYVZNbHdYV2lwOUVSVHp2NVNlWnNJTmEybjRuM2dNSUNmUnozQV8xdFdyU0dnWlpYQkJUdGda?oc=5",
-      "published_at": "2026-12-16T14:42:15+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Democrats press legislation to bolster domestic pharmaceutical production",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVi05ZzFkbUF1SWJoSjZVZ3ItWmVZU0RqNktKU1d6allBdlNuVThlalRXT3IyVWR6N19EN1RIdXVtazRzT0U5VFU3YzZod3JkZkRITGhxdkxoakxOSlV3LWhBbmFNSHZwYXFwd3g0b19WMFBJSW5RUnlYQ0NfeFlqeTVINkxGdXBmTmVBU0lLZExXcFVIdVUzcDJhbkU2bXZiVXZsdDB3eF9ac2piTUE?oc=5",
-      "published_at": "2026-12-16T14:02:20+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Bausch Health doubles down on Vanda bid in wake of FDA snub",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnBrOU9hWWdaUTZUbUhpSHRQSU1lcjYzZHRSck5zUTlzRklEWEFtbFhISmE0UXBKT1Z1YmpDWEwzQW0yVVJmVmtjVFRuNjc1SHhObFdjdGRLb2oxQndCZW5UMXVyS1ljWkJTYU1yZXBHNEltcFdkSGFXU3Y0R3FPVF94dUQwVGFmZnFtWWh6eHRBUQ?oc=5",
-      "published_at": "2026-12-16T13:55:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-      "publisher": "CNBC",
-      "publisher_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNlBmem5UR1F5UjFNbDRxVVJJV214aEoyOHJCUjRnNGM2SUNfeExmRjlxNTVaeG1ldEVSOFZOZDk0aVk3ckVlT2FUVUo4Y2RiaWdmTkhteGEycFJjSE5FamNJUzVoMmdQZUtxUHJKNlpTZ9IBd0FVX3lxTFBndHRzdkRkX3hFZkNCUzg3VjQ4eGJfVnd3SUF2cVVWelNWd0w0eE8yRmxfTEZVV1FBM3dyZ1BfLWdEaTVNWjJENzVwbDIwVkRyTFVHUEpib1FMZHZnUmwwTE5CWE5PSHBmdFlQUVRveFZxYmVfWHBv?oc=5",
-      "published_at": "2026-12-16T12:50:01+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "FDA turns down Praxis' rare epilepsy therapy",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ucHlMOUlZRk9rUVA1LWFkM2tIYkNyUjZ2d2M4dW9NbFE1ZHN5NFAxOWJuSTUyRE0yckFGT2tXUEFjMW8wc2xhSHpLUWs5cWs4dkpZTnlqUXRRaW9iTm0wbDl3RjZ5bVJ5V3A3aW1yeE5DeWk2bE56N1BydmR6Zw?oc=5",
-      "published_at": "2026-12-16T12:43:51+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "NEWSLETTER: Pfizer drug helps halt disease progression in relapsed multiple myeloma patients",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQelVqYkhaWEs0TnhEZ0g3VVRmODg2NnB4QWlUc1padFhEa0Y2aTlPeTBaOVpoLVc3MllZNlIzZ05pZk05eXJMOXRyWllZM0RpM3RZSVJncGRBU1A4YldvUi0yZzFsbVNWbDB4Vm0tUVdvZDJCZlljMjQ1cXl3OUlwTjViRS1xNGhKYzRXT1dKR3U2Vy11YkF0aDZuSnJ2OVVZN1M2UXBLQVZfWkc4RlRBQmQ3UTF1VzdDUktUQnI2cXFNb0ZubE5yUUVpdFZYSHlDN0l1YVRzOXNUY1ZTbldiZndZZw?oc=5",
-      "published_at": "2026-12-16T12:02:12+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "The Galician drug trade, out of control: ‘It’s more active than ever’",
-      "publisher": "EL PAÍS English",
-      "publisher_url": "https://english.elpais.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnU2MGdEZF81R2xhZzg5ZHN3dmN0UWM2U1RZNENjd3RiazhHdW56akNfTWprVFkwa3kwdGVLSGQ1SGZhYnRXWlMtU3ZjSklaTEhYN3lpS2ZSS2tOVWVsSlZOZ2toc2p3ZmVEVWl3N1lnMTBBWWRab19mMUNrR3dPa1VnNkI1czZXNWpxTkE0eS12ZFVYd0tUZUF3NUcwRUtBSHlFQTFYaXJ3dEtzdzBlX1d2ONIBxwFBVV95cUxOVFI3NS1wdzN5NS1XS2xxRTY0TlJDT045QWRLVXhXd2ljYWN5Z21fc0Eyb1Y2MGkwY1haVDZhWUpuZUQ0T01ReW15RXRCeldOWHdYdjNaOV90eHZ1clIxZ1pNSkpPdVJnQWVvWnZuZV8ydG5ES1RHX3dqZnkxRGNwTUU5LU81R3I0U2ZpUVAzcUxBdWlyQ0hVa1VLVGNkYjBLWGRiWk1ScXpWaGpyNFBwM1ZoQXh3VWpFa2FfdlpnT1lOR3BLM3NV?oc=5",
-      "published_at": "2026-12-16T10:26:37+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "FDA approves Grail's Galleri as first multi-cancer test",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjU5LVRwc19LRHVFRDdLdG53Smh1VHdOUF9NbGpLY1E0NHhPcEM4Sks0ZFptN2ZVQXJQTXdCV09aLTRjaWpCeFdoVlUwbDZkcFQwbE1IaFZBQ19WN2RYb3E5blFFT2d1WnFTZFBmT1VoZDE2QzZnbVJ4T1U5ZWhCUUk2OFpIMGxz?oc=5",
-      "published_at": "2026-12-16T10:15:18+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Best Biopharma CEO of 2026? It’s no contest",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTW8wSy12M2Z3bllvT3gxR3hxRXdqd3FhQXA3RGJZbnFVVXRxLWZHV0dJeFRQaEZVU3c5aHFoWFEzNW8wMXNyWkxGdFp3QjI0YzlOQWZZRFduUDJVT0ZtR2ZUWjdlYnFWQTZ3bEtpVVA1R0kxazRCWnpfRGZzd0x1Vl9mMms?oc=5",
-      "published_at": "2026-12-16T09:32:19+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "FDA grants broad approval to Grail’s cancer detection blood test",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMG9TTXpTNDhyb0g5R1hBV1RqUzlzTUdTN05uTmlGS05MOF9Wc2tUSzY4cExKRW9HRUVXbjVBS2MtMHpmMTRKTFhQbXF4dFhSVE1lMG5fRkN3a3d1akt2dTIyUFI2cS1GZHdtQmtRTmlDeFB6Mm5GaUx0OF8ySUh0MzRQbWlmWm1wRWVORFNHMV85OVNjb0xtQm5PWVpIS2kw?oc=5",
-      "published_at": "2026-12-16T09:32:07+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Bayer Partners With China’s Ribo in Up to $1 Billion Deal for Heart Drugs",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEZyZ2N2enpHc09nZUlFTkxmUWhCUXpkd21UdEw1S3JteVdMWjEwcVpuLTUxcFZSSVFyTUgwQWM1X1cySy14V0R4dXpzNGV0Q0tjQVVCWXRZQ2E1TENfb1lhWHBfSWt0ckhBYk5OY19BZFpLRzNkdmlVTzBMaElmLVZBTElROEZsZTdWTXY3V2gyX25pdjItTjRIOVYtMTdTNDJzWTRCUXJOMll0anhwOERVNA?oc=5",
-      "published_at": "2026-12-16T08:46:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Drugs costs pushing Norfolk and Suffolk health board into deficit",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MMmJHb3BjUjVOT25QZHJkbXlFWGxOSHBZVTlXRW9nV3NLMHJrdjgwOGJpU28wTEZDOGNEOTVvSWZhWHBRZzN0YWRlYUVhMFpVSW1sdXVCSmhaNW8?oc=5",
-      "published_at": "2026-12-16T06:44:50+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Alto Costo aprueba medicamentos para Eridania, quien padece cáncer desde 2024",
+      "title": "Jóvenes con AME reciben fármacos de alto costo",
       "publisher": "Listín Diario",
       "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDkzS0RqcGl2NHZ1YVhSZUxfcHNHM0xReXQxRHBNc190ckJaa0NYOWR6d2RRUU81N3pKbXRQeXBJM0p6WTRCMWIwTXVmc0ZkUmhiVk5jMEVmTFFpUng0NUlwTnVRM2c0bFN3VWN2VmhuT3g3YlliYjlBVmlYWk1hZHRkTkdSVTdXdG5NUFVrcTI2T290RHBXWnlaUFN5SlRJRXB5dXk2NjFkVmVMTGF3ZWtCendjQnVvQ1VWZ2xGcHB5NlFJcnEyY9IBzgFBVV95cUxQMjk1a1NibGJfaEprLUlWU3ExRDAzaWxZNVlwMUFCS3U0akhuOUQxR0JTWE12Z1lqNFlmeFVuMVQyTkhHeUJTSFljei1CMjMyRlBsbzZDSFB1UmNqNFlxYS1qR21hUTBaVEhSSnh3QnRsbGlHcDdEb182dHY1QVNDcW9ZWG9YbHhSY1VpRDV5QWp5b2taM1VuV0VlS0tMY3JVMzkwejc2M0ZrZ1BCTGFKdHFyWHNSZGFQdnJsZWxTNXdBdVAwc0VBTUdQbllGUQ?oc=5",
-      "published_at": "2026-12-16T04:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGI3bHpqLWlZeGI5Rk1QUkJ5SU9OV25uRExmMmtuS2J0eXNvUHVGOEwwT2xGRVFTN28xRDM5SHRmQTlfV0JEX1lVaURNZnc3WU1KWmZITUtneHRuMjNWV3ZVYVpxTEdSTmYxQi02Rm5KR2FWUFdQa3VaMi1RZkxFMmlWblJqWGdjU20tM1plSnNTQk00c3lHbFFOb1pCSzJ4Uzg3dF9rbG9kRHNWNmfSAbMBQVVfeXFMT0ozbnRhV0x4RldjQ3c3MU5PUWMzU2xTNFVieXp0OVRDeklxVU92clBOX2ZheXRad3BxOHNlNlNHVHo4UTl3LVVMYklwZWZyRndfV3NzaFo1WW82NngwVm9hdlNaYlY5REhlVXJMMWV6RjlId2Q4NjFMcWx0a0tfaldrZHNjZS11T1dGRHYyalRha1NZd0YxZXY4N1NUaWQxOVJGWmZYNVJOMkxqWGRfV2twZ1U?oc=5",
+      "published_at": "2026-12-17T04:00:00+00:00",
       "regions": [
         "rd"
       ]

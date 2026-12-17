@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-17T01:29:08+00:00",
+  "checked_at": "2026-12-17T06:07:57+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,22 +23,22 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -46,9 +46,9 @@
       "count": 0
     },
     "economy": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportacione",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
@@ -61,14 +61,14 @@
       "count": 1
     },
     "economist_juan_ariel": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Juan+Ariel+Jim%C3%A9nez%22+OR+%22Juan+Ariel+Jimenez%22)+after:2026-12-08+b",
-      "count": 0
-    },
-    "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
+    },
+    "economist_raul": {
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Ra%C3%BAl+Ovalle%22+OR+%22Raul+Ovalle%22%29+after%3A2026-12-09+before%3A",
+      "count": 0
     },
     "economist_jose_luis": {
       "ok": true,
@@ -83,18 +83,84 @@
   },
   "items": [
     {
-      "title": "Mariotti Jr. señala que proyecto que aprueba deuda por RD$464,126 millones incluye referencia a consejo eliminado en 2025",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGpDSVMtREN3MTh5Mm1PeG04Y1RVUHotT2ZkVHZ6YmVRRk9vUW12OGpUU3lpTzJvT2pKMU9PTG01SVMxbXByVW54dDUyWHQ2TFVrQno1cTdmNzVYb092cUVkQ1h4aWp3U3NvT3haeXBRYmJwbVVBLWYtTDdkb0FyVmN5Q0s0NDhLZUZYZEpURW5GNjdCbW5sbGpZaENkM3FkVWgyZkpFam1BNnN1M051cDFBcnVFWTVKekRSaEpSNTJGendvRkdZMHF1SFdVWnF5WFpfcno5eGxDSXNvc3FfdzVB?oc=5",
-      "published_at": "2026-12-17T01:09:02+00:00",
+      "title": "Economía 2026 y perspectivas 2027: resiliencia bajo presión y recuperación",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmNJT3hodU9iOUJ6VEh2RlQ1cTdTaEU1eGRVcFNTcVdoWE05U2xHNzNWbHFOWFlyQlptUGFTSnBJdDI2SVVmUVVSZzNjVTVqYzQ4bUY4a3BCV1BKTDdTMWNweXBVakxzZl9zeFJBdzhQM3JlY096R2dMNGtfMnFXN3RDMUFESGhEUTNhUlF1NlBjbGZBTUlVTXQzODlnMVp0VlEyVnVSdlM?oc=5",
+      "published_at": "2026-12-17T04:47:40+00:00",
       "topics": [
-        "fiscal"
+        "economy",
+        "finance"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "fiscal"
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "title": "El Concurso de Arte y Literatura Bancentral 2026",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PRXAzQXp2emw2X3ZMTXJuZm92bWJrWGo1U19heElXeGV3NEFMbnl0MXNBN1ZianZTOVR2MUhUVUt5cjZKdElTd3BDZzRvYlhoQjh6dnJLMGd1NFBIaEI0TlY5YlR2WXFOMEtHY0pMTmJXUFlxM0ZWOXh3?oc=5",
+      "published_at": "2026-12-17T04:02:00+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Las remesas por habitante en República Dominicana y Centroamérica",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVE40LVhBeHlWZ25rRk5RUVR6eXVTVHBEdENhb0tFNkZLZVFrY05BSm04bnFjUU41MTBIY0RjVnN6a2FVNERDdXIzVmdNUXdHcGlmNnR5bEJ0NU1EMjFGQllqNzZMc2ZrUzJYUTcxYTZnbTJjRXdJQ0ZjTGZ3SW9ybjlMWWJXQlk5djJhY19JdGdoX3pQZ1VQOUt4ckdwRnpiYzN2cDM3aURJaXdQZTBCN1dVVElKYUnSAbwBQVVfeXFMT3dDSnlRdTVsc0xEMmstUmZSZm84TzJLN3BGZlhXNFJUR2c1a3hRb2N4UHRINWd6VmN6ckloaXJRa014QzJrak4xVGpMcjZQVEJsTGU3MUo5RnJSMWZpQVpRYk5IV0VocEtFOGVZTVhING54aUVDMUZCdHNiM2dGX3NuRG9nejFVWEVWc0xBeTJoWkpOLV9PR1cwelRhZWI0OE1RRHZoX3FtTl9FR0NIVEYwdVdINjhEVzZNMEU?oc=5",
+      "published_at": "2026-12-17T04:01:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "El lujo de la Navidad brilla en el Banco Central",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUzA3VmI0eXBLUGNGdlNhTk94MURHNmlzM3VMUEV6UGJ4Y2VvUDNxemx2cGp1Y0h4Z1F3dlRXTmVsWUt0UVUtY1FNMVhUelFfY1RwNkhYQV90MFlfVmZtWk5SUFgyTVF0MXpaY2t6dVpMVDNsaU42NWpMbDdXLTFoWGNXdjgxUdIBiwFBVV95cUxPSkZYVTM4Sk9kekUxUjBhQ1ZQRV9ZWnp1RGRaUkVEd2ZIdXAycmpiZ214MVk5R3ZEZWw3TDQ0UjlfZElZVHVNU0NmLThYSm5vTHVHcWdUNnItVS1PV1VkekJvZ2l3VUIxUUw1UTBOOGhCTF91Y2F0REFIWTFNZDVKcDh4SW1aU2FjUHlj?oc=5",
+      "published_at": "2026-12-17T04:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Las remesas aportan poco al mercado de capitales del país",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTUVwREswRUVySWhrQ3lYM2FwS0d3a1JvTDg3aENUNWZTT09rYUZXYnZvTGJDTmxqT2NnZ0ZFc0hEemNzY0wxczh5Uk42bV9rQkM1Y0tweW10SzlWdTZsUmtrMkhWTFRFLWI2M1VZbE9IMHZmVXhtT3Jzb2pUMENHZFhsQ3c4VTNod0ktdtIBkgFBVV95cUxQTzdoMEZnLWp3ZzU0TXU1Y3NOd2NnTUcxSWlhUUltS1pGRVRXRmViTjVacFFNb19DRkZLT0pMT0VhbXR4cnk3Yjk3MExPMWRyVVFmZnRmMV83Snoyb241STlFZW1iVnJVOFdrdnhYVi1MUWkza2J1aWdORFdENnRSeS00eHktQ1IzaWxzTXZMMXJwQQ?oc=5",
+      "published_at": "2026-12-17T04:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
       ]
     },
     {
@@ -112,190 +178,6 @@
       "economist_match": "search",
       "searches": [
         "economist_raul"
-      ]
-    },
-    {
-      "title": "ANJE: La reforma fiscal es impostergable; no podemos esperar al 2028 para aprobarla",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUNjSjdDMllXRlAtWDVERm1abUozWmt0UWh1ajhwWFl3eGh1TmR5ZGtONjNtTzNWQkhyeGphZGZhR3VpOFAwbkFScVhWeEhtRlZiM3VsU2V3OWdUT2tHX3AxVWRheFF3NlhYaUVaZGhmX3VCZjF5amtYN2d0QlQ3dm1uRFduOUhURzdYUGJ3VEItb3dvaTJZa0dSOFhQNmliTkVib2xHMHM2SWlKSmNfeFIwTQ?oc=5",
-      "published_at": "2026-12-16T21:00:48+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Murió el economista y dirigente político Haivanjoe NG Cortiñas, estuvo hospitalizado por neumonía",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaUY2Sk1YdGtnVkZlV2VDVlBhOVNydU5HbDNvMjkzMXJvMWpTV096UU43Yy1CWG1kWXRGMGVCdFZSdWgxLWtQMnZKU2JRR3U0M0p3WjFDVF81WmdOaUp4cFQ4Y2VwcngyTnJGVGlpSmxzbXNEd1ktOHVZblRSYW92Z2hpYUs5aWxnendvV3puX1FMRC15ZUp2NTBjQkgwZl85SF9DUHlEUnpQUlpzX3pMT1gxZFhROXU5OGM3eElTOFNjc3gwcGNYUkF3V1Z0YnBtVkVKOUlvWnVHZ9IB2gFBVV95cUxNaUY2Sk1YdGtnVkZlV2VDVlBhOVNydU5HbDNvMjkzMXJvMWpTV096UU43Yy1CWG1kWXRGMGVCdFZSdWgxLWtQMnZKU2JRR3U0M0p3WjFDVF81WmdOaUp4cFQ4Y2VwcngyTnJGVGlpSmxzbXNEd1ktOHVZblRSYW92Z2hpYUs5aWxnendvV3puX1FMRC15ZUp2NTBjQkgwZl85SF9DUHlEUnpQUlpzX3pMT1gxZFhROXU5OGM3eElTOFNjc3gwcGNYUkF3V1Z0YnBtVkVKOUlvWnVHZw?oc=5",
-      "published_at": "2026-12-16T20:57:33+00:00",
-      "topics": [
-        "finance",
-        "opinion"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Mujeres concentran el 40.9% del crédito bancario; Independencia lidera con 50.5%",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMy1GdVI2YmlxMkgyVGZHZnJxeWw4aVhzYWNSQjR4YUlkdHVxV1VOODA5eElxcUc5WTliYUdoLW5kT2JLX0tZMlI0bHluMjg2d1lHTFdKQTlGSHpOSDc0LVFQVkt6RTY4aVJxMDQ3a3Q4dG9Dczg1THhIdzYwQVgzRlc5aGZ5SWNfX2JUbEZzMUJhMmd5NHJ1ek5mVTRhcmk2dzd5dmtQNFlxai1pYXc?oc=5",
-      "published_at": "2026-12-16T20:31:15+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Medio Ambiente inicia orientación sobre fundas plásticas; fiscalización comenzará el 17 de febrero",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVmJYWlBGajlUVVlBV1FCeHlGLXZUc3R5czhIdFo3cGpjai1MRG5ybEp0TnE1aGtqSUk1MzQxYmFCWnJQLWxSc19TMDBBWVNyc19pYVNnTVRoRlhMaVVkNnByRzd1Qk1KNnRQUDFjcFlyWkpsVXYzT2dSeTBUUUgzSE9vdGNINkJYT09uWERacmZZajJiSXpDZGNvUDNZU19CZk0yeHZwVTRkNlYyeXJaeGVMZHNXalU5OXZrbFBvcEN6eDFZTmwyTjBOa3o0czRwY0xBMnZhcDHSAdgBQVVfeXFMT1ZiWFpQRmo5VFVZQVdRQnh5Ri12VHN0eXM4SHRaN3BqY2otTERucmxKdE5xNWhraklJNTM0MWJhQlpyUC1sUnNfUzAwQVlTcnNfaWFTZ01UaEZYTGlVZDZwckc3dUJNSjZ0UFAxY3BZclpKbFV2M09nUnkwVFFIM0hPb3RjSDZCWE9PblhEWnJmWWoyYkl6Q2Rjb1AzWVNfQmZNMnh2cFU0ZDZWMnlyWnhlTGRzV2pVOTl2a2xQb3BDengxWU5sMk4wTmt6NHM0cGNMQTJ2YXAx?oc=5",
-      "published_at": "2026-12-16T18:17:05+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Cepal reduce a 1.9 % su previsión de crecimiento económico para América Latina en 2026; República Dominicana se proyecta en 4.4 %",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPc2MyMFptMjdIRUtJbXA1WWMzVUtmQXMxaFRWSGRMRDRFc0dRMWRnRldnWVdUSVg1Rkh1OFF6TDllalJpREJHbVppV0hPVjVaemtSS0I1S3JTUzBJNG8zYnFiNlpJOTdkQ1NnY2FxMDliRFlxU0QtSWhRZWk4dlY5YmNrU3RCMlBZbFFsTTVLSXBsbU5kc0d4VUswelVBUVhyMmdiZF9qZnpRdi0wUlRTYk9tMkhpYnBqQWoxNG1VeVZZdzY0S251SzdjanhpWFVNVmRfYWx5cldJQVZMUnIzODJ6aEtfdV92LWVCZG4wanctbzMzaDhxLWMtdUPSAfwBQVVfeXFMT3NjMjBabTI3SEVLSW1wNVljM1VLZkFzMWhUVkhkTEQ0RXNHUTFkZ0ZXZ1lXVElYNUZIdThRekw5ZWpSaURCR21aaVdIT1Y1WnprUktCNUtyU1MwSTRvM2JxYjZaSTk3ZENTZ2NhcTA5YkRZcVNELUloUWVpOHZWOWJja1N0QjJQWWxRbE01S0lwbG1OZHNHeFVLMHpVQVFYcjJnYmRfamZ6UXYtMFJUU2JPbTJIaWJwakFqMTRtVXlWWXc2NEtudUs3Y2p4aVhVTVZkX2FseXJXSUFWTFJyMzgyemhLX3Vfdi1lQmRuMGp3LW8zM2g4cS1jLXVD?oc=5",
-      "published_at": "2026-12-16T18:00:42+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "¿Está República Dominicana entre las economías que más crecerán en 2026? Esto dice la Cepal",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDM1X25VVVczckNuaUc4MXNzcEZUX0o2VWhENUJ6eW1qRklNendDR0QtdnJTcktnV2FoRTY1N0tOM2prQWxnVHp0VmljNDY3dDNURnFpRWplOXlRN1NUUUNlbDd3NjJ0eXNxd0ppSkpYRWpXNEVkcUNsNWhFNmRVTUxPcXl3OGM3YVlGMjg0UWJXeHloV3Vj0gGcAUFVX3lxTFBmWHRxbEEzUHJZM2VGcmtmbHl3ZlRTTC13RE9UQUtjYUp5OHpTb3dZU0FTeXMwYUQxS1FNS09qTW1zdTB2czFzbTBadGVMQk1HMzRlUVpHU1FmNVV1Yk9DLWxOOV9Pemc2ZFJyRU1qYjFDTzVpeGJaNnV2M1A1QkRBUXhYbHpZdUZTU1c4QnVCTGRMTC1naVdhQTJ2ZQ?oc=5",
-      "published_at": "2026-12-16T17:23:31+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "RD supera su récord exportador de 2025 y apuesta por nuevos mercados con ProMarket",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnF2RExCY0huWmp4c3hFbHI1SXJ1YlR0YXpqM2xjQlB0ZWhNWXotQnJlREt0dGZ3al9aVmE1bGRUY2NReWI4bENQSGNteU45Z3lyN19jYXJmUnZEeWJxX0NENWc3ZjBtNFZsNEZTWmx2eUZ6X3VrUVZxQ2NfSVB1Mk5ZWEtldW1XcGpBYXQ4NlRiNWNqTEtBbXpNZ1dGTDY5RG10TU8yTmpFRVlSQWEyZldB?oc=5",
-      "published_at": "2026-12-16T16:49:01+00:00",
-      "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "La economía dominicana sería la cuarta en crecimiento en el 2027",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmJpU3NxcTJwdDZuMFJaSXFaaU00TFlZdDhrX3hxNkpxMDFhNHA4WUV4WlJscUJKZUFRNGNHWGM5WkRFQldTdHNwdUlyZkNLYmFEM2FGX096dUF0V1hpSlNlZXVwOGtITUs5bXdWbmtyTExoSy01N1AzZ1hRRHFXY0lTN1F5a2tJWGY5UTNBNXB3OUxLdzh2d05mRmNwQjBnRE5kY2hESnc1Qm5Ua2dVNy10SzZhcHhjTmZzUU10eVpSSEN3VnfSAcsBQVVfeXFMTU5KQlVMREtoSmJPLVRFTTFWNmZId2c4RkVON0NnT0ZOUE94ZC0xQ1ZoWHNSMjlyd3F5WGxKeGRuaUFJWThnbUlmUC1CbGJodFZSQlpQWnRlWGNua3RmNS03T2ZlckVuZ1U3aUViWDNLOGpPUWFIZUZjVUVKa2pENC1UbEs0VUxHNGVxX2cySzkyRjNuTUZiRUNzVGtOeHF5SVo4UHFfYnhOMjlZYVlMbTItYWJtakJQTmMzUE1hc21ZMDNoMTNKY2ZYMlE?oc=5",
-      "published_at": "2026-12-16T15:19:00+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "DGII advierte desde ahora que no habrá prórroga para renovar el marbete, ya lo saben",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOTlDZVdhZnJzQ3VGcWJmbGdwaXEwaUpxdmxHY3Nfcmc4QkVVVzRJc2Rxd3RObm55UlJtU0FFSGlubkljaF8xMXFJb0NlLU12T0RJcHVBT1ZrZ2ktYlZ0eF81VlpkT3hROTRmVFNob0tWN1IySEJDV1hYRmJ4TE1rS1h6RDQ5cGhj?oc=5",
-      "published_at": "2026-12-16T12:00:00+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Scotiabank financia central eléctrica de US$ 664 millones en Boca Chica",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkl0TWdLc1BsaEd3ZkVYNUhwOXNpS3o3bVJkYUIzQlZxNjYxTVh5SndUNWk5dEtJQ2plUmE4dUVJVzRlcVBiVGVVUjNiY2NpWnFMTVNiWE9FalNlVVc4R0lNM3FhS2tNaEpCZkpVZE1GM3N6dTJpNXJyQUdNQklHTEYzQUJTMzNESUlpbkRVR1ZQOGg4dG5pc21keXZocVp1Vko4UXlvTTdjbHM0Vlh4cEFIaGnSAbQBQVVfeXFMUEpJdE1nS3NQbGhHd2ZFWDVIcDlzaUt6N21SZGFCM0JWcTY2MU1YeUp3VDVpOXRLSUNqZVJhOHVFSVc0ZXFQYlRlVVIzYmNjaVpxTE1TYlhPRWpTZVVXOEdJTTNxYUtrTWhKQmZKVWRNRjNzenUyaTVyckFHTUJJR0xGM0FCUzMzRElJaW5EVUdWUDhoOHRuaXNtZHl2aHFadVZKOFF5b003Y2xzNFZYeHBBSGhp?oc=5",
-      "published_at": "2026-12-16T04:00:25+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Diputados aprueban de urgencia bonos por RD$464,126 MM",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN183c1ZiYlVzZTlFbDJyNkE2akQxbklaQnBESWJqMHUzeGplUE9UNk83Y1Yyd3h4WHpMbUFyRFBBX3Z6NUpTT1BobktQZ1k4NjZMSXhEcVR4UG42WGlJWk5JYkNaOFczZUFha1BqRzhHS2V1MlhhRU9GUDljSDJWTXhpNi1NYWpEbkhmY3RVdE9DMU1zNDduaFM5OA?oc=5",
-      "published_at": "2026-12-16T04:00:00+00:00",
-      "topics": [
-        "fiscal",
-        "securities"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Economía local tiene el desafío de sostener el crecimiento en el 2027",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkR3dE5jZFdTN19sU2Q5ZFQ1VXZ5YlBZZDRYc1ZJS2NnSFF5UWFpNTc0b1hPWWRDVVpsRXdfUk9WRTBoajdIa1RkYk1adXBRWmFnMnpTQWlvT0VrRk4zdmhsYVk3Mjhfa3NERlBiVHN0NUFGQTRIa19aT0RYdTh1YXh1LWlrWmdjVFNtV0tVQXNGRjNjNnlSUml2dDkwTEh4T2Y2NUVrc0NBeGpsMG13OE9n?oc=5",
-      "published_at": "2026-12-16T04:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
       ]
     },
     {
@@ -399,58 +281,6 @@
       "economist_match": "search",
       "searches": [
         "economist_andy"
-      ]
-    },
-    {
-      "title": "Banco Vimenca celebra desayuno empresarial en Santiago",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZE1vQVkxeDYtczdxamw0cWN0Q3hqOGFrSlI2SVVsaE9TcWlNS2NMaFlldHhYM0xJZE51aWROS09SejRiRUlaSGU0YTRNZFdrR1hueDVZY1FvSUpVcVYwbDFleDVtNEdmeTVOQ0FSTmFoc3pwLXlkN2pUclpaVjJGenRYZy11aXlkU3k5dzB0RGpCcVJSN0o4N2k3dHpRdnpPMlcwOVpwVW9falBIamNHQWFXOF9DRFNtZ2fSAb8BQVVfeXFMTThWMVE0emNNOEc3cHhFZEEzcy15R1JzSl9EeDZqOERweWE5VXE1VmtHR0d5cFhxZGZ2Y2ZndEJyZTh2NGRwMmFNVDFsYUdXREs3cG5GZkFZaHh0QlRjSkpCanFqWEJZSTQ3b3NydjNNd1ludkE3N1lwTkVtUTFSYUNieE9VWWpWcXNhTm9QX2k3d19pblhPaVdqMWFwRGItSVFrZkpSangwUk9wa185cFdVX0ZOMmF4bFF5Qnl1TFE?oc=5",
-      "published_at": "2026-12-10T13:46:00+00:00",
-      "topics": [
-        "finance",
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
-      ]
-    },
-    {
-      "title": "De presidenciables a candidatos a cargos menores",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQll3T09qR21CdC1ncURJYTRoSEFxY1BfNkllRTdxTVAyZW5BcENlZTNUcWFfdVpadHI5WE9oN21SV1BLU19BTXZYUHFCc3d0NW5qck5CUGIwNXY5ZTJEbkVLMHo4N0NYT3JwRk40NHYwODRnZjNiaE9GQnRzM19xZVdYTkxqcFRXcHlBT25Ebjk?oc=5",
-      "published_at": "2026-12-10T11:55:57+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "juan_ariel"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_juan_ariel"
-      ]
-    },
-    {
-      "title": "Vimenca se expande en la región norte",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBINjR2bzctLTB6VGxKMG90SWlua25yUExJTXRWRzJlSHFyODlnWlQ0cHBxaHFmelh0MEZLWFRSX0Q5UjNoRzdPR1VBMmFJRW9HLUpPYzhrc1RSanlaclhnVUFCLTZhemM3OHJTSk94b0dsMHkwUU1XQtIBfkFVX3lxTE8ySkd4V2Y2S1VDWlNDTVZ0eW40aDRJTVozWVVQUWV4M0s5NjE5ckxoZms2aENLX1ZWdDdxWlVINWREem9YQllUWVRqNkpYRjlkeHJiSUdINDBiLV9EX0k1TlpSQlZCcnNqMk9UcjJHMnhuaW1iSVRtVzNZcXRtUQ?oc=5",
-      "published_at": "2026-12-10T04:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
       ]
     }
   ],
