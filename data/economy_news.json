@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-17T16:40:40+00:00",
+  "checked_at": "2026-12-17T21:17:51+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "fiscal": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 4
     },
     "securities": {
       "ok": true,
@@ -63,7 +63,7 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "economist_raul": {
       "ok": true,
@@ -82,6 +82,55 @@
     }
   },
   "items": [
+    {
+      "title": "El 84.2% del financiamiento bancario a construcción va dirigido a grandes deudores",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVTE4eld5d1ZYTFhLTkZucmE4OEtDT05FLVoyUVZCR2o1SFdweXJXVWQ0dU0zaUg1Vk9SRWhDLUV6cTYydGFnRk4tQmZWRmxNaHpsdVU3d1pWRVFRSjJVUnJSbTBPOVJySDVfVXlXSnJzUm5ZTUp2a2NGS1FXVmlEVnhLNkFCSUNZV0RkcjhSRkhGcUQwYnFBNW5MVVNfcGhFazRSZVZkdlRvNGk1eFVMRWJIdw?oc=5",
+      "published_at": "2026-12-17T20:58:06+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "La Airac prepara a sus cooperativas para afrontar los desafíos económicos del 2027",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeGx2NUg5UXRpREpNZjNpNF92ZVpoVThsS25uUnFGTWg4R29VNHdQQ2o4c0NmM0ZtLUpyTmVtY2hNX2ZJY3c1WGlKZXNFOVVxMFg1OEZCeUJDbTdqQnctT2lyY1RPU3VqYmxjSXlMeGNLamZuejhkQ2ZsRDBTUEVZekpiYlkyOHh4RG16VEtOWW9QVTNoV3l3VkQ4Z0lOeWpBYmRJdlp6MlJ2NTFaUTZ2eVJYYk5sTHp1eXVSbWM3SW4yV29OOUt5SHRMRznSAdIBQVVfeXFMUGhkQXNPc3Z5ZDNpTHJhREJCc0QyNjAxbmNOVnpWUXpQWUZxVXZZbFR0Q0ZqM3VacWVUc1EwbG9JWTM1REl4NUdFMnIwYk56dlpYRkdmbW5aRDFiLXRtcHNmZDhKajRLX05HSHhodVprRGJCVHhDVzVCcDBMMmE3NTJOd0U5SjZsV2RiZG1EVFVkSHRmLXJzUDlPRkhQbHVDVHJjem1VSUZSTDVZNUk3SlFJUHNNTDhWY0pjM3RYdTAtTmRhQVFranBmMnlDQ2FVc0x3?oc=5",
+      "published_at": "2026-12-17T20:51:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "juan_ariel"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_juan_ariel"
+      ]
+    },
+    {
+      "title": "Airac prepara a cooperativas para afrontar desafíos económicos de 2027",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVFEcTZMT2E4aFFpbXdtajVqV2pfSk9ZWXp1TjFFOWwwWnJUcFcxQU1Cc05zcmlpUUNSeHRtQjVYWm56WWk4bnJzM0V5N2NPbHg0WWVwQlJ2Y1FWekgxOF9IU1BFWTBPbk5jYjNpa2NIRVE2QmVYYXdFZmUxU0psTDFYRzVOdWpYdDU2aDhyYTRUYUFpcTJxNHRkckVoT202bXB0Yw?oc=5",
+      "published_at": "2026-12-17T19:38:17+00:00",
+      "topics": [
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "finance"
+      ]
+    },
     {
       "title": "Ministro Magín Díaz y sector empresarial pasan balance económico de 2026 y analizan perspectivas para 2027",
       "publisher": "El Nuevo Diario",
@@ -106,11 +155,13 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHdLanl1bUZwbEtFWHBfbXlhb004eUxsby1MRDFTNkFyOTZxdm1pc0pDTkZ6MFBqaE1BMktIY3lranNsY1FGVWVEUDNxTElDc3V5UTVYVnhyd2E3S0xjMmwwbGFsdmZEZHFVOThXM051SmY5TURMMmRBb0xwbWk0X0U1bWJvdEZ4dHZBbWVsb0JWYkNEMm1OVVRhQTNSbGRDcS0yYVcyRUcwaGF2ZkQxQks4ZzVoN2lkZHdFaQ?oc=5",
       "published_at": "2026-12-17T15:53:12+00:00",
       "topics": [
+        "bcrd",
         "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
+        "bcrd",
         "economy"
       ]
     },
@@ -120,6 +171,23 @@
       "publisher_url": "https://acento.com.do",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUstU0pVenZlWVFWbmI4TzVCQ2NJRTRCREoxcmtlQWZnbklEVFc3MUg5MHNkTllFbFFpWTAzWWNaMWZyTnJ1eUc5R0pOQ1phVko5RlA3LWd0WmFpd19YbkJvNG5qSDVNSDVoXzJoUF93OHRkVWhUVDA0LU96eFdTVVI2andzZFcxVDVETloxOFBnWWx2dE9tckFLT0o3enBld2JBc3ktektkOXdkbHNFcDNUazZIRVdqQ2M4MdIBvAFBVV95cUxPeUstU0pVenZlWVFWbmI4TzVCQ2NJRTRCREoxcmtlQWZnbklEVFc3MUg5MHNkTllFbFFpWTAzWWNaMWZyTnJ1eUc5R0pOQ1phVko5RlA3LWd0WmFpd19YbkJvNG5qSDVNSDVoXzJoUF93OHRkVWhUVDA0LU96eFdTVVI2andzZFcxVDVETloxOFBnWWx2dE9tckFLT0o3enBld2JBc3ktektkOXdkbHNFcDNUazZIRVdqQ2M4MQ?oc=5",
       "published_at": "2026-12-17T15:00:55+00:00",
+      "topics": [
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Magín Díaz y empresarios evalúan desempeño económico y retos de RD para 2027",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWXlka2JrcUlHeUtfWVZjekVpMHVzOUdGc2FFV1dHMHQ0WFRCQWE1U2J4SWxWYko5akV4S2FwYUFELTU4Szg4eHQyR3RlY2Y3S3dyU2tGNXdsZjQ4NVpGZFA3Z2E0dlhhbm1xVFRrVzlmSi1jeW55aW9mUVIwTWY2MWlrdGQyNDNiZ2trYW9hcHQxcU9qR1U5NXg5YTlUSW5rcjRnTnFUZ2w3ZGhNRWFvbVNvdFctelRPVXotU2o5RXdxUQ?oc=5",
+      "published_at": "2026-12-17T14:19:16+00:00",
       "topics": [
         "economy",
         "fiscal"
