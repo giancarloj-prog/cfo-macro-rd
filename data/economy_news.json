@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-17T06:07:57+00:00",
+  "checked_at": "2026-12-17T16:40:40+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -28,7 +28,7 @@
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "securities": {
       "ok": true,
@@ -48,12 +48,12 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 5
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     },
     "economist_jaime": {
       "ok": true,
@@ -63,12 +63,12 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_raul": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Ra%C3%BAl+Ovalle%22+OR+%22Raul+Ovalle%22%29+after%3A2026-12-09+before%3A",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 3
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,88 @@
     }
   },
   "items": [
+    {
+      "title": "Ministro Magín Díaz y sector empresarial pasan balance económico de 2026 y analizan perspectivas para 2027",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdG9ta1NadkJiMnF4QXJHeGFDblJpcUdGbHRhSGc3dy11SkdvbmJnWnVLSXFiN1JUY2EtVU1iUjZmbnljOXFxcklPVllOaVRfckVyOEpTcVZENVVWTEtVSDhvYUZkRXZuMVQxamtFSmR0YmFMVmhVVHhlMWFodnhZYlMzTWV2bWs1dkJiUGpWM0cwWUNXM211SHdOY0g3WXFhWjVQY2otS1pfU2FnekdyTmxRYzFqNFlTa0NQWjVzaVdmTEpvaWNhUkVtNVZ2dkZlMVE?oc=5",
+      "published_at": "2026-12-17T16:00:01+00:00",
+      "topics": [
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Magín Díaz dice que en República Dominicana hay \"riesgo casi cero\" de una crisis económica",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHdLanl1bUZwbEtFWHBfbXlhb004eUxsby1MRDFTNkFyOTZxdm1pc0pDTkZ6MFBqaE1BMktIY3lranNsY1FGVWVEUDNxTElDc3V5UTVYVnhyd2E3S0xjMmwwbGFsdmZEZHFVOThXM051SmY5TURMMmRBb0xwbWk0X0U1bWJvdEZ4dHZBbWVsb0JWYkNEMm1OVVRhQTNSbGRDcS0yYVcyRUcwaGF2ZkQxQks4ZzVoN2lkZHdFaQ?oc=5",
+      "published_at": "2026-12-17T15:53:12+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Magín Díaz descarta riesgo de crisis económica y anticipa desafíos para 2027",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUstU0pVenZlWVFWbmI4TzVCQ2NJRTRCREoxcmtlQWZnbklEVFc3MUg5MHNkTllFbFFpWTAzWWNaMWZyTnJ1eUc5R0pOQ1phVko5RlA3LWd0WmFpd19YbkJvNG5qSDVNSDVoXzJoUF93OHRkVWhUVDA0LU96eFdTVVI2andzZFcxVDVETloxOFBnWWx2dE9tckFLT0o3enBld2JBc3ktektkOXdkbHNFcDNUazZIRVdqQ2M4MdIBvAFBVV95cUxPeUstU0pVenZlWVFWbmI4TzVCQ2NJRTRCREoxcmtlQWZnbklEVFc3MUg5MHNkTllFbFFpWTAzWWNaMWZyTnJ1eUc5R0pOQ1phVko5RlA3LWd0WmFpd19YbkJvNG5qSDVNSDVoXzJoUF93OHRkVWhUVDA0LU96eFdTVVI2andzZFcxVDVETloxOFBnWWx2dE9tckFLT0o3enBld2JBc3ktektkOXdkbHNFcDNUazZIRVdqQ2M4MQ?oc=5",
+      "published_at": "2026-12-17T15:00:55+00:00",
+      "topics": [
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Magín Díaz y empresarios evalúan desempeño económico y retos de República Dominicana para 2027",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWXlka2JrcUlHeUtfWVZjekVpMHVzOUdGc2FFV1dHMHQ0WFRCQWE1U2J4SWxWYko5akV4S2FwYUFELTU4Szg4eHQyR3RlY2Y3S3dyU2tGNXdsZjQ4NVpGZFA3Z2E0dlhhbm1xVFRrVzlmSi1jeW55aW9mUVIwTWY2MWlrdGQyNDNiZ2trYW9hcHQxcU9qR1U5NXg5YTlUSW5rcjRnTnFUZ2w3ZGhNRWFvbVNvdFctelRPVXotU2o5RXdxUQ?oc=5",
+      "published_at": "2026-12-17T14:15:34+00:00",
+      "topics": [
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Tributo a la memoria de mi amigo Haivanjoe NG Cortiñas",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGVWVnZraWJiVUxnNlY1SktoNGgyWnBGM09EN0VRcHJXMzlJUjUxNkU1V1VWR0hKR1FxWjhjNm5lWHBlalI3dGRxcUVYY3BXZHVrRFAtdnpsd1VFQnZWVXNEOG9MR01DcFpublIteDFyRlhuem1kUVRfcUVSWldwdGpaNXdUa2p3aVlYR0VpenBTUFNFWThxTnlJVXdqcVXSAZ8BQVVfeXFMTjRlVlZ2a2liYlVMZzZWNUpLaDRoMlpwRjNPRDdFUXByVzM5SVI1MTZFNVdVVkdISkdRcVo4YzZuZVhwZWpSN3RkcXFFWGNwV2R1a0RQLXZ6bHdVRUJ2VlVzRDhvTEdNQ3Babm5SLXgxckZYbnptZFFUX3FFUlpXcHRqWjV3VGtqd2lZWEdFaXpwU1BTRVk4cU55SVV3anFV?oc=5",
+      "published_at": "2026-12-17T06:59:05+00:00",
+      "topics": [
+        "dgii",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
     {
       "title": "Economía 2026 y perspectivas 2027: resiliencia bajo presión y recuperación",
       "publisher": "Periódico elDinero",
@@ -164,6 +246,23 @@
       ]
     },
     {
+      "title": "La bioseguridad y el control, serán el foco para combatir la PPA",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWU9tVFk0YkZyVE0zU2ZjbEp6a0cwSkNWRnBudGk1QUZucTdMTmE2bGt0dmdsbjdNQWJwcHhwVVVtZDlZSGlNb1pfOVBYY2VCVXRQWXVVSVUxUkJQVWdIZ0NjWXhFZmY2QzFIVGg1NHBWa05MV1l1Z0dTNUJtdlpFT2puWXJDYlVsWWRKdXhB0gGTAUFVX3lxTE54TnBnNVJ3N3c3QXlObVVSQnMtVG5FWUQ5RlZuME54bDVpMzBBSlMybTlLYmJMOVVCN2ZTajhiUl9yMWt3U0ZwMDhBNVZJdlhTMWptUlhYa3QyV05VM19GM2tkSHcxekdlQmJJYlpYUnBIN0Q5aXhqZTFwV2JRRUNmMzBVekJWTzA4Tk5UN19XWktZMA?oc=5",
+      "published_at": "2026-12-17T04:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
+      ]
+    },
+    {
       "title": "Experto dice economía de RD está en buen momento, pero explica qué complicaría el panorama de 2027",
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
@@ -220,6 +319,40 @@
       "publisher": "El Caribe",
       "publisher_url": "https://www.elcaribe.com.do",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uUGZYd1NRLUNQdHdhMkNMVFA4SlljX1dPVFVnTTNCOVpha2djdjZ1MW9jUHIwM25Lei1DMXVnbjFRSnFMSXRJWHNTQTg3WDN0RmdFY0pQV2w1TDNBWVYyM2FOR0wyWlhMeHdaY2pHUENIcWdOZkF3?oc=5",
+      "published_at": "2026-12-14T04:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "PARVAL es reconocido como Mayor Colocador de Renta Fija RD",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWTRLRnlyWVIzRUFoaHhXOWo2dU5WUEhkXy1peHhBZnhwS3JldjlmaW1Pd1VwSjJSRUY0U2NHbW9YaDZlN3RTUHpRUEdVVnhTS0dHbUVQMm5PRjFiYzFIeldZeEkwVFdqdjZjZ0k1NVpmeHpnbmFlN1B1UTRLV2V4cmNfTGNsc3RtZi02WDh1bjBJbEFjYjd5RkVuTTJ2MEtXdm4xS3hR?oc=5",
+      "published_at": "2026-12-14T04:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "ANADIVE resalta sus aportes al comercio en 40 aniversario",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXJucDJqUS0xdlR1dEdfank5THJ1M0lYc1JEZHhGa1JLLUUzU1RpZ1c5d0xIT2IwT04tbW9XR3RIR3I4Z201YTBOQ2NiSGwxa1lCMlZVN19NT3dNOTBPNVVfVFlhS2NFYm1vT1dJQ1prdkpJX2ZUQ1Y5Y291SDItRzM2OFVOcTNCRzB3akZSTmVWb0FsSUZxZU9WeW5hQlRHWURhQQ?oc=5",
       "published_at": "2026-12-14T04:00:00+00:00",
       "topics": [
         "opinion"
