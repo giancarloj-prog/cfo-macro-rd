@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-18T00:45:46+00:00",
+  "checked_at": "2026-12-18T05:38:26+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,474 +14,51 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 1
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 7
+      "count": 0
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 19
+      "count": 0
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 12
+      "count": 1
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 19
+      "count": 0
     }
   },
   "items": [
     {
-      "title": "Laboratorios Best invertirá 1,000 millones de pesos en nueva planta para surtir a Farmacias del Dr. Simi y exportar en EU",
-      "publisher": "El Economista",
-      "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZXdzOHI4ZGUza0MzMjhzRXhjOWZaOF8zWFJxVklkMV9LaEU1cUIwTWpfNEo4SkVrRENqdkdUMjRDNS1tQWQtRFhLZ3RuTFZIRkdYenpxMzQ5WGJkTHNBMXhwTUV6MDlmbXk0dW9JeTV6XzJnU0xfdHBXQlNaTmRzc05ITVNaMFQ2WjhfTmlUZXV3S0I1V0pXQjZnMWQ5eWdpWjRuQUhaVlZhaDdnLXpWRVU0cDg4RENVSlBLV3BlVUI5dFEzYTVRclBOSS1VZ25zM0xjWmZrM0ZCTmxFdFQ2SGxYWVREcmRPUFlJN3NHTkppUdIB9wFBVV95cUxOTFc5ZnFOdGlNV1E5bFQtdEo5OUNzMjBwSnBvWV9BY1hYbHdEZzFYWXNNZXdDal9zNFI4MUk3YmMxZVlhdnhlLXFnZ0xVRktTSFRXc1FFSGRJdG9zcDA3NzVFNDE5SC1KYzdtUHBGeGtYM0pOOVhtdmszSnVnUHpjNTY2UzVndkR0ZDJxNWVEMTZaY0ZMSXFiNXVXMWtnZmVORk5rN0prTDQyamxZNUJJZ2ZNUEhSQ01jMVFMbmhpRDZ5dU5NNjN4WkVneDhDMk9hTkc4WTQxa0ctUzBWN2s2N0RTdFhjelVzQ3lXTlJ1bnVDVVpIa0tN?oc=5",
-      "published_at": "2026-12-18T00:17:54+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "El Dr. Simi invertirá cerca de 1,000 millones de pesos en una nueva planta farmacéutica en Chalco",
-      "publisher": "Expansión",
-      "publisher_url": "https://expansion.mx",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ya2VLYS1lMTBzYlhPemNGdTdmWVl0LTV3Ni0ySGExdERLcG93UmxtcEpuTWRnRGV1bjB6NkNQMUhEdU00ODdoWVBZbjg4OE1ycy1aQmt4Z1daRlFTUzNYdThCdlNhSS1aX2FoUzlQQXNmZzZ0MXhSRjd0bjbSAYoBQVVfeXFMT203LWlIb0Q0YmVGaS03Q1BlR3FoUkFnZ2pUb3JVMjFsZF9vcTUtN3I2eDFFUHdIWGQ5aE0wanJ0WUt2VThuR3hrMl9VYlhJcFE2ZmF5bDc5dERBNDY5elUzNUlRb2VzSzl0Y2ZHdk04QU9FWEhlMTh1NzY4bkJDeDdJS0JfUU9LaVdR?oc=5",
-      "published_at": "2026-12-17T23:44:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Novo gets US approval for next-gen obesity drug in race with Lilly",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5",
-      "published_at": "2026-12-17T23:38:44+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Alertas sanitarias relacionadas con falsificación de medicamentos en México",
-      "publisher": "El Economista",
-      "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnpVUEFPcFJ3REpMTnJuZTFJc2lnVjhRaFZCRU1sSXhGUm15Q2wzcjRCdjdfZUpoU0FtbHhVTjRQcHhMN2lXSjE4V0R0Sm11YVVZQXpobm9ZVEhnZkdSUGM4QmFyenhlNUtXQ1ZvOHdhSnpCZzhYQkkwVlBOMmtKR0d0RTRKbW1mbjVHYXNsa2psVFIySXlPUkdGYTdpQjFHbDRPQVZEbnQ2dDJOWWtLNXFlRVRKNlNwMy1qdU5PRFJvd1JvUmfSAcsBQVVfeXFMTUVEaE9wT21kQ1l1ZTdoMmU5SWZwRl9TUkR3a1M0WV9OSWYtcFdQLW1XODNnb2thUzMtYWJ0aGVjeGl2dnNhOS1yclpWd2JVSUltLWVsMlBWV1VYb3hxelphLVF3VjBpNWNvb3lKQWZVTWVRTlBhamdMb25QS1lyVFlmUlNiZWxDWVRSV0Fza0dfd3I2UDB6ZWdLUkVkamxWdWpJRmhQYWpDT3Y2d0tNbFBVTFptblRjYW9Kejlwa0NQRXFpY2pLV0dsYzg?oc=5",
-      "published_at": "2026-12-17T23:30:11+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-      "publisher": "CNBC",
-      "publisher_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZw?oc=5",
-      "published_at": "2026-12-17T23:15:12+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVc5Q2VOMUZQNVBlOW9mR2RiZDc5bGFxX2tIVWRnc1VZaFpBZExoX0pDXzF6VVgyX01SQzNJcTBDb0ZsamE5MnFBSGVjejZwSnZRczMtSEEyTjFwdk9fSnJiVjFOd3J5aDc3cjlVMmlxb1RSdzlUQTc3UGFsMDRVSmZZems5N0pvRHJVVHlWUkdhWUR5MWpaRExUZ25zU2hjMzhabUwzWlYyM0VuMUhzNg?oc=5",
-      "published_at": "2026-12-17T22:30:40+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "FDA approves next-generation weight loss treatment from Novo Nordisk",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOHVSZ1ZLLU03LU92bE4xamlIYUJ1LS1pdDVDVkFlUUkxVEoxZFJhZjBpNWR1RUI0MmVPT0tBV3VFSEdLR1ZJYWFvMWZwMUpfMG5URWR2Ym5yc1cxOER6dUNxSWNVa2FlNlpFazlRT2RkOUVmUTAzbkF1ejIxbWNpaGVCelhJQldlSWtLV3QtU1hoNzQ?oc=5",
-      "published_at": "2026-12-17T22:23:18+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Pacientes denuncian falta de medicamentos y retrasos en el Mario Rivas",
-      "publisher": "LaPrensa.hn",
-      "publisher_url": "https://www.laprensa.hn",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFd5SHRWenUzNEZiWXoteEEwdFFuVlVxTE01YjJJLTdBSW9iSW9QNUYwZ2hUQTRVU1FidkVNa2lMRG84WnB3Y0huanpMemhDR25ob2M0V1NJOVRsZ0hkSnFLNHZWSkV5amU5U0dqVDVuQTJlck9yMTJtN25PaWhOVEg0SU9PdXZJVGp6Q001VXcxRlF1VVE?oc=5",
-      "published_at": "2026-12-17T22:22:00+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "Man who died with mix of drugs in system was in abusive relationship with NHS doctor, coroner told",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGUzelNDVmhpSjNTbFoxMkNHaENIRnl6X3ZxdnlQYlQ3MkpXWVctakdMWS1MSk5KS3hiQXpFX3l3YzNfV0w2RVI2Vk5CSHBTdVdXY0ZYMnlYQ19ZQmVRcTRIeWtaMlphaGR0R0VJTi1mV3pvQmtZMERIa21hMmx1TlkwandaZ01Dd2Z1RnlKYzNSSG4wTE5HSVA2R0JHMjNK?oc=5",
-      "published_at": "2026-12-17T21:50:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Pacientes denuncian falta de medicamentos y largas esperas en el Catarino Rivas",
-      "publisher": "LaPrensa.hn",
-      "publisher_url": "http://www.laprensa.hn",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb25BTTA3clEyS25JMkRXR2lsb1JGNTFXZTh5M2tNYkY4MTdsQkg3dG9ZSkxmc3ZYRk45Y3Vlc2ZFYjRPaHBnMVNINTlmTkJvaFU5SnVoUGwtYXdwSGxFVG9LbUdNZW9iaDEyZU92ZGM1ckZBRXNjdFdyb0dBdjAxTnZoOWNVZGNtd1A0MHhYX2tMREh5YmUzQ2w1NGtnWGJYWkFXNGtpWkRnWlpzT0s2ZzFCUllXQ3pBQUFr?oc=5",
-      "published_at": "2026-12-17T21:33:47+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTURDc3pUNEZDbU9MdVZrQmlPMVdUSUx2QTlJTTFwM3dSZlhxNXg5VWE4b3lkSDRJLS1LLXpxV0Flcm1NQ1dkYWwzblBjZGlTbnRaNFNFaEdxLTJ4UDNWWlZiZkJQNWt2c0JfQjE0TjZmdW1RZ0o2RlNNQzR5WDIwbEw1c01NY29QV0ZFaFUwS1VoRF8zVHhJb3lvdw?oc=5",
-      "published_at": "2026-12-17T21:13:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOU3JPZ1N4blRjczdNeUR6b3RXZjVZRjAwekJFRkxPSjlPYllVVUxvanplelN2VXlRNXhqejVwblh4SGRxY3VYQVZLQVptZkNGS2xKY2ZhMFE2VmR4Sk9HdDJ4ak9vMU45UlZVRWQ1ang3UkZGWERIaDBMYXJHZTRhQXJn?oc=5",
-      "published_at": "2026-12-17T20:14:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Cofepris alerta por robo y falsificación de medicamentos; estos son los lotes que debes evitar",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmlkVlc5cFdZdkFPendCUlRRSXBFbXB6VVo1YXk1UnR2Y3Z1UGdDaEpLV0ZhZjhhUFQ4YzR5RXM3TG1kLW9GSU1iY1ZJN25QYUEtVGsxd0FoZ3RUYXloZVJ0c1dONVFnaHppaDNHZFFNMlZSWGdZejRIUFZDcnlUbUE0UWJ6T3dYNENOUFhTaTltY0tLdXNNWk9WMlhpSm5fcmloX1QzMUtXd9IBqgFBVV95cUxOSndYOWk4N0xnMFNRNXBRd09qRXZMdWFTdkxWOGd6QWpLZnloNEd3UUF5VXN2LW1ZTnRkSndtWGUtRnQ1V1FXOXhBRU1sc1haSjBlRGZuS3NFMms2N21TZzRQdG5LWE1kQlB5TWdRN3oySXRoSlN3Zk9HLTI5Y0NLcjRLLVpYamlzQ3JTQ2pzZ2JIV0pPRzV0SDIzdnNud1ByZW1iWTNaX1pSdw?oc=5",
-      "published_at": "2026-12-17T19:35:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Detectan embarazos no deseados en mujeres tratadas con medicamento adelgazante",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNEF0Tlk3RjVWSFp4WDZhYjdqSlAwdDQyRnpmZ2Z0YUFsWUdYUXQ1U1BndlgyQWZXNlBJanhxaWN3a0wtSVE4RXh6X1NaSUdXcGg5ZVZsVUJ0RnBKWmxtNllQVXFKMkFGODVNcHcxdEJRWU5idjktUjBxTjY3ekV5V1VIUUFTVjF5MEd2NWM5b1lNV1BwY1dpX2pwVWx5MDRFLWtCLWFTcFo2Z3N1T2lGUG9qVXZ6N3pGa3FlWVlZbXl2Y19UcVBV0gHMAUFVX3lxTFBmX3p6Y3A4amZOSlcwZVNIZ1FMb1BUclcwQ2J1aFdXNzNqbVNjOWlfRzVULVlFeEViWWtxb1o0SnJVMWpTeko5am1zZW51VnlSbDlXSE9rRVVHLUNRNmJZRUdDZGptbk5tTmRFNW9nOG1ZaG9pQVJDQkxSV0FwQ0cyX1B2X3F1bEJkcl9wNmtxQUQ2eF9ueEhnWXB0MmRTYmFCU3lTNnZfOVZoQk9mODdGZlVBbFJkbXJUYVVUVm9GREg3RkdvNS0wQWhlMA?oc=5",
-      "published_at": "2026-12-17T19:13:29+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "Just say no to drugs in 35mm film canisters | Brief letters",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdllGVUNTZUJoZ2pHZG1yMWV6d2dEVVFZZFFabEY0ZkZKUkh3YXlxZkVCLUcySW5ZdTg5bGNuUHE5T2FiLVU0cEVqc0RnY1NSd091eEM2NlhaaVNTVWtNRDM4RWxYdUozTWkwRVB0UzNweWp0R3hhU3RHTUFvbDhVSWgtamFtYVE4VEZKXzd5WVpHQVNrV2c?oc=5",
-      "published_at": "2026-12-17T18:31:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdk1SaUtwX3d4dlQtR3Y5TjNKSFlvRnJDX0M2Y0MzRG90b2k4QjM5dWNQWEtVd2lLOGZsM19hWkh3T25PalJBVk5CdTZSbnhfbFNKaHczNFRqbW1RZWJqemk3ZFhBVjNkN3JCVG9FVE1PTGNTdlp0aVVSazcxSmttbTFsdnJmSEJCbUZXVzBBdlZJbVJxZS1TWVB5a0kzWXgwU1RJMXBEQmswTDZiUDNwODhIc01sc0hnblBNQWJJWTN0S2VpR3phQg?oc=5",
-      "published_at": "2026-12-17T17:32:04+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTRsZ09UYnhnQV9LT1IyQkFQWnhubWhnSjR4eG1EMFloTGdaNEd6dWhPd0NjZ2FNX1ZxdmVGTy1HUGp4NW9IbFN5WnRrMldTS3hiMWNJTmVuMzd0NWlMeEFQUFVqR0g2YU5tR3I4VU8zNjByT2pGRUR1Nmd2bmRkb3NiSkdULVZhc3VnWVdkNkxoU2FtR2lha3R6eW81YXVKLWx0Sg?oc=5",
-      "published_at": "2026-12-17T17:20:38+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Moderna y Merck dicen que ensayo de vacuna para cáncer de vejiga sugiere uso más amplio",
-      "publisher": "Forbes México",
-      "publisher_url": "https://forbes.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmJlYXhzWnFnUTRuMW5LVXNSZlFueVlseHJkX3pkeWxfNk9GTi1qZUh0aUJJWDNsbzh6QTQzYVZuVU15U1d0a09nOHF3NVgyaW5vQkpJVFBnYzVXN0pybERwX0w2VlNLWlpKN29LTVBiZnZ2ZkdTdnpKVU15ZmE0TVhES21IVnhINHloMUhyME42Rlgxa1dhX1h1OC1CNW85ZXZCTVhyMFN6TkZvODcw?oc=5",
-      "published_at": "2026-12-17T16:46:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa01NNDhLdEhrakZHZkxyWWRpbmRLalFQdVZ5MzFPTDRlX3cyTTQwOHZJMUZDSl9SbmJVQml2dEFZSjdtYTV2bm5PYzNVblhCNy1yVGUxODF5dnFBS2lRZFhjZGx2SHIyb1JBZFAyT1RSSG5Qam9zaG9zTnR3ZlBlRkpzTkFDMGdPbmVMN244bGtzMllF?oc=5",
-      "published_at": "2026-12-17T16:41:05+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0xEOWREYVducDBVUXluajVDZTh3Zm8teUhRQXJpUGlYRlk5c0U4akFGUkNlMVduRVhyZjlHTTNueThGSVI3UkNCdW1aaFpENlB3bXR1c3pKajRmc0hxSkhsQm16NGV6b0R0LTBGWTk4Z1Vwd2prdld4V0xxbTdPX01EcDE4aXNF?oc=5",
-      "published_at": "2026-12-17T16:20:32+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Hombre armado roba 25 mil pesos en farmacia de colonia Valle del Roble en Cadereyta, NL",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUZMZVpHcnNWMTVoYXhfSmxPN0s3YnFYVUZsYy1CREhTYURLSmRRSUJmVnFaRFFfSzJ5MDN1dF9GaGdNdFFMaGEtelQ2N2txc1RXelhObjk2SlN3TEFXcVJieFBGcXhidzhLTWFyZkZFODBXMTN2d2w2SUtQY1hkVWdXQ3lmSGxLRFgxODVPWWdSNDJLU1lTNWJCeGctQUxLTHFSb9IBpAFBVV95cUxOcTJzOEd6ZUlacExpZElaRnlkbFhTYjZGQUJVZm5VcTFqTFJLaXhqMjdXSllIX1Zka1plQ01vaUlsbmExQUh3WVVPbmEzOUFvanlQcjNjYTZmem9vaHRwOEVRVUFOOTBVaWl3WHY0TVcxYktVX01OeHgwR0QtaEp5NzBuWjhVbGg5QnM4cFI5SXIxaXpDamtXWElBNGVraXYxVFdqSg?oc=5",
-      "published_at": "2026-12-17T15:58:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Seguro Social aprueba B/.10 millones para medicamentos contra el cáncer en el Instituto Oncológico Nacional",
-      "publisher": "La Estrella de Panamá",
-      "publisher_url": "https://www.laestrella.com.pa",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQeEtGT05qblBtTFJxamgwQUtXMElaUDRjWXFzX3k3SVByNW1fYlctbXJwYk02bzNjZFdFWEVkTEUwMG1rTk9kd2g2cXRVUjBKZHFKdXFob3BLcWFDUjlfdXZjelUtNzN2dEhHN2pzQkpPYWlfdHlMbGFwZnNZcm9NMU5KQVY0eFF4Ynl3Y3ViMW4zVlBPWkQtbHZWcEd3OGZtVERSWWVEYURMOG9OUHRhakxHVnQ3NkpuUGZIaVZEMFkweXU4RnBMTnZOTXZtLU1VZVdqM3VVVlpNYW5qT1ZralNMM1VxaWdNd2pxNUVDQWdlTGNqOWfSAfsBQVVfeXFMTUpIcWdfeFBIVDFwUUdEWXNzVi1STHlNY1RqLXhBMk5PWVlLQ2NCTm4tb2JXejl1YmZzd1hJUE1hc1FSc2J6czBRR0otcG5KSGxPTVJOMU1JZlhCNDhCTE1EaEk0UFNwTVlSVlhNY096WGI1VlB1cC0tWW5SYm40WlU0Z1J3TmlTSm5HeFZyUDUzal95SHpiWjNPM2g5WkdaOXJlS3NtOWhMT2pCOE5YMWQwVUlvZXBlNGVlZllabVEwQTF5NVZOSWlYcTBtVFdraEVDUWZ3NlB1cjRIalZfR05QRzlodW5sbXo4emYyS2JoY2dXMnc4YzA0Sk0?oc=5",
-      "published_at": "2026-12-17T15:47:00+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "The Worst Biopharma CEO of 2026 lost her job, and for good reason",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOektwdWVCZ3F3d0RZRWJ3dTAzMUljdmpYN2kzeEpmZWVzNEJfUEt5T0diUjItcElhd3JRVkMyemNQc0p2cFBmMnBDOWZ4QnpzTTJNY1pmZkt3M3VCdUU2UG8tVnp5cDNMdTRRd184cWVyRUY1VHBFZXo1LW1rZnRwdjFLS3Vqd3J5YkRhSg?oc=5",
-      "published_at": "2026-12-17T15:42:45+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "More than 280 arrested over drink and drug driving",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fWVpVNkhSS0I2N1ZCa1IyOW5rTEV0VW55bktnUDVlWVpTUDhGaDVzZDAtcV9pNnJhQ2tYWlBkQzY2WnBNZi1XbFUxR2g1LVpocmdFc3ZjVHlQMUU?oc=5",
-      "published_at": "2026-12-17T15:30:58+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "CDC backs vaccines in measles fight",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORkhPUUlFWlVzZl9pZVQ4c0xocGZuZi14djZHTlRSdEZLd1d1c1d4SzJXOGVBano0RkJmbGVWSDRYRmNMa2toMWVqVElfSndaNnRTSGxLZTd2aUpNcHRpYzlmVmR4ZkdmRjMzZW1SeHdCVjdRQ0hOMGtmbUppU2RpNkpQVWRnS0NzZXVlMHhTREZaU3d6U2phSnVUbXRjWnVLZ05icg?oc=5",
-      "published_at": "2026-12-17T15:17:25+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Navidad sin culpa ¿cómo disfrutar la cena y cuidar tu alimentación si usas medicamentos GLP-1?",
-      "publisher": "El Economista",
-      "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnJCSlhiR0ZIU05vRVlRUWJWZ2lCM29hZUpKQzllQjczR2w4d0Z4NkI3V1o4T3ZRdFNQMWpWeTE4TEtYNTR5TkhIb2tsenRXUGdsek5vVGxfN1VJaHd1OTdVSTBhMG5fcFpsN3NxSGI4eFU0bkRJTmFwbUZXLXZGV0x3eU4yLTRIeWYtZ3B6NEMyMm5GQ0kzdDVxeHhWM2RLUGxLR2R3RFYtaGZwVnpJQlpvR3hUOVJPUkVCZzJaOGFnTmhhQnJpMHhB0gHPAUFVX3lxTE9OMkZTY1ZKVlo2ZHNFS2xILUdrb2MxNmhUd2x1d25SRDFkbG52Q2VaSkNLSnJERUVpS0NEXzJGazlQbXhDTGxMaFRRYnJWdDkzY2VIcUp5SFRfeldiYVNsZENqTmdoeVRXdkk2VGJlMlc4YURlc0k0VzJBcGstOWM3M3gtUEpFdFkxeGtvU1Q0TWF1bUVyWTgyWlVfblBwY3c0amhmZWxiVVpxajVZdjBkWEcxYmUzVUgyTk1UekRhV0JzSWZuLWwxS2ttVzR4dw?oc=5",
-      "published_at": "2026-12-17T15:15:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Creo que la vacuna anticonceptiva me provocó 4 tumores cerebrales",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZktUMG4zVVNHeDNia21aVU5tX3dzQlRmSXV3bE93WFhxbldhOUt0ZDFtdW9mM0xRRjl2NkQ5Z2RJN0UxWU9zWndKNlA5Mm52bW5HREdxaTBrb2FWNXd1UTNkME9ScVZqY0VabHJlMFlsZFBUR2RDWjdUZWJ2XzIxZHctTXFOdDdrR18zc1V4dWVMUXAzZHJXNjVoZk94Rzh6Mm8yRFctZ3VkMWhkMUlSRHpKdVUwQdIBtgFBVV95cUxQZktUMG4zVVNHeDNia21aVU5tX3dzQlRmSXV3bE93WFhxbldhOUt0ZDFtdW9mM0xRRjl2NkQ5Z2RJN0UxWU9zWndKNlA5Mm52bW5HREdxaTBrb2FWNXd1UTNkME9ScVZqY0VabHJlMFlsZFBUR2RDWjdUZWJ2XzIxZHctTXFOdDdrR18zc1V4dWVMUXAzZHJXNjVoZk94Rzh6Mm8yRFctZ3VkMWhkMUlSRHpKdVUwQQ?oc=5",
-      "published_at": "2026-12-17T14:47:03+00:00",
-      "regions": [
-        "centroamerica",
-        "rd"
-      ]
-    },
-    {
-      "title": "Hombre muere al perder el control de vehículo e impactar contra farmacia en Neiba",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN3h3Y0tWcnVDaTRVWGhOQ25aWnU2LXRnZGgzdXNscFd2cmpNaTE1UHNMZlVUM2REbzdtUW9mRE94S3RPSDJnSWhEN0pwQVVORC1SdF9ZVDhZd0JCNFNURFNYbjlFVXdJd0Z5SEhLQXJDTWlPbGJON2loUGhPR3paa2hQclF6MV8telBJVS04NC1jY3FJNmFpNnJYTUlQUDNqc3JuWl9ld2RJLVhacjVvTGd3UQ?oc=5",
-      "published_at": "2026-12-17T14:44:59+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "U.K. proceeds with registry for drug and device makers to report payments made to doctors",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2lnekhDeHFrUjVvOVRRM3RmYnVEblFRT2Z2THgzSUo1S09CWF9rdDNFdmJrOWt5Y3BwOENNVkFaN29ucXJvdmxFZXVpS0pNNVZXNS1HV1JieVU4SEpsQjVWQ19IdXNXWjBwSmVVcDUtVUV1X3pyWGhHWURvVFRsZTlPWnpvVE03dDUyOEV5N2hJMlM4eV9yVW5rb1FodWpVb1FXeTY3YU1ZYmM0RjRwRUliaG1HbUxtRXN4MzNzeXo?oc=5",
-      "published_at": "2026-12-17T14:40:56+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Pharmalittle: We're reading about mRNA cancer vaccine results, betting on clinical trials, and more",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0xSM1dVTEdvR3BqeHhMT1NFa29EM1pwYVMtRmdQMkNEQml4VEloUWlReFBLYmJFNC1BVG04MndiVDR6RmxMTmRwY2FxVVVmLVNoakFOTDFRU0o0ODlzcUlKSVpjY3NLbjgzNDN4aFJZaFdtNE15VUEtUEVrZG5TV0hUM3dTa2pTRXJablFER3RDTUp6VUlnS29oOU1zY1R4aHc4SnpLYnd4b05XYmc?oc=5",
-      "published_at": "2026-12-17T14:37:23+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Granules recalls hypertension drugs for high levels of the carcinogen nitrosamine",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEFJM1QybWFXOHJMUndSQngxU0xXcmNydDhYcHpUd0JySGNwdjlsWVY0UTFlTDF5c3FNcVMxMVNja05sSnhVTUhYRldDUU14R2RPTUZGQUVWNnFmTTBfdzJBb2JJWUI5UFN3UURFVUVTakdDTEh1V2xTVnh6MVFxSlRhN1JjTWdiRW5iblZHeEVTempkZXQ3cEl1TUQtV3BSek5Qc0sxSnlBa1ZEaF9VYmpUTQ?oc=5",
-      "published_at": "2026-12-17T13:50:05+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Shine rakes in $310M to fuel fusion technology for radiopharmaceutical isotopes and more",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQREdMc2Y2NjlrTE11aGJ6cDdmMlhHWGdZOVBrNUI0OFVpNUxDWTloNnB5Y01sR1l5Y3NSOWxyMEsxX0JCa2piNDhKMklqRTdfMEhseXBhOVlDblhaaEw0Mjh5cl9XcWFOTmRMZXJaY2xFeFlpUlpsd1dSbXNnOTgwUGpPMndFbklwT3Zr?oc=5",
-      "published_at": "2026-12-17T13:15:33+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Firm's accounts frozen in weight-loss drugs probe",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lTkU4UU0wdTZzQ09jenU3Ums5SjlnZUdaOGVkUDV3eWNIUl9LZzBjVU9zNEhxYVJJQ3RNbTVCNktpeFlrd3AtSWxCOFJ4T3AtTjBVNjFnSUVZdDg?oc=5",
-      "published_at": "2026-12-17T12:59:10+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Merck, Moderna See Positive Results for Cancer Vaccine in Bladder-Cancer Study",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV0hoRUlLS1lNZmRXbml0RVFrVEF2ckhwMDR2eVdXb1FUWHo3WkhGMkJ6MldXZWZVN3ZnSmxYWU5lcEUxOHU1bVVmNUlCRkV1cUxYT2Q2bkNjYTRwTEw4dVJMMzJoN0FBNXdDRlotd1V1Q2ZqWHlZX2pNeTdkak95Zzd0azljZFBYTjB5bWNJbFdRWk5XZGdJUjQyOUcyTk1ScTEyRWVYc3ltZzJ1VmtvWUdXSGxZWHFiNGpnbA?oc=5",
-      "published_at": "2026-12-17T12:35:00+00:00",
-      "regions": [
-        "global"
-      ]
-    },
-    {
-      "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-      "publisher": "CNBC",
-      "publisher_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVUVhcXJDZlNjeGJqZ09XLWE2dE5STkpJUk1KeWwxWDZnZlNTYVdxVkp4XzZheG1PLVducW9MQWxLSnBGTHpxZWlBU09yNUI1R3Z6QTBFeDBSMjVrc1c5OVJBc0dxbk03b0o2WmV2bF8zaEZRZWpRWS1KRkNielpZcGFjRDdpc2wtaF8xdVV5d3lMSnBVWjUteUxBVERqaVhvWVhSYtIBqgFBVV95cUxOaHF2a2k3Z2sxTGh4RWlaVk5NM0tnWk5KMDY2MmVYbUZxRHRDYlJNY0dsRklNMzV6SFQ2LUdVYmtGQ2RBWUlyS2E1NUlBd05kWmxsN01CclhaeWlvZ3BoR1FUUW40dVJKTEJyUWt5Z0t5NWhFMFFVcTN3Q3VoT2VpY1g5TWgtV2wxOWxVQWgycVNyVWtjZWpXLVlSS19vTlFJZlpQWFhiemgtZw?oc=5",
-      "published_at": "2026-12-17T11:48:39+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXzFJSVRBXzJJQ0lKbDhJelJ0SVI2dGFLZmJnRUQ1STNxVUJ6RGJRN2tvLWtheC1yYkFxaDVKazhZMGZ2N01GZEV1OHBEQ1AxLS1DemFabG1rUktPSW82dkh1U0E5WEpyT3dhUzkxa2UwbW1fVUx0Yk1HQUJqcy1ySjZDQTFTcV9CZnFvYUl1anljbkpxQnptd0VEeGIzWF9zbmFQZ0V3?oc=5",
-      "published_at": "2026-12-17T11:47:12+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTGdMNjdmRUxrakJRcjJrQXd2ZmVJS3JHN0JxRUd6RHg3bTRzSzRuT28tYWMxNWhfM1BxVGVUWnJqX1d3UEp4OHZPRl8wYzVTUDRRblB5bVlaRGlXamNGT0szcDhaZnRjeVA5ZW50QmV0R1RJMFF0QjlBRkVncjdKbnZmbTUxOEZ3QUJHbW1Qcmd6UnpTVWM3c3BlbUxnQ2dqdExwMndlSVNSdVd1Qmc?oc=5",
-      "published_at": "2026-12-17T10:42:46+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1U1OU5MejVLVjl3MHhEWHA3NXpITlg4cG1XdUx1VDEydXBaZVI0NzF2TjNJRXE1aHBiUmdKNmVzUzBpNFdSU1JJYmtmN293b19hQUNENlctbUVmeGZMbERSaDRSSEFCRWJINmRnOWcyeXV3ZlN1ZGRUVTBYdDlmZHY4aWtMWk11QkpIOHlTZHQ4Q0U2RnJTXzF3Z2ZSb095Tm1kNlNUY1RRcFFCTEE?oc=5",
-      "published_at": "2026-12-17T10:42:38+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Video. Cocaine hidden in fake onions: Spanish police bust international drug ring",
+      "title": "US military strike on accused drug boat kills three in Caribbean Sea",
       "publisher": "Euronews.com",
       "publisher_url": "https://www.euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObkZLd0JsbVVDcUZma1VpX0h5NnA3OXV5LTdGcFZ6ZXBVcDRSRllicEppNDdpSm9YcG9CRkhTTXphdHYyNlI3NmphOWFpQV9MV01SZllUZnFnN0NlVFpGcV9leWY2R2dHNWJQUDExbkpKQVV4MVZJTjdyc0FBaWZsWFhtRTk1VEZWZGFiNGs2dElMWlItbDBHa0NJMkJVTHV2cFA1VWZiUnJKc1h3VmxJTDM2S0l1Zw?oc=5",
-      "published_at": "2026-12-17T09:20:32+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTEFjNnFqS0l4QVpjeV9fMzMwb2dvQ1QxLW1XOWJaT0JWbjJkbEdWYnN3U2VKcHFIY09MXzZKNXhwQnowX0xCc19SbXJQenpsSzUwRjZiY3hBa0dZVnV3ZmdDeU83d2lmOXZhNkpmVm4wWFA1RUluX3dyVjRSVkN5c1lOWjV3SFp2YW5DaGlabHI0dUpBLVNxc2Vod2I1WlV2bUhRY2p4VWo3cUxEbC1pWXhoV0lKa05PaXFHSF94amE4dW5r?oc=5",
+      "published_at": "2026-12-18T05:07:24+00:00",
       "regions": [
         "europa"
       ]
     },
     {
-      "title": "Fear boys will miss out on muscle-wasting drug",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XTXJGV28zNEE2NzdheDdETWtIVEg0Rk1LcFp1OWhnVnU4dWdrbEtBcVFyWHhsZ2owZ25BVWh5NHVEdTBqSVVZVzBMd3Y2aFFZUkh0MmJHeXJVR2s?oc=5",
-      "published_at": "2026-12-17T06:45:57+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "PODCAST: World’s China drug habit risks painful withdrawal",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGZPMW1KekZkQ2dHWXVyUHM2WWpvRTNEYXVFQUxEbjVJQmtncXN6ZE1CWk5rLTJ6cXdQWGgwOXg0UE1jbnVqUWlMR0MzMHlLclJjZ2poUjBGNTZpcVhqZWRuYTdNWXFORG9VVkRuNFg4RkYtNWE5al9uNzZpUDZNNWRrNFhZZWhad1Y3SmNqMU1RSFhqMnhHODV5S1oxck5TWlBHTGpR?oc=5",
-      "published_at": "2026-12-17T05:21:05+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Jóvenes con AME reciben fármacos de alto costo",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGI3bHpqLWlZeGI5Rk1QUkJ5SU9OV25uRExmMmtuS2J0eXNvUHVGOEwwT2xGRVFTN28xRDM5SHRmQTlfV0JEX1lVaURNZnc3WU1KWmZITUtneHRuMjNWV3ZVYVpxTEdSTmYxQi02Rm5KR2FWUFdQa3VaMi1RZkxFMmlWblJqWGdjU20tM1plSnNTQk00c3lHbFFOb1pCSzJ4Uzg3dF9rbG9kRHNWNmfSAbMBQVVfeXFMT0ozbnRhV0x4RldjQ3c3MU5PUWMzU2xTNFVieXp0OVRDeklxVU92clBOX2ZheXRad3BxOHNlNlNHVHo4UTl3LVVMYklwZWZyRndfV3NzaFo1WW82NngwVm9hdlNaYlY5REhlVXJMMWV6RjlId2Q4NjFMcWx0a0tfaldrZHNjZS11T1dGRHYyalRha1NZd0YxZXY4N1NUaWQxOVJGWmZYNVJOMkxqWGRfV2twZ1U?oc=5",
-      "published_at": "2026-12-17T04:00:00+00:00",
+      "title": "Farmacia Carol rediseña su área de belleza en Churchill",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQazdmcDFSOWtHZUo3bUZfS0M5cWh0UEEtUnZaVDB0S25fU1NXVE5qLWdSeW9kXzRXYnVjem1tQjB6QjItSW9IWm9SbXBkMTVBNTFsaHQxbXVxMERwRS04UWNmano5QUhHc0JkQzRTVFpSNF9RQVlzYmtoaldjdzBnM2JVOA?oc=5",
+      "published_at": "2026-12-18T04:01:00+00:00",
       "regions": [
         "rd"
       ]

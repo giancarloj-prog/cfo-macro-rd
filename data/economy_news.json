@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-18T00:45:45+00:00",
+  "checked_at": "2026-12-18T05:38:25+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,32 +23,32 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 1
     },
     "securities": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 7
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -83,44 +83,11 @@
   },
   "items": [
     {
-      "title": "Banco Popular encabeza ranking de mejores empleadores en República Dominicana",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDc1Q3BNQzdBVFI1VngwenpsRVZPZzl5VVNaYUhxdzQtSlJ5VlR3dzIzM1VIYkhzNDlkZmZYV1p6NDFqY1MtbThwTm8zMGFuSHJBRDZwWm4tNU95SzF0SmhEdHpaeEFPdEIxU0lnUFhRWnNxTENYbmlobmNQV0RTaUpoeVQxSGk3a1NyM2RLMUZJTllsZ2trWTI5RGZYbi1CRG1ZbjJMa2VhM0MzOWFodmhwTGQwckk1UV9EbDBn0gG-AUFVX3lxTE90NzVDcE1DN0FUUjVWeDB6emxFVk9nOXlVU1phSHF3NC1KUnlWVHd3MjMzVUhiSHM0OWRmZlhXWno0MWpjUy1tOHBObzMwYW5IckFENnBabi01T3lLMXRKaER0elp4QU90QjFTSWdQWFFac3FMQ1huaWhuY1BXRFNpSmh5VDFIaTdrU3IzZEsxRklOWWxna2tZMjlEZlhuLUJEbVluMkxrZWEzQzM5YWh2aHBMZDBySTVRX0RsMGc?oc=5",
-      "published_at": "2026-12-17T22:51:40+00:00",
-      "topics": [
-        "economy",
-        "finance",
-        "securities"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "securities"
-      ]
-    },
-    {
-      "title": "DGII advierte que el “fronteo” en las redes sociales puede levantar sospechas de lavado dinero",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcDJpUzJrOW5fV0ZMdG1vY3E0ODV6UXJSWnBXRUs4R3NTc3Y1YXdiMUM4azAzam5FWm1QbXo5bFBqOHlnYUtweXRLejFPaWo5VjZ0UC0xOEp5bWFOME00ZVNBV0oySHlUNS1Xd2l5NW1MZFBibW5kX0FGVXV2WjVYclFzaDNJeU8tMjlaX24tODlXb25Kc0d2RVBlbnlKdVZCSDd2SUVYMGsxdXE0QUl1anNfLXI4MXpuRlpCcnIycjFZUdIBxwFBVV95cUxNbEJINXAtRnNLQWxhQXRjTjdwb2wtQ0RTVUdMME92WGNJNXJEcFBweGU3eFpPeksxQW9OUldRdzV4eTFzQ29UTG9DV0w5TW9Pa1QyVVhwTzc4SFRnUDVDelljcVp1TDA2enNscDZLb0ExcGI2QjNmRnpiV3MxR1pKckhablp1WFQ3dS1INTMwYng1a3g2ZHRxQkZtS3FiUlNZVnRUZGZoTm5VUlp6LUlZaUV3X0ZlYncyek1Ra182UXVhMHk1YVlB?oc=5",
-      "published_at": "2026-12-17T21:24:36+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "El 84.2% del financiamiento bancario a construcción va dirigido a grandes deudores",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVTE4eld5d1ZYTFhLTkZucmE4OEtDT05FLVoyUVZCR2o1SFdweXJXVWQ0dU0zaUg1Vk9SRWhDLUV6cTYydGFnRk4tQmZWRmxNaHpsdVU3d1pWRVFRSjJVUnJSbTBPOVJySDVfVXlXSnJzUm5ZTUp2a2NGS1FXVmlEVnhLNkFCSUNZV0RkcjhSRkhGcUQwYnFBNW5MVVNfcGhFazRSZVZkdlRvNGk1eFVMRWJIdw?oc=5",
-      "published_at": "2026-12-17T20:58:06+00:00",
+      "title": "La banca de autoservicio inteligente llega a RD",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SeW9mdUVqOFI4cXBtcDdlaGNPTFlyZzlkZ1ZpbXl4YXdEVnFIb2E4a1lFMXFwUm9BMUVTT2pyakNyRldfcnNSTGZRT1BtRmFTMTdzdGU0RG9xQWlRVFNlbFdsQ2ptQXJHcVBOd05QMG94Y3ZUNU10MA?oc=5",
+      "published_at": "2026-12-18T04:01:00+00:00",
       "topics": [
         "finance"
       ],
@@ -143,208 +110,9 @@
       "economists": [
         "juan_ariel"
       ],
-      "economist_match": null,
+      "economist_match": "search",
       "searches": [
         "economist_juan_ariel",
-        "economy"
-      ]
-    },
-    {
-      "title": "Airac prepara a cooperativas para afrontar desafíos económicos de 2027",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVFEcTZMT2E4aFFpbXdtajVqV2pfSk9ZWXp1TjFFOWwwWnJUcFcxQU1Cc05zcmlpUUNSeHRtQjVYWm56WWk4bnJzM0V5N2NPbHg0WWVwQlJ2Y1FWekgxOF9IU1BFWTBPbk5jYjNpa2NIRVE2QmVYYXdFZmUxU0psTDFYRzVOdWpYdDU2aDhyYTRUYUFpcTJxNHRkckVoT202bXB0Yw?oc=5",
-      "published_at": "2026-12-17T19:38:17+00:00",
-      "topics": [
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "finance"
-      ]
-    },
-    {
-      "title": "Ministro Magín Díaz y sector empresarial pasan balance económico de 2026 y analizan perspectivas para 2027",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdG9ta1NadkJiMnF4QXJHeGFDblJpcUdGbHRhSGc3dy11SkdvbmJnWnVLSXFiN1JUY2EtVU1iUjZmbnljOXFxcklPVllOaVRfckVyOEpTcVZENVVWTEtVSDhvYUZkRXZuMVQxamtFSmR0YmFMVmhVVHhlMWFodnhZYlMzTWV2bWs1dkJiUGpWM0cwWUNXM211SHdOY0g3WXFhWjVQY2otS1pfU2FnekdyTmxRYzFqNFlTa0NQWjVzaVdmTEpvaWNhUkVtNVZ2dkZlMVE?oc=5",
-      "published_at": "2026-12-17T16:00:01+00:00",
-      "topics": [
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Magín Díaz dice que en República Dominicana hay \"riesgo casi cero\" de una crisis económica",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMHdLanl1bUZwbEtFWHBfbXlhb004eUxsby1MRDFTNkFyOTZxdm1pc0pDTkZ6MFBqaE1BMktIY3lranNsY1FGVWVEUDNxTElDc3V5UTVYVnhyd2E3S0xjMmwwbGFsdmZEZHFVOThXM051SmY5TURMMmRBb0xwbWk0X0U1bWJvdEZ4dHZBbWVsb0JWYkNEMm1OVVRhQTNSbGRDcS0yYVcyRUcwaGF2ZkQxQks4ZzVoN2lkZHdFaQ?oc=5",
-      "published_at": "2026-12-17T15:53:12+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "Magín Díaz descarta riesgo de crisis económica y anticipa desafíos para 2027",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUstU0pVenZlWVFWbmI4TzVCQ2NJRTRCREoxcmtlQWZnbklEVFc3MUg5MHNkTllFbFFpWTAzWWNaMWZyTnJ1eUc5R0pOQ1phVko5RlA3LWd0WmFpd19YbkJvNG5qSDVNSDVoXzJoUF93OHRkVWhUVDA0LU96eFdTVVI2andzZFcxVDVETloxOFBnWWx2dE9tckFLT0o3enBld2JBc3ktektkOXdkbHNFcDNUazZIRVdqQ2M4MdIBvAFBVV95cUxPeUstU0pVenZlWVFWbmI4TzVCQ2NJRTRCREoxcmtlQWZnbklEVFc3MUg5MHNkTllFbFFpWTAzWWNaMWZyTnJ1eUc5R0pOQ1phVko5RlA3LWd0WmFpd19YbkJvNG5qSDVNSDVoXzJoUF93OHRkVWhUVDA0LU96eFdTVVI2andzZFcxVDVETloxOFBnWWx2dE9tckFLT0o3enBld2JBc3ktektkOXdkbHNFcDNUazZIRVdqQ2M4MQ?oc=5",
-      "published_at": "2026-12-17T15:00:55+00:00",
-      "topics": [
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Magín Díaz y empresarios evalúan desempeño económico y retos de RD para 2027",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWXlka2JrcUlHeUtfWVZjekVpMHVzOUdGc2FFV1dHMHQ0WFRCQWE1U2J4SWxWYko5akV4S2FwYUFELTU4Szg4eHQyR3RlY2Y3S3dyU2tGNXdsZjQ4NVpGZFA3Z2E0dlhhbm1xVFRrVzlmSi1jeW55aW9mUVIwTWY2MWlrdGQyNDNiZ2trYW9hcHQxcU9qR1U5NXg5YTlUSW5rcjRnTnFUZ2w3ZGhNRWFvbVNvdFctelRPVXotU2o5RXdxUQ?oc=5",
-      "published_at": "2026-12-17T14:19:16+00:00",
-      "topics": [
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Magín Díaz y empresarios evalúan desempeño económico y retos de República Dominicana para 2027",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWXlka2JrcUlHeUtfWVZjekVpMHVzOUdGc2FFV1dHMHQ0WFRCQWE1U2J4SWxWYko5akV4S2FwYUFELTU4Szg4eHQyR3RlY2Y3S3dyU2tGNXdsZjQ4NVpGZFA3Z2E0dlhhbm1xVFRrVzlmSi1jeW55aW9mUVIwTWY2MWlrdGQyNDNiZ2trYW9hcHQxcU9qR1U5NXg5YTlUSW5rcjRnTnFUZ2w3ZGhNRWFvbVNvdFctelRPVXotU2o5RXdxUQ?oc=5",
-      "published_at": "2026-12-17T14:15:34+00:00",
-      "topics": [
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Tributo a la memoria de mi amigo Haivanjoe NG Cortiñas",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONGVWVnZraWJiVUxnNlY1SktoNGgyWnBGM09EN0VRcHJXMzlJUjUxNkU1V1VWR0hKR1FxWjhjNm5lWHBlalI3dGRxcUVYY3BXZHVrRFAtdnpsd1VFQnZWVXNEOG9MR01DcFpublIteDFyRlhuem1kUVRfcUVSWldwdGpaNXdUa2p3aVlYR0VpenBTUFNFWThxTnlJVXdqcVXSAZ8BQVVfeXFMTjRlVlZ2a2liYlVMZzZWNUpLaDRoMlpwRjNPRDdFUXByVzM5SVI1MTZFNVdVVkdISkdRcVo4YzZuZVhwZWpSN3RkcXFFWGNwV2R1a0RQLXZ6bHdVRUJ2VlVzRDhvTEdNQ3Babm5SLXgxckZYbnptZFFUX3FFUlpXcHRqWjV3VGtqd2lZWEdFaXpwU1BTRVk4cU55SVV3anFV?oc=5",
-      "published_at": "2026-12-17T06:59:05+00:00",
-      "topics": [
-        "dgii",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Economía 2026 y perspectivas 2027: resiliencia bajo presión y recuperación",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUmNJT3hodU9iOUJ6VEh2RlQ1cTdTaEU1eGRVcFNTcVdoWE05U2xHNzNWbHFOWFlyQlptUGFTSnBJdDI2SVVmUVVSZzNjVTVqYzQ4bUY4a3BCV1BKTDdTMWNweXBVakxzZl9zeFJBdzhQM3JlY096R2dMNGtfMnFXN3RDMUFESGhEUTNhUlF1NlBjbGZBTUlVTXQzODlnMVp0VlEyVnVSdlM?oc=5",
-      "published_at": "2026-12-17T04:47:40+00:00",
-      "topics": [
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "finance"
-      ]
-    },
-    {
-      "title": "El Concurso de Arte y Literatura Bancentral 2026",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PRXAzQXp2emw2X3ZMTXJuZm92bWJrWGo1U19heElXeGV3NEFMbnl0MXNBN1ZianZTOVR2MUhUVUt5cjZKdElTd3BDZzRvYlhoQjh6dnJLMGd1NFBIaEI0TlY5YlR2WXFOMEtHY0pMTmJXUFlxM0ZWOXh3?oc=5",
-      "published_at": "2026-12-17T04:02:00+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Las remesas por habitante en República Dominicana y Centroamérica",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVE40LVhBeHlWZ25rRk5RUVR6eXVTVHBEdENhb0tFNkZLZVFrY05BSm04bnFjUU41MTBIY0RjVnN6a2FVNERDdXIzVmdNUXdHcGlmNnR5bEJ0NU1EMjFGQllqNzZMc2ZrUzJYUTcxYTZnbTJjRXdJQ0ZjTGZ3SW9ybjlMWWJXQlk5djJhY19JdGdoX3pQZ1VQOUt4ckdwRnpiYzN2cDM3aURJaXdQZTBCN1dVVElKYUnSAbwBQVVfeXFMT3dDSnlRdTVsc0xEMmstUmZSZm84TzJLN3BGZlhXNFJUR2c1a3hRb2N4UHRINWd6VmN6ckloaXJRa014QzJrak4xVGpMcjZQVEJsTGU3MUo5RnJSMWZpQVpRYk5IV0VocEtFOGVZTVhING54aUVDMUZCdHNiM2dGX3NuRG9nejFVWEVWc0xBeTJoWkpOLV9PR1cwelRhZWI0OE1RRHZoX3FtTl9FR0NIVEYwdVdINjhEVzZNMEU?oc=5",
-      "published_at": "2026-12-17T04:01:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "El lujo de la Navidad brilla en el Banco Central",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUzA3VmI0eXBLUGNGdlNhTk94MURHNmlzM3VMUEV6UGJ4Y2VvUDNxemx2cGp1Y0h4Z1F3dlRXTmVsWUt0UVUtY1FNMVhUelFfY1RwNkhYQV90MFlfVmZtWk5SUFgyTVF0MXpaY2t6dVpMVDNsaU42NWpMbDdXLTFoWGNXdjgxUdIBiwFBVV95cUxPSkZYVTM4Sk9kekUxUjBhQ1ZQRV9ZWnp1RGRaUkVEd2ZIdXAycmpiZ214MVk5R3ZEZWw3TDQ0UjlfZElZVHVNU0NmLThYSm5vTHVHcWdUNnItVS1PV1VkekJvZ2l3VUIxUUw1UTBOOGhCTF91Y2F0REFIWTFNZDVKcDh4SW1aU2FjUHlj?oc=5",
-      "published_at": "2026-12-17T04:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Las remesas aportan poco al mercado de capitales del país",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTUVwREswRUVySWhrQ3lYM2FwS0d3a1JvTDg3aENUNWZTT09rYUZXYnZvTGJDTmxqT2NnZ0ZFc0hEemNzY0wxczh5Uk42bV9rQkM1Y0tweW10SzlWdTZsUmtrMkhWTFRFLWI2M1VZbE9IMHZmVXhtT3Jzb2pUMENHZFhsQ3c4VTNod0ktdtIBkgFBVV95cUxQTzdoMEZnLWp3ZzU0TXU1Y3NOd2NnTUcxSWlhUUltS1pGRVRXRmViTjVacFFNb19DRkZLT0pMT0VhbXR4cnk3Yjk3MExPMWRyVVFmZnRmMV83Snoyb241STlFZW1iVnJVOFdrdnhYVi1MUWkza2J1aWdORFdENnRSeS00eHktQ1IzaWxzTXZMMXJwQQ?oc=5",
-      "published_at": "2026-12-17T04:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
         "economy"
       ]
     },
