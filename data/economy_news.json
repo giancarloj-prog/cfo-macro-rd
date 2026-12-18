@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-17T21:17:51+00:00",
+  "checked_at": "2026-12-18T00:45:45+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "finance": {
       "ok": true,
@@ -43,12 +43,12 @@
     "securities": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 7
     },
     "economist_andy": {
       "ok": true,
@@ -83,6 +83,39 @@
   },
   "items": [
     {
+      "title": "Banco Popular encabeza ranking de mejores empleadores en República Dominicana",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDc1Q3BNQzdBVFI1VngwenpsRVZPZzl5VVNaYUhxdzQtSlJ5VlR3dzIzM1VIYkhzNDlkZmZYV1p6NDFqY1MtbThwTm8zMGFuSHJBRDZwWm4tNU95SzF0SmhEdHpaeEFPdEIxU0lnUFhRWnNxTENYbmlobmNQV0RTaUpoeVQxSGk3a1NyM2RLMUZJTllsZ2trWTI5RGZYbi1CRG1ZbjJMa2VhM0MzOWFodmhwTGQwckk1UV9EbDBn0gG-AUFVX3lxTE90NzVDcE1DN0FUUjVWeDB6emxFVk9nOXlVU1phSHF3NC1KUnlWVHd3MjMzVUhiSHM0OWRmZlhXWno0MWpjUy1tOHBObzMwYW5IckFENnBabi01T3lLMXRKaER0elp4QU90QjFTSWdQWFFac3FMQ1huaWhuY1BXRFNpSmh5VDFIaTdrU3IzZEsxRklOWWxna2tZMjlEZlhuLUJEbVluMkxrZWEzQzM5YWh2aHBMZDBySTVRX0RsMGc?oc=5",
+      "published_at": "2026-12-17T22:51:40+00:00",
+      "topics": [
+        "economy",
+        "finance",
+        "securities"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "securities"
+      ]
+    },
+    {
+      "title": "DGII advierte que el “fronteo” en las redes sociales puede levantar sospechas de lavado dinero",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcDJpUzJrOW5fV0ZMdG1vY3E0ODV6UXJSWnBXRUs4R3NTc3Y1YXdiMUM4azAzam5FWm1QbXo5bFBqOHlnYUtweXRLejFPaWo5VjZ0UC0xOEp5bWFOME00ZVNBV0oySHlUNS1Xd2l5NW1MZFBibW5kX0FGVXV2WjVYclFzaDNJeU8tMjlaX24tODlXb25Kc0d2RVBlbnlKdVZCSDd2SUVYMGsxdXE0QUl1anNfLXI4MXpuRlpCcnIycjFZUdIBxwFBVV95cUxNbEJINXAtRnNLQWxhQXRjTjdwb2wtQ0RTVUdMME92WGNJNXJEcFBweGU3eFpPeksxQW9OUldRdzV4eTFzQ29UTG9DV0w5TW9Pa1QyVVhwTzc4SFRnUDVDelljcVp1TDA2enNscDZLb0ExcGI2QjNmRnpiV3MxR1pKckhablp1WFQ3dS1INTMwYng1a3g2ZHRxQkZtS3FiUlNZVnRUZGZoTm5VUlp6LUlZaUV3X0ZlYncyek1Ra182UXVhMHk1YVlB?oc=5",
+      "published_at": "2026-12-17T21:24:36+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
       "title": "El 84.2% del financiamiento bancario a construcción va dirigido a grandes deudores",
       "publisher": "Periódico elDinero",
       "publisher_url": "https://eldinero.com.do",
@@ -104,14 +137,16 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeGx2NUg5UXRpREpNZjNpNF92ZVpoVThsS25uUnFGTWg4R29VNHdQQ2o4c0NmM0ZtLUpyTmVtY2hNX2ZJY3c1WGlKZXNFOVVxMFg1OEZCeUJDbTdqQnctT2lyY1RPU3VqYmxjSXlMeGNLamZuejhkQ2ZsRDBTUEVZekpiYlkyOHh4RG16VEtOWW9QVTNoV3l3VkQ4Z0lOeWpBYmRJdlp6MlJ2NTFaUTZ2eVJYYk5sTHp1eXVSbWM3SW4yV29OOUt5SHRMRznSAdIBQVVfeXFMUGhkQXNPc3Z5ZDNpTHJhREJCc0QyNjAxbmNOVnpWUXpQWUZxVXZZbFR0Q0ZqM3VacWVUc1EwbG9JWTM1REl4NUdFMnIwYk56dlpYRkdmbW5aRDFiLXRtcHNmZDhKajRLX05HSHhodVprRGJCVHhDVzVCcDBMMmE3NTJOd0U5SjZsV2RiZG1EVFVkSHRmLXJzUDlPRkhQbHVDVHJjem1VSUZSTDVZNUk3SlFJUHNNTDhWY0pjM3RYdTAtTmRhQVFranBmMnlDQ2FVc0x3?oc=5",
       "published_at": "2026-12-17T20:51:00+00:00",
       "topics": [
+        "economy",
         "opinion"
       ],
       "economists": [
         "juan_ariel"
       ],
-      "economist_match": "search",
+      "economist_match": null,
       "searches": [
-        "economist_juan_ariel"
+        "economist_juan_ariel",
+        "economy"
       ]
     },
     {
