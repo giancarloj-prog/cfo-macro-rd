@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-18T16:18:47+00:00",
+  "checked_at": "2026-12-18T20:39:31+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "fiscal": {
       "ok": true,
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "finance": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 5
     },
     "economist_andy": {
       "ok": true,
@@ -83,11 +83,71 @@
   },
   "items": [
     {
+      "title": "AIRAC prepara a sus cooperativas para afrontar los desafíos económicos de 2027 c",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV1BlSnZiYnItSkl2eTJXdEpDeU1CUmJXQThSX2RiaDE3TFRadzRhVmhKQUsyME5wb0lOQTFiYmdKaGhFM1l2aUpQS2M0aWRSbmtCckVWVmVyOEpDZVlZT3ZPMmY2NUpMOHBEZEdSNlFmNU5VcVdrbjNkRmZLbGtRa2NqclNnTHlGTTRkenpTMW9VVldVek52YTBvbVpMTjFtamNPMnk4elp2bTlmeXZRNFIteDZfU0k?oc=5",
+      "published_at": "2026-12-18T19:01:37+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Temístocles Montás: La población \"no percibe\" el crecimiento económico que promueve el Gobierno",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0h2NUVpRGRYRml4bjhEM2NlWl84YzJISE14Znc5UkxyWjNCeFhHa0t1RVVzM2xWNGVhOW53WHdBUFVGaFFuQ3VlWWVTY2U5UDF3VTVmWmpvd1pSQnBCM1N5MmNaWG9uekNnd09aNVZScEtuaTNzOHRVSWtWQ0NlaElabzZPS3lJbUhGaHJ5M0dqdVFyWWhNeXdkZnN3blB2VVd1Y1d4QlUwMUx4dFptVUltX3VaS25NQ21sZUxKTQ?oc=5",
+      "published_at": "2026-12-18T18:24:40+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Compañeros y amigos recuerdan a NG Cortiñas como referente de la economía dominicana",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHNJUlE4cThlMm9VQ2hxa1IyYVRRY3Z0V2xYRmpsYlBTb1RNUWxfZS1DMk1ZcXFaRTJOQXhLLVBMVHMwLW9SMV91VFpfVFBobW55dFhCUnp3VXdhT2c4dHBPV2Vac193eG5obl9JSEl2UDF2M1hSUGVqNVFPODBkUjByTy1tVE5DSFpXck9jYVBQLTAwY2lWMXJVM1Q4RkF1SmszTFdQS2FxbHNmMmFXdWg0ZDU?oc=5",
+      "published_at": "2026-12-18T17:50:36+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Del fronteo en redes sociales a la transparencia en la DGII",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1ZKZGJsYTZ2RkVacnd6MlNoN1UwY1VuT1ZwZERDem5BT0FxT0dGaW5wN1oxVEZOTFN3Rk5aSVBTdllhRXF1Ym1LSTl6amdTSGZhcjlmalc5aVVlbF9JNURRVVdJMDB1VUV4eXlPV01yQzF5bzlyb1BINzJ5aDdIRGVmd0h0cWxWU0lFZUNoUVdWcVk?oc=5",
+      "published_at": "2026-12-18T17:35:36+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
       "title": "Crecer no es lo mismo que mejorar: La verdadera situación económica de República Dominicana",
       "publisher": "El Nuevo Diario",
       "publisher_url": "https://elnuevodiario.com.do",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWo4TGg1YlQ3UU1PTUx0TUgwM2FxNzJoRmdmb1EyZGhLcDBaRUdxR2VNWUZGeE56TjhTazUxOEQzUmNfTndnMWE1dWlwQlZDd254ZHBxaEN4LWJLWElYc3F0U25McVpEVnI4YzBfT0dHY1ZFSy00cmRkSTdmT1FibHZ1TXZHQkVzODVzQzZ4cC1uZVFBeFBPMzMyQnhnT2dOT09RSi0tbVVhLWYyc1N6SkFPTThST2FiUmJYcg?oc=5",
-      "published_at": "2026-12-18T15:51:59+00:00",
+      "published_at": "2026-12-18T15:59:38+00:00",
       "topics": [
         "bcrd"
       ],

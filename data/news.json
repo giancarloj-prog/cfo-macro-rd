@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-18T16:18:48+00:00",
+  "checked_at": "2026-12-18T20:39:32+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,36 +19,108 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 9
+      "count": 10
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 20
+      "count": 23
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 12
+      "count": 14
     }
   },
   "items": [
+    {
+      "title": "¿Sales de vacaciones en diciembre? Cofepris revela las playas MÁS contaminadas en México | Lista completa",
+      "publisher": "Milenio",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1FlcEw5RGVMM2ozd2pWOElxa3hqU29qeHo4M2Y5UlNlZm9DT0MtaWE2dk1SWmtfSTNVZWkxTDhoeXFjY2E0WklOREp5VEF6MkxhdVVMbzVjTl9aTXJpTkxRWnRmNEZzdERlczJZaGhBNEJhSGd1S19uS004MUs4c2lqdFdvT3BGUzRsbGJHa3BiYUVjV2dGcm5SM3JsUmllVFHSAaIBQVVfeXFMT1BPbWc5T1VtWWtYeDY4NGM0Q3VSSEpkRXVVTzh0S1hIdmYwZmNvNEEwbjhEZ1V4bnJWY2gyVzBRUEM1X0RuWGQxejc4WWNuNzR4NlQ2d2t0OVZRUVBrQ2syZEhZWTBnTVdERFQ2R2t3MFpHWHptQ21wOEVyUDdfd2JKY0NNTGFkSkZ2VkN6TXU4RlBDaDFSUkV3c3l4Z3Z6NzBR?oc=5",
+      "published_at": "2026-12-18T20:20:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "FDA aprueba Glemway, medicamento para bajar de peso: ¿Cómo funciona y cuándo estará disponible en EE. UU.?",
+      "publisher": "Prensa Libre",
+      "publisher_url": "https://www.prensalibre.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeTF3WFdHcXIycjhPTzhIYXhqRVNTVl8xczN5bThmZEc5bzExVUlxeVVVX0lRRlAxdE9iel9OVzFKempWYUZQWVZtTFhoQUZMUVh1dm90WV91WGhQeU9fT0ZaeUdCM0RZeDJraUFNQXlZNmhhUXFKcW9nakZDY3d6azlobXl3V1FJRXRHaUVBNTdMb05zSDFZTVUxYkxMX0JiODBPN3BsSHRjcTIzcHlJY0stRHN6T0g2RWJxeTNIUFZzSWtKNnR4Um81OUZYU3VZdzNyRlFMbFhNN3c?oc=5",
+      "published_at": "2026-12-18T17:54:49+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGFQckF3RDhiVENHZFZ1eUowVGw4cWxGdW5GUE1iWFJDYTBqcl9QX1N5WnFnQm1MVjRKc3d0MjNqaE9kcFZvQjdOQk5oZWIxcnZXcWo0R0F3a2Nuc2llWFZScVdIUXpTczZOczBXaWZsY0lkbVRQbjF5dDRGQmFNSUNrRW1PQmJUSmc?oc=5",
+      "published_at": "2026-12-18T17:23:18+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "The Biotech Growth Trust PLC - Transaction in Own Shares – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNENONkUwOU1PelJKZ0ZnNHNMVXBweGZ2STlvSUR5RmEwSE9sVFBqSWh6QjVUTEJyVFh5cndDZnpZX2lNeDJ1ZVRUQTZkUDg0NDhGR0plQXV4U0NwcmVJeVZabW9WQ19aU1JmdEVrczhFVWJrS2xpRk1KVW5kb0NLMHVfMm1Rc1J6OEM5UTZlSmdGZk5D?oc=5",
+      "published_at": "2026-12-18T17:15:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk",
+      "publisher": "Forbes México",
+      "publisher_url": "https://forbes.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYWZIUmhlUnN1QWdGRVkwdndCaldvSlpxNzE0eEY0bnhuaDFHTHhiWmpNalhMa3U4a2tOc3pBY3dKdndjYzJKRWRCVnoxMzB3X2UwX0NsV2F3TWhua2ppOXJFLUU1cGtxUTFNbWlVMng3dmI0ZVFMZXN2c1lOdXVtLXRjTTZuTFJ2VUtQelBFNkpVbWxUZnZqclRUN2stazdGWmVIRXlR?oc=5",
+      "published_at": "2026-12-18T17:06:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Novo to undercut Lilly on price with new obesity drug",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5",
+      "published_at": "2026-12-18T17:04:21+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "PVEM propone 15 años de prisión por robo de medicamentos del Sector Salud",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMHljT0QzY09BRVRIZ2wxZXJGcWNOTTdRZkw1YzRDQmhBV05JRFMxYUIyX3N0WjVVaWhnaFVpeVg0NjB6V2tkdFBSaTdQZHo1MkFBd3BsVlZsb2VJdXdDb1ZZUGl1UHVKZ3VKWFVtSHQ0M20xOTh2M19rRW82cmNSdC1DRDdBd1BLUkwwa0l2VGVHSi1vZVVxZ2NnQ3RBVFhkbzNoLU0zT0FYbGFnNUY5Zmt5N3Y3QkJ2TERIQi1vcWlEQUFIVWxNNkFnU242ODZWZ3BONEhPZW5NY3dSZ1UwN9IB9AFBVV95cUxQcW9PTThMOHRIWHRaU1hFbmNpUVJzYWtyV1NFZzk3YjVfNDJENTBWSUtPdlhJeEY4Zk1XNzk2Y1BCcDh0VlFoWF9sZFM1ZnJwZjFJZFBBb0pleXFlRmJVNmN5Z1ZOa3RiNXFTMEhOakNBSDVyeVNBTzFEUG1rUm5VZXZMaTRMaXZCMHgwb00xc05HWlpYaTdtOFg3OFZ3anhndUo0blo3MGgtaXE0WWxIR3lSbzZLZUFNOEZHWHp0a2VSZUJ5QWRGdGM2T2RoOTVUN0phS2Z6dlRYNFdRS2RXdkdCV0ZmUm52MzZESk90clF3RzZN?oc=5",
+      "published_at": "2026-12-18T17:01:29+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
     {
       "title": "This week in charts: Which biotech VCs team up the most?",
       "publisher": "BioPharma Dive",
       "publisher_url": "https://www.biopharmadive.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa09rREptYnFFN2lZM0RDck42SUtHRm9xZGt0R3hYV3d1dGZZWElqNjFWLWs0WTFLb1VtV1I3M2s0cEh6RE5qZkZnb21FS2dXbEdfS181RmFlcXZ4SUVSbTYtU2NBSVlqZmRZSlhrZUJjRU1mX2tIWmxhay05cEhlOUFCNjR4SlFBZlFmSWVnS3ZpTFFPcV9QcmhzYTVzdkU?oc=5",
-      "published_at": "2026-12-18T16:07:30+00:00",
+      "published_at": "2026-12-18T16:07:50+00:00",
       "regions": [
         "global",
         "usa"
@@ -78,11 +150,12 @@
     {
       "title": "Drug driving arrest after police motorcyclist seriously hurt in Bolton crash",
       "publisher": "BBC",
-      "publisher_url": "http://news.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56Nnl3WVlneTVhQXFWWVdQck5pdVNPRms4UklSNXVwZkhzV29feEowNDFKaDBOdUc3aHR3WVVsWXRwWjRNdFJXTHlKXzV1TzlTbWczdkZHeW9NYVQxMUE?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqcEhqUFM5Y3NlSFE3X201dE1UT05oZHZTOGNzUzZLSTktQUJsNWpYS2NCZXFOTWZZalh3aXptRTNOdXc4N2VlUGVCM1czZ09EUUxXX3BOZGk1VzA?oc=5",
       "published_at": "2026-12-18T14:55:02+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     },
     {
@@ -167,17 +240,6 @@
       "published_at": "2026-12-18T13:30:18+00:00",
       "regions": [
         "europa"
-      ]
-    },
-    {
-      "title": "U.S. Biotech VCs Are Investing in China, Drawing Scrutiny At Home",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlU1U2VMZnJGSFgwUVBJX0ZMVVhKalZxS3lyYkRGLWoxTi15czZKNVFUanhZeVBLUnZueDFZRE4taU53R3Y3RjU2ekh5LWFFS0xwbUpBYU9qTEhuZmtJNDFvLThCSm0tanZFRG5DZWdETk95WVdoZENOM2RxQ1YtSlhjaHM3N0hYbDR3Q2Naa1lIRWxBeUFvQW9NTS1MNzNncVlZRjVMek9FZ3hKcFdwX3dR?oc=5",
-      "published_at": "2026-12-18T13:29:12+00:00",
-      "regions": [
-        "global",
-        "usa"
       ]
     },
     {
@@ -306,6 +368,26 @@
       ]
     },
     {
+      "title": "Biotech Growth Trust PLC (BIOGW.L) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KbWN4cGxsamtVUkRCdi05emk0Q3E5QmhxU29GVENwamQyNm5EMFhNdmZxbzZxakIzYWtTX3hRazZpeDJ4SXl1NS1hSzA1N3NsNHRneDA0dDRXbWhFaG9rQlNJSnBJQUE5MUVGVg?oc=5",
+      "published_at": "2026-12-18T07:27:03+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Nasdaq EM Asia Personal Care, Drug and Grocery Stores Large Mid Cap Total Return Index, NQEMASIA4520LMT:NAS Summary - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcDFUOGpGbmF5azZudWVKRHJGbFhsQTJXSHZRLV9neDBXbzNwZm5XSUZCTE9pbWUyZHduZHVJaENYci1iX1lvZ0RhcUNLZi14VmZ1WkVGTnpDTm9Tc1NXNDk1aENBbUlsNElzMlFvZnhuNlVPU2NVZy1hVlFkeTFNdA?oc=5",
+      "published_at": "2026-12-18T06:22:20+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
       "title": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial",
       "publisher": "BBC",
       "publisher_url": "https://www.bbc.com",
@@ -318,7 +400,7 @@
     },
     {
       "title": "US military strike on accused drug boat kills three in Caribbean Sea",
-      "publisher": "Euronews.com",
+      "publisher": "Euronews",
       "publisher_url": "https://www.euronews.com",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTEFjNnFqS0l4QVpjeV9fMzMwb2dvQ1QxLW1XOWJaT0JWbjJkbEdWYnN3U2VKcHFIY09MXzZKNXhwQnowX0xCc19SbXJQenpsSzUwRjZiY3hBa0dZVnV3ZmdDeU83d2lmOXZhNkpmVm4wWFA1RUluX3dyVjRSVkN5c1lOWjV3SFp2YW5DaGlabHI0dUpBLVNxc2Vod2I1WlV2bUhRY2p4VWo3cUxEbC1pWXhoV0lKa05PaXFHSF94amE4dW5r?oc=5",
       "published_at": "2026-12-18T05:07:24+00:00",
