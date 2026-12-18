@@ -1,29 +1,29 @@
 {
-  "checked_at": "2026-12-18T05:36:26.945445+00:00",
+  "checked_at": "2026-12-18T16:16:44.884140+00:00",
   "series": {
     "leading": {
-      "period": "2026-10",
-      "value": 99.3,
-      "mom": -0.3,
+      "period": "2026-11",
+      "value": 98.8,
+      "mom": -0.5,
       "source": "The Conference Board",
       "url": "https://www.conference-board.org/topics/us-leading-indicators/",
-      "published_at": "2026-11-19"
+      "published_at": "2026-12-18"
     },
     "coincident": {
-      "period": "2026-10",
-      "value": 115.1,
-      "mom": 0.0,
+      "period": "2026-11",
+      "value": 115.2,
+      "mom": 0.1,
       "source": "The Conference Board",
       "url": "https://www.conference-board.org/topics/us-leading-indicators/",
-      "published_at": "2026-11-19"
+      "published_at": "2026-12-18"
     },
     "lagging": {
-      "period": "2026-09",
-      "value": 121.1,
-      "mom": 0.5,
+      "period": "2026-11",
+      "value": 121.3,
+      "mom": 0.2,
       "source": "The Conference Board",
       "url": "https://www.conference-board.org/topics/us-leading-indicators/",
-      "published_at": "2026-10-22"
+      "published_at": "2026-12-18"
     }
   },
   "source_health": {
@@ -36,9 +36,9 @@
       "error": null
     },
     "lagging": {
-      "ok": false,
-      "error": "Index not parsed from official release"
+      "ok": true,
+      "error": null
     }
   },
-  "latest_report_date": "2026-11-19"
+  "latest_report_date": "2026-12-18"
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-18T05:38:26+00:00",
+  "checked_at": "2026-12-18T16:18:48+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,31 +24,324 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 9
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 20
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 12
     }
   },
   "items": [
+    {
+      "title": "This week in charts: Which biotech VCs team up the most?",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa09rREptYnFFN2lZM0RDck42SUtHRm9xZGt0R3hYV3d1dGZZWElqNjFWLWs0WTFLb1VtV1I3M2s0cEh6RE5qZkZnb21FS2dXbEdfS181RmFlcXZ4SUVSbTYtU2NBSVlqZmRZSlhrZUJjRU1mX2tIWmxhay05cEhlOUFCNjR4SlFBZlFmSWVnS3ZpTFFPcV9QcmhzYTVzdkU?oc=5",
+      "published_at": "2026-12-18T16:07:30+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Sussex Police crackdown on drink and drug driving",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sVFNMYllnWXF0VmNzSVR5ZmZjZDl0VHI1ek14SVpiV1lPOHItOFZpMlFnRlc3b1c1S2ZNVUZKczh2ZFBha3hQb3BVanRGcURTaTBkeDE4NEVKcG1VRGc?oc=5",
+      "published_at": "2026-12-18T15:48:24+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Readout LOUD podcast: What to expect in biotech in 2027",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdVd1NV82RHFJMF9lc2N4Unlmb0xTOVF4NHpERGNjODN2b2UxR3J2SHR3NzN2emRoU053eDc4ODloVW1UWW5VbFJUX2N5QTNZblpSWElSeXJucVpDUkNjNzh3WUxMOWxQa2swYmJhYVRWWEIycGZWVXhBMEdXejdyd3F5UlZrX1lMY0I2REpEZHFlc2RMSld3REFRMFlxbFdJbjkzSVdoMEQwOVU?oc=5",
+      "published_at": "2026-12-18T14:58:31+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Drug driving arrest after police motorcyclist seriously hurt in Bolton crash",
+      "publisher": "BBC",
+      "publisher_url": "http://news.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56Nnl3WVlneTVhQXFWWVdQck5pdVNPRms4UklSNXVwZkhzV29feEowNDFKaDBOdUc3aHR3WVVsWXRwWjRNdFJXTHlKXzV1TzlTbWczdkZHeW9NYVQxMUE?oc=5",
+      "published_at": "2026-12-18T14:55:02+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "UK regulators escalate lung drug recall as safety reports flag 2 'fatalities'",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1BxWVlWM1NJbS00VXpGcVBNVmFQTTJaVkhUTGxuY0xZUW1YaEp1YUVNT1E4SXJwdFVka0JSeTl1NTFiRzJ1Tkt5ODFLd002RFA2Q2hRUWdGYUszY1dMU2MyZ0JTX3k5UFVtVm5QYUNkbndMMG1VNjJvcjdfcVdobldSSFdXN3FmMDZXVHVTenltU1lCUmhvVG9qX2ZQZjdhRzFQRWxJMjVEVU9yNk83LXUxWGJMZw?oc=5",
+      "published_at": "2026-12-18T14:51:40+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Pharmalittle: We're reading about Novo's new obesity pill, 340B program changes, and more",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1U4ZmlfV285QjUyYmZIZE5xNl8wYU1paUVNcDdQTWpXZUVSQXVYNHplRVFoZzBJcERkaUUtcVRWWGVGZHpZNkR3aEZvX2ttY2ZiV2ZxWDBqVnFrMC0xQnRJR3ZGdFI1Q09Lam56QUFlQW5icl8xaGhLMHc4VWNwazJBWTJpSHNadFNWYTcxdjNHVTdfVEFhcTgwaTRoQ3M?oc=5",
+      "published_at": "2026-12-18T14:48:36+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Fierce Pharma Asia—Takeda’s refocus; Eisai’s new CEO; Bayer’s $1B siRNA deal",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0l4RjR5dVFMbWZiV25CU1l1ZThwZ3l0MFI5clVFUnB3ZmkwVkZqTllnLVRFSmh1NmhSME9qYWxQaGlGbE1CNGU0em9iOEgyWExWRjduSmpwRkN5TlUzUjEwd0Q4TU16UW5mWENBa1pSV1JHNUp1S0VpOXEtY2xnRTl0WXBTeWJnOXRUaA?oc=5",
+      "published_at": "2026-12-18T14:38:54+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVVRbHZSU0dhY01EdkJsb2hoeGJQdVFrbmh6eEZZTG1zZVYzVF9qUF9nSFZoeTVwOFNJYmhEaWF1TnpRN1V3MnJxNlVjRGRvUDlxbXA5VVNZTEI3czlLbzdsa1pMdjNPRndJNWRjbjZzb296eU1uTHlUTEJTNmlFSTVEZmRjTEpLVzVQODBBY2dTdVpS?oc=5",
+      "published_at": "2026-12-18T14:17:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2YxN2paQy1iQlF3Q1BLYWRSSm1kQ2hRbEIyMVJtSWxqSWZkaFpDZE1Dc28zYnAycFZaa2pSajA0OXhnVmRMQUFrVUxrdE1UVU04NFQyWVdSN3BsZ185WEczNGg0OGdzclFESU43bldrVTNQU01HVG5IM3NqME5vQW50c3hrT2VjTEF0MXFUYVo1a1dJRXB1bUFKZw?oc=5",
+      "published_at": "2026-12-18T14:01:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "The future of biopharma commercialisation and maximising patient impact",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUmdsQS1rcWlRS0JnNzY4Zk9iRVRSZFZVN0huaGpVeXpXdUloVHN4bkpwRW12MVVIUmI0T0o2cGUzOS1RRVlDZTdsNndhX3RlREV5M2ctaG5LYXBnaUd4MEQxd3p2T0tNaG14TFRiR1J1dW1McVg2QTdWVWtSZ1lXSVJZOC15WExkZzlpM1dWQWlCSXBtRnk2V2l2Sk1sZEtOYWliWEVB?oc=5",
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Precision Medicine in Inflammatory Bowel Disease Summit",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMFdQbEoxeE5aeXZCaURvbTRZOWU4NlR6c0V4N3VSS21pUFUwbHp5Um5ia19wenVJenh1NGFaZWhnX1VIRzBISVdtc1o5MjhZVmFMbjUtWlZyOEJfV2xBSkx5bDUwX01HbXhWbVEwNlpiWWstRUFEbXpCMW94d0VLR29YSmQ5dVR3MURB?oc=5",
+      "published_at": "2026-12-18T13:54:43+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "FDA approves Galleri blood test for dozens of cancers. But does it save lives?",
+      "publisher": "DW.com",
+      "publisher_url": "https://www.dw.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTjM5TTU2MTE2aFg1N0hVeEVHUER5TlZoMmtMVVlFdFlwYTlidG0zOTQtbWlfQUU5NFp2QWF4MVMySjJoSmFwaE53TlFKS2xkb3ZtRkxxR21qYnJub3BiM1N5dkRWazNEYmgybDA0cXVSX1JjM1czcmJzVzNhV3lIVE1yTVQwY21PclVhalVyNlJDX0VXeEHSAZYBQVVfeXFMUGdHTzB1S0R2RkdJR2ljajNWdUloQXZjMnV2cnd6cFM3MzdYWTRnOHN2UUlSdEl6X0E3bEFrVDlqN2hIWXhpUTdGOGJHSE5xbTEzdUZYeDJiLUc1NGVSWktzYzdRbFFTUkc4RjRVcGhLY2ZJRm1nYjVUMURvSDBIMENIeGcyM3JCNFNoT2FrUHlSdk5HbEJB?oc=5",
+      "published_at": "2026-12-18T13:30:18+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "U.S. Biotech VCs Are Investing in China, Drawing Scrutiny At Home",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlU1U2VMZnJGSFgwUVBJX0ZMVVhKalZxS3lyYkRGLWoxTi15czZKNVFUanhZeVBLUnZueDFZRE4taU53R3Y3RjU2ekh5LWFFS0xwbUpBYU9qTEhuZmtJNDFvLThCSm0tanZFRG5DZWdETk95WVdoZENOM2RxQ1YtSlhjaHM3N0hYbDR3Q2Naa1lIRWxBeUFvQW9NTS1MNzNncVlZRjVMek9FZ3hKcFdwX3dR?oc=5",
+      "published_at": "2026-12-18T13:29:12+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "EMA has now completed its validation of IBT’s drug application – the formal review process can now begin.",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0JkclotVjRmaS1UQkVSZEdud0dfMTNWY3dKZ3B0NjZ0cXlRSHBjdmI2ekhuNzVrbl9pejFSU1UxSlJLQXZyVG1fWU56eEtLbHV6YWltZktqcWNQS08xejJtNkdDM1VRdXVoOG1mcWVhb2xqdWRaX2sxNW9MelJMNzJ5YzNibUpHZXdqT2hNVlN6cHhTLVdqQjhoeFZZek5xNk5ycld2dWV3aUdVd3dvaUNZZGhteVVkbE84?oc=5",
+      "published_at": "2026-12-18T13:05:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Jazz Pharmaceuticals Appoints Ted W. Love, M.D., as Chair of Board of Directors – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQczNlN2ZBaVlmT1Eta2tCeWVMTXJDLWFZaEJaa3dTWE5hclNvUzg0VjhEbW1nY00tWDhYRF9BVUkweUUwbUxKMHZiN0Z2XzZZR092Qkw0TWo2akpFZVVscm1fTldzdnlwcUV0dHR5OE4xWHEtNXJmdG5KYUdiVURHSS1OZ3Z4RUxZS0x1cFF3SkdFVHdIODJYNA?oc=5",
+      "published_at": "2026-12-18T12:45:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "UK pledges £34.5m for AI-based drug discovery push",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdkFqR2haWEtZTEFiWURCZndzTW9ZMmpYTTJxaHZUWkhqTlZYdEV0a1NUOThQWXFlUy1XNHZ6NEY3by1NdTc3TUZPdmNudkZLVUEzV3RSRjJVN2MyeHFFTWhIamJDV1c3ekZRcVBSa3hYNlJja2hfNXFLUldaVlUyRXV3?oc=5",
+      "published_at": "2026-12-18T12:40:35+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Arrowhead Pharmaceuticals Announces U.S. FDA Acceptance of Plozasiran Supplemental New Drug Application with Priority Review and PDUFA Goal Date of May 2, 2027 – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNHg3MkgzYkppMHQ1TjJsNWRMeXVlTFZVeGdjMmNhOTZxTHFKWGdOOUY4ZDNId3QzRzJ2ZWV4VHNvbHYzeVNCTnZNak1JTHpzYUJsTUpTdmlIMnc4R1lycHFqd1ZxRnFuaUkyZWhNSDQ5NmlJNzNwaUVOa0dXT1dCRHRTQUxkeE9SbnpQYnQwS2ZPdlZXX1FsUDV4NWxiN3EtM1I1UjR3?oc=5",
+      "published_at": "2026-12-18T12:30:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Amylyx Pharmaceuticals Announces Submission of New Drug Application to the U.S. FDA for Avexitide for Adults with Post-Bariatric Hypoglycemia – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY1pkQ2laR195V2FiYUFxSS0xbDh1TWRkQk93SUZ4bEJNVnk3eE5ORm5EVk0yd2ZiQ0NRWVBqeFpqNDUzaHZNY1dIdk1INnoxX216TUM5QWhkODFPTlhYTWFnQlBTYVM3SG5YdmV0SXpYem92eTJ5N01MeE15eEdlMXFBd2RnQlB4ZTVkTTNMeHBLMlR1anpHTVRMS1VSRC1VaTlfWFV3?oc=5",
+      "published_at": "2026-12-18T12:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Drugs trade",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kaG1NcTZUZjlZZHJEd0g0ODFSX05nc1lpYlhiRXRCbllYUldfZUYyNnBXNnMwdG5fWkhGWTJlQzlSV1VOdk9iM1FOQzJnQlNqSEtNRVBqOA?oc=5",
+      "published_at": "2026-12-18T11:35:47+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWVRkM2dDS3RxeC1vSm9JT1RNUXotcFQ3dmY0VXNRSnVfV0lBM2JqRkhQOGJEYVgwZ1R4ZHFlTzVqRXotMlBEZWQzclhlTDdWSlZPRXU1Y1lWZGZzUFV4V1l6NE9TZDN5SVdDcHJJUzNmNGgySjczdXpHMHFzek9WX0RVWHdnSjNfODAyV0xtSQ?oc=5",
+      "published_at": "2026-12-18T09:33:12+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Novo gets US approval for next-gen obesity drug in race with Lilly",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5",
+      "published_at": "2026-12-18T09:23:42+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Novo Nordisk Shares Gain on U.S. Approval of Next-Generation Weight-Loss Drug",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFdjQkpacEhlVmhVT1FTcUNTV1hBWk1RNFFVc3dvdmJKemk1ZmZ1UTB4RDdMa3RSRHc0X01hSlVFVnE0TmRINkV5YmFkZl9DRlI3QU4wWGkyN2FSWUs1WmtBa0gyVlFqR29YeE5DR1VFMEpURFEzQzdYZUl5c2ZuQ21WSkpsREtoTnNSVzMzQTlIR1VGQnlHeU0wbDBMSnNaTUVDb2V4eXltYTZmUUlTVmk2elhQZnhfV0NR?oc=5",
+      "published_at": "2026-12-18T09:03:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Cupón Farmacias del Ahorro: hasta 70% en Diciembre 2026",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnI0QTNHaVkxbzBYemh6MWZfVjFvT2prNlU0SS1VVE54UHpiU196eTlBVS1zWk0wM3FNbXhrSWlxLXZLZkVjejZ0allBM2w4SFBlSE9BVEJybUVoYWdtRXJsMFlKYi1VNWtaY3gyVUVJQ0w2cmZIc21fRmxPOTBpRUJB?oc=5",
+      "published_at": "2026-12-18T09:02:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "BBC News - Nobel Minds, 2026, Medicine and Chemistry",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMkFhZEZma2xDQ0tkT0JSc19aMWo1MDBIRmxobk9nOFkwbF96cDJhMVo5SU1RYVRpYk5qM09zb1MzU3hBc2V2TjNsRVQ0SlBRTk93?oc=5",
+      "published_at": "2026-12-18T08:43:09+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Man who died with mix of drugs in system was in abusive relationship with NHS doctor, coroner told",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGUzelNDVmhpSjNTbFoxMkNHaENIRnl6X3ZxdnlQYlQ3MkpXWVctakdMWS1MSk5KS3hiQXpFX3l3YzNfV0w2RVI2Vk5CSHBTdVdXY0ZYMnlYQ19ZQmVRcTRIeWtaMlphaGR0R0VJTi1mV3pvQmtZMERIa21hMmx1TlkwandaZ01Dd2Z1RnlKYzNSSG4wTE5HSVA2R0JHMjNK?oc=5",
+      "published_at": "2026-12-18T08:41:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Gateshead woman's stage 4 cancer shrank by 94% on Newcastle vaccine trial",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95MDFpUEx4M3lodHVRaHRpZ1hNWXROVC14ZmQ2MVgyUGl0d3N5ejVzeVlQSWRnMDVxSGJjMHIweEYtMnlxaEVsZi1Ib3JJZ3hDbDdkZy1hbkRDVWc?oc=5",
+      "published_at": "2026-12-18T06:01:47+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
     {
       "title": "US military strike on accused drug boat kills three in Caribbean Sea",
       "publisher": "Euronews.com",
       "publisher_url": "https://www.euronews.com",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTEFjNnFqS0l4QVpjeV9fMzMwb2dvQ1QxLW1XOWJaT0JWbjJkbEdWYnN3U2VKcHFIY09MXzZKNXhwQnowX0xCc19SbXJQenpsSzUwRjZiY3hBa0dZVnV3ZmdDeU83d2lmOXZhNkpmVm4wWFA1RUluX3dyVjRSVkN5c1lOWjV3SFp2YW5DaGlabHI0dUpBLVNxc2Vod2I1WlV2bUhRY2p4VWo3cUxEbC1pWXhoV0lKa05PaXFHSF94amE4dW5r?oc=5",
       "published_at": "2026-12-18T05:07:24+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Press Release: Sanofi and Regeneron’s Dupixent approved as the first biologic medicine in Japan to treat young children with chronic spontaneous urticaria – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT3p3Um9Jd2hkR3g3V0VCdWtaLV9KcGJaT0R6OEJ1dzhJVDJCUEd2amZqMl84S2NRRTYtZDBWNU1iUXNCOG9SRENDVG9PZ29sQ3F0eHFWUHJBRUZRQzdfSkh3Z2RFS2RabXE3UzBrWjBxLThGcFhOUXl4UlBFdTVKSDVyMjB0NWJtd0hMWko2SkFReVVfaEhJYWFRUQ?oc=5",
+      "published_at": "2026-12-18T05:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Dupixent® (dupilumab) Approved as the First Biologic Medicine in Japan to Treat Young Children with Chronic Spontaneous Urticaria (CSU) – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0J2TkU3Yk41aEpKSXNhWldWYmx1RHNERGI0TGhDck81RjJCcmIyTzFTb0FkLXJLUTlySzM4bVg2MGFHYlo1VnlpN05VUHk5SnU2TGhQd2NLMXdUTEJyMmF5c3BfRlZOOFdMUExoTW1lR2tVZ0JxZjBCNmVsc1NVT1VRZmdiVVktSTVJR25UWnMzSkxYczZz?oc=5",
+      "published_at": "2026-12-18T05:00:00+00:00",
       "regions": [
         "europa"
       ]

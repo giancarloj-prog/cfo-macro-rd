@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-18T05:38:25+00:00",
+  "checked_at": "2026-12-18T16:18:47+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "fiscal": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
@@ -63,7 +63,7 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "economist_raul": {
       "ok": true,
@@ -82,6 +82,87 @@
     }
   },
   "items": [
+    {
+      "title": "Crecer no es lo mismo que mejorar: La verdadera situación económica de República Dominicana",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWo4TGg1YlQ3UU1PTUx0TUgwM2FxNzJoRmdmb1EyZGhLcDBaRUdxR2VNWUZGeE56TjhTazUxOEQzUmNfTndnMWE1dWlwQlZDd254ZHBxaEN4LWJLWElYc3F0U25McVpEVnI4YzBfT0dHY1ZFSy00cmRkSTdmT1FibHZ1TXZHQkVzODVzQzZ4cC1uZVFBeFBPMzMyQnhnT2dOT09RSi0tbVVhLWYyc1N6SkFPTThST2FiUmJYcg?oc=5",
+      "published_at": "2026-12-18T15:51:59+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Haivanjoe NG Cortiñas: Se apaga una voz de la economía dominicana, pero permanece su legado",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXR5MmdfMzNTRGxmZXRjeVZZRkZBNTB3OHo1SFJsQ21naHVCOThWZGNtVmFwREU2c1VRVDcwLTlxUkxlLW4zWHMwdEpyR3pwcGlRXzBycGNKVFFyam55TDhIVHRsaUlmbVBIQjdUX1VzRTZCekhFTUtQMDRrY25tSzI2cG9NdjNaWHZkQWhwVEgtQ3pLbG9KbXR2aUFRb3BKYTR6R2p6aC0wYkhaNUNTMzl4dVdjZFFwdXpN?oc=5",
+      "published_at": "2026-12-18T15:20:34+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Períodos de crecimiento económico y su impacto en el bienestar de la gente",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSndKNXNmNjB5T19XNEFGaFRfUEtTakVYcnlOQVJfVmlIU19lRGkxZk5SSmlRamsyWmZQUWZKLTQtQWdaSm03U21EbzF5eW9SNXBFZ2VyelBJZ3ZOdkdhbXBvSHctaVBhNGR2SnVOZkRxRGlsclh5UHRlM0QySWNXT3BERC1ac3ViS1dFb0pBejcwRk50RlNuTm1CZjNrRkp2WmRsTWNwTQ?oc=5",
+      "published_at": "2026-12-18T15:01:09+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "Voluntariado: Poner en cifras el trabajo que se dona, ¿cómo medir su aporte a la economía dominicana?",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB0MXRaSTUxVU9xTW5EbjdWRDZhTmVIbnpCZ2tkdGsyTS1DMkRVcVhXVjNYZktvUmpnTWR6d2gyazRmalRBZVdRY0JtaVpYWjhYb19iN1ZfWW1EUl9LWXZWYkJ1LU01cWh1MmhVLUE1Q2JVaUxrM01lOUZpZnVjN25RSW9sUVlBeUpWUkdfV3pwQTJMVFlHU0JBTXQwUmE3Tm5EZHE0VFhoQnp6Z2c0SlFNc1pOZXhpbzhr?oc=5",
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "AIRAC analiza perspectivas económicas de 2027 junto a sus cooperativas afiliadas",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0R5emV6WlhydXktRnJVb2g1RS11dHdDMHpBcTdUM3dnbU1uUEZ6eFQzbE16Yk9Kd2xDQnFpclVGVFZ4Y0pXUUExNVpzVXZjYThGYVA4WlJodTQ0NEVhUG9adGVFQklJUXkzNUJIWFpYRmozaDJLbjVraldGNnVfMkl4UEo2VmdnbmpLUGJnWUc5T1JOMGpJbjdRYk82R1BaZ0lEWDJnR1hha1p2OGhVRlBuampyUFVBTGNHUURaRXRHUdIBwgFBVV95cUxON0R5emV6WlhydXktRnJVb2g1RS11dHdDMHpBcTdUM3dnbU1uUEZ6eFQzbE16Yk9Kd2xDQnFpclVGVFZ4Y0pXUUExNVpzVXZjYThGYVA4WlJodTQ0NEVhUG9adGVFQklJUXkzNUJIWFpYRmozaDJLbjVraldGNnVfMkl4UEo2VmdnbmpLUGJnWUc5T1JOMGpJbjdRYk82R1BaZ0lEWDJnR1hha1p2OGhVRlBuampyUFVBTGNHUURaRXRHUQ?oc=5",
+      "published_at": "2026-12-18T06:00:28+00:00",
+      "topics": [
+        "finance",
+        "opinion"
+      ],
+      "economists": [
+        "juan_ariel"
+      ],
+      "economist_match": null,
+      "searches": [
+        "economist_juan_ariel",
+        "finance"
+      ]
+    },
     {
       "title": "La banca de autoservicio inteligente llega a RD",
       "publisher": "El Dia.com.do",
@@ -114,6 +195,23 @@
       "searches": [
         "economist_juan_ariel",
         "economy"
+      ]
+    },
+    {
+      "title": "Airac prepara a cooperativas para afrontar desafíos económicos de 2027",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVFEcTZMT2E4aFFpbXdtajVqV2pfSk9ZWXp1TjFFOWwwWnJUcFcxQU1Cc05zcmlpUUNSeHRtQjVYWm56WWk4bnJzM0V5N2NPbHg0WWVwQlJ2Y1FWekgxOF9IU1BFWTBPbk5jYjNpa2NIRVE2QmVYYXdFZmUxU0psTDFYRzVOdWpYdDU2aDhyYTRUYUFpcTJxNHRkckVoT202bXB0Yw?oc=5",
+      "published_at": "2026-12-17T19:38:17+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "juan_ariel"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_juan_ariel"
       ]
     },
     {
