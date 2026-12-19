@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-19T19:53:50+00:00",
+  "checked_at": "2026-12-19T23:06:34+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -29,20 +29,54 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 5
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 5
     }
   },
   "items": [
+    {
+      "title": "Bayer Partners With China’s Ribo in Up to $1 Billion Deal for Heart Drugs",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEZyZ2N2enpHc09nZUlFTkxmUWhCUXpkd21UdEw1S3JteVdMWjEwcVpuLTUxcFZSSVFyTUgwQWM1X1cySy14V0R4dXpzNGV0Q0tjQVVCWXRZQ2E1TENfb1lhWHBfSWt0ckhBYk5OY19BZFpLRzNkdmlVTzBMaElmLVZBTElROEZsZTdWTXY3V2gyX25pdjItTjRIOVYtMTdTNDJzWTRCUXJOMll0anhwOERVNA?oc=5",
+      "published_at": "2026-12-19T22:17:49+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
+      "published_at": "2026-12-19T20:31:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Ohio Supreme Court upholds ban on gender-transition drugs for minors",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5",
+      "published_at": "2026-12-19T17:47:52+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
     {
       "title": "BrandPRO Biopharma",
       "publisher": "pharmaphorum",
@@ -54,13 +88,22 @@
       ]
     },
     {
+      "title": "Police recover £80,000 of drugs and £23,000 cash in Luton",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVU9zWlVyMHlDVG80ZVZBOUItN1JVRkVaZTVrMUdQQVdxUGtjX0RLZW8zSGMtMFE0Wk5UblNyeWh3U1pYTjBMaDRVUERhS3BTRFkwTmFCWWVaclE?oc=5",
+      "published_at": "2026-12-19T11:40:26+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
       "title": "Police recover £80,000 worth of drugs and £23,000 cash",
       "publisher": "BBC",
       "publisher_url": "https://www.bbc.com",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVU9zWlVyMHlDVG80ZVZBOUItN1JVRkVaZTVrMUdQQVdxUGtjX0RLZW8zSGMtMFE0Wk5UblNyeWh3U1pYTjBMaDRVUERhS3BTRFkwTmFCWWVaclE?oc=5",
       "published_at": "2026-12-19T11:40:26+00:00",
       "regions": [
-        "europa",
         "global"
       ]
     },
