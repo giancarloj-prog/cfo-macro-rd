@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-19T05:28:55+00:00",
+  "checked_at": "2026-12-19T15:31:57+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -21,14 +21,14 @@
   },
   "source_health": {
     "bcrd": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Banco+Central%22+OR+BCRD+OR+%22pol%C3%ADtica+monetaria%22)+(%22Rep%C3%BAbl",
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -53,7 +53,7 @@
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_jaime": {
       "ok": true,
@@ -63,12 +63,12 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "economist_raul": {
-      "ok": true,
-      "error": null,
-      "count": 3
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Ra%C3%BAl+Ovalle%22+OR+%22Raul+Ovalle%22)+after:2026-12-11+before:2026-12-",
+      "count": 0
     },
     "economist_jose_luis": {
       "ok": true,
@@ -95,6 +95,21 @@
       "economist_match": null,
       "searches": [
         "fiscal"
+      ]
+    },
+    {
+      "title": "Copymecon valora medidas de la Superintendencia de Bancos para impulsar el crédito Mipyme",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVnNCRExfOVhEc3JocDFDNnFDX1l4R3pSZl9nR2VOelJMYWNfSzlUdEl6Z3hnLXV3bGVLUExhdGZGRFU0a0d4QjU1Mno0azRPb1VySVRTRFBlLURyUWc0SGNWbHpacVJ5QlQ4T2ZNSDZCbFFUOV9SNkVQdS1oNEctZEVvNU9MbEJVMFpEUE13LVBBLU1wQnU4NEFNNVlXVXY0NUZWQTh6YU9hZmhHUzRoV1QzdWxwVHd3d0MyZmstZU9kTDA4Z1RnY0ZhV21zUndGRXNj0gHYAUFVX3lxTE9KN1F3UHU2c0FOVHEyVGVTVi1PV2lvdkhkSDhHbG43c0FVNVRHRVdzUU5ILTZqX09Qamk3bklHQ3BFTnJwdnA4bklxRGUtZzNzd2dFT2JhX0o5d2RrVWNmLXV0TjVmTWVTQ0UtRDBDWWNhUEs1YU9pNHhRbXVCYmxnbV8zX2ExWDJtRlFaX1RRNDJEYTdRM3Z6Zy1qOUh2ZVczMjhndkJmaFNQczlmTkNoMU4xTG1JRzFSUlhKNlpyOEdEb0pYc0FNanozcHhDSy1Xbm9ONGYwcg?oc=5",
+      "published_at": "2026-12-19T04:00:00+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
       ]
     },
     {
