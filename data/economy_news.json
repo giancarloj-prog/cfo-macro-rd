@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-19T15:31:57+00:00",
+  "checked_at": "2026-12-19T19:53:49+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -21,9 +21,9 @@
   },
   "source_health": {
     "bcrd": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Banco+Central%22+OR+BCRD+OR+%22pol%C3%ADtica+monetaria%22)+(%22Rep%C3%BAbl",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 2
     },
     "fiscal": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_andy": {
       "ok": true,
@@ -63,12 +63,12 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "economist_raul": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Ra%C3%BAl+Ovalle%22+OR+%22Raul+Ovalle%22)+after:2026-12-11+before:2026-12-",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 2
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,38 @@
     }
   },
   "items": [
+    {
+      "title": "Balance socio-económico y político RD de 2026",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHFhSWtqQ0QtWGpRVjBVZzdlT2xXVEVIcDBQOGhoNmJtbnJiOE5rcWlrSXJXVjVrb185eG1QMFZWRlZZdU9GbHVFaVpucUFkZExocUtTQkRZRVlMUGx1WW42Q0d6UUN1N0ttVXhhd1JiUFRmcExZZXppTEtfRy02Mg?oc=5",
+      "published_at": "2026-12-19T17:40:08+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "La Navidad pone a prueba la economía dominicana: la misma pela",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTREMGNFUFNrMjhGNU5tN0U3OTI0aVAwMGNEZmFsRG8wcTV3TWFma1JjNGZuSlVfSUh4Snh4eURHVFdSVkZTUXcyVmwxUFllcHduQ2lVempjWWRZT2lNT1dtQkpvbjhJa0lJamZDaVRFaVZJUlFWSTcycmdMdlJUN0NlOHRST0c0TjR3WXgtQnFFY2N3bGc?oc=5",
+      "published_at": "2026-12-19T16:05:44+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
     {
       "title": "La deuda pública entre agosto y diciembre",
       "publisher": "Hoy Digital",

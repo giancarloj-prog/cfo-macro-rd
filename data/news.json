@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-19T15:31:58+00:00",
+  "checked_at": "2026-12-19T19:53:50+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -27,14 +27,14 @@
       "count": 0
     },
     "usa": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Awsj.com+OR+site%3Acnbc.com+OR+site%3Anytimes.com%29+%28FDA+OR+US+OR+USA+OR+%22United+States%22+OR+American%29+after%3A2026-12-18+before%3A2026-12-21&hl=en-US&gl=US&ceid=US%3Aen",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 4
     },
     "global": {
       "ok": true,
@@ -43,6 +43,16 @@
     }
   },
   "items": [
+    {
+      "title": "BrandPRO Biopharma",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuVzJoamF1ZUI0UFRadXNWQmJRcEtwWDlXdjRJemdwWDk5X3JtLUtjeVRHdnJsblNkSk9UM05VVmU4R2NONlAwSlVjMEs3eUxuM3FqUngySnBTVjA?oc=5",
+      "published_at": "2026-12-19T16:45:07+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
     {
       "title": "Police recover £80,000 worth of drugs and £23,000 cash",
       "publisher": "BBC",
@@ -66,31 +76,11 @@
       ]
     },
     {
-      "title": "Fatal crash car in football grounds drink and drug drive campaign",
-      "publisher": "BBC",
-      "publisher_url": "http://news.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvRGgxcnpQQTRyaF9tanNZVjZWMGI0aEpCVzRuaHJHUzR5NEZmQ0VpN21ITVJjZTNpa2J3MmN6Q0lHSWc4UXNzcFRsTWhROGx0Q0hmeWlkUDJyY1pId0E?oc=5",
-      "published_at": "2026-12-19T10:52:47+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
       "title": "drug-drug interaction",
       "publisher": "pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tbzRJTERvNWVNeWpyMk5JY2hqRmtvV0oxSTFEaVdnMW9TZmNEWVhWREwybjRzTEJoR2lUWFluaGducFZVMTRCbzhfLXFuNmZaSzdwNVE5NkNCVFNMWVg0?oc=5",
       "published_at": "2026-12-19T08:47:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "India's Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTDBlMzRCU2w3NmpjTDZYQTMxcVNGSndhalVIYWtHLUVuTE9nTk92VzNHZWY1NDRsd2ptekVsTV8tNWxhV0xFZFNYaFlvMVNRREJ4MlRsX2tQbVp5VUxzNHdYSzFOTmd3a0Fmb0R0WEZsMTF5TUdJZUE3X0xadUJhMEVwMXhzMi1MVV9kVXBCY0lRcE43a05UN1Zhd1pVR1BCYndOWEZXUnJoTWRiUjZEZHRJQXkzb3Jxd09VMS1VbGlPNFktMS1WUHhaUVlmWWNHQ2gzNTBFOHpHZw?oc=5",
-      "published_at": "2026-12-19T05:33:13+00:00",
       "regions": [
         "europa"
       ]
