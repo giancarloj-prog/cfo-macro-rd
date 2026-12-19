@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-19T00:34:01+00:00",
+  "checked_at": "2026-12-19T05:28:55+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,37 +23,37 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 1
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "dgii": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(DGII+OR+ITBIS+OR+%22reforma+fiscal%22+OR+%22impuestos+internos%22)+(%22Rep%C3",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "securities": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+val",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economy": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportacione",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "economist_jaime": {
       "ok": true,
@@ -71,9 +71,9 @@
       "count": 3
     },
     "economist_jose_luis": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22)+after:2026-12",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "economist_nassim": {
       "ok": true,
@@ -83,117 +83,26 @@
   },
   "items": [
     {
-      "title": "¿A cómo está el dólar este sábado? Estas son las tasas del Banco Central",
+      "title": "La deuda pública entre agosto y diciembre",
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVUpiLTRZdnR2UmVoOVpoZ3hVMFU2bEtJVHl1aEY5OG95dHg1RDliYU1GaDdIQ3hvZUJVN0t0THlWZnJldGUwZ1VMdXNvWWQ5T1BzOXNCWlAzRElJSmZ4TEMtaElDY3F1cnFGSjZ2VE1DTGMzZjExblNlSzFRNXhhUU5GONIBiAFBVV95cUxPdXI4ZVpmWEdHMElfMGlQQW96VDhreE1iRnc1dlJnUG93T0R0Rzk0VDJfWkNxdWE3dENwTnBJU1pCSjNqdG1GOExubVBxZVBFMVptM0VocnJGOS1WT083UXZ2dGMyeXNTSS1DM3pkTjRsV1NsS3h2WUFWdjVmelBQazJ2STRDRGNG?oc=5",
-      "published_at": "2026-12-18T22:29:56+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fWEhHbEtfTHJ4TXlxQ2xUdWdoVk1oUVNpTW1oLU55NktWM29Wdy1GVE0wVi10SHFxdGtuTXYxTkN6NFcwQ05YdVd0Qy1qd2gwR0JWVXFyU3VHTHdaREkxQlA5M3YyNTVlSzhrYWpVMWRBajdzdGpfSVl30gF_QVVfeXFMTUNwY1NicW9fdDhRdGwyVl9JNUpqLVhDZXZCSUtUMVdhSFVXb0JjSmNxeHlhU2NTSUdSNVM4UVBCdlRBYUlRUzVhRndvV2lfeHNhX19VNnN2eUE3MlpWbDNXWjFaNDRaY0M0ZTN4RGpSM3lmMFFNZHNrWThVbG9aMA?oc=5",
+      "published_at": "2026-12-19T04:05:00+00:00",
       "topics": [
-        "bcrd",
-        "finance"
+        "fiscal"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "bcrd"
+        "fiscal"
       ]
     },
     {
-      "title": "AIRAC prepara a sus cooperativas para afrontar los desafíos económicos de 2027 c",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV1BlSnZiYnItSkl2eTJXdEpDeU1CUmJXQThSX2RiaDE3TFRadzRhVmhKQUsyME5wb0lOQTFiYmdKaGhFM1l2aUpQS2M0aWRSbmtCckVWVmVyOEpDZVlZT3ZPMmY2NUpMOHBEZEdSNlFmNU5VcVdrbjNkRmZLbGtRa2NqclNnTHlGTTRkenpTMW9VVldVek52YTBvbVpMTjFtamNPMnk4elp2bTlmeXZRNFIteDZfU0k?oc=5",
-      "published_at": "2026-12-18T19:01:37+00:00",
-      "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Temístocles Montás: La población \"no percibe\" el crecimiento económico que promueve el Gobierno",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0h2NUVpRGRYRml4bjhEM2NlWl84YzJISE14Znc5UkxyWjNCeFhHa0t1RVVzM2xWNGVhOW53WHdBUFVGaFFuQ3VlWWVTY2U5UDF3VTVmWmpvd1pSQnBCM1N5MmNaWG9uekNnd09aNVZScEtuaTNzOHRVSWtWQ0NlaElabzZPS3lJbUhGaHJ5M0dqdVFyWWhNeXdkZnN3blB2VVd1Y1d4QlUwMUx4dFptVUltX3VaS25NQ21sZUxKTQ?oc=5",
-      "published_at": "2026-12-18T18:24:40+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Compañeros y amigos recuerdan a NG Cortiñas como referente de la economía dominicana",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHNJUlE4cThlMm9VQ2hxa1IyYVRRY3Z0V2xYRmpsYlBTb1RNUWxfZS1DMk1ZcXFaRTJOQXhLLVBMVHMwLW9SMV91VFpfVFBobW55dFhCUnp3VXdhT2c4dHBPV2Vac193eG5obl9JSEl2UDF2M1hSUGVqNVFPODBkUjByTy1tVE5DSFpXck9jYVBQLTAwY2lWMXJVM1Q4RkF1SmszTFdQS2FxbHNmMmFXdWg0ZDU?oc=5",
-      "published_at": "2026-12-18T17:50:36+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Del fronteo en redes sociales a la transparencia en la DGII",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1ZKZGJsYTZ2RkVacnd6MlNoN1UwY1VuT1ZwZERDem5BT0FxT0dGaW5wN1oxVEZOTFN3Rk5aSVBTdllhRXF1Ym1LSTl6amdTSGZhcjlmalc5aVVlbF9JNURRVVdJMDB1VUV4eXlPV01yQzF5bzlyb1BINzJ5aDdIRGVmd0h0cWxWU0lFZUNoUVdWcVk?oc=5",
-      "published_at": "2026-12-18T17:35:36+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Crecer no es lo mismo que mejorar: La verdadera situación económica de República Dominicana",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWo4TGg1YlQ3UU1PTUx0TUgwM2FxNzJoRmdmb1EyZGhLcDBaRUdxR2VNWUZGeE56TjhTazUxOEQzUmNfTndnMWE1dWlwQlZDd254ZHBxaEN4LWJLWElYc3F0U25McVpEVnI4YzBfT0dHY1ZFSy00cmRkSTdmT1FibHZ1TXZHQkVzODVzQzZ4cC1uZVFBeFBPMzMyQnhnT2dOT09RSi0tbVVhLWYyc1N6SkFPTThST2FiUmJYcg?oc=5",
-      "published_at": "2026-12-18T15:59:38+00:00",
-      "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Haivanjoe NG Cortiñas: Se apaga una voz de la economía dominicana, pero permanece su legado",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXR5MmdfMzNTRGxmZXRjeVZZRkZBNTB3OHo1SFJsQ21naHVCOThWZGNtVmFwREU2c1VRVDcwLTlxUkxlLW4zWHMwdEpyR3pwcGlRXzBycGNKVFFyam55TDhIVHRsaUlmbVBIQjdUX1VzRTZCekhFTUtQMDRrY25tSzI2cG9NdjNaWHZkQWhwVEgtQ3pLbG9KbXR2aUFRb3BKYTR6R2p6aC0wYkhaNUNTMzl4dVdjZFFwdXpN?oc=5",
-      "published_at": "2026-12-18T15:20:34+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Períodos de crecimiento económico y su impacto en el bienestar de la gente",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSndKNXNmNjB5T19XNEFGaFRfUEtTakVYcnlOQVJfVmlIU19lRGkxZk5SSmlRamsyWmZQUWZKLTQtQWdaSm03U21EbzF5eW9SNXBFZ2VyelBJZ3ZOdkdhbXBvSHctaVBhNGR2SnVOZkRxRGlsclh5UHRlM0QySWNXT3BERC1ac3ViS1dFb0pBejcwRk50RlNuTm1CZjNrRkp2WmRsTWNwTQ?oc=5",
-      "published_at": "2026-12-18T15:04:38+00:00",
+      "title": "En Foro destacan el soporte a economía de República Dominicana por migrantes",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWZBRldrNHY1bjUxU0JGcEFOamhFdUJtLWc2SjhTcFFqTi1STm1zdDZaWGJHVWY0R05nMWM3VGRGR0s2NXd4YldIYmlGTks1aW1uY3B1R09VRnUxZ2FJaFlZSzhQWHI0ZDBuejZwbjY2SFhrcjVla29uUWFFU3lrR2I1WnB2azBhVVNXaWI0OGdRSXd5b0doUzFZOThYam5jNkg40gGoAUFVX3lxTE8ycXBrSFNkNXYydHdkalRJcm41djYxYW5iZkhLakJKaFRHVk15OUlJc3NzWmVUSEZpcUdIZGlka2JYeUxNVnNtRHpPaE8xSkxHQlMxTVBnemgyd1docDFya2pOTjJjZ3ZUSC0wT1hFTFpiUUs4eGwyT3BJOXFPZTBuUVJtaFFxOW4tX3B6ejFnRnVfLVVuMmZzQXpZemZQOUgybVc5eVZSOQ?oc=5",
+      "published_at": "2026-12-19T04:00:00+00:00",
       "topics": [
         "bcrd",
         "economy"
@@ -206,18 +115,20 @@
       ]
     },
     {
-      "title": "Voluntariado: Poner en cifras el trabajo que se dona, ¿cómo medir su aporte a la economía dominicana?",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB0MXRaSTUxVU9xTW5EbjdWRDZhTmVIbnpCZ2tkdGsyTS1DMkRVcVhXVjNYZktvUmpnTWR6d2gyazRmalRBZVdRY0JtaVpYWjhYb19iN1ZfWW1EUl9LWXZWYkJ1LU01cWh1MmhVLUE1Q2JVaUxrM01lOUZpZnVjN25RSW9sUVlBeUpWUkdfV3pwQTJMVFlHU0JBTXQwUmE3Tm5EZHE0VFhoQnp6Z2c0SlFNc1pOZXhpbzhr?oc=5",
-      "published_at": "2026-12-18T14:00:00+00:00",
+      "title": "Paliza respalda proyecto que utiliza inteligencia artificial para investigar el alzhéimer en República Dominicana",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVp5Z3dfdVE5SEpaeDJZa1I3LWxYbmhQRWVrV2Z6UzdmSThyaW1aeGd0cklZQVE3dklaWXB2MzhmNXQtMWFBOGhNUkFxaFR0UlE1N0xJdHRDZ3JrNzJTbUdyT0VQbnRiSC1lYXNuUGJNQy1PQkxsMjZVd0trLUVwM0Vobi1FUTJzTnhNUjlPMG1DVG84a3ZRbDA4YU1BM3QzMHp3NG5TS2dEbmhMeTFPNmwxeDFQQjJDOWRoR0N5UDRrM0MtZjFoRWN5NXRMV05hSFp4aTc3V3ZZM1BkaTl4d2tWd19VUXF3RHfSAeoBQVVfeXFMUGVaeWd3X3VROUhKWngyWWtSNy1sWG5oUEVla1dmelM3Zkk4cmltWnhndHJJWUFRN3ZJWllwdjM4ZjV0LTFhQThoTVJBcWhUdFJRNTdMSXR0Q2dyazcyU21Hck9FUG50YkgtZWFzblBiTUMtT0JMbDI2VXdLay1FcDNFaG4tRVEyc054TVI5TzBtQ1RvOGt2UWwwOGFNQTN0MzB6dzRuU0tnRG5oTHkxTzZsMXgxUEIyQzlkaEdDeVA0azNDLWYxaEVjeTV0TFdOYUhaeGk3N1d2WTNQZGk5eHdrVndfVVFxd0R3?oc=5",
+      "published_at": "2026-12-19T00:45:02+00:00",
       "topics": [
-        "economy"
+        "opinion"
       ],
-      "economists": [],
-      "economist_match": null,
+      "economists": [
+        "jose_luis"
+      ],
+      "economist_match": "search",
       "searches": [
-        "economy"
+        "economist_jose_luis"
       ]
     },
     {
@@ -233,24 +144,9 @@
       "economists": [
         "juan_ariel"
       ],
-      "economist_match": null,
+      "economist_match": "search",
       "searches": [
         "economist_juan_ariel",
-        "finance"
-      ]
-    },
-    {
-      "title": "La banca de autoservicio inteligente llega a RD",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SeW9mdUVqOFI4cXBtcDdlaGNPTFlyZzlkZ1ZpbXl4YXdEVnFIb2E4a1lFMXFwUm9BMUVTT2pyakNyRldfcnNSTGZRT1BtRmFTMTdzdGU0RG9xQWlRVFNlbFdsQ2ptQXJHcVBOd05QMG94Y3ZUNU10MA?oc=5",
-      "published_at": "2026-12-18T04:01:00+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
         "finance"
       ]
     },
@@ -442,23 +338,6 @@
       "economist_match": "search",
       "searches": [
         "economist_juan_ariel"
-      ]
-    },
-    {
-      "title": "Las micro superpoderosas: encuesta revela que el 57.4% de los microempresarios vive en sus negocios",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DN1hTblFTTHNIbU5NOVRYVFBYQk9PMG5IN1BZeEdXVERXWHE5N0pBXzE1RHo0b2gycDRjMmhWSjgxQzNhcjI4TWxzUUIyUlFTeEZJel9NdTFZbjZ0S05kMGpXMEdZWmxPeUpzSzlGdkMyZG9ndTA4SQ?oc=5",
-      "published_at": "2026-12-12T15:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
       ]
     }
   ],
