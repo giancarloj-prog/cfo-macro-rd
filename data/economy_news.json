@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-18T20:39:31+00:00",
+  "checked_at": "2026-12-19T00:34:01+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "fiscal": {
       "ok": true,
@@ -31,9 +31,9 @@
       "count": 0
     },
     "dgii": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(DGII+OR+ITBIS+OR+%22reforma+fiscal%22+OR+%22impuestos+internos%22)+(%22Rep%C3",
+      "count": 0
     },
     "finance": {
       "ok": true,
@@ -41,19 +41,19 @@
       "count": 2
     },
     "securities": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+val",
       "count": 0
     },
     "economy": {
-      "ok": true,
-      "error": null,
-      "count": 5
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportacione",
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 3
     },
     "economist_jaime": {
       "ok": true,
@@ -71,8 +71,8 @@
       "count": 3
     },
     "economist_jose_luis": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22)+after:2026-12",
       "count": 0
     },
     "economist_nassim": {
@@ -82,6 +82,22 @@
     }
   },
   "items": [
+    {
+      "title": "¿A cómo está el dólar este sábado? Estas son las tasas del Banco Central",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVUpiLTRZdnR2UmVoOVpoZ3hVMFU2bEtJVHl1aEY5OG95dHg1RDliYU1GaDdIQ3hvZUJVN0t0THlWZnJldGUwZ1VMdXNvWWQ5T1BzOXNCWlAzRElJSmZ4TEMtaElDY3F1cnFGSjZ2VE1DTGMzZjExblNlSzFRNXhhUU5GONIBiAFBVV95cUxPdXI4ZVpmWEdHMElfMGlQQW96VDhreE1iRnc1dlJnUG93T0R0Rzk0VDJfWkNxdWE3dENwTnBJU1pCSjNqdG1GOExubVBxZVBFMVptM0VocnJGOS1WT083UXZ2dGMyeXNTSS1DM3pkTjRsV1NsS3h2WUFWdjVmelBQazJ2STRDRGNG?oc=5",
+      "published_at": "2026-12-18T22:29:56+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
     {
       "title": "AIRAC prepara a sus cooperativas para afrontar los desafíos económicos de 2027 c",
       "publisher": "El Caribe",
@@ -177,7 +193,7 @@
       "publisher": "El Nuevo Diario",
       "publisher_url": "https://elnuevodiario.com.do",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSndKNXNmNjB5T19XNEFGaFRfUEtTakVYcnlOQVJfVmlIU19lRGkxZk5SSmlRamsyWmZQUWZKLTQtQWdaSm03U21EbzF5eW9SNXBFZ2VyelBJZ3ZOdkdhbXBvSHctaVBhNGR2SnVOZkRxRGlsclh5UHRlM0QySWNXT3BERC1ac3ViS1dFb0pBejcwRk50RlNuTm1CZjNrRkp2WmRsTWNwTQ?oc=5",
-      "published_at": "2026-12-18T15:01:09+00:00",
+      "published_at": "2026-12-18T15:04:38+00:00",
       "topics": [
         "bcrd",
         "economy"
@@ -361,10 +377,10 @@
       ]
     },
     {
-      "title": "PARVAL es reconocido como Mayor Colocador de Renta Fija RD",
+      "title": "ANADIVE resalta sus aportes al comercio en 40 aniversario",
       "publisher": "El Caribe",
       "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWTRLRnlyWVIzRUFoaHhXOWo2dU5WUEhkXy1peHhBZnhwS3JldjlmaW1Pd1VwSjJSRUY0U2NHbW9YaDZlN3RTUHpRUEdVVnhTS0dHbUVQMm5PRjFiYzFIeldZeEkwVFdqdjZjZ0k1NVpmeHpnbmFlN1B1UTRLV2V4cmNfTGNsc3RtZi02WDh1bjBJbEFjYjd5RkVuTTJ2MEtXdm4xS3hR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXJucDJqUS0xdlR1dEdfank5THJ1M0lYc1JEZHhGa1JLLUUzU1RpZ1c5d0xIT2IwT04tbW9XR3RIR3I4Z201YTBOQ2NiSGwxa1lCMlZVN19NT3dNOTBPNVVfVFlhS2NFYm1vT1dJQ1prdkpJX2ZUQ1Y5Y291SDItRzM2OFVOcTNCRzB3akZSTmVWb0FsSUZxZU9WeW5hQlRHWURhQQ?oc=5",
       "published_at": "2026-12-14T04:00:00+00:00",
       "topics": [
         "opinion"
@@ -378,10 +394,10 @@
       ]
     },
     {
-      "title": "ANADIVE resalta sus aportes al comercio en 40 aniversario",
+      "title": "PARVAL es reconocido como Mayor Colocador de Renta Fija RD",
       "publisher": "El Caribe",
       "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXJucDJqUS0xdlR1dEdfank5THJ1M0lYc1JEZHhGa1JLLUUzU1RpZ1c5d0xIT2IwT04tbW9XR3RIR3I4Z201YTBOQ2NiSGwxa1lCMlZVN19NT3dNOTBPNVVfVFlhS2NFYm1vT1dJQ1prdkpJX2ZUQ1Y5Y291SDItRzM2OFVOcTNCRzB3akZSTmVWb0FsSUZxZU9WeW5hQlRHWURhQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWTRLRnlyWVIzRUFoaHhXOWo2dU5WUEhkXy1peHhBZnhwS3JldjlmaW1Pd1VwSjJSRUY0U2NHbW9YaDZlN3RTUHpRUEdVVnhTS0dHbUVQMm5PRjFiYzFIeldZeEkwVFdqdjZjZ0k1NVpmeHpnbmFlN1B1UTRLV2V4cmNfTGNsc3RtZi02WDh1bjBJbEFjYjd5RkVuTTJ2MEtXdm4xS3hR?oc=5",
       "published_at": "2026-12-14T04:00:00+00:00",
       "topics": [
         "opinion"

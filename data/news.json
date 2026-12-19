@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-18T20:39:32+00:00",
+  "checked_at": "2026-12-19T00:34:02+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,40 +12,92 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:elcaribe.com.do)++after:2026-12-17+before:2026-12-20&hl=es-419&gl=US&ceid=US:es-419",
       "count": 1
     },
     "centroamerica": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aconfidencial.digital%29++after%3A2026-12-17+before%3A2026-12-20&hl=es-419&gl=MX&ceid=MX%3Aes-419",
+      "count": 2
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 5
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 10
+      "count": 11
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 23
+      "count": 24
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 14
+      "count": 16
     }
   },
   "items": [
     {
+      "title": "US FDA declines to approve Camurus' hormone disorder drug again",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFlFWVVSU0RITmo2VnZ0S1JUZmdnYUgyVVBLMnFXb3JRU0szeTlJczczM0hyOHFXT1FrS2U2X3VpNzVteTVRWkFacTZMeDdDUFN4a1ZKQnVsX2hhejdpWGxTNklrMzlvWjZNcUNBRU5WS05NeVhMMmpwbm1LVFRNUkN0dzQtZ1RsN2tFUlBYVnRSNHBfX1gwTUlyUXI3QktadFF3R3lGQl9NY0c3c3g3ZmZ3?oc=5",
+      "published_at": "2026-12-18T23:54:15+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "U.S. Biotech VCs Are Investing in China, Drawing Scrutiny At Home",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlU1U2VMZnJGSFgwUVBJX0ZMVVhKalZxS3lyYkRGLWoxTi15czZKNVFUanhZeVBLUnZueDFZRE4taU53R3Y3RjU2ekh5LWFFS0xwbUpBYU9qTEhuZmtJNDFvLThCSm0tanZFRG5DZWdETk95WVdoZENOM2RxQ1YtSlhjaHM3N0hYbDR3Q2Naa1lIRWxBeUFvQW9NTS1MNzNncVlZRjVMek9FZ3hKcFdwX3dR?oc=5",
+      "published_at": "2026-12-18T22:30:14+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "¿Cuánto GANA un doctor de Farmacias Similares? Médico revela su sueldo mensual",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lMjJOaHF5YzdkMGlKU1ZyR241Y1IxWld2MHRiZWtpXzhOY2N5T0pFN1QzVm9KeG1LLU1EU0JLb0EyRG1idnVMRjNab092b2NLOVdQZEJ6eE9lNm5PSXlwZkdGVDhwT3JraWdqdjViQWU4di1BWlkxYWpFdlHSAXxBVV95cUxQU1RQeTJuVmRKTGxPZDNROEJQY29OVzIzV0xrVG9NRFpJazF4WU5wWk9XZUpwUWxYSUl1WjQ4emNxVm5oeTR1MXJ1ajhQMlZHbUZCVlRlOEc3QXhtRldQRnM5bEZ3Q0kyYmRIQ1h2WGR6VzlwcldXX1RzY0d0?oc=5",
+      "published_at": "2026-12-18T21:30:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2YxN2paQy1iQlF3Q1BLYWRSSm1kQ2hRbEIyMVJtSWxqSWZkaFpDZE1Dc28zYnAycFZaa2pSajA0OXhnVmRMQUFrVUxrdE1UVU04NFQyWVdSN3BsZ185WEczNGg0OGdzclFESU43bldrVTNQU01HVG5IM3NqME5vQW50c3hrT2VjTEF0MXFUYVo1a1dJRXB1bUFKZw?oc=5",
+      "published_at": "2026-12-18T21:22:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "ISSS: horarios de farmacias y emergencias en Navidad y fin de año",
+      "publisher": "elsalvador.com",
+      "publisher_url": "https://www.elsalvador.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSU9vczBhc0V4YVprODFycmkyUGxKcnZ4MGlCX2ZiVXRxY2JmRk96ODM4cDhXTW1vcTN1TU1WZWFpVGxkeUszaHBwT2JqNFN6NmNfT0Y0TmQ2NWkza1Nsb3RJaWJ5RjNlUF9mMS1vWGI0RWFQTU81cm0xZDBVbWRjMkF4QnhzWHk2c294RDhoSDl5aXEyek9TcXh6Qll0SVVveTdIZQ?oc=5",
+      "published_at": "2026-12-18T20:46:45+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
       "title": "¿Sales de vacaciones en diciembre? Cofepris revela las playas MÁS contaminadas en México | Lista completa",
-      "publisher": "Milenio",
+      "publisher": "MILENIO",
       "publisher_url": "https://www.milenio.com",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1FlcEw5RGVMM2ozd2pWOElxa3hqU29qeHo4M2Y5UlNlZm9DT0MtaWE2dk1SWmtfSTNVZWkxTDhoeXFjY2E0WklOREp5VEF6MkxhdVVMbzVjTl9aTXJpTkxRWnRmNEZzdERlczJZaGhBNEJhSGd1S19uS004MUs4c2lqdFdvT3BGUzRsbGJHa3BiYUVjV2dGcm5SM3JsUmllVFHSAaIBQVVfeXFMT1BPbWc5T1VtWWtYeDY4NGM0Q3VSSEpkRXVVTzh0S1hIdmYwZmNvNEEwbjhEZ1V4bnJWY2gyVzBRUEM1X0RuWGQxejc4WWNuNzR4NlQ2d2t0OVZRUVBrQ2syZEhZWTBnTVdERFQ2R2t3MFpHWHptQ21wOEVyUDdfd2JKY0NNTGFkSkZ2VkN6TXU4RlBDaDFSUkV3c3l4Z3Z6NzBR?oc=5",
       "published_at": "2026-12-18T20:20:00+00:00",
@@ -68,7 +120,7 @@
       "publisher": "STAT",
       "publisher_url": "https://www.statnews.com",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGFQckF3RDhiVENHZFZ1eUowVGw4cWxGdW5GUE1iWFJDYTBqcl9QX1N5WnFnQm1MVjRKc3d0MjNqaE9kcFZvQjdOQk5oZWIxcnZXcWo0R0F3a2Nuc2llWFZScVdIUXpTczZOczBXaWZsY0lkbVRQbjF5dDRGQmFNSUNrRW1PQmJUSmc?oc=5",
-      "published_at": "2026-12-18T17:23:18+00:00",
+      "published_at": "2026-12-18T17:27:45+00:00",
       "regions": [
         "global",
         "usa"
@@ -85,6 +137,17 @@
       ]
     },
     {
+      "title": "Novo to undercut Lilly on price with new obesity drug",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5",
+      "published_at": "2026-12-18T17:07:50+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
       "title": "FDA autoriza medicamento de última generación contra la obesidad de Novo Nordisk",
       "publisher": "Forbes México",
       "publisher_url": "https://forbes.com.mx",
@@ -92,17 +155,6 @@
       "published_at": "2026-12-18T17:06:00+00:00",
       "regions": [
         "mexico"
-      ]
-    },
-    {
-      "title": "Novo to undercut Lilly on price with new obesity drug",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZlRLTldCSVplMkZGT0hEZVdGRnE4X3FCbEg3clZ6NUUycHhKVTN0R3liQ3E0dDQ3c284TWFzNTVGNl9HekxRZzNkaDllU19ILWdZbWZmNUtuWXpDX3JJYWZwSnNaM1pSREpmZXFINlptY0lZX2NXajNFbmxKc0RTM0hLclFHNjJIT3JxTWpxX29ReEpS?oc=5",
-      "published_at": "2026-12-18T17:04:21+00:00",
-      "regions": [
-        "global",
-        "usa"
       ]
     },
     {
@@ -129,9 +181,20 @@
     {
       "title": "Sussex Police crackdown on drink and drug driving",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sVFNMYllnWXF0VmNzSVR5ZmZjZDl0VHI1ek14SVpiV1lPOHItOFZpMlFnRlc3b1c1S2ZNVUZKczh2ZFBha3hQb3BVanRGcURTaTBkeDE4NEVKcG1VRGc?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UZ2pYTmxOd3FseVQ0MmN1NzJvZGFFRGZMWWVxcmdUSk12aGt5MFpCS1RBMWRFaXNzS0VWVG5RTk5jUjRMQUY2SC11bTJ0S292SGQ1aTVacFZXYVU?oc=5",
       "published_at": "2026-12-18T15:48:24+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Prosecution closes case in trial of men accused of raping woman drugged by husband",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03N3Y1YmFBTjBPRFdYUTRIMG5XSV9jUHhxcmxVRDc0OHQ2bWludlpkNzVhNGZTQUI2ZUdCamU3Z3RoRi1UN2c4MkI4bUlyaGdNTGxlcXVoNnNKZVU?oc=5",
+      "published_at": "2026-12-18T15:40:38+00:00",
       "regions": [
         "europa"
       ]
@@ -141,7 +204,7 @@
       "publisher": "STAT",
       "publisher_url": "https://www.statnews.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdVd1NV82RHFJMF9lc2N4Unlmb0xTOVF4NHpERGNjODN2b2UxR3J2SHR3NzN2emRoU053eDc4ODloVW1UWW5VbFJUX2N5QTNZblpSWElSeXJucVpDUkNjNzh3WUxMOWxQa2swYmJhYVRWWEIycGZWVXhBMEdXejdyd3F5UlZrX1lMY0I2REpEZHFlc2RMSld3REFRMFlxbFdJbjkzSVdoMEQwOVU?oc=5",
-      "published_at": "2026-12-18T14:58:31+00:00",
+      "published_at": "2026-12-18T15:11:37+00:00",
       "regions": [
         "global",
         "usa"
@@ -159,22 +222,22 @@
       ]
     },
     {
-      "title": "UK regulators escalate lung drug recall as safety reports flag 2 'fatalities'",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1BxWVlWM1NJbS00VXpGcVBNVmFQTTJaVkhUTGxuY0xZUW1YaEp1YUVNT1E4SXJwdFVka0JSeTl1NTFiRzJ1Tkt5ODFLd002RFA2Q2hRUWdGYUszY1dMU2MyZ0JTX3k5UFVtVm5QYUNkbndMMG1VNjJvcjdfcVdobldSSFdXN3FmMDZXVHVTenltU1lCUmhvVG9qX2ZQZjdhRzFQRWxJMjVEVU9yNk83LXUxWGJMZw?oc=5",
-      "published_at": "2026-12-18T14:51:40+00:00",
+      "title": "Pharmalittle: We're reading about Novo's new obesity pill, 340B program changes, and more",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1U4ZmlfV285QjUyYmZIZE5xNl8wYU1paUVNcDdQTWpXZUVSQXVYNHplRVFoZzBJcERkaUUtcVRWWGVGZHpZNkR3aEZvX2ttY2ZiV2ZxWDBqVnFrMC0xQnRJR3ZGdFI1Q09Lam56QUFlQW5icl8xaGhLMHc4VWNwazJBWTJpSHNadFNWYTcxdjNHVTdfVEFhcTgwaTRoQ3M?oc=5",
+      "published_at": "2026-12-18T14:53:41+00:00",
       "regions": [
         "global",
         "usa"
       ]
     },
     {
-      "title": "Pharmalittle: We're reading about Novo's new obesity pill, 340B program changes, and more",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU1U4ZmlfV285QjUyYmZIZE5xNl8wYU1paUVNcDdQTWpXZUVSQXVYNHplRVFoZzBJcERkaUUtcVRWWGVGZHpZNkR3aEZvX2ttY2ZiV2ZxWDBqVnFrMC0xQnRJR3ZGdFI1Q09Lam56QUFlQW5icl8xaGhLMHc4VWNwazJBWTJpSHNadFNWYTcxdjNHVTdfVEFhcTgwaTRoQ3M?oc=5",
-      "published_at": "2026-12-18T14:48:36+00:00",
+      "title": "UK regulators escalate lung drug recall as safety reports flag 2 'fatalities'",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1BxWVlWM1NJbS00VXpGcVBNVmFQTTJaVkhUTGxuY0xZUW1YaEp1YUVNT1E4SXJwdFVka0JSeTl1NTFiRzJ1Tkt5ODFLd002RFA2Q2hRUWdGYUszY1dMU2MyZ0JTX3k5UFVtVm5QYUNkbndMMG1VNjJvcjdfcVdobldSSFdXN3FmMDZXVHVTenltU1lCUmhvVG9qX2ZQZjdhRzFQRWxJMjVEVU9yNk83LXUxWGJMZw?oc=5",
+      "published_at": "2026-12-18T14:51:40+00:00",
       "regions": [
         "global",
         "usa"
@@ -199,17 +262,6 @@
       "published_at": "2026-12-18T14:17:00+00:00",
       "regions": [
         "europa"
-      ]
-    },
-    {
-      "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2YxN2paQy1iQlF3Q1BLYWRSSm1kQ2hRbEIyMVJtSWxqSWZkaFpDZE1Dc28zYnAycFZaa2pSajA0OXhnVmRMQUFrVUxrdE1UVU04NFQyWVdSN3BsZ185WEczNGg0OGdzclFESU43bldrVTNQU01HVG5IM3NqME5vQW50c3hrT2VjTEF0MXFUYVo1a1dJRXB1bUFKZw?oc=5",
-      "published_at": "2026-12-18T14:01:00+00:00",
-      "regions": [
-        "europa",
-        "global"
       ]
     },
     {
@@ -371,18 +423,8 @@
       "title": "Biotech Growth Trust PLC (BIOGW.L) | Stock Price & Latest News",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KbWN4cGxsamtVUkRCdi05emk0Q3E5QmhxU29GVENwamQyNm5EMFhNdmZxbzZxakIzYWtTX3hRazZpeDJ4SXl1NS1hSzA1N3NsNHRneDA0dDRXbWhFaG9rQlNJSnBJQUE5MUVGVg?oc=5",
-      "published_at": "2026-12-18T07:27:03+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Nasdaq EM Asia Personal Care, Drug and Grocery Stores Large Mid Cap Total Return Index, NQEMASIA4520LMT:NAS Summary - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcDFUOGpGbmF5azZudWVKRHJGbFhsQTJXSHZRLV9neDBXbzNwZm5XSUZCTE9pbWUyZHduZHVJaENYci1iX1lvZ0RhcUNLZi14VmZ1WkVGTnpDTm9Tc1NXNDk1aENBbUlsNElzMlFvZnhuNlVPU2NVZy1hVlFkeTFNdA?oc=5",
-      "published_at": "2026-12-18T06:22:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5keTV4dUtBMEV3M0o4di1QU3pkUTNmTzNSM2RHeklmV0ctNlY5T01jV2VlelBUTTlIODRCTmtmNEFKbGlzaFlGVktEQ0R3NlJSNHFTWHhrVTVpa014cTlLejBncjU4azc1VlZveWJiUQ?oc=5",
+      "published_at": "2026-12-18T07:40:49+00:00",
       "regions": [
         "europa"
       ]
