@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T01:59:45+00:00",
+  "checked_at": "2026-12-20T05:18:50+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "fiscal": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -58,12 +58,12 @@
     "economist_jaime": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "economist_raul": {
       "ok": true,
@@ -82,85 +82,6 @@
     }
   },
   "items": [
-    {
-      "title": "Balance socio-económico y político RD de 2026",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcHFhSWtqQ0QtWGpRVjBVZzdlT2xXVEVIcDBQOGhoNmJtbnJiOE5rcWlrSXJXVjVrb185eG1QMFZWRlZZdU9GbHVFaVpucUFkZExocUtTQkRZRVlMUGx1WW42Q0d6UUN1N0ttVXhhd1JiUFRmcExZZXppTEtfRy02Mg?oc=5",
-      "published_at": "2026-12-19T17:37:35+00:00",
-      "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "La Navidad pone a prueba la economía dominicana: la misma pela",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTREMGNFUFNrMjhGNU5tN0U3OTI0aVAwMGNEZmFsRG8wcTV3TWFma1JjNGZuSlVfSUh4Snh4eURHVFdSVkZTUXcyVmwxUFllcHduQ2lVempjWWRZT2lNT1dtQkpvbjhJa0lJamZDaVRFaVZJUlFWSTcycmdMdlJUN0NlOHRST0c0TjR3WXgtQnFFY2N3bGc?oc=5",
-      "published_at": "2026-12-19T16:03:57+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "La deuda pública entre agosto y diciembre",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fWEhHbEtfTHJ4TXlxQ2xUdWdoVk1oUVNpTW1oLU55NktWM29Wdy1GVE0wVi10SHFxdGtuTXYxTkN6NFcwQ05YdVd0Qy1qd2gwR0JWVXFyU3VHTHdaREkxQlA5M3YyNTVlSzhrYWpVMWRBajdzdGpfSVl30gF_QVVfeXFMTUNwY1NicW9fdDhRdGwyVl9JNUpqLVhDZXZCSUtUMVdhSFVXb0JjSmNxeHlhU2NTSUdSNVM4UVBCdlRBYUlRUzVhRndvV2lfeHNhX19VNnN2eUE3MlpWbDNXWjFaNDRaY0M0ZTN4RGpSM3lmMFFNZHNrWThVbG9aMA?oc=5",
-      "published_at": "2026-12-19T04:05:00+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Copymecon valora medidas de la Superintendencia de Bancos para impulsar el crédito Mipyme",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVnNCRExfOVhEc3JocDFDNnFDX1l4R3pSZl9nR2VOelJMYWNfSzlUdEl6Z3hnLXV3bGVLUExhdGZGRFU0a0d4QjU1Mno0azRPb1VySVRTRFBlLURyUWc0SGNWbHpacVJ5QlQ4T2ZNSDZCbFFUOV9SNkVQdS1oNEctZEVvNU9MbEJVMFpEUE13LVBBLU1wQnU4NEFNNVlXVXY0NUZWQTh6YU9hZmhHUzRoV1QzdWxwVHd3d0MyZmstZU9kTDA4Z1RnY0ZhV21zUndGRXNj0gHYAUFVX3lxTE9KN1F3UHU2c0FOVHEyVGVTVi1PV2lvdkhkSDhHbG43c0FVNVRHRVdzUU5ILTZqX09Qamk3bklHQ3BFTnJwdnA4bklxRGUtZzNzd2dFT2JhX0o5d2RrVWNmLXV0TjVmTWVTQ0UtRDBDWWNhUEs1YU9pNHhRbXVCYmxnbV8zX2ExWDJtRlFaX1RRNDJEYTdRM3Z6Zy1qOUh2ZVczMjhndkJmaFNQczlmTkNoMU4xTG1JRzFSUlhKNlpyOEdEb0pYc0FNanozcHhDSy1Xbm9ONGYwcg?oc=5",
-      "published_at": "2026-12-19T04:00:00+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "En Foro destacan el soporte a economía de República Dominicana por migrantes",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWZBRldrNHY1bjUxU0JGcEFOamhFdUJtLWc2SjhTcFFqTi1STm1zdDZaWGJHVWY0R05nMWM3VGRGR0s2NXd4YldIYmlGTks1aW1uY3B1R09VRnUxZ2FJaFlZSzhQWHI0ZDBuejZwbjY2SFhrcjVla29uUWFFU3lrR2I1WnB2azBhVVNXaWI0OGdRSXd5b0doUzFZOThYam5jNkg40gGoAUFVX3lxTE8ycXBrSFNkNXYydHdkalRJcm41djYxYW5iZkhLakJKaFRHVk15OUlJc3NzWmVUSEZpcUdIZGlka2JYeUxNVnNtRHpPaE8xSkxHQlMxTVBnemgyd1docDFya2pOTjJjZ3ZUSC0wT1hFTFpiUUs4eGwyT3BJOXFPZTBuUVJtaFFxOW4tX3B6ejFnRnVfLVVuMmZzQXpZemZQOUgybVc5eVZSOQ?oc=5",
-      "published_at": "2026-12-19T04:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
     {
       "title": "Paliza respalda proyecto que utiliza inteligencia artificial para investigar el alzhéimer en República Dominicana",
       "publisher": "Acento",
@@ -368,40 +289,6 @@
       "economist_match": "search",
       "searches": [
         "economist_andy"
-      ]
-    },
-    {
-      "title": "La Fed no cede ante Trump",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONG1ZeEVUTkZidGZ3U1IwdFYzb0VBUnBnVFl0Y3RoaVk1akdpdDRyOENGamFKaGVOSGNvUmF5c0xSS0hYOGhNQkt0X2xtZU9Vcy1CZjNaUzVBbUZ4WHA1UlJOQ0NfQmJITFZzQjBUV2NGQTVPQlNpREZCb3VMWUpjWENZYlFkWkpoUlh3RC1RdndCT3ktSHNaNUlJRlo1U3BjZjlJalNuQXhEa2_SAbABQVVfeXFMTTd6REI2T2FDSTBldHp3WFhoYTZtNENEMVpJN1hvckV3TldaUGllZ3BMMUpYSXdtRGhNQm9ydEJIOW9hXzR0dHdEM2RyRHVGUy1KVERldVZ1enRONGt5OVpRWE1aMTZacFAxN3pOMjdDaGRYWFBkek5KTEZRNFBCM29rV25NaklxTjhPX2Y4SWI3ZE01QjJJN0RLQlBCa1ByQWNydmQ1aW1iemtLdms4RjA?oc=5",
-      "published_at": "2026-12-14T03:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "jaime"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_jaime"
-      ]
-    },
-    {
-      "title": "Gonzalo, Domínguez Brito y Francisco Javier se reúnen con Danilo Medina en ambiente fraterno",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1BKNUNrNS1ibzY0cHB4NWVtenpISVQ3ejV1Z2YwazZkaE5KWFdBRmFyNnNJdzlwNEdBRmNwcGhPQU9tYjNlQ19GeDlJdXRpMkxsa1VkbE5QcVVlQkpfcEZGRlgtQmF0ck4tcDNaeVd6ZkpnY3lFRm5WWVo5ak9XWlZsM0xfbWVmUmwxMmJXWjl4S3I0YTNrd3Y2a3RDSDNhVHpEOGNORURBaWN3Y1ZJLXVuRXVnNXlaTHlRbU1md2wxU1XSAcgBQVVfeXFMT3cxY2JyYjlIVDRLSzNpRmJRWS1KQUpRZGVKaUV3YXhDckk5ZGRlWkZjSWpJYUFFZW1GS1JrblVWdzRCWTFOT1BHNmUtYVAzaU9EY0hmOXktMEpfV0FzUzE4STl3aVFzMjIwbFBYaHVESUp6Qll2cDNpWkFzN3hGMXJJMDJNYXpWUTlWT2o0M3piOGNVcjN1MFB5NFBVT3dMLUVER0xrQjk4eEVXdmVyRVJsMmNpdE01d2g4cmROTWxkV3lFU2JOUXU?oc=5",
-      "published_at": "2026-12-13T20:43:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "juan_ariel"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_juan_ariel"
       ]
     }
   ],

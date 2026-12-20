@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T01:59:46+00:00",
+  "checked_at": "2026-12-20T05:18:51+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,7 +14,7 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "centroamerica": {
       "ok": true,
@@ -29,17 +29,17 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 1
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 0
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 1
     }
   },
   "items": [
@@ -48,94 +48,30 @@
       "publisher": "WSJ",
       "publisher_url": "https://www.wsj.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEZyZ2N2enpHc09nZUlFTkxmUWhCUXpkd21UdEw1S3JteVdMWjEwcVpuLTUxcFZSSVFyTUgwQWM1X1cySy14V0R4dXpzNGV0Q0tjQVVCWXRZQ2E1TENfb1lhWHBfSWt0ckhBYk5OY19BZFpLRzNkdmlVTzBMaElmLVZBTElROEZsZTdWTXY3V2gyX25pdjItTjRIOVYtMTdTNDJzWTRCUXJOMll0anhwOERVNA?oc=5",
-      "published_at": "2026-12-19T22:17:49+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
-      "published_at": "2026-12-19T21:06:00+00:00",
+      "published_at": "2026-12-20T04:17:49+00:00",
       "regions": [
         "global",
         "usa"
       ]
     },
     {
-      "title": "Three people survive strike on drug boat in Pacific, US military says",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
-      "published_at": "2026-12-19T21:05:51+00:00",
+      "title": "Alcohol y fármacos para adelgazar: un cóctel agridulce",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUtybzMwRlBEeFlXMExTYV9fUTZwMWlCUWJCa3RpM2JwLVA3SnlPNThLamx4Mkx4R0Y0S2RSa3VsR1NzOHRTcDVnbnFyWUtpd055bTJNOS1pNVlNWHN3NnZEVTZKQlN0dUE3Rzd0T19IWFN0QkQwb1BVbjRIXzZRWGcwQTFYTEZSWDdjT3RBNVR0Q1huemxqVlhNWTd5Z9IBowFBVV95cUxQNGRMSFVodHk0N1VkNUxtcVltLU1WRVdIMG5ESExicVRmQ1lJN1NGbUY5aXpJb0QtRDkzcXYtY1F6OTdodE1XTFJ4dkpPbWNLcXZMVktFNUVyLU1vQ0YzZEtqSTlHUkRYMXRaajdWejUzUEVDWDhCdG9BdS1KYml5UTM4RzRzWXVaSk5maVJiaGhOVlZzTXNVdEk1WGUtU2luVlBZ?oc=5",
+      "published_at": "2026-12-20T04:00:00+00:00",
       "regions": [
-        "europa",
-        "global",
-        "usa"
+        "rd"
       ]
     },
     {
-      "title": "Ohio Supreme Court upholds ban on gender-transition drugs for minors",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5",
-      "published_at": "2026-12-19T17:47:52+00:00",
+      "title": "¿Usas fármacos para adelgazar? Mira estas recomendaciones de una nutrióloga en Navidad",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM21WR05hQ0VucGRKU1dXWkZsQm9LNV9uWDEwS1RQcGJwUFNHUFdCRElDSkFoQ2ZwRmxqNVAxMjZDX0RydThqdGZ6dWIxajlPQVhUVmR0M3pKT0t1TDlPTWRfTzBOeXZLZVBTMzRKQlR2dXh5ZlJKUnhJRkVfc0I1NS1LM3B5T3Y0RkYxWEdISnBzVk14eFpUZE9jTTJaNzJkelpOMHJOTVR3X0VPSmVF0gG0AUFVX3lxTE9lVW5Db2ZPQnVkaU9YcllPa19xZ3RZQmRhQTZhdkc0UUxPRDhackJMbG0zR0p2UzFjd1ZUWnczQXVvY29JUEdWZ2sxMkZCWDc0dk54M1ctdTQ1LWJEUFl6WmN1NnF3WTlWbm1nWnBzN2FPeVVLSHFqUUlZZE1wUk81SDhlUGo3MjFLNUJvOG9fRUVNVFFLTGwtMEEzU1g2SWdvV3lpRXUzU0dJT1ByWmQ3M1JKbg?oc=5",
+      "published_at": "2026-12-20T04:00:00+00:00",
       "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "BrandPRO Biopharma",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuVzJoamF1ZUI0UFRadXNWQmJRcEtwWDlXdjRJemdwWDk5X3JtLUtjeVRHdnJsblNkSk9UM05VVmU4R2NONlAwSlVjMEs3eUxuM3FqUngySnBTVjA?oc=5",
-      "published_at": "2026-12-19T16:45:07+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Police recover £80,000 of drugs and £23,000 cash in Luton",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVU9zWlVyMHlDVG80ZVZBOUItN1JVRkVaZTVrMUdQQVdxUGtjX0RLZW8zSGMtMFE0Wk5UblNyeWh3U1pYTjBMaDRVUERhS3BTRFkwTmFCWWVaclE?oc=5",
-      "published_at": "2026-12-19T11:40:26+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Police recover £80,000 worth of drugs and £23,000 cash",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVU9zWlVyMHlDVG80ZVZBOUItN1JVRkVaZTVrMUdQQVdxUGtjX0RLZW8zSGMtMFE0Wk5UblNyeWh3U1pYTjBMaDRVUERhS3BTRFkwTmFCWWVaclE?oc=5",
-      "published_at": "2026-12-19T11:40:26+00:00",
-      "regions": [
-        "global"
-      ]
-    },
-    {
-      "title": "Fatal crash car in drink and drug driving campaign",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LQUhFSlU4dGxoOTIwV19UREVtbi1RcTk0eXJqMHhibTVfYjZadld0TTF6RFljRS1rQlpYQ1lkRUwxR1JUZkZGQWlacWhaZHNIWXc3dFlIMzhTb1U?oc=5",
-      "published_at": "2026-12-19T10:52:47+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "drug-drug interaction",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tbzRJTERvNWVNeWpyMk5JY2hqRmtvV0oxSTFEaVdnMW9TZmNEWVhWREwybjRzTEJoR2lUWFluaGducFZVMTRCbzhfLXFuNmZaSzdwNVE5NkNCVFNMWVg0?oc=5",
-      "published_at": "2026-12-19T08:47:00+00:00",
-      "regions": [
-        "europa"
+        "rd"
       ]
     }
   ],
