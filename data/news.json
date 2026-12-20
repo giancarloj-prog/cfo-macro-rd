@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T05:18:51+00:00",
+  "checked_at": "2026-12-20T15:44:54+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -29,27 +29,125 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 7
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 5
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 7
     }
   },
   "items": [
     {
-      "title": "Bayer Partners With China’s Ribo in Up to $1 Billion Deal for Heart Drugs",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEZyZ2N2enpHc09nZUlFTkxmUWhCUXpkd21UdEw1S3JteVdMWjEwcVpuLTUxcFZSSVFyTUgwQWM1X1cySy14V0R4dXpzNGV0Q0tjQVVCWXRZQ2E1TENfb1lhWHBfSWt0ckhBYk5OY19BZFpLRzNkdmlVTzBMaElmLVZBTElROEZsZTdWTXY3V2gyX25pdjItTjRIOVYtMTdTNDJzWTRCUXJOMll0anhwOERVNA?oc=5",
-      "published_at": "2026-12-20T04:17:49+00:00",
+      "title": "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\"",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://fp-resources.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oZ1hZbHlzbF9mcmpHdXlXenhGX3paS2xxWGNPN3k3dzVHRmpsdU1KMC1TMjQyM0w4d09DOGRteUR5bFFrUlhQcWdoWEw5MmNKalZSTEpXVDc5eGdGVk0yV1lwZDcwR05jWEhZZm9Pa0pxaW8?oc=5",
+      "published_at": "2026-12-20T14:51:06+00:00",
       "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVVEUlNMSXl2VTJPMVA1bG85ZlBILXRjMU5MMG85bHAzNUlHUEEzU0xKcGZlSmdVQmtFTncyWHBEeHM2b3ZoSDgtb3ducldnMjk5ajJzZ3NPOGRjMmtXS2N4N2dxTzJ5X3NtSnRxM2xlLUVkTkpKZzZzT3dCRkdGYmdTcHZfc3Ew?oc=5",
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’",
+      "publisher": "CNN",
+      "publisher_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UM01FcERhOGRHN1JYMUwxbjA5TUpjZlRMSktzZXJndGJDb2JDTDFFUU4zbUhDdnlXQTEtOEUwNUdQM3NacDg2Z2VOMW90cVZUekNSSlduOUVLWU9mTzQ5QTVxQ0tNTGY4V2k5c2VnRQ?oc=5",
+      "published_at": "2026-12-20T13:23:35+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nWlFqcFpyXzAxdGJxN2tQUERybmFBVmt3V0RhR3kzQTJidEdvT0daeUhlVmdPQ0pDZjFNcW1HSEZoVnhiSnRRb2NGS2w2YnU2b2xERWRzZHBJaHY2VWNzUzE1NUtJS3ZiSkl6LURYTmtzLVVYMWZZeA?oc=5",
+      "published_at": "2026-12-20T13:00:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "US military says four killed in strike on alleged drug boat in Caribbean",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeDZqLUVKMW9tVnFMNjl5ZTkwRGM1X3FOU2lpbnI3cDl0OExsM0I0aDR4a2g0dHFKX3p0NEpZWExzX05uMDNfVHNTeUVPVGhBUkdNdjhRN05xZ0hjekd0akEzUnFKZVpsMmZWdUt0SEZsRXJfM3F0WHZEOVNPdGpvcTVacGhmQ3RJZGV5NXFaRUF1X1FWdDRWTEVnR1h6YWI5M3Iwbnp4bmhUd2pYVXFfTG1URzEyTDB0dkRmS0JOZE1TWGpZVkZXZy1B?oc=5",
+      "published_at": "2026-12-20T12:33:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Brazilians protest Bolsonaro, slow vaccine rollout",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tS2V6Z1BzVlozMWJLUUM4N1RGaGRGQTNnd0hlMFRlY0xkREtQWGNVaUQzU2cyak9RSGtpUGdiYnBCbEZvdjBvNWtVLV9EVGZlTE9BU2E0bWFRbXQz?oc=5",
+      "published_at": "2026-12-20T11:04:18+00:00",
+      "regions": [
+        "europa",
+        "usa"
+      ]
+    },
+    {
+      "title": "Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYk1Jd1RXM1lraXdwNnZyalBLSERxNUhjczJuVnJ4cVpGdkNVbGFfQkQ5alhQUmFGc2RJbzRvUE1RSVlCb1hGVWJZZm5mbzNheVpzODE2b19sUTM3LV9iZlRvOEVyMDM3V1dBOXExRmtqbHVWdW9tUk4xRTd0d1NhalZUX2xZUQ?oc=5",
+      "published_at": "2026-12-20T10:01:39+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Jefte banned for two years for failed drug test - gossip",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZOUMzOXFaOGVFb2d5NFV3dUM2WkVXTnVqUG82S0Q3UjV6Y3dQWWpqNVgyVUN2aFc2b2RyRnpJU3pGT3dQMUhyd1RRMVFXbVpxTjRQb19hTTZQbHE1?oc=5",
+      "published_at": "2026-12-20T07:58:29+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Celon Pharma SA (8RP.F) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTJhV19vM0JheExUVHBWRGUyVXplMlotbzJtc0xjSzJ4bVZDYUdBVWxwdWhKd0R2aVpEZzJhU09wVkxQbG5vS1l4NmNnVW9BTHpkZHk1Y2szakpfWUJvY1JzMGp4QXEzNGlnWW12S1ZOdG50STliZDNJX0tDUFFaYTdn?oc=5",
+      "published_at": "2026-12-20T06:32:56+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Three people survive strike on drug boat in Pacific, US military says",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+      "published_at": "2026-12-20T05:09:23+00:00",
+      "regions": [
+        "europa",
         "global",
         "usa"
       ]

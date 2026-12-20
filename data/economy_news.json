@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T05:18:50+00:00",
+  "checked_at": "2026-12-20T15:44:53+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "dgii": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,55 @@
     }
   },
   "items": [
+    {
+      "title": "Haivanjoe NG Cortiñas: una vida dedicada a la economía, el servicio público y la militancia política",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZTh1Qms4N3UtYU14cEx6ZzgzSDA5NEVXMUIxOHJFem1URHFmOVlSdXVmMlRscTVXUHVxeEt6dU5OZHROYkVxeFYxTGp6SW9BT0o4UVNOLTVMSUxkd1hJUnJzS3E0cWp2eWtpN001OTNTLTc0T2xKbTY5YWxNa040TllObTlXZ01FbjdwVFZlTTdabUJrR2tlNUJoRU1NTi15OXgwZHVMRHB1Xzg3VTl0RVFQWTR6b29xa0x2TEtTUXhoUVFkTmc0?oc=5",
+      "published_at": "2026-12-20T13:59:09+00:00",
+      "topics": [
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Exportaciones dominicanas hacia Haití aumentan 20.95 % y superan los US$1,277 millones",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVRvWUxaa0pOcWdQM3o1aS1XQTk1UHNYTlVfTnpuYmp6SkxyLUR0dFpLRW1yN3ljZGtzVUJXb0hKMlRCdHpDRnpGd0V1Qy02MndVM2xiTC1xRkNwS3ZIc2FCaGM0aEZRczNVYjVhb0NtazV1anVrekR6X3hhVFlWcGduaWJiZktGNnFtTE52b1RZRTFLQ0VJbm9uNE5nc0h0aHlJWkVQNA?oc=5",
+      "published_at": "2026-12-20T13:17:50+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Economía local tiene el desafío de sostener el crecimiento en el 2027",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkR3dE5jZFdTN19sU2Q5ZFQ1VXZ5YlBZZDRYc1ZJS2NnSFF5UWFpNTc0b1hPWWRDVVpsRXdfUk9WRTBoajdIa1RkYk1adXBRWmFnMnpTQWlvT0VrRk4zdmhsYVk3Mjhfa3NERlBiVHN0NUFGQTRIa19aT0RYdTh1YXh1LWlrWmdjVFNtV0tVQXNGRjNjNnlSUml2dDkwTEh4T2Y2NUVrc0NBeGpsMG13OE9n?oc=5",
+      "published_at": "2026-12-20T13:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
     {
       "title": "Paliza respalda proyecto que utiliza inteligencia artificial para investigar el alzhéimer en República Dominicana",
       "publisher": "Acento",
