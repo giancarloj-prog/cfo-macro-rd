@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-19T23:06:34+00:00",
+  "checked_at": "2026-12-20T01:59:46+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -29,7 +29,7 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "europa": {
       "ok": true,
@@ -50,7 +50,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEZyZ2N2enpHc09nZUlFTkxmUWhCUXpkd21UdEw1S3JteVdMWjEwcVpuLTUxcFZSSVFyTUgwQWM1X1cySy14V0R4dXpzNGV0Q0tjQVVCWXRZQ2E1TENfb1lhWHBfSWt0ckhBYk5OY19BZFpLRzNkdmlVTzBMaElmLVZBTElROEZsZTdWTXY3V2gyX25pdjItTjRIOVYtMTdTNDJzWTRCUXJOMll0anhwOERVNA?oc=5",
       "published_at": "2026-12-19T22:17:49+00:00",
       "regions": [
-        "global",
         "usa"
       ]
     },
@@ -59,8 +58,20 @@
       "publisher": "AP News",
       "publisher_url": "https://apnews.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
-      "published_at": "2026-12-19T20:31:00+00:00",
+      "published_at": "2026-12-19T21:06:00+00:00",
       "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Three people survive strike on drug boat in Pacific, US military says",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+      "published_at": "2026-12-19T21:05:51+00:00",
+      "regions": [
+        "europa",
         "global",
         "usa"
       ]
@@ -72,7 +83,6 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5",
       "published_at": "2026-12-19T17:47:52+00:00",
       "regions": [
-        "europa",
         "global",
         "usa"
       ]
