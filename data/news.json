@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T20:09:48+00:00",
+  "checked_at": "2026-12-20T23:38:28+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -29,7 +29,7 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 7
     },
     "europa": {
       "ok": true,
@@ -76,6 +76,17 @@
       ]
     },
     {
+      "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
+      "published_at": "2026-12-20T13:23:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
       "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
       "publisher": "The Guardian",
       "publisher_url": "https://www.theguardian.com",
@@ -92,7 +103,6 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeDZqLUVKMW9tVnFMNjl5ZTkwRGM1X3FOU2lpbnI3cDl0OExsM0I0aDR4a2g0dHFKX3p0NEpZWExzX05uMDNfVHNTeUVPVGhBUkdNdjhRN05xZ0hjekd0akEzUnFKZVpsMmZWdUt0SEZsRXJfM3F0WHZEOVNPdGpvcTVacGhmQ3RJZGV5NXFaRUF1X1FWdDRWTEVnR1h6YWI5M3Iwbnp4bmhUd2pYVXFfTG1URzEyTDB0dkRmS0JOZE1TWGpZVkZXZy1B?oc=5",
       "published_at": "2026-12-20T12:33:00+00:00",
       "regions": [
-        "global",
         "usa"
       ]
     },

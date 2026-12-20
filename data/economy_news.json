@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T20:09:47+00:00",
+  "checked_at": "2026-12-20T23:38:28+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -28,7 +28,7 @@
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "dgii": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,36 @@
     }
   },
   "items": [
+    {
+      "title": "Abinader asegura que ocho años bastan para gobernar y llama bueno manejo económico de Danilo Medina",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZHRLQm9rUzFGbXhXdDhGakNSOFNaOFh2Vnp4eE8wbFE0czBCbV9YWEtfVFJfdEdrUU1vUmNPSjktVlRoVFhqRVJQMEUwbXN1X0UxZDRsSGtJWXBTR1cwWEU1d3daUGpoNkkzQlRQSnZlWGZ6VWhZU3c2Y0RweVFfbnFmQ2FSdGVFLUgxaTRPMDNsQ2t1cFRWNTlrOGF0RVVEbERuakZHNGRnTEJwdml0S2Y1dWh0elJ6NnB5S2F6d2tYS29oV1lmVA?oc=5",
+      "published_at": "2026-12-20T22:38:20+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Gobierno paga cerca de RD$100 MM como avance a deuda con contratistas",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGo1eDhQbVVNRDRiN1g2TkdJM0w5MGxzRjJNNEo0YjhEZGV5S0h0M1NFMnNINlZTdmhmSlpfeGlxM0VpQWxoNUlQcEhZSUlCOENyRmMwNVNJZ2syd2dxSmM4bnN6eUR4ZlJJWUVDakx6UXNOS2NCUm9zQTg1QUtHTFg4dXQzQnJOT2lHQm1LRGhGZDEwLUxqSTlLY0dXYmg4M1BEelluV09oTGNnV3djZkQ1aG9rM3V6RTdqSjRhOEl6eDBS0gHKAUFVX3lxTE1EVkhORTMwTmFsaVc2OHZod3d0VTZPckJLTHoyb2JYbmxwbDNUUWhrWjBhNzFCQ1dPVnJ1STQzUHcyYlhLcUFtcTdjaEZvMFczY1JpaG1sOXk1Y25JbXhOUy1XaGVjQVl0TEFEbjR0LU8zWTJ1SnhBYk9tQ19LT29TUzNPNXpvMk5SV3JacTdtRWdrVW1yR1pCQVNlaVJzRXE1WnI0V2stTm5HbzJmSE1hZm1JVFlRa0dWcDVGWk1oU2kweXBzbzk4U3c?oc=5",
+      "published_at": "2026-12-20T18:45:00+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
     {
       "title": "Una campaña electoral que amenaza con tragárselo todo, incluida una reforma fiscal",
       "publisher": "El Dia.com.do",
