@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T15:44:54+00:00",
+  "checked_at": "2026-12-20T20:09:48+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -29,17 +29,17 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 7
+      "count": 6
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 3
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 7
+      "count": 6
     }
   },
   "items": [
@@ -82,7 +82,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nWlFqcFpyXzAxdGJxN2tQUERybmFBVmt3V0RhR3kzQTJidEdvT0daeUhlVmdPQ0pDZjFNcW1HSEZoVnhiSnRRb2NGS2w2YnU2b2xERWRzZHBJaHY2VWNzUzE1NUtJS3ZiSkl6LURYTmtzLVVYMWZZeA?oc=5",
       "published_at": "2026-12-20T13:00:00+00:00",
       "regions": [
-        "europa",
         "global"
       ]
     },
@@ -94,17 +93,6 @@
       "published_at": "2026-12-20T12:33:00+00:00",
       "regions": [
         "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Brazilians protest Bolsonaro, slow vaccine rollout",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tS2V6Z1BzVlozMWJLUUM4N1RGaGRGQTNnd0hlMFRlY0xkREtQWGNVaUQzU2cyak9RSGtpUGdiYnBCbEZvdjBvNWtVLV9EVGZlTE9BU2E0bWFRbXQz?oc=5",
-      "published_at": "2026-12-20T11:04:18+00:00",
-      "regions": [
-        "europa",
         "usa"
       ]
     },
@@ -127,17 +115,6 @@
       "regions": [
         "europa",
         "global"
-      ]
-    },
-    {
-      "title": "Celon Pharma SA (8RP.F) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTJhV19vM0JheExUVHBWRGUyVXplMlotbzJtc0xjSzJ4bVZDYUdBVWxwdWhKd0R2aVpEZzJhU09wVkxQbG5vS1l4NmNnVW9BTHpkZHk1Y2szakpfWUJvY1JzMGp4QXEzNGlnWW12S1ZOdG50STliZDNJX0tDUFFaYTdn?oc=5",
-      "published_at": "2026-12-20T06:32:56+00:00",
-      "regions": [
-        "global",
-        "usa"
       ]
     },
     {

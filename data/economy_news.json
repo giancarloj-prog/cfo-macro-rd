@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T15:44:53+00:00",
+  "checked_at": "2026-12-20T20:09:47+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "finance": {
       "ok": true,
@@ -53,7 +53,7 @@
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_jaime": {
       "ok": true,
@@ -82,6 +82,21 @@
     }
   },
   "items": [
+    {
+      "title": "Una campaña electoral que amenaza con tragárselo todo, incluida una reforma fiscal",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkFId1plV2pQWVdMeHdqOVlUOGtibDZqeDJkOUNjSS1SUkM4U0pNalRzWnkxNTJTVS1GUkJRZlZ2MlNWdGdWaXJTX25zLTJmUURDZ1NmV1F2SVZRZThzc2UxeW9pR0ttUDM3ZVh3eDVOd0Q3YVNyQWRIQ0drNWtyOGdZdGZVMnJCWk1peGVRZklLWFVPVE5uaEpGankzbjloNExEeEJR?oc=5",
+      "published_at": "2026-12-20T16:23:49+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
     {
       "title": "Haivanjoe NG Cortiñas: una vida dedicada a la economía, el servicio público y la militancia política",
       "publisher": "El Nuevo Diario",
