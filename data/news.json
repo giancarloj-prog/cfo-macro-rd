@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T23:38:28+00:00",
+  "checked_at": "2026-12-21T05:55:09+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,7 +14,7 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "centroamerica": {
       "ok": true,
@@ -29,134 +29,51 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 7
+      "count": 2
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 2
     }
   },
   "items": [
     {
-      "title": "\"Mastering Latin America's Supply Chains to Unlock a Clinical Trials Hotspot\"",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://fp-resources.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oZ1hZbHlzbF9mcmpHdXlXenhGX3paS2xxWGNPN3k3dzVHRmpsdU1KMC1TMjQyM0w4d09DOGRteUR5bFFrUlhQcWdoWEw5MmNKalZSTEpXVDc5eGdGVk0yV1lwZDcwR05jWEhZZm9Pa0pxaW8?oc=5",
-      "published_at": "2026-12-20T14:51:06+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVVEUlNMSXl2VTJPMVA1bG85ZlBILXRjMU5MMG85bHAzNUlHUEEzU0xKcGZlSmdVQmtFTncyWHBEeHM2b3ZoSDgtb3ducldnMjk5ajJzZ3NPOGRjMmtXS2N4N2dxTzJ5X3NtSnRxM2xlLUVkTkpKZzZzT3dCRkdGYmdTcHZfc3Ew?oc=5",
-      "published_at": "2026-12-20T14:00:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’",
-      "publisher": "CNN",
-      "publisher_url": "https://www.cnn.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UM01FcERhOGRHN1JYMUwxbjA5TUpjZlRMSktzZXJndGJDb2JDTDFFUU4zbUhDdnlXQTEtOEUwNUdQM3NacDg2Z2VOMW90cVZUekNSSlduOUVLWU9mTzQ5QTVxQ0tNTGY4V2k5c2VnRQ?oc=5",
-      "published_at": "2026-12-20T13:23:35+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
-      "published_at": "2026-12-20T13:23:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nWlFqcFpyXzAxdGJxN2tQUERybmFBVmt3V0RhR3kzQTJidEdvT0daeUhlVmdPQ0pDZjFNcW1HSEZoVnhiSnRRb2NGS2w2YnU2b2xERWRzZHBJaHY2VWNzUzE1NUtJS3ZiSkl6LURYTmtzLVVYMWZZeA?oc=5",
-      "published_at": "2026-12-20T13:00:00+00:00",
-      "regions": [
-        "global"
-      ]
-    },
-    {
-      "title": "US military says four killed in strike on alleged drug boat in Caribbean",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeDZqLUVKMW9tVnFMNjl5ZTkwRGM1X3FOU2lpbnI3cDl0OExsM0I0aDR4a2g0dHFKX3p0NEpZWExzX05uMDNfVHNTeUVPVGhBUkdNdjhRN05xZ0hjekd0akEzUnFKZVpsMmZWdUt0SEZsRXJfM3F0WHZEOVNPdGpvcTVacGhmQ3RJZGV5NXFaRUF1X1FWdDRWTEVnR1h6YWI5M3Iwbnp4bmhUd2pYVXFfTG1URzEyTDB0dkRmS0JOZE1TWGpZVkZXZy1B?oc=5",
-      "published_at": "2026-12-20T12:33:00+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes",
+      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
       "publisher": "The New York Times",
       "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYk1Jd1RXM1lraXdwNnZyalBLSERxNUhjczJuVnJ4cVpGdkNVbGFfQkQ5alhQUmFGc2RJbzRvUE1RSVlCb1hGVWJZZm5mbzNheVpzODE2b19sUTM3LV9iZlRvOEVyMDM3V1dBOXExRmtqbHVWdW9tUk4xRTd0d1NhalZUX2xZUQ?oc=5",
-      "published_at": "2026-12-20T10:01:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTU43bzhBRW5PbHNNMVNENU5ZSmVRVVgyNnM0ZWVObHFteXdBX0JYUWRQNWlCNHhxSW9hdUhTMjFNQUlDdVdqVTJLRkhENlphejZIWEhmQmdPUWJZczRVVi1sY0ZIcjBFNzFleThMWDFreUZrNVlNaDdtZlpGdlN4c0c0bG54VnVwM0pQME9LOHFWT1lnbl81NUI3MHZMSmFhVFpZ?oc=5",
+      "published_at": "2026-12-21T05:01:09+00:00",
       "regions": [
         "usa"
       ]
     },
     {
-      "title": "Jefte banned for two years for failed drug test - gossip",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZOUMzOXFaOGVFb2d5NFV3dUM2WkVXTnVqUG82S0Q3UjV6Y3dQWWpqNVgyVUN2aFc2b2RyRnpJU3pGT3dQMUhyd1RRMVFXbVpxTjRQb19hTTZQbHE1?oc=5",
-      "published_at": "2026-12-20T07:58:29+00:00",
+      "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUzUwb2sxajk1c3p3ZlZQd19NcEU5STdfaklycEZIaFRoWlo2SXhCd29oMjg5M1ljTU5WazVuZWRubXE1SG8wOW1oMG9XV1k5bGhpdGx2ZmFNY2I1Yk5XaUFzWElxczJTdldoU09pVkpILThUODg4MXdxaEtTRXB3OFF4cUpuTzRHcV9aR2lGNDVpTWNkX3AzNDl0NjZJSXZUNlRPdWdNdlZiWUU?oc=5",
+      "published_at": "2026-12-21T05:01:00+00:00",
       "regions": [
         "europa",
         "global"
       ]
     },
     {
-      "title": "Three people survive strike on drug boat in Pacific, US military says",
+      "title": "Indian shares fall tracking higher crude; state banks, pharma drag",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
-      "published_at": "2026-12-20T05:09:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5",
+      "published_at": "2026-12-21T04:53:53+00:00",
       "regions": [
         "europa",
         "global",
         "usa"
-      ]
-    },
-    {
-      "title": "Alcohol y fármacos para adelgazar: un cóctel agridulce",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUtybzMwRlBEeFlXMExTYV9fUTZwMWlCUWJCa3RpM2JwLVA3SnlPNThLamx4Mkx4R0Y0S2RSa3VsR1NzOHRTcDVnbnFyWUtpd055bTJNOS1pNVlNWHN3NnZEVTZKQlN0dUE3Rzd0T19IWFN0QkQwb1BVbjRIXzZRWGcwQTFYTEZSWDdjT3RBNVR0Q1huemxqVlhNWTd5Z9IBowFBVV95cUxQNGRMSFVodHk0N1VkNUxtcVltLU1WRVdIMG5ESExicVRmQ1lJN1NGbUY5aXpJb0QtRDkzcXYtY1F6OTdodE1XTFJ4dkpPbWNLcXZMVktFNUVyLU1vQ0YzZEtqSTlHUkRYMXRaajdWejUzUEVDWDhCdG9BdS1KYml5UTM4RzRzWXVaSk5maVJiaGhOVlZzTXNVdEk1WGUtU2luVlBZ?oc=5",
-      "published_at": "2026-12-20T04:00:00+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "¿Usas fármacos para adelgazar? Mira estas recomendaciones de una nutrióloga en Navidad",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM21WR05hQ0VucGRKU1dXWkZsQm9LNV9uWDEwS1RQcGJwUFNHUFdCRElDSkFoQ2ZwRmxqNVAxMjZDX0RydThqdGZ6dWIxajlPQVhUVmR0M3pKT0t1TDlPTWRfTzBOeXZLZVBTMzRKQlR2dXh5ZlJKUnhJRkVfc0I1NS1LM3B5T3Y0RkYxWEdISnBzVk14eFpUZE9jTTJaNzJkelpOMHJOTVR3X0VPSmVF0gG0AUFVX3lxTE9lVW5Db2ZPQnVkaU9YcllPa19xZ3RZQmRhQTZhdkc0UUxPRDhackJMbG0zR0p2UzFjd1ZUWnczQXVvY29JUEdWZ2sxMkZCWDc0dk54M1ctdTQ1LWJEUFl6WmN1NnF3WTlWbm1nWnBzN2FPeVVLSHFqUUlZZE1wUk81SDhlUGo3MjFLNUJvOG9fRUVNVFFLTGwtMEEzU1g2SWdvV3lpRXUzU0dJT1ByWmQ3M1JKbg?oc=5",
-      "published_at": "2026-12-20T04:00:00+00:00",
-      "regions": [
-        "rd"
       ]
     }
   ],

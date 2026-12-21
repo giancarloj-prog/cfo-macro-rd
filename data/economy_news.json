@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-20T23:38:28+00:00",
+  "checked_at": "2026-12-21T05:55:08+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "dgii": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
@@ -58,7 +58,7 @@
     "economist_jaime": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economist_juan_ariel": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "economist_jose_luis": {
       "ok": true,
@@ -83,26 +83,46 @@
   },
   "items": [
     {
-      "title": "Abinader asegura que ocho años bastan para gobernar y llama bueno manejo económico de Danilo Medina",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZHRLQm9rUzFGbXhXdDhGakNSOFNaOFh2Vnp4eE8wbFE0czBCbV9YWEtfVFJfdEdrUU1vUmNPSjktVlRoVFhqRVJQMEUwbXN1X0UxZDRsSGtJWXBTR1cwWEU1d3daUGpoNkkzQlRQSnZlWGZ6VWhZU3c2Y0RweVFfbnFmQ2FSdGVFLUgxaTRPMDNsQ2t1cFRWNTlrOGF0RVVEbERuakZHNGRnTEJwdml0S2Y1dWh0elJ6NnB5S2F6d2tYS29oV1lmVA?oc=5",
-      "published_at": "2026-12-20T22:38:20+00:00",
+      "title": "Ningún país de la región iguala cifras de la economía de 2026",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTHI3Q1ZCM2NwWWNicThUS3EyWk5YdU1CSnUyZVBzdHl2NjhfdTVGaDg2M3M1QzNhWTRhV0twSFl5RDlUUTJ3WVdEcjRsU3kxSEdWX3FIRFdzanVTdW8zRkVKUUtIR2NDY19QQjF2TTVuV1V2WlpIaGpDdjU1aDJweTloNE1wZ9IBiwFBVV95cUxNUnF5TTFxWllTRHpSOUFhbER5Tm5DRWdtTENmR1N1UGRrYVdTRnlhUmRlQmdraXh3dmlVOWNybnoyam9VVkViLXNmTmtlbDJUSTVOcmJuMDNzOGd4Tkp0bnA0aUR4OFppeWh5VW0wNk1MSEhXSmRTRW95MWRtbU1ySnBFSUU0SHMySHlz?oc=5",
+      "published_at": "2026-12-21T04:05:00+00:00",
       "topics": [
+        "bcrd",
         "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
+        "bcrd",
         "economy"
       ]
     },
     {
-      "title": "Gobierno paga cerca de RD$100 MM como avance a deuda con contratistas",
+      "title": "Banco Central pone en circulación dos nuevas obras",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qRnJ1OExMTzY4R2w1OE5nQlAzazFVQ3k1MmFNTGd4bnQwYnR0dDRVOXotZlR1ZXFOTjg2eDFGTmxGYU1zLWdLTEVEVW1SdnBXU1BLYU1sY2hINWhJTlJ5N3J3VkcxTGxWb1pxeDhjUV96SlFrYXVTVW5ucTE?oc=5",
+      "published_at": "2026-12-21T04:02:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "La deuda pública se encamina a duplicarse en ocho años",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGo1eDhQbVVNRDRiN1g2TkdJM0w5MGxzRjJNNEo0YjhEZGV5S0h0M1NFMnNINlZTdmhmSlpfeGlxM0VpQWxoNUlQcEhZSUlCOENyRmMwNVNJZ2syd2dxSmM4bnN6eUR4ZlJJWUVDakx6UXNOS2NCUm9zQTg1QUtHTFg4dXQzQnJOT2lHQm1LRGhGZDEwLUxqSTlLY0dXYmg4M1BEelluV09oTGNnV3djZkQ1aG9rM3V6RTdqSjRhOEl6eDBS0gHKAUFVX3lxTE1EVkhORTMwTmFsaVc2OHZod3d0VTZPckJLTHoyb2JYbmxwbDNUUWhrWjBhNzFCQ1dPVnJ1STQzUHcyYlhLcUFtcTdjaEZvMFczY1JpaG1sOXk1Y25JbXhOUy1XaGVjQVl0TEFEbjR0LU8zWTJ1SnhBYk9tQ19LT29TUzNPNXpvMk5SV3JacTdtRWdrVW1yR1pCQVNlaVJzRXE1WnI0V2stTm5HbzJmSE1hZm1JVFlRa0dWcDVGWk1oU2kweXBzbzk4U3c?oc=5",
-      "published_at": "2026-12-20T18:45:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzhoTGx4VnYydTByb3pYMGgyQ01pOUdUdmNjREc5NnNnendpVlhMdjJlY1daajN2WHBfTVhBQUJic2lvT2ozVFpUTWxjUFFNNG5RYmpZSGJUaFVkaUZuMkZranlMYWFsVlptNlN0a1hDbHJma21uZDZiNG5OMm1QMlpyX29uNGE1emFQUXJ0TERDUTE5VzFCeV85VEV5TU5QMzc2bVJsa0JTNUczM1ZmLXpDSGpQVFNyb05Ndm1fWkprQdIBxwFBVV95cUxPN2V5aURIVjh2T0RmeDc5dzBlY09kS0daeFRwRVduMms0NkJHWVFPaV9QVHdzMnp0M0cxMWd0UkEwaWJmTWNHOTlPMmcybmhjYkFvUzM1WHNMeS11Z3paY0k2bHp1ZnJOdS1adllfZ1dWN3hoeUw5dmt3S0ZqQXQ3TUVuMEl6RzhRUWQ3bTJEejRGajhlZGV2ZVNnM0NLOWRuLVh0V291eDV5S2VyelUxT25LaDJFSW9RclNac3NwbVVOUFJCVHRJ?oc=5",
+      "published_at": "2026-12-21T04:02:00+00:00",
       "topics": [
         "fiscal"
       ],
@@ -113,67 +133,54 @@
       ]
     },
     {
-      "title": "Una campaña electoral que amenaza con tragárselo todo, incluida una reforma fiscal",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkFId1plV2pQWVdMeHdqOVlUOGtibDZqeDJkOUNjSS1SUkM4U0pNalRzWnkxNTJTVS1GUkJRZlZ2MlNWdGdWaXJTX25zLTJmUURDZ1NmV1F2SVZRZThzc2UxeW9pR0ttUDM3ZVh3eDVOd0Q3YVNyQWRIQ0drNWtyOGdZdGZVMnJCWk1peGVRZklLWFVPVE5uaEpGankzbjloNExEeEJR?oc=5",
-      "published_at": "2026-12-20T16:23:49+00:00",
+      "title": "Recaudaciones de la DGII en noviembre alcanzan un 96 % de nivel de cumplimiento",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWGNZTGlMNlpJYVRPZUNoZHBIVG16dklzMXc1Z0xxaEVySFZOaV9fSGp0N0VlV1Bkc1NaejZWMGQyRFlXMUxBX09hb1lPQ2VjTkh5R1F4YU9XZThWS18ySFFiTXJkdk42amg1bEtnOTE4QnRCOVlhQXRXRnBIOW5UN3luVHdpU1ZaYnB1UDF3dGt5YWR5SEdEall2aFQ2VUl4TTJnWmxMeGxraGQtWjlkcTFMSEp0cWRZR1QtRjhR0gHDAUFVX3lxTFBPU2xmc2FUNjYzTUxYV0RjVWJiSW1LTmpNaXFDLThSV2xXRmlmUHU5UnVVbmxSeEhodjh6SjJzdllOeWY5NjVZTjNwa3Z2RmdTaDc1Q3FXRzRPc3VTZkNwV2t1aEwxZzFRV2hzSnRCM3ZzY1diQm9rRFdUUUlGSVNyZEY4U3lZMlB1b191TkFUR2IxSE16Z00xZFFPaVFaM1lrYklfRlBSZm1wZ3ZFZ1VYYklEc3prR1ZIOTZZNTV0WmFKRQ?oc=5",
+      "published_at": "2026-12-21T04:02:00+00:00",
       "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Haivanjoe NG Cortiñas: una vida dedicada a la economía, el servicio público y la militancia política",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZTh1Qms4N3UtYU14cEx6ZzgzSDA5NEVXMUIxOHJFem1URHFmOVlSdXVmMlRscTVXUHVxeEt6dU5OZHROYkVxeFYxTGp6SW9BT0o4UVNOLTVMSUxkd1hJUnJzS3E0cWp2eWtpN001OTNTLTc0T2xKbTY5YWxNa040TllObTlXZ01FbjdwVFZlTTdabUJrR2tlNUJoRU1NTi15OXgwZHVMRHB1Xzg3VTl0RVFQWTR6b29xa0x2TEtTUXhoUVFkTmc0?oc=5",
-      "published_at": "2026-12-20T13:59:09+00:00",
-      "topics": [
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Exportaciones dominicanas hacia Haití aumentan 20.95 % y superan los US$1,277 millones",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVRvWUxaa0pOcWdQM3o1aS1XQTk1UHNYTlVfTnpuYmp6SkxyLUR0dFpLRW1yN3ljZGtzVUJXb0hKMlRCdHpDRnpGd0V1Qy02MndVM2xiTC1xRkNwS3ZIc2FCaGM0aEZRczNVYjVhb0NtazV1anVrekR6X3hhVFlWcGduaWJiZktGNnFtTE52b1RZRTFLQ0VJbm9uNE5nc0h0aHlJWkVQNA?oc=5",
-      "published_at": "2026-12-20T13:17:50+00:00",
-      "topics": [
+        "dgii",
         "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
+        "dgii",
         "economy"
       ]
     },
     {
-      "title": "Economía local tiene el desafío de sostener el crecimiento en el 2027",
+      "title": "La Navidad, ¿está fría o caliente?",
       "publisher": "El Caribe",
       "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkR3dE5jZFdTN19sU2Q5ZFQ1VXZ5YlBZZDRYc1ZJS2NnSFF5UWFpNTc0b1hPWWRDVVpsRXdfUk9WRTBoajdIa1RkYk1adXBRWmFnMnpTQWlvT0VrRk4zdmhsYVk3Mjhfa3NERlBiVHN0NUFGQTRIa19aT0RYdTh1YXh1LWlrWmdjVFNtV0tVQXNGRjNjNnlSUml2dDkwTEh4T2Y2NUVrc0NBeGpsMG13OE9n?oc=5",
-      "published_at": "2026-12-20T13:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRW9wemVrdnpKZEhlRkg0Q2NYalZzN2FDZXI1OV9RQmtKT3VJdE1GQXpEalhZd2kxdjV3SEFwX1drb29MMEF6QTVGRzliSmpiZTlyUVpmWk0xbmxFVkZCZGtfT0JmdkRicFNCQlhGVU9jTmI5Ul9CSUNmX0hmSWVpck93?oc=5",
+      "published_at": "2026-12-21T04:00:00+00:00",
       "topics": [
-        "bcrd",
-        "economy"
+        "opinion"
       ],
-      "economists": [],
-      "economist_match": null,
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
       "searches": [
-        "bcrd",
-        "economy"
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "Cuidado con el encaje",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjRXam45bkdLSkliSHdvUjVla2VDcHI1VmRDWWE2TWtNdDk1cEpGNm9abjIyT0FKODJlQk85VktmcnpDSnNVSC1TaGRUb09wLTlBSXhBVEJmTWN6MXRFeDBqTTNkWEloREFTb2RDczZSaV9rSlQxSDZJZEJJcUdvNlNoOFNjMl9YM3ZOYTM5TGR6YWQxLTBKMi1TclNHd9IBowFBVV95cUxNTWd3emxaQmRqUUNPRVB6NVRrczNjRWVtbWZuTjhRRTdqSGZrWmN0alVqblZUM1J1eEZldFc4NFZNUVRzX3BPUTdjMzhxX29wUXNyTDhPcWRfUFZxXzF1dFBOd3R3SDRNSDNNS2V3X0Qtbi1jRjBNdW9iMmdDdmpiVExlRXZJR0JvckMyejRLSk9EOGZrRXdqc0xWMFRiYU5MdUpF?oc=5",
+      "published_at": "2026-12-21T03:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "jaime"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_jaime"
       ]
     },
     {
@@ -314,75 +321,6 @@
       "economist_match": "search",
       "searches": [
         "economist_raul"
-      ]
-    },
-    {
-      "title": "Banco Vimenca celebra desayuno en Santiago",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jd3cwLVZMdzh6Q3hscHRScmhHMTZpYmJJY0w4N3ZkamhOOG1aU1VGclBEQlhtMjBHTUNfd1JDMWhIc1Z6S1BaaG1PMXhXSWUyRGhESHM0SGFQT3c0TnFrUjRhejJxekpDN01ORmIyMkRaQQ?oc=5",
-      "published_at": "2026-12-14T04:01:00+00:00",
-      "topics": [
-        "finance",
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
-      ]
-    },
-    {
-      "title": "Las EDEs en su telaraña",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uUGZYd1NRLUNQdHdhMkNMVFA4SlljX1dPVFVnTTNCOVpha2djdjZ1MW9jUHIwM25Lei1DMXVnbjFRSnFMSXRJWHNTQTg3WDN0RmdFY0pQV2w1TDNBWVYyM2FOR0wyWlhMeHdaY2pHUENIcWdOZkF3?oc=5",
-      "published_at": "2026-12-14T04:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
-      ]
-    },
-    {
-      "title": "ANADIVE resalta sus aportes al comercio en 40 aniversario",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXJucDJqUS0xdlR1dEdfank5THJ1M0lYc1JEZHhGa1JLLUUzU1RpZ1c5d0xIT2IwT04tbW9XR3RIR3I4Z201YTBOQ2NiSGwxa1lCMlZVN19NT3dNOTBPNVVfVFlhS2NFYm1vT1dJQ1prdkpJX2ZUQ1Y5Y291SDItRzM2OFVOcTNCRzB3akZSTmVWb0FsSUZxZU9WeW5hQlRHWURhQQ?oc=5",
-      "published_at": "2026-12-14T04:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
-      ]
-    },
-    {
-      "title": "PARVAL es reconocido como Mayor Colocador de Renta Fija RD",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWTRLRnlyWVIzRUFoaHhXOWo2dU5WUEhkXy1peHhBZnhwS3JldjlmaW1Pd1VwSjJSRUY0U2NHbW9YaDZlN3RTUHpRUEdVVnhTS0dHbUVQMm5PRjFiYzFIeldZeEkwVFdqdjZjZ0k1NVpmeHpnbmFlN1B1UTRLV2V4cmNfTGNsc3RtZi02WDh1bjBJbEFjYjd5RkVuTTJ2MEtXdm4xS3hR?oc=5",
-      "published_at": "2026-12-14T04:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
       ]
     }
   ],
