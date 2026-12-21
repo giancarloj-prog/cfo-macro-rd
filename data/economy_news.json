@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-21T05:55:08+00:00",
+  "checked_at": "2026-12-21T19:53:05+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "dgii": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "economist_andy": {
       "ok": true,
@@ -68,12 +68,12 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_jose_luis": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_nassim": {
       "ok": true,
@@ -82,6 +82,85 @@
     }
   },
   "items": [
+    {
+      "title": "Paliza respalda investigación con inteligencia artificial para desarrollar terapias contra el alzhéimer",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanZST3A1M1pvdXJlYVp6UWFPZ1VsdlpTYzBhMnozcXhZdWdUd0RoOG9vb184a2xEOURQdk1LLWIyUjdoa2ZwUm9jbXR5X2Vkb04tSHBUSFlsbnFmWXFUWm55NDZBeTVDeTV3Wlp4dDdCZHE0ajB2QWRjeEpYUU5EMGIzdDQ1ZHR0TFNPa2lsY1p4QmlwMzRxODNLZWlITlJIaWhKSkJlLUc1c2tsbnpGV2NYekpCMF9oaXRGQlhJWnl6d9IBxwFBVV95cUxNc0txVi1TNEhQalhDOUc1MHEwbkF1eWVPZ2F4SWtOV2VjMHFDUXh6aUxibXZUa2NITmdJaUFqUkt0Ymp4SHlIb3h1Q2RSZHJGMDZ2cFBQMm05eW9aMVI3UU5ZcHI5RmNzM2ZPMDYzVEo3YlM2dDNMa21TWjVDUnRBcklnUHZWTVpkT0tSQUI5elFma1ZuRXdfZGFuQno2THcwbWd2MU1qeWNWTURSNGNiX0REQkgzVk42YzZtQ1RfZmxHbVI5bWNJ?oc=5",
+      "published_at": "2026-12-21T14:33:23+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "jose_luis"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_jose_luis"
+      ]
+    },
+    {
+      "title": "¿A cómo está el dólar en República Dominicana? Estas son las tasas del Banco Central",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1hUOVhmbXNLcEU1cWlWalExaUVzWFZ0cE9LbkJaUHo1Rmkxd1IxZXY1dEJRSGRlTTNkbUdOYms5SVRVeXhyNF9sNDd0QlJwdDBTM0ZOVEc5aEd4NzhTaHJZSzFZUXlXMWZ3ZGRfeGVXcGJ1TFJiVWE3bjR3NnV3UFZzdmVtYlVTaTlIenR0UmlhT1FuZ3fSAZsBQVVfeXFMTTdjSVBCNW9XRnZ3SHdMbHVRdnotcE14QkEyYzNrS1hfVFFxXzQya09xUUU0Y05lTmRvWkZYcXVyaWJNTWJTb29iLWdSbHJuaWIwYkt3OGVuYzR5WmxlSm9yaXV2RkYwYldYMW50dzZDWjlCX3d2N2dkT3I2SDB6WEhGVVRoTWN5aFZQYy1WQ25jaFphV1FhT1J4QzQ?oc=5",
+      "published_at": "2026-12-21T13:56:28+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Miguel Calzada destaca el peso del turismo en la estabilidad económica y resalta su diversificación",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVUtsaXVvRkhtYmM4dm9sTWlaOXczeVVCYzlrMV9vVDRVWko4RmlVUWdvbUVtQVJGMWRKWVJqV0tISHBhbE5YcmdqYUhvS0tZWG56b2xrdXVHSW1pbUR0QUNYZ2pZNnprN1hCZGZVM04ySG94cmdKUEh2bDFwWVg3anRnNEdwdkREQXJ3RzBRZWlCSW9MaGNDOEx6Z0R4NnNYSURnTWRoTjlObFFON3Q3eHhUNHJqWTF1andRSy1EQk01bXdvcm9YZA?oc=5",
+      "published_at": "2026-12-21T13:52:32+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Conozca la tasa de cambio del dólar en los principales bancos de RD",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFloWHlmakN2ck1aUUY5dVBBdnM4SlQwTVpRLW9nMDNPTGhtekxid3MyaWJyM0RjeUF4NEZQTmF1NWJkNHZtaHlsd1ZKWlZMZDVzQ3VkZW81ZjVFWm13YVYxVU9rbE9ySThTTHB5VnN6TU16YVYwR0t0WlF6THh3aXNuc1dzdmJ4TTd4c0lkSElDTUM1WXBFT0JvT3BUR1NiSzRv?oc=5",
+      "published_at": "2026-12-21T13:46:39+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "La lucha contra la pobreza extrema: la monetaria, multidimensional, la territorial 2016-2026",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ1pTak5kOEV0cmlQMTI0NjV5ZjZjdUZGc0xuMzY2czR4MXJ6eTQ1YlBISTJhZ3Q0UGJodldlemREZGl5emw5ZEszcWdOQ3dhSFk1VkRFNEJhY0ZqSTZuVjhYV0VoeVNReVhpUDFfOU9nU2VRanZidGM4ZzZZOFZfdUJkRkh4eXo5MVUwT3d4MU1tNVJfbi1WZzRMcllzdnJTU3dFT2x5bHVWaGZMWG5YNWc4TDkxTUxDMHhBTWNRNnowVTZyWkJSa1l3Y2Y?oc=5",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
     {
       "title": "Ningún país de la región iguala cifras de la economía de 2026",
       "publisher": "Hoy Digital",
@@ -147,6 +226,21 @@
       "searches": [
         "dgii",
         "economy"
+      ]
+    },
+    {
+      "title": "Hacienda paga RD$100 millones a 17 contratistas del Estado",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSWVHeU1HdWhFaE01d3J3c25TN0xJNXEwa1F2U3B4RTFHNEJIbDJYV01Ed2tvLU1ycVhnMEI0RnVnSXhQSURsWE8tVkZCdWQ4Um5Uc0pJdDVLWjA4UFE4SDhmQTFmRnB1bGE4Q1JuQzBNTDRoclBtS1VWVzFnaGFEb3lYRm1vZw?oc=5",
+      "published_at": "2026-12-21T04:01:00+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
       ]
     },
     {
