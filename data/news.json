@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-22T06:53:17+00:00",
+  "checked_at": "2026-12-22T17:37:20+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,7 +14,7 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "centroamerica": {
       "ok": true,
@@ -24,24 +24,343 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 14
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 16
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 15
     }
   },
-  "items": [],
+  "items": [
+    {
+      "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUGZKMDRGY0tEZjFncVJ2bUMtaEM4NjNvelU3TUNUbkNqMTFJbm83N0dSbnp4MDJ1RUFhOFZjUDhjZHVOczAtMF9iNmNIX3JvUkFEdmV6NUlFVHdIb1lnQlR2cVUwU0ZWWURFLTFCYmE2bm5zUHczMkNBZWJsNG1jVXl1YUJFeU1XR1JadFljSXEwY2dma1E?oc=5",
+      "published_at": "2026-12-22T17:29:21+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3JSZDRFU1lLSm5PZmNGNFc4SHd0YVNqdmM1YldIdWFjYXpsNmRiRHpLaVJ0MmdIczZudy1uQTI5N3A3Z2taUy05bGlVb2NIdzdib0wwc3ZrcmNEQVBpUU9UVGl0b3l6aDgxZXNieFZIdE1KLUV0cDhCYS1iclJHZGM4WFRDTTBpalhldFJRclVXUTR5d004dVM3R3RtNUE?oc=5",
+      "published_at": "2026-12-22T17:10:49+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Gilead’s myeloma CAR-T Zenddmya wins FDA nod to rival J&J, Legend’s Carvykti",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTURtWkZiLW9jamE5MG1KeDJJcmRUajZKaGgyZW90ekJKTE16Q05DZHlXQ3JJQTRMSlRWYU1GODlkeHVpUlpNTUppam45RnVlUlhuUkdiWi11aUpOeGxzcWxFNHRRVWJONEdBdnlZUThVSFRMMlJHZ3FlR09ENjA0N0QzSTVpcGdHNXIzakpCS1MwNkl6aDNOX3VQYWg2UVJCQ3JOaWlJcXR6S0lkQ3FZRDdqdk8?oc=5",
+      "published_at": "2026-12-22T16:30:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "In Court | Stockport Drug and Rape: A Question from the Jury",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YN0k1aWdLbXhBVlpQRzc1Mnp2M1dTd0xlWUZuMGw2V19JNDdPOFZSVjJTU3gtd1djUGEtUktSSkpuR1VHUGdhTEY3Vkg4a3Br?oc=5",
+      "published_at": "2026-12-22T16:28:16+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Stockport Drug and Rape: A Question from the Jury",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WaVdyakNwbkxhZmFwTk9CM2owY3NFYjh6UWxpUzZXbEFBbWtKZ2xBWl9xZVdLQ0RQdVJ6eWZJcGpTcERFNnpwclJUUWlicHFOdkFN?oc=5",
+      "published_at": "2026-12-22T16:25:37+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Gilead shares gain as FDA approves CAR-T therapy for blood cancer",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hHUTRKOGdvb25HelhhOTluTmlkUkxSVWk0UkE5X1U0QU1GQ1VHblJOSUh6dnN0YXZvQ3lHckVIRDhlWEs4LXdzc25maGRSeHBQV2lGN3hYR2h5dEU5UnRmN1AxZkYzclJBM20xM3hDblRlZkJnMjliYVQxSTBQQVNkSzU4eVZwYTE2UVVmbENpSDBucVJ5T2FaR0E1aTlCODludQ?oc=5",
+      "published_at": "2026-12-22T16:12:38+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM0Y5ck1aSF9KazNBTzNLQ0QxTmx6OWpUSVdkeC11bVhvSUJuYVdvazdWX0RaaGRtTEhxSnVtSUd3WF9rLTJsV0VqVjV2Uk1zcFBqS1cyYkk4bmZfMFJ4Y2lPZXdwdkZDSmVvTksyODZhb29rZ0E1V2MyWUp6bUpLRTc1TV91WHRrdzF3ckttUQ?oc=5",
+      "published_at": "2026-12-22T15:54:12+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "AbbVie licenses obesity drug from Chinese company",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmlOMDRRd081M0dlQUFYYWRNSjI1X2ZjLVNOM2drXzNlcHFhMmFOS1MxSkVJcU40MldnN1d4SlVCRVZhTXRZUFg0Q1B5LURUZEdnel9hNXhxUmtSd2dJT3NfSnJEQU1WbHBvd2ExaWJCMWcydkx2a2lNWXVaREVabmhwbl9OcGxDb1ZKNkdSLWFXTHROd2MwNU8zdkkzVndU?oc=5",
+      "published_at": "2026-12-22T15:48:43+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "US FDA grants priority review to Merck, Moderna's personalized cancer vaccine",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM1pZUEVSU1FVR1hzUWFQdEhaTEQ0S0ZucXlHRzNXOWIwT0F0UXE3ck5IRUdFSllBRm9tbzJvaFdnM2JpdGQ2V1dfalNlSEwwRGtVTldtMVlNcU5JVURiN2UtOWFPVHJLNkVKZVRtX1o5MnJBTTlRczZPNFpzaEs3WXVRSzVnNGI2R0JlSnRxRS1SR2ZnVDNHdlRMTXc1NTJHWWV6ekNxNFJLWnc5QnZfQ01HVS1uSjZhRUhkRXh2T3lkVXM?oc=5",
+      "published_at": "2026-12-22T15:47:46+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Joanne Young Drug Rape Husband Sentenced to Life",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVC1yVmtyMkstT09SeHhKWFZrOUJVemIxQmtQTllKMXRoRGtEd0JTWF8xMkRRelAyNkRCYkl4VE4tVE1nbzJSdjBuQmFEZXZhbFUydzVpQ0RlSHl1eGpYZ1VYSlp1RmY5engtcU9aZTRQRDhvQVI1cGRld1VCSE40UWpWcFYxem9DVy11LUZpVldwTVVXWjVDV201a3o?oc=5",
+      "published_at": "2026-12-22T14:54:51+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "U.S. Biotech VCs Are Investing in China, Drawing Scrutiny At Home",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlU1U2VMZnJGSFgwUVBJX0ZMVVhKalZxS3lyYkRGLWoxTi15czZKNVFUanhZeVBLUnZueDFZRE4taU53R3Y3RjU2ekh5LWFFS0xwbUpBYU9qTEhuZmtJNDFvLThCSm0tanZFRG5DZWdETk95WVdoZENOM2RxQ1YtSlhjaHM3N0hYbDR3Q2Naa1lIRWxBeUFvQW9NTS1MNzNncVlZRjVMek9FZ3hKcFdwX3dR?oc=5",
+      "published_at": "2026-12-22T14:30:16+00:00",
+      "regions": [
+        "global"
+      ]
+    },
+    {
+      "title": "US and Colombia offer different accounts about survivors of strike against alleged drug boat",
+      "publisher": "EL PAÍS English",
+      "publisher_url": "https://english.elpais.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDREOENlNjFuaHp5Q2VBOXAwZ2hQcDF0X1NyM3U4bHk4VmtDdF85eTgxUlhkOUx2dE1pZXZUbWxvRUJlNjVYYXh1SEhIVEZVTG02NjBOUVI4RXVrQ0Q3QUtMWFdyNWhjSHRHamVZVU9lZVpseE1OYjQzUVhYbkpDSzhidnNOTVVNWVhxN2Q4MHNCZGs5Y2ZXMnE4Z0hjTWJ2QmdrYlplY3RucWdDR0YyandVVTdZcmdnRm1obllhVTNzMmNrNl9aZTkwV3FyQjJ2QncwOE1n0gHqAUFVX3lxTE9VWExpdUFsMllMVDRpY2tVNXJ4SUxTZUs3Yk9kTzFyeUkwck5BaTg0RXFrZ012STRvUnNvcFRzZzZ4OWlfdV9zNVdpRzAtTTFNQW5QMzl4M19KeS1EZnRfNlBqNlNKckRNTXozRnltc2YxNDBvMzFoZUxhdkhuXzZNeVkxU2lZem1rZlNfeUtPTWtsT2F6Y3RfOUhwTWxfa2NkbTVIRVhEQjVHTXFNTXBYXzFGb1FOcktqRTZMRHBiaHNqSHU2U0lkYkhqcWVwWUxKS3NSUUFfUmkzdHdrVVIyenhpNGEtUUJVdw?oc=5",
+      "published_at": "2026-12-22T14:27:18+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbzhvUzdpNjNHejF2aDJOX1RUaTdQbWdDaVA2Vk53RGVRVUJNUk9ZVkE2eDViaVJqdnU4S0x2MmV5SlU4d09KNEN1b3M3RG45NnhjZTVSaTVxdUNleTlXanVPREFjT25obWl5WVpXYjh0TzVfd0VvcE1FeE5PX3VCanNEOFdFaThpRlNkeUdIeE5WbG9KZUNIMzJJWVBoTFBJRGN3bk91Q0ZmTGtNQmhhUDNVcFJmZXc?oc=5",
+      "published_at": "2026-12-22T14:08:43+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "On personalised cancer vaccine potential – the Parker Institute for Cancer Immunotherapy’s Karen Knudsen",
+      "publisher": "Pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUjJOenk5cXVhcXRWaXRVMVIxRUhZNHU1U3NsSTAtNTE4YlgwRWh5VVI2SGZPQTJOMk42Z2pMYnpGRU85SXN6UWxmY2FpY3dieGJoekpfejgzbFRUay1hdmx1NDU1Q2gzai1qTGN3QUh2dnozLW93cmFGR21hUXJJNXNVakFTMmpzbzhqLWZ3T3dNb0pEY1MyR1J6QkMydzdybE9mb3VfRHlydjV3dzlzSWZFcmtCTWFEQUdQMW5BbklmUQ?oc=5",
+      "published_at": "2026-12-22T14:01:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "¿Vacunarte gratis o en farmacia? Esto debes saber",
+      "publisher": "El Economista",
+      "publisher_url": "https://www.eleconomista.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdnRKUGItallmYXp6Y240ZlUtU05OTjdCUGVFVU40MW9YMlNaTks2LVA3YWd2X0VzOHhkRUV0N0o3ZnR4QmRhZW8yclJ3WkN5YVVkXzdCUGI3RWtWSmVDdk1JSlo5OHNqWnN6Yjd0bGR1ajF2RHotcnUwYmdXSmQzWUZxaWM4OERRWl9mcXAwTDk5aUx2NHJnT0h2ZnbSAaIBQVVfeXFMTjNTN3BBSzgwMDhXYlBLb1JEeUtvTnVxdzFLYU9zX1dYN1dSdHRpaUd2aTdZaWl2UGFQeHphVTNBRGFESE1vS1FEWURqQ2RrNVExeHktT2tsMHJ3WG1xY0VfS1VwaVZGMWZfUTVSNDN2bjJrY1RpcHRwTzV1Q3U3aDdVTEVSTWtuUDNHZmZVQWRsOE5XRHppWVFDbzRKck0xdnBB?oc=5",
+      "published_at": "2026-12-22T14:00:37+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Gilead shares rise as FDA approves new CAR-T therapy for blood cancer",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hHUTRKOGdvb25HelhhOTluTmlkUkxSVWk0UkE5X1U0QU1GQ1VHblJOSUh6dnN0YXZvQ3lHckVIRDhlWEs4LXdzc25maGRSeHBQV2lGN3hYR2h5dEU5UnRmN1AxZkYzclJBM20xM3hDblRlZkJnMjliYVQxSTBQQVNkSzU4eVZwYTE2UVVmbENpSDBucVJ5T2FaR0E1aTlCODludQ?oc=5",
+      "published_at": "2026-12-22T14:00:36+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Insilico Medicine Unveils the Automated AI-driven Infrastructure for Cyclic Peptide Engineering, Design and Production",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGdKSmZlcnJTSG5iVXZjMkJ3WFdMNmpIMERrOFJJRDE3bm5fM3dtSjNqWGEwZjhlOVRENENtU3VuNVFSSUdaRE5hSTc1ZlhmVEpYaURlbEJtWlZOcTRGX3VhSndjVDhQVThGOFJVbmNSSExWWEFEYVY4Mk1uRmwyWUczR2QwS1QwaDRXX1dnM1NkWndaN1AzaA?oc=5",
+      "published_at": "2026-12-22T14:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Kairos Pharma's KROS-101 Outperforms Clinical-Stage GITR Antibody in Preclinical Peer-Reviewed Study Published in Science Advances – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTRBTEFkamllSFZWWHdSaXhWUlZRdEpQTUlfeVNrcExsMGkxbzV2QXdVYXhCS2R4Umc2X2JfRkVhX0RKMmQwb2tkVC1CM3BGaWFaMDlsTlFtQ29FNmktVE9CM1d2dVFHZmp0RGh3TWZnd0RQRjVweTRvNDctaWtjUkNJOU5McGtVbnJBWjZCdDhXTlI2dGZDQnVCMy0tYXNzaW5qc0N3?oc=5",
+      "published_at": "2026-12-22T13:30:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZUd0RFZMLXBXYVNVQ3UtZXgxY21hMk5yX293Zk5JOHR5cnJsSXZuTnludzJTZTBIS3dRU3JXMUFLN0laYVM1eGh0WXpURWhacVplUDd4Y1BqdmVqUDA0WXU3QnpFM2t5S0drQTBCRnMyLWlXWElIbHJiUkdGbFNvaENEbTZxZDFlT2gtdQ?oc=5",
+      "published_at": "2026-12-22T12:23:50+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "¿Quién paga el medicamento que entra al Compendio?",
+      "publisher": "El Economista",
+      "publisher_url": "https://www.eleconomista.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWtrVFh5RDNtNUNsYW5zNUhYdUdxQS1OSjhXYW5feGhzSm90QWNFMGlYUnE5T1FEVHBpLUFPLXI5SHVzbW9hWDBYbElLWG9MN0hfbGtBQXFzZHlaQmJleXdiNGhld3BlU1pjZnVRdzRKYkdwUHRTQnNiU2YzcHJob2ItMUFXcU5hR1NDekRBMThWbDJLVW5JetIBngFBVV95cUxOQ2FzWDk1d0poU21iMHBxZm5LZ1RRQUhqX0V6bncyME5lWUlTRUtmZzVkYTFXeDQwMHY5YTRPV2JhUk9pVGNHNGJhOERqaTRMbnhNNDl4NGJHV0pYdFVRU3JHdTFkWnNMMmpiOUozakV6YmdqMTFBMXdab1R4MV9kczZGazQzTHJsYzh5LU10SG10bnFjdUFaUjhmS0RXdw?oc=5",
+      "published_at": "2026-12-22T12:02:53+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeC1ubXAzc19PeEI2VnVnT18zWm1sNlFRdlJfdTVoRkl2TDRpWlExd09RU2JqaWRXY2hXTmhLQnUtcllUTFU0aUVTVnd0eWFSc1h0MmM4TjQyaGRrTTlpZE5vWnBVWlRBcUpGT2czTFB5a3A0U2o1TG4tQ0JXQXc1amV5NUc1OXVIQjNVdENMWVktTjQ?oc=5",
+      "published_at": "2026-12-22T11:25:00+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "FDA approves Hikma's generic of J&J's nasal spray for depression",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1k4X1BFbE5zMS1hRFpSNzBzTkVyM0xqWXpVdmtDOFJSal8taEdTdm5uTzZSMTJZTU5RdXd0a0Qya21OaWFGMm13SXZ3QzdGTTFkcnFDMWZtMXlMSXNNYzRrbXdpX0JZMmxoV0NreTVZTjd6dDJMZHNGZDVxeXdxZVJ2QXNoRDJBYUl6VDdodGpCVlBkTE92Nnd0aWxrYkVtcDJPN093dktFSjQ?oc=5",
+      "published_at": "2026-12-22T11:00:09+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "The new drug talk parents — and physicians — are having with teens",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVGM2clktYXUtdGxqY09YRktJa1hsc2VMUDhuNzd2VjJlaGY2Z2xsR19weXAzWFFoRUp2Sms4QXFRdERoQVI1UFBsZzFhZldYaVhoU3ZtZ0xTQXVSMEpjUEpxcE1VekltUjNHMFZTcWNzQTdLNjZwb3BLTzItUk1zcG1KTVljWjQ?oc=5",
+      "published_at": "2026-12-22T09:33:43+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzdVUGpsTUF4VEhXenVsbWNoUk5EcUZHa2pIcnhuekhQQzZCallLYW1MOGVtQ0pTNXJXNFBhZ0N3MWwxckdxYjRYazlkN1RkMVh1RS04VDZRck84QWduaFJwTXk5TkphbVdZYkZPcEgyNWthZ1lzZkpWQWkxT0lVem9hT2hTSEtpb2RhMGlmdEdWSHRLRzhCVmxSMFlyN2UzOWRPamc2R1o4cHFTeDRMbDBqMjhQcl9yU3pMeTM0b24weEsxaVFn?oc=5",
+      "published_at": "2026-12-22T08:11:51+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "virtual biotech",
+      "publisher": "Pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSRC1nd095OXBOQTR3bVJIamdnZHlSV0p0Y0dkVkYxX0JicDU5bGROeXNwaTAyOUJnTGxzbUdETTUyRFRZOWZxUVJobFRkS0wyZTJudW1BZw?oc=5",
+      "published_at": "2026-12-22T08:02:20+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "AstraZeneca scraps development of experimental cancer drug volrustomig",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3oyNDdLYlRjSzVMM2FDdGExcTJNMXcxNG40WU5ITTJqVFowd203Njh3bjM1SGg0U3NLMUQ4VlBleVdXakZhRG1qUVVzY1J3cm92WTlQSkxhSVhsWU44dFVIYjh0M2E3Vi1GMmxMWTlYVkZoeDRWeGprSVVCbDMzZ3JOYUpUNnY2b3dndm5nNHdyYng3bHJ3dkNsMlBhMkFHX1RzV0tWMjE3cmpFSDlPZTdwblIyNnNHT0otNk9NejVwN2NGOU10X0c5bnAyY25CTzN3Umt3?oc=5",
+      "published_at": "2026-12-22T07:19:07+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Liverpool volunteers in new covid vaccine trial",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51a0tLMjRDT0VWNWtFSGlobEIyWWdGRDNzSzZLbFhnbWlja0o3ZUNNZXk3ZWcyc2E1OUNST0tZd3dyMnZReVhQZklUbG9LMk9hRnFCSEItWjVfS1U?oc=5",
+      "published_at": "2026-12-22T06:53:55+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Sartorius Stedim Biotech SA (56S0y.F) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tcmdCVF9oM1pnU2hVVnp1Q1Y3SHpZLWZsbkUwLVd6VDZVMEs5RzBVTlJ1cmdJMVZOdUxPWVhYUHRVUEx3czB5Y25ta09vd3hBcnFHYm9iZVhoSmZGVHhPMzlqYWk0bXE2Sk5wZFFoRQ?oc=5",
+      "published_at": "2026-12-22T06:41:23+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "El MICM y el CECCOM cierran el año más intenso de la serie 2021–2026, con grandes decomisos e incineraciones de medicamentos ilegales",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcTY3akVkMVZ3N3BDUktmZjZiNmpYTnE4UnlWY1lJc1Nsam5vU0VaeHpoRkswa0NNVGg3Zks1dTJTQUpTNlQxUS12NnpnaHBXdzlMTmdQSFN6YzU5V0tVcHJEZzFMajZoNHJWcERHNXY5NF8xWldYYUdFNGI2b1RNLWl1U0ZFWVlFRVU4Uko1NEt2UWVEX2hMMHhOWUtTYl9hV08xbXI2SU1HWGkwRHFsa1NTcDM3TmF3MkJmRVM2eXdLQVVIMWp1RHpKVlJyQThaLVhqUms1Yjg4Z0tkdmpSWmxOMFB1b2QtRFhkbFlUMjdqUUlpQlNkTlo4a29IMy1nOUk5bENOZllUd9IBigJBVV95cUxPcTY3akVkMVZ3N3BDUktmZjZiNmpYTnE4UnlWY1lJc1Nsam5vU0VaeHpoRkswa0NNVGg3Zks1dTJTQUpTNlQxUS12NnpnaHBXdzlMTmdQSFN6YzU5V0tVcHJEZzFMajZoNHJWcERHNXY5NF8xWldYYUdFNGI2b1RNLWl1U0ZFWVlFRVU4Uko1NEt2UWVEX2hMMHhOWUtTYl9hV08xbXI2SU1HWGkwRHFsa1NTcDM3TmF3MkJmRVM2eXdLQVVIMWp1RHpKVlJyQThaLVhqUms1Yjg4Z0tkdmpSWmxOMFB1b2QtRFhkbFlUMjdqUUlpQlNkTlo4a29IMy1nOUk5bENOZllUdw?oc=5",
+      "published_at": "2026-12-22T06:00:18+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "UK man gets life sentence for drugging, raping his wife",
+      "publisher": "DW.com",
+      "publisher_url": "https://www.dw.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlBtOTFQbklCR0hlT3Y2YkZvX3RqWjU4V01qMXdRQndSVGFxM0UzT0o2M0xtRW00ckJkcllmRFAxdnYxeDFXTGpEOGFETXhIblJDaEJlcjhaVW5KVGtFTWZwNXpfSDJkV0RCaTlvczlDUV9KSlU5QXZnUlJ2eC1VNkZySjk1YVk5TEw0SXdaQlTSAZABQVVfeXFMTUJ6T2dPTzdBSHFvVTVvVFlPTFlYNDk1T0lBZ3g1T0ozOGlOYmpBQ0s0aGQxdGdnSk1hOGVVVzVhZVctR0t2b3lLZzZ5MGtKMjJ1ZzlNeHpmVlFvelJhZ01nUnJyOWo1QVQtUW9MR0hJdE5tYlVkNVlxSzR0eUgyd0RPSlpkX203RXNJSzFBbmZV?oc=5",
+      "published_at": "2026-12-22T04:24:07+00:00",
+      "regions": [
+        "europa"
+      ]
+    }
+  ],
   "discovery": "Google News RSS · medios seleccionados; enlaces al agregador redirigen a la publicación original"
 }

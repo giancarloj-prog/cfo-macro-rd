@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-22T06:53:16+00:00",
+  "checked_at": "2026-12-22T17:37:19+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,22 +23,22 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 4
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 8
     },
     "economist_andy": {
       "ok": true,
@@ -68,7 +68,7 @@
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,145 @@
     }
   },
   "items": [
+    {
+      "title": "¿Renovó su marbete? 541,129 vehículos ya lo tienen y la DGII advierte que no habrá prórroga",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm42eGpERUlBWGNYZnB6SncyNVhOUFJycW96SmxGdElHRndiUjBlU3dPSlRHYmdXT09uNWpmUThsZXZxX0xnWjdrQkgtNXRRc2Y4NmROQW9IRzJ6Umh6cXI0a3hlaVJxb1NaM3F2Y3J3aFpvTlFIVWMtRUlPd3dIS2lEOV9uQkNJRlYxUTN5T2ZIS20tMy1CTkV0dTBLUWlYc1Z3eG9ULW0wUW5TZEU2Tnk3RnFzU28zYXlKNHdB0gHDAUFVX3lxTE1zUEFVUThld3hUU3Rrd2w5LVYtZWY5ZXZPSGV0NjVTUVVBLU9EMlJOb1dZN1Y4bk9VSWU1ckptbW44NmxRNVp5X1I3NXA2S0ZyNDM2NldiWEdqbjZDenVES253NXc4WENlck5hQUtRUElYSWRWZ3dkSkExR3NZNjVNOG5SZUwzb1NBUWR1eWRGRjNXX0dXN0VWY3NjS2JYempQNFNoTkVwNGJEZlQ0SC1nUWJ1OHdXU2pIQWliQ3JnVllkTQ?oc=5",
+      "published_at": "2026-12-22T16:36:00+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "El crédito bancario al sector privado crece 9.4 % y respalda expansión económica de 2026",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdDF4VXdIaWxYb254dllKblVfQW5PVVdPbjBOOVlDODdWeklWUEdlcnh4VUhLTnR3YVBsemw1LXhGZ3E4bEFPUXczbUtxSEg4YmxpaGxZeEVPUGhodngzTnFFOFA4b3RGaWs2dUF2d2JnUjlUOFFPMk1NWWRSeThFTGVlMWcyelJTakYxd3lHd3RzVHAxamFRMEdHSXA0Y0xOaFdzdXFYRk80MWE4STg3NG9CWUJ3T1puV1B0bmFrVi3SAcYBQVVfeXFMTXktcHMxVmVvakJBVnVHRjNCMzNJNHFzUVZRSTdxM0NTT2UtOUc3T3JRbEdCbE81NGhIbFlxVTZJN1ZBNkc1b3RZWEVKVkVDYjNJbVIwZmh2TEhIS0xYQWJzakN5WFptWUxla2s0azd6QkxWVUU4MjFXSzV3MVJUM2ROSWhTMS15Z2NDSmlreFFuQXljZDN5YjMtTVlzVFJjcmpEQWU2b2lJWncwU0dKaFVWZm1kVmVpbVMxS3NjekpHWFBBUGVn?oc=5",
+      "published_at": "2026-12-22T16:22:00+00:00",
+      "topics": [
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "title": "DGII reporta que 541,129 vehículos han renovado el marbete y advierte que no habrá prórroga",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUVZBNzV2SFFXR3pVMEhWREFBeWpnSTFHYkF1a3dXLVhMY1B4d0lBMjctUW9ISnRJT0xxaGVDNlNJeEVBR1BwR3ltR2hIYmo5MWFNb1BSZm00cVdnVUFqLXFtSnJaRHlqcEJuMThzdl9RaUhRRE00QlBqZ2d3Slg0Y1JOQTlVdGRKOVQ3RE15Q21ST252MlBnOUF3OThreHhRX2Z6OGZYbE5rVUp1MUlEN2ROb2dNWFQ4ajdEMw?oc=5",
+      "published_at": "2026-12-22T16:21:20+00:00",
+      "topics": [
+        "dgii",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii",
+        "economy"
+      ]
+    },
+    {
+      "title": "Gestión de riesgos y estabilidad financiera, prioridades ante el panorama económico de 2027",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdmtRSDlBRm15aXJuNVZ2Tlkwa0x2OC1yd2RTY0p2cTVacGFlYWF4MGxVamJHd3pCcWpXdWYxaGJ0S0NXOFVfUG5Cc3VDQ2xCcHhwRTFKTFdLdjdCZW5pMVBXaTgyUXFvcUtWUEFzT3JfQlN5dGRESzRxbGE1Z2xadlNRMURDRUZBNVBtNG8xaDVnMDFRWXZTYlpxUjd2SWhGMTY2WEJQcGM5N0JYV1V1dHNn?oc=5",
+      "published_at": "2026-12-22T16:05:52+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "title": "DGII reporta 541,129 vehículos con marbete renovado y descarta prórroga",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUZaX0NlX3ZnWXUzMkZoZ1RHOWN3Rkd0eWk4SC1qV0NQeG53Skk0SXVpX3h5bF9OaXpqTDdrMXY0NjBXdjhQeF9aM0lqZVhaVUlGcjFLTHFfaEpscWRoU1ZFcnRfQkZTQVJDZElKOWRtak4zeHBucXBhSXh3VUxEQ1FrX2IyZGtfeVBOT2xnLTlxMkhMVE9wYWZEX0tBVk1JQVZzb3U4V1psa3I0YTFlY2lmOFLSAbQBQVVfeXFMTUFGWl9DZV92Z1l1MzJGaGdURzljd0ZHdHlpOEgtaldDUHhud0pJNEl1aV94eWxfTml6akw3azF2NDYwV3Y4UHhfWjNJamVYWlVJRnIxS0xxX2hKbHFkaFNWRXJ0X0JGU0FSQ2RJSjlkbWpOM3hwbnFwYUl4d1VMRENRa19iMmRrX3lQTk9sZy05cTJITFRPcGFmRF9LQVZNSUFWc291OFdabGtyNGExZWNpZjhS?oc=5",
+      "published_at": "2026-12-22T16:00:34+00:00",
+      "topics": [
+        "dgii",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii",
+        "economy"
+      ]
+    },
+    {
+      "title": "República Dominicana enfrenta riesgos si sigue con endeudamiento público, según economista",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTItZVVKUl8wVV9yak14NU42LVdocEVtaWZvVV9PalQxLW5kVjY4c204QU5aZ0EtZHBwRlZDZFJkSm1la0NOOFV1XzNUU2YyR1FaaExEa2dOUEk3MjdrNFFzTUt4ODhSQjlUWE02VFk5OUhOM1FpdmFlNW8zS05XM0l3RllrS0xDLUJpakFzRmYwc0hqUS10SEJsUlpTUlhfRTl3dVlneDVzLUlQVlBzQ2RONWc1ai1W0gG-AUFVX3lxTFAzNExZSXRObWlYeGszSnRteFloZjh3bWZzRzJRUWJoeC1RclVmOU5YVWlXaTl3YXpMTV9OcklNWjFkVGJBdWxrOXBlbmM4RDNKd24tM2tvcTBSUXdoczZLN2J3VjFrVVdNY2RpT2dBLTRzRE1jSWtfRzA0eWYwNFBVZ0JTbnlVVF9xOWVETTZ0bkZ6Q0dEM0VzQ2FBcENlV3VIdmRSVEN4VHFLM05STUxSWDY0M3NudjlyVWN6aVE?oc=5",
+      "published_at": "2026-12-22T15:45:12+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "fiscal",
+        "opinion"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "La ABA destaca aporte de la banca al crecimiento económico de 2026",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSW5QaGNqeHE5SmxpNko3MWkwUm9JOWdkN0VvdkZjTFJQeHVWRTBrZlh6N3N0MFNQM2s4STNzMkNFM2dySUNEQTRNMGpEazRvNGN2N0l5ZTE4cWRhYjlXTmp2X0VVelFYZnpzaE1RV3ZvbG95NkRBM2dpU0lyeXM5ZVNXb21icHpFb0UtLTlVVUF1QQ?oc=5",
+      "published_at": "2026-12-22T14:03:19+00:00",
+      "topics": [
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "title": "Economía dominicana recupera dinamismo en 2026, pero persisten desafíos sociales",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUU5lMjJPQVhWYVhhN25LQkxhUXdsbUJVbFlCNnJ2UjdQMW5nTG8xTG1Udk9tdDBEN3FSZVJnbHVkb25TVU83MTFFNllqcjRXMF9hYkphejRiVlhlQkJEdlluZjRhQ1hhbkVIRWlyQlhBOFVZZ1pjN0pPQWpoMkVtbXZORXpsWWotTWg4VVlla3lvUVkza2F1bDRzckRxM1Rwc3o5c3VjRW94bVdFcWtzV3BSRTVseEJTSjRwOTY4Ni3SAcABQVVfeXFMUFFOZTIyT0FYVmFYYTduS0JMYVF3bG1CVWxZQjZydlI3UDFuZ0xvMUxtVHZPbXQwRDdxUmVSZ2x1ZG9uU1VPNzExRTZZanI0VzBfYWJKYXo0YlZYZUJCRHZZbmY0YUNYYW5FSEVpckJYQThVWWdaYzdKT0FqaDJFbW12TkV6bFlqLU1oOFVZZWt5b1FZM2thdWw0c3JEcTNUcHN6OXN1Y0VveG1XRXFrc1dwUkU1bHhCU0o0cDk2ODYt?oc=5",
+      "published_at": "2026-12-22T08:00:50+00:00",
+      "topics": [
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "fiscal"
+      ]
+    },
     {
       "title": "Una economía que resistió los choques y está atenta a los nuevos desafíos",
       "publisher": "Hoy Digital",
