@@ -326,7 +326,7 @@
     }
   },
   "note": "Base histórica V4 con BCRD y DGII. La automatización conserva estos puntos y agrega o actualiza nuevos períodos.",
-  "updated_utc": "2026-12-22T02:09:52+00:00",
+  "updated_utc": "2026-12-22T06:50:07+00:00",
   "fiscal": {
     "fiscal_income": {
       "2026-09-04": 892399.25,
