@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-21T19:53:06+00:00",
+  "checked_at": "2026-12-22T02:13:11+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,8 +12,8 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:listindiario.com+OR+site:diariolibre.com+OR+site:acento.com.do)++after:2026-12-20+before:2026-12-23&hl=es-419&gl=US&ceid=US:es-419",
       "count": 0
     },
     "centroamerica": {
@@ -24,12 +24,12 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 22
+      "count": 27
     },
     "europa": {
       "ok": true,
@@ -37,12 +37,84 @@
       "count": 32
     },
     "global": {
-      "ok": true,
-      "error": null,
-      "count": 24
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Abiopharmadive.com%29++after%3A2026-12-20+before%3A2026-12-23&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 25
     }
   },
   "items": [
+    {
+      "title": "GSK and Zhifei end Shingrix China pact, scrap RSV vaccine plans",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNam1fZkRucDFWTjdyLUZteWR6QkxuMHFqLVl6U1ZsUmNuNkVILUJXcTF6dzdrQkp5RmZFLXhZWTU0bG92SWZGMlVlaHhiT095MzJzZ3RfaHZNT1lZMHBFY05Ma2JLSnZTTUxJbHRjYTBXRjlJYUJITVFkX0thYm1HUjZqaDhMTWNSQWg5ekZ3NkxDbWZkRU9vMlNqLWZ5VFk?oc=5",
+      "published_at": "2026-12-21T22:38:28+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Farmacias Benavides buscar cerrar su etapa en la Bolsa: ofrece comprar acciones antes de pasar a Farmacias del Ahorro",
+      "publisher": "Expansión",
+      "publisher_url": "https://expansion.mx",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQlI2UzRDYVNLM0xwQ1RlVTgyMEp0QTlheVgwYi1jdFJLVGJNdGxUTWotUlppUl9zNVhFN2haS24wUEhIejM1VDJRQjJTVWtWSlBTTk9TLTRIN0twd1hiMkNuUVNpS25qQkJ0LWpPTW5nb0FOSzE3MTUyNG9jeS10ZXh2emFKX1lXLTBUdE1JT1FXNlXSAaABQVVfeXFMTnpxOWNIbzhMenM0V0FTcWljbDI5REhBd0NBZ1RuUVR3NGlyVFR1N18xYmZvSm1wXzluQ1lHNUxUUHg1LUg0WDNoLWJFc0VRN3V4TkYySlRaZEFiSndLSXRTd0xKOGNJbW5FdnByblRuaWJjNEJiTGo2bUhzZ1hrcnpTNVZTSXlVYTh2UHp6TWdadmtNRWFTSkcxSU9mWDJGdA?oc=5",
+      "published_at": "2026-12-21T22:37:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "UK man gets life sentence for drugging, raping wife and advertising her for sex with others",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDRCVDV2MDVMVFVYMGpzd2cwM0N6U0h1ajZPWDNYaWhJV0F2YmdOd0JNdTRiREFkMVBvel9nUXBvRXY0bnN5ZE9CQ1BmQWJZallGeTBZdndjcnNoYTNRc091M1lUdWJXM3UwV1lOM2xDTlRDQnNVV2pmYkoySFJrVnNQRDZ4RHItQ0dmNTVUdS1pRmpNZ01oNzN3RHBQYzQ?oc=5",
+      "published_at": "2026-12-21T22:29:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Opinion | SPLC Gets a Taste of Its Own Medicine",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBST20xYkcxSGx1NkxUOHNoNU53bXBFQ1B6eHphSThyem8yNFNhME1wRGd3enp3cEw1WjhSOXROdVFYcEpJVEl1VnY3Ti1nVzRDVHVnSDQ0WGItVEk1WnphSXlqcEQycnk3a1RMY3Y1QWNqVy1yU1FmZlJIbVl6MTQ?oc=5",
+      "published_at": "2026-12-21T22:00:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTU43bzhBRW5PbHNNMVNENU5ZSmVRVVgyNnM0ZWVObHFteXdBX0JYUWRQNWlCNHhxSW9hdUhTMjFNQUlDdVdqVTJLRkhENlphejZIWEhmQmdPUWJZczRVVi1sY0ZIcjBFNzFleThMWDFreUZrNVlNaDdtZlpGdlN4c0c0bG54VnVwM0pQME9LOHFWT1lnbl81NUI3MHZMSmFhVFpZ?oc=5",
+      "published_at": "2026-12-21T21:03:49+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+      "publisher": "BioPharma Dive",
+      "publisher_url": "https://www.biopharmadive.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbzNzWExsS1lHeW56ejcyUkFNYnByQ1lZNUdzUHpNSnN4MExJb0RCUXFPNjRrWl95Y0c2S0M4b2FQcTJaUUh6QldGb3NjRGtvSG1IYnN1Q0pzckJCN0RkejVreG9DalVJRk5hQTZCV3BXVEctdkRfR0FFVkpZQzUzbUZJYU1XUllGRlE?oc=5",
+      "published_at": "2026-12-21T20:19:11+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Camurus taps US manufacturing partner after 3rd production-tinged FDA rejection for acromegaly drug",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2tkSk54M29nOVZXZ2pKUEJfNllXaGJlRzdscXFmQjFPWHJOOFI1aWVRREo2YXktR1JIQ3B4eUpqNC1qN0lHTHFCMVVDOGN0N2tEYy0wZVBvUFdQQUFCdm1YVTZmbFo5ZVhUV2FxRzJ3WUxVa1M4QmMzUGloTGhsQjI4dVB1d0NfWEY4eEJJZTFlNXZYWVZwbzBTcjBWZlF2N29xMHhUOEgxbGtOaC1YRHVpV19POGVfd2pR?oc=5",
+      "published_at": "2026-12-21T20:00:05+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
     {
       "title": "Outside Source | Drug-carrying drones in India's addiction-hit Punjab",
       "publisher": "BBC",
@@ -74,12 +146,34 @@
       ]
     },
     {
-      "title": "British Man Sent to Prison for Life for Drugging and Raping Wife With Other Men",
+      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
       "publisher": "The New York Times",
       "publisher_url": "https://www.nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeC1ubXAzc19PeEI2VnVnT18zWm1sNlFRdlJfdTVoRkl2TDRpWlExd09RU2JqaWRXY2hXTmhLQnUtcllUTFU0aUVTVnd0eWFSc1h0MmM4TjQyaGRrTTlpZE5vWnBVWlRBcUpGT2czTFB5a3A0U2o1TG4tQ0JXQXc1amV5NUc1OXVIQjNVdENMWVktTjQ?oc=5",
       "published_at": "2026-12-21T18:45:22+00:00",
       "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Warning over reduced Christmas pharmacy cover",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rREpLYTQ4ZzhpdWs2MDVsbEtCdEJmWTMxdnhuSThHcGZkSEdieG9KRDl3b2dJUWd2aDZhc2hqRTJaenZWb3dLUzd4SENNbTdoU1JiWFpTYzBaTkk?oc=5",
+      "published_at": "2026-12-21T18:41:45+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "NIH launches first long Covid drug trial for young people",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFhNci12RzNYa1pKZHVIaU9SUl9RV2tUUFJPNWdWRHBzaU9jYTMyUTIzSElvYTF3U0tMS2VNdVFmbDdqQlllNWh2THpzTm92NUlCTzhVWlVSbjBVM1lwaG95dVFJUTZBYVB2VGJELVduQ3ltb1hlU1dwTjRNY2t2RlZRLUhCSVRzR0xVUFYxS2NEMklKSmc?oc=5",
+      "published_at": "2026-12-21T18:39:38+00:00",
+      "regions": [
+        "global",
         "usa"
       ]
     },
@@ -106,27 +200,6 @@
       ]
     },
     {
-      "title": "NIH launches first long Covid drug trial for young people",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFhNci12RzNYa1pKZHVIaU9SUl9RV2tUUFJPNWdWRHBzaU9jYTMyUTIzSElvYTF3U0tMS2VNdVFmbDdqQlllNWh2THpzTm92NUlCTzhVWlVSbjBVM1lwaG95dVFJUTZBYVB2VGJELVduQ3ltb1hlU1dwTjRNY2t2RlZRLUhCSVRzR0xVUFYxS2NEMklKSmc?oc=5",
-      "published_at": "2026-12-21T17:54:47+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Warning over reduced Christmas pharmacy cover",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rREpLYTQ4ZzhpdWs2MDVsbEtCdEJmWTMxdnhuSThHcGZkSEdieG9KRDl3b2dJUWd2aDZhc2hqRTJaenZWb3dLUzd4SENNbTdoU1JiWFpTYzBaTkk?oc=5",
-      "published_at": "2026-12-21T17:52:48+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
       "title": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
       "publisher": "BioPharma Dive",
       "publisher_url": "https://www.biopharmadive.com",
@@ -135,37 +208,6 @@
       "regions": [
         "global",
         "usa"
-      ]
-    },
-    {
-      "title": "UK man gets life sentence for drugging, raping wife and advertising her for sex with others",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDRCVDV2MDVMVFVYMGpzd2cwM0N6U0h1ajZPWDNYaWhJV0F2YmdOd0JNdTRiREFkMVBvel9nUXBvRXY0bnN5ZE9CQ1BmQWJZallGeTBZdndjcnNoYTNRc091M1lUdWJXM3UwV1lOM2xDTlRDQnNVV2pmYkoySFJrVnNQRDZ4RHItQ0dmNTVUdS1pRmpNZ01oNzN3RHBQYzQ?oc=5",
-      "published_at": "2026-12-21T17:11:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "BBC Radio 4 - The Hunger Game, The Rise and Rise of Weight Loss Drugs",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Zajg5SjV2NmtyMTQ0bGRNam1leWVZeFp1QVo5S2hWaWlKRmN4R1k3MGZveG4wUXc2OUpLTkQ0LUo4ajZOTHdkVWF0Y0l5a3ZiUHRz?oc=5",
-      "published_at": "2026-12-21T17:01:07+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "UK man gets life sentence for drugging, raping his wife",
-      "publisher": "DW.com",
-      "publisher_url": "https://www.dw.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlBtOTFQbklCR0hlT3Y2YkZvX3RqWjU4V01qMXdRQndSVGFxM0UzT0o2M0xtRW00ckJkcllmRFAxdnYxeDFXTGpEOGFETXhIblJDaEJlcjhaVW5KVGtFTWZwNXpfSDJkV0RCaTlvczlDUV9KSlU5QXZnUlJ2eC1VNkZySjk1YVk5TEw0SXdaQlTSAZABQVVfeXFMTUJ6T2dPTzdBSHFvVTVvVFlPTFlYNDk1T0lBZ3g1T0ozOGlOYmpBQ0s0aGQxdGdnSk1hOGVVVzVhZVctR0t2b3lLZzZ5MGtKMjJ1ZzlNeHpmVlFvelJhZ01nUnJyOWo1QVQtUW9MR0hJdE5tYlVkNVlxSzR0eUgyd0RPSlpkX203RXNJSzFBbmZV?oc=5",
-      "published_at": "2026-12-21T16:58:55+00:00",
-      "regions": [
-        "europa"
       ]
     },
     {
@@ -211,7 +253,7 @@
       ]
     },
     {
-      "title": "UK man handed life sentence for drugging, raping and advertising wife for abuse over 13 years",
+      "title": "UK man handed life sentence in drug-rape case",
       "publisher": "Euronews.com",
       "publisher_url": "https://www.euronews.com",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR2JhZ0d1bWR4VXJIMWhBbk5rN2xKaGFkMGVpblUtQ0d5bi12cnJ0UXdzSHlRaGFrMDhTRzd6MzFOQml5MTBHNlc1alJaWVY3TEFmQzhjZVptSV9BUGUzRDJOVk5tbGVGZEVmZFFlMUJuLVNRZGxKX0pYVTJNeDhyaXMwMG1CSjI3bTNHejU1aUh1MVE2aHp1OW5lbldxSXBzNzA1TW11TTBGMmZWTEVuSWdzS0NFZlBWbTU1b0NGZmMyZFBO?oc=5",
@@ -261,7 +303,8 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeXZEYTFMRE9UaWhaZ0dvRDcyb1FiVjNNa0x4MmNqSDNfSHVEQTJQaDBlNWZISlphMkNTaHA0TmJFOXZkTXR0RFk1UHZNRUhOUDUtbkhjOXpvamlCeGxrVjJhSlZtc2RKZG5QOW4wNWp6M0FBeEphUzItZ0hMUFhVb1F5UEszSElQRDI0YmktUFQ0NEs1bkFhMGxmbkZneE9JSFhvZ21kbFM2YnU2RXFzMzRjeExtSVRMZ1RWc1hNUy1iRktKdEtiMmtkQ0hsNW1IUDZoYS05ZVdQdGc?oc=5",
       "published_at": "2026-12-21T15:53:09+00:00",
       "regions": [
-        "global"
+        "global",
+        "usa"
       ]
     },
     {
@@ -287,6 +330,16 @@
       ]
     },
     {
+      "title": "UK man gets life sentence for drugging, raping his wife",
+      "publisher": "DW.com",
+      "publisher_url": "https://www.dw.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlBtOTFQbklCR0hlT3Y2YkZvX3RqWjU4V01qMXdRQndSVGFxM0UzT0o2M0xtRW00ckJkcllmRFAxdnYxeDFXTGpEOGFETXhIblJDaEJlcjhaVW5KVGtFTWZwNXpfSDJkV0RCaTlvczlDUV9KSlU5QXZnUlJ2eC1VNkZySjk1YVk5TEw0SXdaQlTSAZABQVVfeXFMTUJ6T2dPTzdBSHFvVTVvVFlPTFlYNDk1T0lBZ3g1T0ozOGlOYmpBQ0s0aGQxdGdnSk1hOGVVVzVhZVctR0t2b3lLZzZ5MGtKMjJ1ZzlNeHpmVlFvelJhZ01nUnJyOWo1QVQtUW9MR0hJdE5tYlVkNVlxSzR0eUgyd0RPSlpkX203RXNJSzFBbmZV?oc=5",
+      "published_at": "2026-12-21T15:15:55+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
       "title": "UK man receiving life sentence for drugging, raping his wife",
       "publisher": "DW.com",
       "publisher_url": "https://www.dw.com",
@@ -299,8 +352,19 @@
     {
       "title": "Man charged with drug and organised crime offences",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uTXVLZWY4Zm9ZUTZ3Y0FvWlA0YTFsak5PMlZtTldvY2NKZ3VDNDZQTzdoZWdlSTNrZ0Itbm9UeF9uZlRMNFNkY01KUlhjMXpOWkNOVjhKd05EenR2bEE?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mNWNfeEdzSW9Dc0ZfRXIyRDk1cndkNnpHdkxudXF5QWtWS3NKYmZZM1VSRTExUHQ2YUpFZlRWWHdOaUZDaTFnV2xiMzYtSVlGSGR1cVV2aVBHejA?oc=5",
+      "published_at": "2026-12-21T15:12:49+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Kamran Khan charged with drug and organised crime offences",
+      "publisher": "BBC",
+      "publisher_url": "http://news.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzZFk3cWJFQk5DMUJOMC1adDNXNkthS1JnUm9qVFlDelNzWnk0Y1p6bENwazYtdkFKcjhJQzc1Wmx0LVdqY2R5SkNFdDAyazk5ZXZIdkFubHFFb1NfNUE?oc=5",
       "published_at": "2026-12-21T15:12:49+00:00",
       "regions": [
         "europa"
@@ -385,6 +449,7 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUtXNWVscDdac0phZF9WTXVvWE9qaUpKTUdSaks1UGs5MUJIZWYzTjB2cGh4X0JXcjZ2bktPNWFlRVBXclpYWnFWNnZLaXJZX1oxdDhLc3hvV2pVUFg1d2V5bnZoT3kwWDZ3T2E0X19lN0k5dHM5NEYwR0VtOTVSaHJuWTJRWUwtT29Hb0pHLXNBNFhrT1pPWTNFZERJb2NGbjhGYUNaMkU4YWsxUWJoa3prWlFlM2RHMDlhRQ?oc=5",
       "published_at": "2026-12-21T14:03:03+00:00",
       "regions": [
+        "global",
         "usa"
       ]
     },
@@ -434,7 +499,7 @@
     },
     {
       "title": "Camurus' acromegaly drug turned down by FDA again",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUd3Mk5sa0xZQlhxSlJiSVpEU2Z3U3pJSGltYWZvTGx0WnlkNWVYS0tad3Q4MXJLd2VRYzNSM1RfQU12eVNxN2tCMnpZblVlUmRFT1NRU3FKRkU1NS1GeU9uMVNDWHQwUjl4MmlpSXlBMTlqRTJZWDVPWWVJYUpwVQ?oc=5",
       "published_at": "2026-12-21T12:25:16+00:00",
@@ -455,7 +520,7 @@
     },
     {
       "title": "Enveda's Claude AI-generated IND clears FDA",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCNlJjb1gzS1MxeGJtemVTSEpObGROQUM5M25UQ01OSGd2VG1TeGJ0cVNuNHNNUzl1ZEtmd19FQXZ6S3V0cEZUNXYwaW9GcVpDdEJFa1M3ZWtXbUYyS1RHdDlCMHR5ZWx2M1pHOUxrZHlBNHB1WWM2dGYyTC0?oc=5",
       "published_at": "2026-12-21T11:03:22+00:00",
@@ -477,7 +542,7 @@
     },
     {
       "title": "How AI is opening new possibilities for pharmaceutical innovation",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWldjNktVdG1iWkcxdVItVnF2bkx5SGtDeHNQVXpfcHJjX1F4VzJqZ19VbHBaVDRweDROeHZqTlNrbDJmTjZKTVdSdTR3Z19oSTdVbXA2eTdFSlllakUzb1hleHF1aEQ0b1BYNWRoMHgyU2MyV01GZF9MekFTLU1Wc043aThaZm9EdTVxdmoxSExiekYyb1E?oc=5",
       "published_at": "2026-12-21T10:30:17+00:00",
@@ -509,7 +574,7 @@
     },
     {
       "title": "FDA plots 'major overhaul' of clinical trial regulations",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeWtYb050d3NieVpNaVRPMTlMbVdBTFc4eDNIc3QtOER2RXJwTDdzT24zOXFQTUcta2ZGNUpWSWxEUVhSdTRnQmVhNzlqd1hFTmpUY2x3ZUREMm5yNVItNl9PY1ZBX2VrNlhUMnpzRzAzdldkdlZLR3ZoY0xOYjl0cW1ZbU5FWGpI?oc=5",
       "published_at": "2026-12-21T10:13:42+00:00",
@@ -519,10 +584,20 @@
     },
     {
       "title": "From approval to patient: Closing the gap in multilingual pharmaceutical labelling",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUmtnaGI1RzZsVHNWUTEyS0E0ZFJSTDRFSXZUS0NpQlhBTGszTnphTHgxTzVqVUhoLVpZdVBNUDJ2X1E1QUJvVC0zcmlmSHhzc3VRQWVadDRoc1FJd0dWaTlwRndtYmVTTG4yQndvdTZhUVlydDFTdXJsMnV4QTBlVGIwSnhRZ0ViNHZKODNDM0xQa1lFbW4tM1N5bV9JeEFUT29VMG9ZVkYzZkE?oc=5",
       "published_at": "2026-12-21T10:10:11+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Oncology News",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93UjZEX0FGNmRERUM1czVDQTJCWUVCalpDcWR2aXBsWExCZERRcnp3LW9sbUplU01VMk5kc05WS3luQlNTV1BPVlFCVGlnQmFQU2k4SVRJcmtyRHc?oc=5",
+      "published_at": "2026-12-21T08:16:32+00:00",
       "regions": [
         "europa"
       ]
@@ -558,26 +633,6 @@
       "regions": [
         "europa",
         "global"
-      ]
-    },
-    {
-      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTU43bzhBRW5PbHNNMVNENU5ZSmVRVVgyNnM0ZWVObHFteXdBX0JYUWRQNWlCNHhxSW9hdUhTMjFNQUlDdVdqVTJLRkhENlphejZIWEhmQmdPUWJZczRVVi1sY0ZIcjBFNzFleThMWDFreUZrNVlNaDdtZlpGdlN4c0c0bG54VnVwM0pQME9LOHFWT1lnbl81NUI3MHZMSmFhVFpZ?oc=5",
-      "published_at": "2026-12-21T05:01:09+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "S.Korea talks COVID-19 drug, U.S. buys most stocks",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92YnVoVGJfMjFHc0QweWFVSnVEdTVpUk9KeC1HTXdYMVZEVnVoS3JNR05KLWZ2RGVFOWdDWXktVFNzNWdnX3owLWJ1b0piV2dDYmoxSnRhbVppUEZI?oc=5",
-      "published_at": "2026-12-21T05:00:48+00:00",
-      "regions": [
-        "europa"
       ]
     }
   ],

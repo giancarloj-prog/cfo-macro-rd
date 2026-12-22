@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-21T19:53:05+00:00",
+  "checked_at": "2026-12-22T02:13:10+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -28,7 +28,7 @@
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "dgii": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 6
     },
     "economist_andy": {
       "ok": true,
@@ -58,7 +58,7 @@
     "economist_jaime": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_juan_ariel": {
       "ok": true,
@@ -82,6 +82,67 @@
     }
   },
   "items": [
+    {
+      "title": "Antonio Ciriaco proyecta economía cerrará 2026 con crecimiento cercano al 4.7 %",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS1RmTERnTXlxRXphbjVyTlRJb1REWGduRk9GdmFxM0g4S0hWeEI5V2ZDdW1jcWRqcTJseWllS1BVS1JRc29oYTNJc2pfNjhHYVhFUkhOajNrU0JRVGYxeXhsQmlDbzhXVE5RNy1QSTRPclRWWTZRYm0zOHdtMU9qd2QtSzVaMVVvSDI4TzhEbHdvUEdEdmpsamZpUVJzdDd2VVVldkItcTlzMkE?oc=5",
+      "published_at": "2026-12-21T22:28:22+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Hacienda entrega RD$ 70 millones a contratistas del Codia por deudas de hasta 30 años",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR0h5ODc4NW1ZZFg4cFdHaElVNm93MWR1ZUEtSTk3MkJxX01ha0dSQVVnY29YbDY0VFQ1R2JUNjlqU0Z6cDFHdG5ydjB2N2R1Z0pJeWliSkVKUjc1dExNOThUa2tpRTh0clpSb09wMVFobTR0M1R3U0h2RExCaHN5ZTBFd0tfUWE4WXNUdzZjVDJvTVRneWE1bUx5djhobVlzMkhOeU5MTGtoLTFId1Z3YjRIRGtqTEJpVF9aeThZNVJFQkw1V1pj0gHHAUFVX3lxTE1HSHk4Nzg1bVlkWDhwV0doSVU2b3cxZHVlQS1JOTcyQnFfTWFrR1JBVWdjb1hsNjRUVDVHYlQ2OWpTRnpwMUd0bnJ2MHY3ZHVnSkl5aWJKRUpSNzV0TE05OFRra2lFOHRyWlJvT3AxUWhtNHQzVHdTSHZETEJoc3llMEV3S19RYThZc1R3NmNUMm9NVGd5YTVtTHl2OGhtWXMySE55TkxMa2gtMUh3VndiNEhEa2pMQmlUX1p5OFk1UkVCTDVXWmM?oc=5",
+      "published_at": "2026-12-21T22:00:45+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Asocivu celebra 25 aniversario y destaca su aporte a formalización empresarial y economía nacional",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS1FyaVlFejNWenlkSTEtbDZRdXluVWo3WWJlZ1ZzakJxOUk5S2NMVkg2MkM2NGY4R3kwZ2J5Y05hV0pQQlRZb3pWOS1pNl9rZHVGdjdZUUp4RHh5Z0dfeTIybkRQODJVd1pTSEhwRHNsTURRTHI5TEhRYS1oZ2VWR0I1akVxTl80X3lKcWM3RkJ6c2dqWW1mOGw2d2R3S3pxQkMxSnZLNDlzQkZQNUZSbGw1MGZwdTBYaGwzeHp2RzNHYkIzc0RV?oc=5",
+      "published_at": "2026-12-21T21:59:48+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Economista Antonio Ciriaco analiza cómo cerrará la economía dominicana en 2026; Aneudy Ramírez afirma que Danilo y Leonel hicieron los mayores aportes al país",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNeGxXQ3VRUmhJY1pHSy1uc0NqU29sOFpYTF9xS2ZnRUhxdlczUjk3TmtPOGVwS041MEY3TGd6UGd5djl0Qjh4MHpwMlJnOEhfRzFPUXhsdU9od2VlV0tRSzJSNU96ano4ZnVDZWk0Z2E1VU5pUDlKdTZzSzRzejJjcU9jOGJXLXE2RG1FdWE0ckVvSU1sM2xsbHE0MzUxdFI2OFBoUjBCMTktb1hqbzY3ajBDdUU3VU5jSnlfVm5YY2JxdHpVcjNlOFlhSms5S0xHQ25fcXhjaG5xQ0lvOEV0Q0tGdUF0S0MtOFBRWEdCVC00el91dDZBQWwyU2U3MEJfV0RKMXNsSlAzZUF1VjhtaElRWDJidUczd2xOQ3hqS0FJRUliOTEwdUNlTXU5SHFra29MTHNlUlhjbE4xb040?oc=5",
+      "published_at": "2026-12-21T20:53:18+00:00",
+      "topics": [
+        "economy",
+        "opinion"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
     {
       "title": "Paliza respalda investigación con inteligencia artificial para desarrollar terapias contra el alzhéimer",
       "publisher": "Hoy Digital",
@@ -197,21 +258,6 @@
       ]
     },
     {
-      "title": "La deuda pública se encamina a duplicarse en ocho años",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzhoTGx4VnYydTByb3pYMGgyQ01pOUdUdmNjREc5NnNnendpVlhMdjJlY1daajN2WHBfTVhBQUJic2lvT2ozVFpUTWxjUFFNNG5RYmpZSGJUaFVkaUZuMkZranlMYWFsVlptNlN0a1hDbHJma21uZDZiNG5OMm1QMlpyX29uNGE1emFQUXJ0TERDUTE5VzFCeV85VEV5TU5QMzc2bVJsa0JTNUczM1ZmLXpDSGpQVFNyb05Ndm1fWkprQdIBxwFBVV95cUxPN2V5aURIVjh2T0RmeDc5dzBlY09kS0daeFRwRVduMms0NkJHWVFPaV9QVHdzMnp0M0cxMWd0UkEwaWJmTWNHOTlPMmcybmhjYkFvUzM1WHNMeS11Z3paY0k2bHp1ZnJOdS1adllfZ1dWN3hoeUw5dmt3S0ZqQXQ3TUVuMEl6RzhRUWQ3bTJEejRGajhlZGV2ZVNnM0NLOWRuLVh0V291eDV5S2VyelUxT25LaDJFSW9RclNac3NwbVVOUFJCVHRJ?oc=5",
-      "published_at": "2026-12-21T04:02:00+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
       "title": "Recaudaciones de la DGII en noviembre alcanzan un 96 % de nivel de cumplimiento",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
@@ -226,6 +272,21 @@
       "searches": [
         "dgii",
         "economy"
+      ]
+    },
+    {
+      "title": "La deuda pública se encamina a duplicarse en ocho años",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzhoTGx4VnYydTByb3pYMGgyQ01pOUdUdmNjREc5NnNnendpVlhMdjJlY1daajN2WHBfTVhBQUJic2lvT2ozVFpUTWxjUFFNNG5RYmpZSGJUaFVkaUZuMkZranlMYWFsVlptNlN0a1hDbHJma21uZDZiNG5OMm1QMlpyX29uNGE1emFQUXJ0TERDUTE5VzFCeV85VEV5TU5QMzc2bVJsa0JTNUczM1ZmLXpDSGpQVFNyb05Ndm1fWkprQdIBxwFBVV95cUxPN2V5aURIVjh2T0RmeDc5dzBlY09kS0daeFRwRVduMms0NkJHWVFPaV9QVHdzMnp0M0cxMWd0UkEwaWJmTWNHOTlPMmcybmhjYkFvUzM1WHNMeS11Z3paY0k2bHp1ZnJOdS1adllfZ1dWN3hoeUw5dmt3S0ZqQXQ3TUVuMEl6RzhRUWQ3bTJEejRGajhlZGV2ZVNnM0NLOWRuLVh0V291eDV5S2VyelUxT25LaDJFSW9RclNac3NwbVVOUFJCVHRJ?oc=5",
+      "published_at": "2026-12-21T04:02:00+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
       ]
     },
     {
