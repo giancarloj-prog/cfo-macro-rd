@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-23T06:16:45+00:00",
+  "checked_at": "2026-12-23T17:22:58+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "fiscal": {
       "ok": true,
@@ -33,22 +33,22 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 4
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "securities": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economist_andy": {
       "ok": true,
@@ -63,7 +63,7 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "economist_raul": {
       "ok": true,
@@ -83,6 +83,116 @@
   },
   "items": [
     {
+      "title": "La DGII amplía los beneficios fiscales por gastos educativos",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUJEX3Q0SGFyS1FZNU8xUUtGLTU1elktVzBRb1VKRzZXeEFoMExJUVY5cG9reGRNaTExalNZV0UyeWpWR0o1UkNNenp0em5uME9uTHZnTFMtM2lkemU1MGJjb1lPdDFEWHhoZnpOYTVzeVFBcWRVdmFLSW80TUVTSFpuckdwWV9SMjdZRlBTM1pDT0ppakxlRllHVjNmZ0M3S0w1M2dXWGl2Vjl1WkNQaXI1UWJXWU5YUzdSa04zRdIBxAFBVV95cUxQQXhZVWQzWkdIbnQwdFBhLTJOS0RRWDNpQUhOUlNpMFB6Y0x4U1kzWWVYaVQ1ZmkyLXRLVGV3SWVrS3lweVRON3NLb1dqVmU3TTRJUDVxZ0R4cmxnVlNGZVhSTW9veVBwdlRDWDdTTjhPZkFwejE3TjJMY2FBekU4NkFYUlNiNkZTVjNlUnVjRHhudFc0czQ1MFg2YjFlY2FOMmxxbzJpRlNFa2w0OXgyVnhxLVROdk5zQmttT0xVSHJqckI1?oc=5",
+      "published_at": "2026-12-23T16:36:00+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Medio Ambiente, la Superintendencia de Bancos y GGGI impulsan plataforma para fortalecer las finanzas sostenibles",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTHY2dHZuaXBjeGM3QzFLZEJYc1RmOTc1MklqSUtYb2hJUF9oS2ZwQllFbTJoeXNWd1ZrWmxwdU84QmRfSTlTSWdZQ1VManJWR1gxdE4wTXhXR3d5RzJ5WndZeWhxMVpfbU85VjVjR18xaVQ4SkhOUGhRVGg5OTc3a3p0eS1CTjBHcFJhcmY4NUQyMjQtUXlldVZXRzZqOG5ITkR3Ry1zYWdjZmxHZWFHaGtJM2lZZDNDYWNTX2pPWThkbG5HOU83cDhaQXF4MlBoR3RfVEJYWWNzZw?oc=5",
+      "published_at": "2026-12-23T16:27:45+00:00",
+      "topics": [
+        "finance",
+        "securities"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance",
+        "securities"
+      ]
+    },
+    {
+      "title": "DGII advierte que comprobantes fiscales autorizados en 2025 vencerán el 31 de diciembre de 2026",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYkZNcjVJQkx0MGs4eWRiWjl0MUFfR3dsOE9oQ3ROZHNxX181MnkxM2NXV0JGYlZHbGJmX3FGQ0FwdWZaalJMSnZCNmxaQk1NUVQ4QU5yMV9Vek5UMHZGRXhiMzNrUmttRE9VbmtLa0hmSHJWc3RhSWdfRHRkajdza0ZFeUY5WXQtTTAtNkk4UE12WHdvenB6V1g4eGVFSXBRWmZqTVdaNXFrMXF0YVFFNV9tanF5MEx2?oc=5",
+      "published_at": "2026-12-23T16:25:29+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "DGII amplía deducción por gastos educativos y duplica límite para personas con discapacidad",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0RiYXFEZGsxUmdlY1pTOGJmTnUzS0ZwUjB4WkRJa2FRRXY3SGlQUm9nRHRXUDdlblFRTm1uaHdNQzk2Y21WVTFkejJVN2hMaTJSZTB6VVBGNFV6Y0ozVG1mVDJLbm1LT1RER0Rrekd5TzFSekd1OFBVeGd2dWw5MjlySGZWMW9FZ2dhUFRLSXlDZ1o2bUxDMGxkUE9lSnlUbVVVN1pZOXhhQ0pIQmhUeHloMA?oc=5",
+      "published_at": "2026-12-23T14:45:57+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "DGII dejará sin vigencia comprobantes fiscales no utilizados a partir del primero de enero 2027",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMy1UZmFNemc0aGo5Q2FPMzBwbHh6Q1pqejluZnFqaW5tTmRYWUxMdmxfUVhoVXFDU3RFNHhDUmxuZ2NMdGNiT0ZkaXRfaUlxWE1ieS1PWEhhWHlROEtnQWlJRTRuaTY4Zm9NNjBxNThwUzlVS2VGYXRBbHV6OGpLYWFEc3dad0xyMXVJZUVmRWpTekJSU2tuTlJXQ0NjX241bUNxOHROWUdNU3pjTHBENVJNMnBSSm5WUXBZQVFIODBiR1E?oc=5",
+      "published_at": "2026-12-23T14:31:35+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Ocupación en el sector agropecuario disminuyó 5.8% en 2025",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUlNbkNsdFNrOHVoZ3JuejRBa01MTjA2bmhCMTF4dnRJQUVXV3ZZLTFTMktxcGk4aWh5SWl5MjhNNmROM0wwcWtTUWozZFRwd2xtNXNTc0pNUTMzOW5oaExfREFGLTYxMU84aW84clpRaWlGTGllTklVZUlPdjFhYzk4cEdxdnd0ZHY4SkVSb0NtdUU?oc=5",
+      "published_at": "2026-12-23T13:03:52+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "juan_ariel"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_juan_ariel"
+      ]
+    },
+    {
+      "title": "¿A cómo está el dólar este miércoles? Estas son las tasas del Banco Central",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2dvZFJyQ1U2MnBKUGh2N3ZPMkpXMGg1eXQ0ZVBJa19Wdnl1RENtYkI0ZkhqYnlfR0NiU2MwZi1NZzdNU1hRZ2E4Y1dLbUFqSW9jcFkyUUNGc3l6djRKbm9hQklaT1RoRHRMMVFselQzb2pNb3VLMVBwMGZZV2QxclN3ajVvSEnSAYwBQVVfeXFMTmJual9QeDNUZXJubjAtSXZrUmtiT2g4QlFKRDMxRTJxazdsd2thazFkeVlqeThBekRVd2M1Y0dBRnQxWm1CN0dVMS1rRGdUX25xY0NSVmJjTmp4REttWHBfYkhrOVUyLU9pMlhqenZvR0xjcHdoQ0pPczVUUG56Tms4UHVLancyZGVLMmo?oc=5",
+      "published_at": "2026-12-23T11:03:29+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
       "title": "Las remesadoras pierden terreno como canal de pago de las divisas",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
@@ -97,6 +207,23 @@
       "searches": [
         "bcrd",
         "economy"
+      ]
+    },
+    {
+      "title": "Destaca recuperación económica y confía República Dominicana para enfrentar 2027",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHAxaHY4QUNuUUN3cDltdnNUdW5FbnluTlJkMElWeXJyWVMzYkhCZmdYdkxhcWRhbG13LVZGUTQtTG9MYXRxcmZidWttUjA4cXFjaUxiMGNrRHA4emtjMmtPazlpZU5lbXFfMVhTanZDWTRaY3RGY2RJZnRQamppMU1PaGZZNXZoZlNiSXhTVktwaHRVODRTMHFYaFVBR29rZGhFbDJmcTc1MWh0bzdfc1ROVTTSAboBQVVfeXFMTU45dXdDSmIweG9iQjV4MkRWWkJ3NFdvckYwQUdpT3Q5cHliMkNZX29XRXhONXpwcU1MajdfZTR3ZjRoakxnWXpneDdZZDdnYUVrSFBjSDlMRWFXWWc4aHhwNVlwMXdrNDZFcW1LZjQwOW9ZeE02bU1HTEVZUm9vcVhjUzNBZnZoenQwSnNwZjlUSUxhUEZ0Z1NiUGc3S3gtNF9BNjR3SHlrME1DUFRtTGd6eXhWQVRUZTR3?oc=5",
+      "published_at": "2026-12-23T04:00:00+00:00",
+      "topics": [
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "finance"
       ]
     },
     {
