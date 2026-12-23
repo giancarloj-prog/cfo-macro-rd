@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-23T17:22:59+00:00",
+  "checked_at": "2026-12-23T23:01:43+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,8 +12,8 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Alistindiario.com+OR+site%3Adiariolibre.com+OR+site%3Aacento.com.do%29++after%3A2026-12-22+before%3A2026-12-25&hl=es-419&gl=DO&ceid=DO%3Aes-419",
       "count": 1
     },
     "centroamerica": {
@@ -22,27 +22,37 @@
       "count": 1
     },
     "mexico": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aeluniversal.com.mx+OR+site%3Aeleconomista.com.mx+OR+site%3Aelfinanciero.com.mx%29++after%3A2026-12-22+before%3A2026-12-25&hl=es-419&gl=MX&ceid=MX%3Aes-419",
+      "count": 0
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 12
+      "count": 14
     },
     "europa": {
-      "ok": true,
-      "error": null,
-      "count": 18
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Areuters.com+OR+site%3Abbc.com+OR+site%3Abbc.co.uk%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Aft.com+OR+site%3Atheguardian.com+OR+site%3Aeuronews.com%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Adw.com+OR+site%3Aelpais.com+OR+site%3Aelmundo.es%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 5
     },
     "global": {
-      "ok": true,
-      "error": null,
-      "count": 9
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Atheguardian.com+OR+site%3Astatnews.com+OR+site%3Afiercepharma.com%29++after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Abiopharmadive.com%29++after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 8
     }
   },
   "items": [
+    {
+      "title": "New vaccine tested in mice may prevent stomach cancer",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb1Jyallsc09tTDk0RDRzSXNyRWxaTjZqRk5LYzFrdzBLOFhZbUpMaS1lY3AwWW51Q1ExaHlsVXVCSS03SHY4QnBrLUZJX08yY1MxSWgwOHdXc2l2VENrMVdFb05qSXpBaHlaQmFEVHA3VXhzazU2VGFPR085NTQwazFRZDBFM0Y1Y3pIYQ?oc=5",
+      "published_at": "2026-12-23T19:04:17+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
     {
       "title": "US military kills two people in strike on alleged drug boat in Caribbean",
       "publisher": "The Guardian",
@@ -69,7 +79,7 @@
       "publisher": "BioPharma Dive",
       "publisher_url": "https://www.biopharmadive.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUhXZWN4dWgzdXlJLTRRZGhWTFl3aHRSek1RTjFKLTFrdFJjMWcwdTVsQlZEQVQtY2tMeklHUTZJclJHeUhqVTRDa3RjUWtHNUg1cEZSV2JxMjduX19Lb180aFNReG96YW9fbmozLTBPNExXa1p4aWpaQVJtd0FXX28zalVqdlhiRmQxcXBJNDA0VjFYMUJ1Uk45WnN3RHY2QS0weXZORnFfcFUzSmZhUXlCYnI?oc=5",
-      "published_at": "2026-12-23T16:30:00+00:00",
+      "published_at": "2026-12-23T16:34:54+00:00",
       "regions": [
         "global",
         "usa"
@@ -80,7 +90,7 @@
       "publisher": "AP News",
       "publisher_url": "https://apnews.com",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVElydGQ0VkZZUmtIU18xSmU3YkRMNTROVzM1WVBtMHh1ZldadlRpcFZfZHVHYXFMOEZLZHVuZFdseVlLX0NmREg5VnRjMmRxZjZLYmxyRUhYXzhNSDNLNEROV0d3bmJZQ3FPTHVEYlNaTmFoM3hZaVBfTEhOR3F0NGJmVTg3QTFtOXpoREVGa2o0eV92M25EVVd3RGw3a0JqWUE?oc=5",
-      "published_at": "2026-12-23T16:20:00+00:00",
+      "published_at": "2026-12-23T16:25:16+00:00",
       "regions": [
         "global",
         "usa"
@@ -125,7 +135,9 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMUVSNUY2MmZDTTZrbG9yanM1TEx0Vm1lN0h4cXlkREZBWGx0aXdmR1l1RzhIZmlGZ3BvOG5EcWZ3Z01LUXVYRlJUYmJMVFE2dm9iOWRxLUdKTi1jYzZzRzltelBYMUhFX3JmTEJkWVVjcGNLTEwteHgtd1YyVmtoWmJaXzkwMHdzNlBvUmU1a3pMcTRXV2lFZ0hTWUhJNUpHR3pyTTBMYWR3Uzl0RGIwYWxMblNqNGs4eUE?oc=5",
       "published_at": "2026-12-23T15:36:17+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global",
+        "usa"
       ]
     },
     {
@@ -143,7 +155,7 @@
       "publisher": "STAT",
       "publisher_url": "https://www.statnews.com",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUkwZDl2V0N6UjFEQUZ3dFJMUHhtcVhjQmdOVS1yeGVxYnJ6R1VycFktVGJPQTBEUTdqMWNZZEFPMV9PMmlVOEpzT29WTFEzMjhZWTU4eG8xdUdhLU5JWV9OUnhTTGVrUFEyWkhVT2dOYV9uMmFjVHdYNGVsaHMwNmJtbzNHVDlNREpzX19qT2I3dERtMXJCUWpmazllSUlYWmZz?oc=5",
-      "published_at": "2026-12-23T14:29:16+00:00",
+      "published_at": "2026-12-23T14:29:17+00:00",
       "regions": [
         "usa"
       ]
@@ -160,7 +172,7 @@
     },
     {
       "title": "Sterile packaging is far more than a commodity, with SGD Pharma’s Fabio Invernizzi",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ1Y1WmZfTFRiMnRNTFRkSEJ2OUpCM0VTb1ZrNF9TQVJ2QktJUG96bVFZTVV2WjlURHZhQm9zUVQ1LTNwSy1xbXVDald6eE5XVElYeW9IQ253cXFtcmVKWUZMcEdsLUtzS192T2E0NnlqQVA2bFBTVXJkN092ZmNrLWcwdmRUdFpIMjJKWDRUZFFIN3pFdFZTZA?oc=5",
       "published_at": "2026-12-23T14:01:00+00:00",
@@ -206,7 +218,8 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsWlk2cUlqQzlJTWNYZWtMaEZjbkxqbXg2dzlWMnZXTTEyQTU3LW03Z000RWttM3Buek1yMklRTzdLVGhWZWpYUS12ek1YY1hKRXJ2ZDVjdnVZakk?oc=5",
       "published_at": "2026-12-23T13:16:14+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     },
     {
@@ -283,7 +296,7 @@
     },
     {
       "title": "From Translational Innovation to Real-World Care: Precision Oncology in 2026",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR19RazJtUmd4WG9JQjBQNkhqOEhWaXFXSkVabk82OVVfeUlTMzhkV3RkNWEzODgxV3otdHRXd1pwdjl5bVR0a0h5dmZJNjUzNVVVNlBPckNWd3I1cGVTUzRRd25jYWhqSWxISmQyMWhWVzFZWlFXZUxjZDVhbnN4cmtnUlA0QUVCX2RyT2JIMkExV3lmMEdFTkZZbjcxUW8?oc=5",
       "published_at": "2026-12-23T10:48:22+00:00",
@@ -293,7 +306,7 @@
     },
     {
       "title": "Clock starts ticking on Moderna/MSD's skin cancer vaccine",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTU92MzcxMzNvQWpGejNVNTRNb0JiNTluTU1majU4Tnk2bmlTUlAwWWdDZFFCX25vd0FfdllqSENyUDZVbGVLR0l4UFhMbWgtby1sTlBQNW03VVNDNXVzTWtnLU1FZjhGaVdjYlNQdUhYZWJwYklQTnIxeGc2SVJDTmlzMnVrS2NXbkE?oc=5",
       "published_at": "2026-12-23T10:19:01+00:00",
@@ -303,7 +316,7 @@
     },
     {
       "title": "What makes an emerging pharmaceutical technology ready for wider adoption?",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGpTcE9qVDRCS2h5ZFA0NmU5YktLTTJpNmNWSEJXZXEtenJ3NVp0M1NUajFkVXJ0dzZNUkR0LW4tUUpjc0VWOWQtcGx6bmh5cW5QUXJsa2ZkZlJGMjNLTzN5Y1Y0bkJwR2g5MEczNVlyZjdueXZqUkE2bVR2ZDlYMXFSSFYzb0g1X1hNSlB0NzhlakV0Sy04VE1B?oc=5",
       "published_at": "2026-12-23T10:00:00+00:00",
@@ -323,7 +336,7 @@
     },
     {
       "title": "For the next wave of advanced therapies, pharma cannot scale without community healthcare",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdadm5fellzZWUzNW93RzVDNjRfTzB1blM4Ql9PZ1A0SzJjUGQ0M3VpMGZlTS1wZXBpVUhOQXNLc0h0c0c5ZUdxdkQydTRlT2J6bVhiMHBSSWhBS0RrV285emllUF92T3g2T2NMeWt4c0JMVU96R3RxMGxkMF9CT2RLaTZYaTJKSmowbUxHV3IwWl9qVXdQc09WdEZlUk03cVVzdjRTa0I?oc=5",
       "published_at": "2026-12-23T09:00:00+00:00",

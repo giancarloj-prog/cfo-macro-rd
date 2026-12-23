@@ -3,73 +3,73 @@
   "status": "live-bcrd-dgii-hacienda-v2",
   "series": {
     "usd_dop_sell": {
-      "value": 60.9297,
-      "period": "2026-12-22",
+      "value": 61.1326,
+      "period": "2026-12-23",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "usd_dop_buy": {
-      "value": 60.5873,
-      "period": "2026-12-22",
+      "value": 60.778,
+      "period": "2026-12-23",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "active_rate": {
       "value": 13.65,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "passive_rate": {
       "value": 7.22,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "interbank_rate": {
       "value": 8.39,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "policy_rate": {
       "value": 5.5,
       "period": "2026-12",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "inflation_yoy": {
       "value": 4.91,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "core_inflation_yoy": {
       "value": 4.42,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "imae_yoy": {
-      "value": 5.4,
-      "period": "2026-10",
+      "value": 5.1,
+      "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "private_credit_yoy": {
       "value": 8.9,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "gross_reserves_usd_mm": {
@@ -81,49 +81,49 @@
       "value": 4.04,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "inflation_monthly": {
       "value": 0.49,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "imae_ytd": {
-      "value": 4.7,
-      "period": "2026-10",
+      "value": 4.8,
+      "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "gross_reserves": {
       "value": 14566.8,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "net_reserves": {
       "value": 14562.0,
       "period": "2026-11",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "gdp_growth": {
       "value": 2.1,
       "period": "2025",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "current_account_gdp": {
       "value": -1.4,
       "period": "2025",
       "source": "BCRD",
-      "verified_at": "2026-12-23T17:19:44+00:00",
+      "verified_at": "2026-12-23T22:58:11+00:00",
       "url": "https://www.bancentral.gov.do/"
     },
     "itbis_total_operations": {
@@ -162,33 +162,33 @@
       "source": "DGII"
     },
     "fiscal_income": {
-      "value": 1217084.53,
-      "period": "2026-12-04",
+      "value": 1235664.83,
+      "period": "2026-12-11",
       "source": "Hacienda"
     },
     "fiscal_expense": {
-      "value": 1372506.78,
-      "period": "2026-12-04",
+      "value": 1479841.32,
+      "period": "2026-12-11",
       "source": "Hacienda"
     },
     "financial_sources": {
-      "value": 424000.63,
-      "period": "2026-12-04",
+      "value": 428889.19,
+      "period": "2026-12-11",
       "source": "Hacienda"
     },
     "financial_applications": {
-      "value": 81569.74,
-      "period": "2026-12-04",
+      "value": 93119.08,
+      "period": "2026-12-11",
       "source": "Hacienda"
     },
     "budget_balance_simple": {
-      "value": -155422.25,
-      "period": "2026-12-04",
+      "value": -244176.49,
+      "period": "2026-12-11",
       "source": "Hacienda"
     },
     "net_financing": {
-      "value": 342430.89,
-      "period": "2026-12-04",
+      "value": 335770.11,
+      "period": "2026-12-11",
       "source": "Hacienda"
     },
     "fiscal_income_yoy": {
@@ -217,7 +217,7 @@
       "source": "Cálculo"
     }
   },
-  "automation_check_utc": "2026-12-23T17:19:44+00:00",
+  "automation_check_utc": "2026-12-23T22:58:11+00:00",
   "source_health": {
     "bcrd": {
       "ok": true,
@@ -318,7 +318,7 @@
     {
       "level": "green",
       "title": "Actividad económica",
-      "text": "El IMAE registra crecimiento interanual de 5.4% en el último dato publicado."
+      "text": "El IMAE registra crecimiento interanual de 5.1% en el último dato publicado."
     },
     {
       "level": "green",

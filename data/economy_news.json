@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-23T17:22:58+00:00",
+  "checked_at": "2026-12-23T23:01:42+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 5
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "securities": {
       "ok": true,
@@ -48,27 +48,27 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 5
     },
     "economist_andy": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Andy+Dauhajre%22+OR+%22Andy+Dahajre%22+OR+%22Andy+Dajuhare%22+OR+%22Andr",
+      "count": 0
     },
     "economist_jaime": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Jaime+Aristy%22+OR+%22Jaime+Aristy+Escuder%22)+after:2026-12-15+before:202",
       "count": 0
     },
     "economist_juan_ariel": {
-      "ok": true,
-      "error": null,
-      "count": 3
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Juan+Ariel+Jim%C3%A9nez%22+OR+%22Juan+Ariel+Jimenez%22%29+after%3A2026-1",
+      "count": 0
     },
     "economist_raul": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,95 @@
     }
   },
   "items": [
+    {
+      "title": "Economía dominicana creció 5.1 % interanual en noviembre, según el BCRD",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYUdIb0RoSHNLOUxob3NycVA5Y21TSnRhVXZpaTFaVDBWeXN5amVoa3hnOU9fTGRqRkplamExQmN2SnNXdWQ5bXZWMDF1akNEYVFSSmJKcXNzdTdZQVhCVUhTQS1pU25ycGpSUzVYeldWOXp4SDh5cDVEZTYxaWN4dDVPbmFXeEZwMEtuM0lucklRQzMxODNBbmhtNWh0RnVnT2R4ZUQ4RS13RDhLX1lWV3JB0gGyAUFVX3lxTFBhR0hvRGhIc0s5TGhvc3JxUDljbVNKdGFVdmlpMVpUMFZ5c3lqZWhreGc5T19MZGpGSmVqYTFCY3ZKc1d1ZDltdlYwMXVqQ0RhUVJKYkpxc3N1N1lBWEJVSFNBLWlTbnJwalJTNVh6V1Y5enhIOHlwNURlNjFpY3h0NU9uYVd4RnAwS24zSW5ySVFDMzE4M0FuaG01aHRGdWdPZHhlRDhFLXdEOEtfWVZXckE?oc=5",
+      "published_at": "2026-12-23T21:54:05+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy",
+        "finance",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "BCRD informa que economía dominicana creció 5.1 % en noviembre y acumula expansión de 4.8 % en 2026",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0tMN05BNnkzdEljUDNTWnZwMEQ1Q3ZwVm51cFFLMzhVd0V5elN2dno0VG1xQzNBc2ltQnZHVHpBaUZVakJaSU1fUmRncUEwRVhhdGJUZWxYcjZKWTFhYTlJOTIxc1JmZFFkVXdoZWdqeVhiWGYyR2wwYXZDcmhWVlMzcWJqYnJMSDVjVW1fWUM3MHBhQmdnTUNKSzVLQmFndW9JMVJ1eWZzSEpMeW54eHByeFo2SlZELTA2LXVYeGlObEU?oc=5",
+      "published_at": "2026-12-23T21:53:04+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "Economía dominicana crece un 5.1 % en noviembre y acumula un 4.8 % en lo que va de año",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUnlXbG5tWjZZUHV5M1hqbkhnUGtnYXdKQUkzNGtkMzIwSmo1ejcyRF9VWGNSWXVnNkVxSE1DcWk0emgtMjhGa0h1ZUhCd0VJNmRaR3VVTkg5bXNmR2lpcjV3MzFySWlyN18tYjkwMmZENXU2WjFMMC0xRXNDWlRWZEsyTzh4ZGFhMDM4WU9uZVNfa2dCMWc5MXFfYktkZHo0dEZmSi1DQkZlVXMxaF9NenZNdUdVd9IBuwFBVV95cUxOYkxTX0RjM3lLUGpmU2JFVmRvM1RDQUtWNmpwNEtZVng5NDJxVXZSendJaC02R2hDZzlaVFo2ZzlzM3pIQTc1Q2kyU0U3VE5QeFJiMWN2cFlkZ2VYRWowbEpJTXFKYjlxa0ZPVjlLU0dEMjNpVzFiREFoTzhqWE4zWFdmazdsR2NWTW15MWhPcDkwV1VCNTd4UXdvSEZFLWVRZV9rMHNkNExUekZFaUxLOVpvaC1ZNHU5RUU4?oc=5",
+      "published_at": "2026-12-23T20:51:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Subsidios a los combustibles elevan el déficit fiscal",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdU91cUVaOUMwdXAzS0J5OU90MXJweFNzNHU0aW1MMncxMVVhbWdhckJ4b0pjUFhtanItVW1na2kyNFFpd2dDazB4NEhtV3hlWjB4WWE1eS1DSTVULXUwbWlsR2JfVHNWaDU5TkV0UjN1WHJTeHVTa2pBNF9BcXktbmVXRTZnTUphLUpudzBR?oc=5",
+      "published_at": "2026-12-23T19:38:40+00:00",
+      "topics": [
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "SB reforzará supervisión de modelos e inteligencia artificial en la banca dominicana",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZDM0TFV0WjlHWUVsb3FCUzh0bWtvZC1wdm5OUWd2NVVlUjhCMmdnTVNqVG5KbkFBajYta1d5QUVOQzZtdjlJZ3hUYmpwaU1OVGhkZzQ3cGVjV1JvMlI2cmV3WXk4bDk5SzdHc2pnd0tkRmtKRTVNM3I4YXh6SXJnX0hnbW1Jdy0xOFRiczFWMk5YdmFLVlJzQXJPMkxJRFVseTcwWi1qaExJQTY2eHFBb1l0aFVTcGc?oc=5",
+      "published_at": "2026-12-23T17:34:50+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
     {
       "title": "La DGII amplía los beneficios fiscales por gastos educativos",
       "publisher": "Diario Libre",
