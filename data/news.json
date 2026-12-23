@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-22T23:12:08+00:00",
+  "checked_at": "2026-12-23T03:23:49+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,9 +12,9 @@
   },
   "source_health": {
     "rd": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:elcaribe.com.do)++after:2026-12-21+before:2026-12-24&hl=es-419&gl=US&ceid=US:es-419",
-      "count": 2
+      "ok": true,
+      "error": null,
+      "count": 4
     },
     "centroamerica": {
       "ok": true,
@@ -29,7 +29,7 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 16
+      "count": 19
     },
     "europa": {
       "ok": true,
@@ -39,10 +39,42 @@
     "global": {
       "ok": true,
       "error": null,
-      "count": 16
+      "count": 18
     }
   },
   "items": [
+    {
+      "title": "Joven con linfoma de Hodgkin lleva más de un año esperando medicamento de Alto Costo",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjZlUE5ZaVJpN1JUNkFYVXFjUHk2S0RBa0FsdW4zMzNITnZ5RUU5RVdPWmZMa1RFaXpoY3BHRUJVOTRfaFFLd1ZSSHhtQXIwT09TRE5jcG5sMk5KUEMxTFpZN1I2anBxcllqQVFSdjdpNmRtdU1hWFQyZnpuUDlXNTUyWldld1FseERHNkgtMmJPRVNGOXZ1ZThyMzVMV2pTVlBmZW1uNjBaT3FtdC1nd0NrMkVTYjJpOFc2RjlIRThLQjAxamfSAcsBQVVfeXFMTVJpN2Q3R2RoZ2t1b19XUjJDbURpOE9UcjQ2UXF4b0ZPeEt2TnlvSEdLSUgyNWh5dTlpbnNDX3FXbTN4RnJscjJrTzVYdnZ5VFNxbm9Pcjd2WmVWdExxTzVZYWY1Q0lGa0FBcWlORERuTGZ3cllVMHZxZU5abUFYZF9wcVlHTVNQcUxqR0FERFpQMGs2QnJkZ0FFSXdPMExkaGFfTjM5b2lGYUszejV1Z1BHMU9nS1REOGFYWHZhT3NDMXQ2VmRuVHJobm8?oc=5",
+      "published_at": "2026-12-23T00:54:27+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "Reciente en vacunas dengue Perú",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yaTlsaVFjbWsyUVNFMWhnMmI5VXBIbmNyWGI1Q3R1U3pHYkJJXzlheWRTZ3A4Y3gyNUVRMnFtYW9TNWlEUktFRGJMcDF6cTJ5a2F5Q3JUUTdSQzM2dlVoSmF4OWJrNWlPc2pN?oc=5",
+      "published_at": "2026-12-22T23:06:03+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "US FDA approves Viatris' fast-acting non-opioid pill for acute pain",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5",
+      "published_at": "2026-12-22T22:57:00+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
     {
       "title": "50 Cent pardoned of teen drug possession crimes by New York Governor Hochul",
       "publisher": "BBC",
@@ -94,6 +126,17 @@
       "regions": [
         "europa",
         "global"
+      ]
+    },
+    {
+      "title": "SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnM0aHNUZFJxaGx1Mk8tRDdHQmJTYkRwZUxSSy1HLVNiVHVqRUZrb2tCYko0TDlsenZmOTQ4clZUTzhOdGQwZ0ctZmVMZTRITXJuZ1VlSmw4cFpzcE8zU2RmWHNXRVh3dHN3eXFlZFpwZGJsU0hGLUxlN043eDA2MV9YVVkwSk9wQ2FqUnBfWTNpQXJjTmRvQ2NWa1g0RE1Vdm42SlVqUDlDZF9R?oc=5",
+      "published_at": "2026-12-22T21:13:00+00:00",
+      "regions": [
+        "global",
+        "usa"
       ]
     },
     {
@@ -192,16 +235,6 @@
       ]
     },
     {
-      "title": "Stockport Drug and Rape: A Question from the Jury",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45b1pxLXJudEpobVpjUEc0eGZLZk1RNHp4UTZlRGtaX1lWZUx6UUZnYW9ucWJrNEp0UTJwajlTc2QyV3VSMV9Rd194NnJCUUtHa1owRg?oc=5",
-      "published_at": "2026-12-22T16:23:30+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
       "title": "Gilead shares gain as FDA approves CAR-T therapy for blood cancer",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
@@ -283,6 +316,16 @@
       "published_at": "2026-12-22T12:02:53+00:00",
       "regions": [
         "mexico"
+      ]
+    },
+    {
+      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeC1ubXAzc19PeEI2VnVnT18zWm1sNlFRdlJfdTVoRkl2TDRpWlExd09RU2JqaWRXY2hXTmhLQnUtcllUTFU0aUVTVnd0eWFSc1h0MmM4TjQyaGRrTTlpZE5vWnBVWlRBcUpGT2czTFB5a3A0U2o1TG4tQ0JXQXc1amV5NUc1OXVIQjNVdENMWVktTjQ?oc=5",
+      "published_at": "2026-12-22T11:25:00+00:00",
+      "regions": [
+        "usa"
       ]
     },
     {

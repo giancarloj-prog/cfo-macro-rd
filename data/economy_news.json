@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-22T23:12:07+00:00",
+  "checked_at": "2026-12-23T03:23:48+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 7
     },
     "securities": {
       "ok": true,
@@ -150,6 +150,21 @@
       ]
     },
     {
+      "title": "Marbete RD: más de 541,000 vehículos han renovado y la DGII reitera que no habrá prórroga",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYV9jeF9YRzY3dll0ZEw5Q3BBUTF3cnV4dVZkZ3lFZnVkVVI2TVpLT2p6cndZVVVKamZyZjh0YktfVFJVUmg3TjcwUUw2azlQOEZfVFFORjBaaTFXRHNDUGlHWnhQVGV1N0JHRFl6QmtfcmQ5UHJMYzRRNzRETk10eERGa3A4TVdlaGYwb2txMGRndlRpREd0aDRnbk00QzM3WTlVZHhqS2thM1ozeTBQMVpn0gG3AUFVX3lxTE44cUEwQjcwM3pDQkpkUG5TdEYzRnVDUGtFRi11azNYSDlSMkVmaXNuWTI5cmVPNUNRMm1LT3p0VWczRHl3azBtQXB1c1NYODcxbmEyVl9JZnhITGZ2UlEyRVlBc3R1QVJiSUtWSUYwR3l5a2hVX0VsM2JSNFdGdXBFMVFjR0pWR1MyWHBqcTNJc0FSSEItU1pDWWV2dXdFQkRJVUdlRDZJeFBwMmhkRmNwc18ybkxzWQ?oc=5",
+      "published_at": "2026-12-22T16:52:53+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
       "title": "¿Renovó su marbete? 541,129 vehículos ya lo tienen y la DGII advierte que no habrá prórroga",
       "publisher": "Diario Libre",
       "publisher_url": "https://www.diariolibre.com",
@@ -225,13 +240,15 @@
       "published_at": "2026-12-22T16:00:34+00:00",
       "topics": [
         "dgii",
-        "economy"
+        "economy",
+        "finance"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
         "dgii",
-        "economy"
+        "economy",
+        "finance"
       ]
     },
     {
