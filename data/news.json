@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-23T03:23:49+00:00",
+  "checked_at": "2026-12-23T06:16:46+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,406 +14,53 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 0
     },
     "centroamerica": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aconfidencial.digital%29++after%3A2026-12-22+before%3A2026-12-25&hl=es-419&gl=MX&ceid=MX%3Aes-419",
       "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 19
+      "count": 0
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 14
+      "count": 1
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 18
+      "count": 0
     }
   },
   "items": [
     {
-      "title": "Joven con linfoma de Hodgkin lleva más de un año esperando medicamento de Alto Costo",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNjZlUE5ZaVJpN1JUNkFYVXFjUHk2S0RBa0FsdW4zMzNITnZ5RUU5RVdPWmZMa1RFaXpoY3BHRUJVOTRfaFFLd1ZSSHhtQXIwT09TRE5jcG5sMk5KUEMxTFpZN1I2anBxcllqQVFSdjdpNmRtdU1hWFQyZnpuUDlXNTUyWldld1FseERHNkgtMmJPRVNGOXZ1ZThyMzVMV2pTVlBmZW1uNjBaT3FtdC1nd0NrMkVTYjJpOFc2RjlIRThLQjAxamfSAcsBQVVfeXFMTVJpN2Q3R2RoZ2t1b19XUjJDbURpOE9UcjQ2UXF4b0ZPeEt2TnlvSEdLSUgyNWh5dTlpbnNDX3FXbTN4RnJscjJrTzVYdnZ5VFNxbm9Pcjd2WmVWdExxTzVZYWY1Q0lGa0FBcWlORERuTGZ3cllVMHZxZU5abUFYZF9wcVlHTVNQcUxqR0FERFpQMGs2QnJkZ0FFSXdPMExkaGFfTjM5b2lGYUszejV1Z1BHMU9nS1REOGFYWHZhT3NDMXQ2VmRuVHJobm8?oc=5",
-      "published_at": "2026-12-23T00:54:27+00:00",
+      "title": "Lab equipment stocks soar on AI drug discovery bet",
+      "publisher": "Financial Times",
+      "publisher_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXM4OHZIYjZSdVFZazFzUlhrZHNBTW5yYTN0OWZEZ2h0QWlMRlpMTjhyTHBvUU1iWEhSdTRJckJTV1pyeGhpVEhveUJ6c2V2QWRFTTQySmxlZTl4VXB3TXFJMVpUZUVMS2RtUmJseTZBMFJlelkySHdfUk5aMW4yWkpoX1M?oc=5",
+      "published_at": "2026-12-23T05:00:03+00:00",
       "regions": [
-        "rd"
+        "europa"
       ]
     },
     {
-      "title": "Reciente en vacunas dengue Perú",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yaTlsaVFjbWsyUVNFMWhnMmI5VXBIbmNyWGI1Q3R1U3pHYkJJXzlheWRTZ3A4Y3gyNUVRMnFtYW9TNWlEUktFRGJMcDF6cTJ5a2F5Q3JUUTdSQzM2dlVoSmF4OWJrNWlPc2pN?oc=5",
-      "published_at": "2026-12-22T23:06:03+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "US FDA approves Viatris' fast-acting non-opioid pill for acute pain",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5",
-      "published_at": "2026-12-22T22:57:00+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "50 Cent pardoned of teen drug possession crimes by New York Governor Hochul",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DZzlwYmFvNWJILUFTOTU1aktIdXFjb1pVUWx4WlZQaE5oeHFxSG5qanp2anpWLVNBYmx5NlVFOTh0YTJIbkR3YzNhaUhpVDV6QU9JNmVtQzhJTEk?oc=5",
-      "published_at": "2026-12-22T22:37:13+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Consultas, lentes y medicamentos gratis para medio millón de mujeres en Edomex, los resultados de Delfina Góme",
-      "publisher": "Milenio",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSnNSR0NOa3NqS0RXYU02d2psTmFJRkl1RTFNQklpT01wcmhsMkFkVTFRcXNyeGlBdWZOa0Z1Z01udUlKbV8tUnZPemZJeHd1QVZXdC1jUDFzT0lVOXhoVWpVcGNmcElpaEhNZXFNam9CTVF0TTRTa2lDcFpyYXo4WTQzV2xhQXI5MU9xbDN3RWN5QdIBkgFBVV95cUxQTDVSZlFSdHh4U2dnS0J2Rmh3bWg3c0pkbXhjQnV1Z2pON18zOVdxTER6SHZXSEtzb080Wm84R0V1OW5lQV9hX1RCUEVqWGFSY2M1emV4dFZPaDJSRFdVTTh1RC10VF9PY05paEt0b0tnZ2d6aDlnWW1GNGh0c2s4M01TRFlsX21qUVc5cmNBQ1I4QQ?oc=5",
-      "published_at": "2026-12-22T21:56:55+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "AstraZeneca axes bispecific cancer drug in research setback",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGFNTFlKVVFwQk1uOGhTVjJTTGx5Ump1cDZlTkcxYldUSk9HR2FGYVJMMUF3OGNXbWhxSmMzVWMxWGxWWlR5UGxILWVTNndLd05vQ0xpN25JcC1ONW43M1BTMFU2cnhqLXNOUFRncy1sUklSZkVYeHJhTVRWLUs1dXh4OGRhLVA1WnppVlBaSUNJLS1xMW94dW9TeVM3U1J6?oc=5",
-      "published_at": "2026-12-22T21:49:21+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM0Y5ck1aSF9KazNBTzNLQ0QxTmx6OWpUSVdkeC11bVhvSUJuYVdvazdWX0RaaGRtTEhxSnVtSUd3WF9rLTJsV0VqVjV2Uk1zcFBqS1cyYkk4bmZfMFJ4Y2lPZXdwdkZDSmVvTksyODZhb29rZ0E1V2MyWUp6bUpLRTc1TV91WHRrdzF3ckttUQ?oc=5",
-      "published_at": "2026-12-22T21:45:00+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "New York governor pardons 50 Cent for decades-old drug convictions",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fZjFhLXRUcnhfTklQTmhfNnNJdnJnSWl1T2FEU20yc09NX1UzYmMwUTNjU2JIc3d1ajR2bGRKd1VZMkFoZDlhTDZLdHFOWEMwQUtKLUstZUJjdHhJaTdHQmNheUZUYTdIeDRMc21HNm9jRjZ3SXdNckRfYXZBdw?oc=5",
-      "published_at": "2026-12-22T21:22:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnM0aHNUZFJxaGx1Mk8tRDdHQmJTYkRwZUxSSy1HLVNiVHVqRUZrb2tCYko0TDlsenZmOTQ4clZUTzhOdGQwZ0ctZmVMZTRITXJuZ1VlSmw4cFpzcE8zU2RmWHNXRVh3dHN3eXFlZFpwZGJsU0hGLUxlN043eDA2MV9YVVkwSk9wQ2FqUnBfWTNpQXJjTmRvQ2NWa1g0RE1Vdm42SlVqUDlDZF9R?oc=5",
-      "published_at": "2026-12-22T21:13:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "50 Cent is pardoned by New York Gov. Hochul for old drug convictions",
-      "publisher": "AP News",
-      "publisher_url": "https://apnews.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSWZkSXZ2LTVEaHVRUUdyV0dNc3dEZTdDNUdiSUcwdW9VYy1RQlp4WkduMWd4MWNLeGc2aHRmT3g5U2dINjFvNFdsVTBSNlJlRHFsNUN5SUxUMk14UFQyYTlfc3FFWDJocHo0VkNYQU9GYjRQYlZNZlVkLUQ4WEFJekoxM1JWSWxfZWxVLXRpLWFUMVdYcDRYZjZ0cG9KNGc?oc=5",
-      "published_at": "2026-12-22T20:57:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Temporada invernal: estas son las vacunas y sus costos",
+      "title": "SharkNinja cae tras alerta de FDA sobre mascarillas LED",
       "publisher": "El Economista",
       "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzlMMExFX0ZZVm1oSkhXWTFBNzBWalVLVFYzcTRpQ0NHbnhlN0VZdm9SS2wtbzJHQkpfUm5BanJuZTdvSzdyaGk1cmgyYzU5NEswb2J5Z0hKLXdiSFo4Q2FPUzhfX0FkQzdQVEpqd05oeDRJbGlWdXhOYTVuS2FsSHVvRkEzVzFFWGMzS3dibEtva1BGZndZOEt3QWRrd9IBowFBVV95cUxQQ09fTHM2UEt6QVRieG5NY082bFpOWDNhLWNoRkFvSUVaSTFhckRveFhyYlo0cFJ0N0pFTlVENFc4VDlhR0NqbHZZUGJnUm5zZk1hV2tkRUpfdmM1TVlmc3JlOXZlZTlwVExacmZ2aEVIRUdoY1UyN2tQVXFvV3FWcmVPbEVFckNnTkljMVpfd1U5Nm1hSGk2RnhnS08xWm03cnNz?oc=5",
-      "published_at": "2026-12-22T20:40:25+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOVFTMkIwT0c4NXlLVmtQeFNIN2JlT2hoZHZTdW52eTQtdUJPT1hTQm9aZTU4NlpUTzBvTHdXcWRhUXp0VldpajRnem9BZG81VUdZek1pX3VqWllZaFA2bmFleHBlVy0zcTI4T0dkcnlrUERkWXVtNnhncndBOGtjVGpKcXo5Vkw0elByMDd3UFFWY0lOWWQwUVQtY1JHUFRQZHlEY3JPTV96NzdtMXfSAbMBQVVfeXFMT1F3RDF6MWYweXB3UzN4bE5rbmt0bFZNUlh6Z3BJSU1UdWJIR3Y1emkyY0ZmQVZndXlVTTJCVDZSdUZnZUJaSWh4VFZZRDIteDl0aU5xUWMzUnZFdmdhUllnMHlQTlhnYUgyMmhsUU1acnBEamsweGVKZS1pTXR1clhfYzMtZVdMaE1BSlJVYXM3SEc2eGNZekFpMFBJQTZma3N5WVdWSXRSLUpRbUxsMTlqN0U?oc=5",
+      "published_at": "2026-12-23T04:10:04+00:00",
       "regions": [
         "mexico"
-      ]
-    },
-    {
-      "title": "Llegan a Perú 350,000 vacunas procedentes de Europa para inmunizar contra el dengue",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnJpTFdjYW96MlZlSDduaktya0FOeDlXTGZ2aGhZb2lmcFZqRk9CakZuUHZHcTVObFMyWFVDeHZPakdkRzBPX3dTcXFDbkJuNmEzMjRySG80U1JTYXp5dmg4aUUwRGFKSkhmQmJqSnZXcTZ6bTY5endlem1mUzhSamlRcGhXczJNWE1sZDZYT25RRzFYTmxoaHJNMVBPLTA5dnNLY1lWNlpvcFFEWXd4cGs0WmxRdk9Qak5r0gHAAUFVX3lxTE9BNnZsdV9qMjhzQk93a2V2MWgyeDN0ZjZ3ZUNSU2szVk4zRVlkVEJVU2d1SkROMXh3Y2VvNzBURzNXenlpVVh6UUpHNDAyZXVLc3JyZFRGT0w1eW5oRDdWQlczS0FfVEtHUHJVQUJEWi1ySXBYWTNOa21pUGpXME5WRFE1RFlaR1J1NktDbUx0TjI5YjUwaXlDYk9CZkFpeE1US3ZzbTJsQW9XMVNNRkJlZ2dLaU81emJxZWtMb2I2Ng?oc=5",
-      "published_at": "2026-12-22T20:25:00+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "Gilead gets FDA nod for 'safer' BCMA-targeting CAR-T",
-      "publisher": "Pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbl9QM0ptZTZMVFE3MHhWeFFmTXFhTXlVeFJzVi1zc3JZU1JzOTZDeEhlaGxrZzZabG9OOVE4dHhWMlV0SVRRMHlsMDdSOE53Um1hSFFPdVh6eWFFY192NFJXLS1MLVYweDMtTXhmLXU5WWpRTVRwWDI3OXJLZm5YZWFB?oc=5",
-      "published_at": "2026-12-22T19:08:22+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "'Significant number of gaps' in Christmas pharmacy rotas",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lMmV2RXhzWUtkcmZ0Wml6dUkwTzREVTRXc0tlY1hid2Faa25uMl9TU1V4bnFrUnBQNFczb205cHM2czdSVTNtR0s2YlF4c2hzY1VjaEFraXgtNDg?oc=5",
-      "published_at": "2026-12-22T19:03:06+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "FDA nod for ulcer drug marks first for Apiject’s new injectables production process",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbFMtVVNabmduQzJES3IzY2I2NklDN1JpY0kybFB2OXkxbklzVjQ5NVVXTUpSUGcwbHp2cG1wVU9VeENQWkkydHFfM1hHX1NWU0tkWmdvTHA3X3ZjX2VZeHZPcUlrb016OTY2R1Fsc2FDdWZxMXduNXBlZGRpTFZtN1Y5UndhUHVfOFpjbHp5LWZ0S05Sb2I2Q2tpeHBZdG5WOTdiT3ZMbGxDdUp4R0hzZENNd3hBQW9iZ1ZEcXNYYw?oc=5",
-      "published_at": "2026-12-22T18:53:07+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUGZKMDRGY0tEZjFncVJ2bUMtaEM4NjNvelU3TUNUbkNqMTFJbm83N0dSbnp4MDJ1RUFhOFZjUDhjZHVOczAtMF9iNmNIX3JvUkFEdmV6NUlFVHdIb1lnQlR2cVUwU0ZWWURFLTFCYmE2bm5zUHczMkNBZWJsNG1jVXl1YUJFeU1XR1JadFljSXEwY2dma1E?oc=5",
-      "published_at": "2026-12-22T17:29:21+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
-      "publisher": "BioPharma Dive",
-      "publisher_url": "https://www.biopharmadive.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb3JSZDRFU1lLSm5PZmNGNFc4SHd0YVNqdmM1YldIdWFjYXpsNmRiRHpLaVJ0MmdIczZudy1uQTI5N3A3Z2taUy05bGlVb2NIdzdib0wwc3ZrcmNEQVBpUU9UVGl0b3l6aDgxZXNieFZIdE1KLUV0cDhCYS1iclJHZGM4WFRDTTBpalhldFJRclVXUTR5d004dVM3R3RtNUE?oc=5",
-      "published_at": "2026-12-22T17:10:49+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Gilead’s myeloma CAR-T Zenddmya wins FDA nod to rival J&J, Legend’s Carvykti",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTURtWkZiLW9jamE5MG1KeDJJcmRUajZKaGgyZW90ekJKTE16Q05DZHlXQ3JJQTRMSlRWYU1GODlkeHVpUlpNTUppam45RnVlUlhuUkdiWi11aUpOeGxzcWxFNHRRVWJONEdBdnlZUThVSFRMMlJHZ3FlR09ENjA0N0QzSTVpcGdHNXIzakpCS1MwNkl6aDNOX3VQYWg2UVJCQ3JOaWlJcXR6S0lkQ3FZRDdqdk8?oc=5",
-      "published_at": "2026-12-22T16:30:00+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Gilead shares gain as FDA approves CAR-T therapy for blood cancer",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hHUTRKOGdvb25HelhhOTluTmlkUkxSVWk0UkE5X1U0QU1GQ1VHblJOSUh6dnN0YXZvQ3lHckVIRDhlWEs4LXdzc25maGRSeHBQV2lGN3hYR2h5dEU5UnRmN1AxZkYzclJBM20xM3hDblRlZkJnMjliYVQxSTBQQVNkSzU4eVZwYTE2UVVmbENpSDBucVJ5T2FaR0E1aTlCODludQ?oc=5",
-      "published_at": "2026-12-22T16:12:38+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "AbbVie licenses obesity drug from Chinese company",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmlOMDRRd081M0dlQUFYYWRNSjI1X2ZjLVNOM2drXzNlcHFhMmFOS1MxSkVJcU40MldnN1d4SlVCRVZhTXRZUFg0Q1B5LURUZEdnel9hNXhxUmtSd2dJT3NfSnJEQU1WbHBvd2ExaWJCMWcydkx2a2lNWXVaREVabmhwbl9OcGxDb1ZKNkdSLWFXTHROd2MwNU8zdkkzVndU?oc=5",
-      "published_at": "2026-12-22T15:48:43+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "US FDA grants priority review to Merck, Moderna's personalized cancer vaccine",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM1pZUEVSU1FVR1hzUWFQdEhaTEQ0S0ZucXlHRzNXOWIwT0F0UXE3ck5IRUdFSllBRm9tbzJvaFdnM2JpdGQ2V1dfalNlSEwwRGtVTldtMVlNcU5JVURiN2UtOWFPVHJLNkVKZVRtX1o5MnJBTTlRczZPNFpzaEs3WXVRSzVnNGI2R0JlSnRxRS1SR2ZnVDNHdlRMTXc1NTJHWWV6ekNxNFJLWnc5QnZfQ01HVS1uSjZhRUhkRXh2T3lkVXM?oc=5",
-      "published_at": "2026-12-22T15:47:46+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "US and Colombia offer different accounts about survivors of strike against alleged drug boat",
-      "publisher": "EL PAÍS English",
-      "publisher_url": "https://english.elpais.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaDREOENlNjFuaHp5Q2VBOXAwZ2hQcDF0X1NyM3U4bHk4VmtDdF85eTgxUlhkOUx2dE1pZXZUbWxvRUJlNjVYYXh1SEhIVEZVTG02NjBOUVI4RXVrQ0Q3QUtMWFdyNWhjSHRHamVZVU9lZVpseE1OYjQzUVhYbkpDSzhidnNOTVVNWVhxN2Q4MHNCZGs5Y2ZXMnE4Z0hjTWJ2QmdrYlplY3RucWdDR0YyandVVTdZcmdnRm1obllhVTNzMmNrNl9aZTkwV3FyQjJ2QncwOE1n0gHqAUFVX3lxTE9VWExpdUFsMllMVDRpY2tVNXJ4SUxTZUs3Yk9kTzFyeUkwck5BaTg0RXFrZ012STRvUnNvcFRzZzZ4OWlfdV9zNVdpRzAtTTFNQW5QMzl4M19KeS1EZnRfNlBqNlNKckRNTXozRnltc2YxNDBvMzFoZUxhdkhuXzZNeVkxU2lZem1rZlNfeUtPTWtsT2F6Y3RfOUhwTWxfa2NkbTVIRVhEQjVHTXFNTXBYXzFGb1FOcktqRTZMRHBiaHNqSHU2U0lkYkhqcWVwWUxKS3NSUUFfUmkzdHdrVVIyenhpNGEtUUJVdw?oc=5",
-      "published_at": "2026-12-22T14:27:18+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbzhvUzdpNjNHejF2aDJOX1RUaTdQbWdDaVA2Vk53RGVRVUJNUk9ZVkE2eDViaVJqdnU4S0x2MmV5SlU4d09KNEN1b3M3RG45NnhjZTVSaTVxdUNleTlXanVPREFjT25obWl5WVpXYjh0TzVfd0VvcE1FeE5PX3VCanNEOFdFaThpRlNkeUdIeE5WbG9KZUNIMzJJWVBoTFBJRGN3bk91Q0ZmTGtNQmhhUDNVcFJmZXc?oc=5",
-      "published_at": "2026-12-22T14:08:43+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "On personalised cancer vaccine potential – the Parker Institute for Cancer Immunotherapy’s Karen Knudsen",
-      "publisher": "Pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUjJOenk5cXVhcXRWaXRVMVIxRUhZNHU1U3NsSTAtNTE4YlgwRWh5VVI2SGZPQTJOMk42Z2pMYnpGRU85SXN6UWxmY2FpY3dieGJoekpfejgzbFRUay1hdmx1NDU1Q2gzai1qTGN3QUh2dnozLW93cmFGR21hUXJJNXNVakFTMmpzbzhqLWZ3T3dNb0pEY1MyR1J6QkMydzdybE9mb3VfRHlydjV3dzlzSWZFcmtCTWFEQUdQMW5BbklmUQ?oc=5",
-      "published_at": "2026-12-22T14:01:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZUd0RFZMLXBXYVNVQ3UtZXgxY21hMk5yX293Zk5JOHR5cnJsSXZuTnludzJTZTBIS3dRU3JXMUFLN0laYVM1eGh0WXpURWhacVplUDd4Y1BqdmVqUDA0WXU3QnpFM2t5S0drQTBCRnMyLWlXWElIbHJiUkdGbFNvaENEbTZxZDFlT2gtdQ?oc=5",
-      "published_at": "2026-12-22T12:23:50+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "¿Quién paga el medicamento que entra al Compendio?",
-      "publisher": "El Economista",
-      "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWtrVFh5RDNtNUNsYW5zNUhYdUdxQS1OSjhXYW5feGhzSm90QWNFMGlYUnE5T1FEVHBpLUFPLXI5SHVzbW9hWDBYbElLWG9MN0hfbGtBQXFzZHlaQmJleXdiNGhld3BlU1pjZnVRdzRKYkdwUHRTQnNiU2YzcHJob2ItMUFXcU5hR1NDekRBMThWbDJLVW5JetIBngFBVV95cUxOQ2FzWDk1d0poU21iMHBxZm5LZ1RRQUhqX0V6bncyME5lWUlTRUtmZzVkYTFXeDQwMHY5YTRPV2JhUk9pVGNHNGJhOERqaTRMbnhNNDl4NGJHV0pYdFVRU3JHdTFkWnNMMmpiOUozakV6YmdqMTFBMXdab1R4MV9kczZGazQzTHJsYzh5LU10SG10bnFjdUFaUjhmS0RXdw?oc=5",
-      "published_at": "2026-12-22T12:02:53+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeC1ubXAzc19PeEI2VnVnT18zWm1sNlFRdlJfdTVoRkl2TDRpWlExd09RU2JqaWRXY2hXTmhLQnUtcllUTFU0aUVTVnd0eWFSc1h0MmM4TjQyaGRrTTlpZE5vWnBVWlRBcUpGT2czTFB5a3A0U2o1TG4tQ0JXQXc1amV5NUc1OXVIQjNVdENMWVktTjQ?oc=5",
-      "published_at": "2026-12-22T11:25:00+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "FDA approves Hikma's generic of J&J's nasal spray for depression",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1k4X1BFbE5zMS1hRFpSNzBzTkVyM0xqWXpVdmtDOFJSal8taEdTdm5uTzZSMTJZTU5RdXd0a0Qya21OaWFGMm13SXZ3QzdGTTFkcnFDMWZtMXlMSXNNYzRrbXdpX0JZMmxoV0NreTVZTjd6dDJMZHNGZDVxeXdxZVJ2QXNoRDJBYUl6VDdodGpCVlBkTE92Nnd0aWxrYkVtcDJPN093dktFSjQ?oc=5",
-      "published_at": "2026-12-22T11:00:09+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "The new drug talk parents — and physicians — are having with teens",
-      "publisher": "STAT",
-      "publisher_url": "https://www.statnews.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVGM2clktYXUtdGxqY09YRktJa1hsc2VMUDhuNzd2VjJlaGY2Z2xsR19weXAzWFFoRUp2Sms4QXFRdERoQVI1UFBsZzFhZldYaVhoU3ZtZ0xTQXVSMEpjUEpxcE1VekltUjNHMFZTcWNzQTdLNjZwb3BLTzItUk1zcG1KTVljWjQ?oc=5",
-      "published_at": "2026-12-22T09:33:43+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "AstraZeneca scraps experimental cancer drug programme; lupus drug succeeds trial",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzdVUGpsTUF4VEhXenVsbWNoUk5EcUZHa2pIcnhuekhQQzZCallLYW1MOGVtQ0pTNXJXNFBhZ0N3MWwxckdxYjRYazlkN1RkMVh1RS04VDZRck84QWduaFJwTXk5TkphbVdZYkZPcEgyNWthZ1lzZkpWQWkxT0lVem9hT2hTSEtpb2RhMGlmdEdWSHRLRzhCVmxSMFlyN2UzOWRPamc2R1o4cHFTeDRMbDBqMjhQcl9yU3pMeTM0b24weEsxaVFn?oc=5",
-      "published_at": "2026-12-22T08:11:51+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "virtual biotech",
-      "publisher": "Pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSRC1nd095OXBOQTR3bVJIamdnZHlSV0p0Y0dkVkYxX0JicDU5bGROeXNwaTAyOUJnTGxzbUdETTUyRFRZOWZxUVJobFRkS0wyZTJudW1BZw?oc=5",
-      "published_at": "2026-12-22T08:02:20+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "AstraZeneca scraps development of experimental cancer drug volrustomig",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN3oyNDdLYlRjSzVMM2FDdGExcTJNMXcxNG40WU5ITTJqVFowd203Njh3bjM1SGg0U3NLMUQ4VlBleVdXakZhRG1qUVVzY1J3cm92WTlQSkxhSVhsWU44dFVIYjh0M2E3Vi1GMmxMWTlYVkZoeDRWeGprSVVCbDMzZ3JOYUpUNnY2b3dndm5nNHdyYng3bHJ3dkNsMlBhMkFHX1RzV0tWMjE3cmpFSDlPZTdwblIyNnNHT0otNk9NejVwN2NGOU10X0c5bnAyY25CTzN3Umt3?oc=5",
-      "published_at": "2026-12-22T07:19:07+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Liverpool volunteers in new covid vaccine trial",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51a0tLMjRDT0VWNWtFSGlobEIyWWdGRDNzSzZLbFhnbWlja0o3ZUNNZXk3ZWcyc2E1OUNST0tZd3dyMnZReVhQZklUbG9LMk9hRnFCSEItWjVfS1U?oc=5",
-      "published_at": "2026-12-22T06:53:55+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "El MICM y el CECCOM cierran el año más intenso de la serie 2021–2026, con grandes decomisos e incineraciones de medicamentos ilegales",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcTY3akVkMVZ3N3BDUktmZjZiNmpYTnE4UnlWY1lJc1Nsam5vU0VaeHpoRkswa0NNVGg3Zks1dTJTQUpTNlQxUS12NnpnaHBXdzlMTmdQSFN6YzU5V0tVcHJEZzFMajZoNHJWcERHNXY5NF8xWldYYUdFNGI2b1RNLWl1U0ZFWVlFRVU4Uko1NEt2UWVEX2hMMHhOWUtTYl9hV08xbXI2SU1HWGkwRHFsa1NTcDM3TmF3MkJmRVM2eXdLQVVIMWp1RHpKVlJyQThaLVhqUms1Yjg4Z0tkdmpSWmxOMFB1b2QtRFhkbFlUMjdqUUlpQlNkTlo4a29IMy1nOUk5bENOZllUd9IBigJBVV95cUxPcTY3akVkMVZ3N3BDUktmZjZiNmpYTnE4UnlWY1lJc1Nsam5vU0VaeHpoRkswa0NNVGg3Zks1dTJTQUpTNlQxUS12NnpnaHBXdzlMTmdQSFN6YzU5V0tVcHJEZzFMajZoNHJWcERHNXY5NF8xWldYYUdFNGI2b1RNLWl1U0ZFWVlFRVU4Uko1NEt2UWVEX2hMMHhOWUtTYl9hV08xbXI2SU1HWGkwRHFsa1NTcDM3TmF3MkJmRVM2eXdLQVVIMWp1RHpKVlJyQThaLVhqUms1Yjg4Z0tkdmpSWmxOMFB1b2QtRFhkbFlUMjdqUUlpQlNkTlo4a29IMy1nOUk5bENOZllUdw?oc=5",
-      "published_at": "2026-12-22T06:00:18+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "UK man gets life sentence for drugging, raping his wife",
-      "publisher": "dw.com",
-      "publisher_url": "https://www.dw.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdlBtOTFQbklCR0hlT3Y2YkZvX3RqWjU4V01qMXdRQndSVGFxM0UzT0o2M0xtRW00ckJkcllmRFAxdnYxeDFXTGpEOGFETXhIblJDaEJlcjhaVW5KVGtFTWZwNXpfSDJkV0RCaTlvczlDUV9KSlU5QXZnUlJ2eC1VNkZySjk1YVk5TEw0SXdaQlTSAZABQVVfeXFMTUJ6T2dPTzdBSHFvVTVvVFlPTFlYNDk1T0lBZ3g1T0ozOGlOYmpBQ0s0aGQxdGdnSk1hOGVVVzVhZVctR0t2b3lLZzZ5MGtKMjJ1ZzlNeHpmVlFvelJhZ01nUnJyOWo1QVQtUW9MR0hJdE5tYlVkNVlxSzR0eUgyd0RPSlpkX203RXNJSzFBbmZV?oc=5",
-      "published_at": "2026-12-22T04:24:07+00:00",
-      "regions": [
-        "europa"
       ]
     }
   ],
