@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-24T06:24:14+00:00",
+  "checked_at": "2026-12-24T17:21:11+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -34,15 +34,66 @@
     "europa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 6
     },
     "global": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Abiopharmadive.com%29++after%3A2026-12-23+before%3A2026-12-26&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 2
     }
   },
   "items": [
+    {
+      "title": "China Pharma Holdings, Inc. Comments on Unusual Market Activity – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0xMQ2o3b0pWVFdpSlRVNUtkT1FUX00wMThrbUpaZ0tpLTBPa1h1Q0x4R0cwTUFXbGhsQlhaSk1RSlRNN2VMbnJ3bE5rT1BFNmlpcVFRa0x6SkJ4U0lBX3N0TExMRldtS0NDVUdPZlJzVUhSU2JVUzFmaDRpMkwwQm5yUlBDQkphN3JRMHlJM0lKbEFmRXRGaw?oc=5",
+      "published_at": "2026-12-24T13:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Compass points to July FDA verdict for lead psychedelic",
+      "publisher": "Pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdVhOaTNETUNRVVBGeEFhU0RHcy1MaV9QNVFScG1SMmNVMUU5M0o2QW9IUlNfYTFqVzBFeTVVZXNnenlSQjZOZ1ZHQlFseGNaWE9sNjRQNEg5dGh1ellMSkluUVJWbzdCa3dTWWVBVmt0ZmhlLWVSZHk4OHFudEt4eVhJZ0M?oc=5",
+      "published_at": "2026-12-24T10:38:49+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Drug driving hike spotted during police campaign",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zclNiRUczN1ItbXRrZ1J4VkdXMTBsS3ZwVnhlQ2M4RFpCVlJ2SEZ4UTlNT3ZKVmU5OWg2anUyNklTV2duaUZ5QkZEWkZzNWRyZGdxNm1QY0g0clE?oc=5",
+      "published_at": "2026-12-24T10:27:27+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Drug-driving hike spotted during Thames Valley Police campaign",
+      "publisher": "BBC",
+      "publisher_url": "http://news.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Dai1NUXg0U2Y0ZjBfSUdsR1Axb05JLXlXeHI0dkJfbS1kZENqeWRhbmdpcThoTUs1bHB1QXBZVDFBZUExODVSOVBjSm4wZzhxM01semlNLU1qNUwzS2c?oc=5",
+      "published_at": "2026-12-24T10:27:27+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Kelun-Biotech Announces NMPA Approval of Lunbotinib Fumarate Capsules for the Treatment of RET Fusion-Positive NSCLC – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGYwVVBUVVVIcU0yN0xrbzVpbmtuaVAxRUh0V0lOTUtsLXRyVUhLUEl4WHlNV3BQX0U2T1E1N1NMaThOM0FFaGg5UVRMVktXcGFKNW1SazkzYU5xZ3JKeGJtOGFkNXFMMlBjd0JXYkd4a0tjWDRyaVdIUVBNUTFMYlBJSUtrYzVRVFpIdlBZOXNBUF9KbEhxTQ?oc=5",
+      "published_at": "2026-12-24T09:33:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
     {
       "title": "Hogares que usan medicamentos GLP-1 reducen 15% sus compras de gama de alimentos y bebidas",
       "publisher": "El Economista",

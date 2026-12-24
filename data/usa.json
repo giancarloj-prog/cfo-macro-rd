@@ -8,7 +8,7 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
       "unit": "percent_range",
-      "verified_at": "2026-12-24T06:21:01+00:00"
+      "verified_at": "2026-12-24T17:17:12+00:00"
     },
     "treasury_10y": {
       "value": 5.02,
@@ -16,7 +16,7 @@
       "source": "Federal Reserve · H.15",
       "url": "https://www.federalreserve.gov/releases/h15/",
       "unit": "percent",
-      "verified_at": "2026-12-24T06:21:01+00:00"
+      "verified_at": "2026-12-24T17:17:12+00:00"
     },
     "ism_manufacturing": {
       "value": 55.5,
@@ -50,7 +50,7 @@
       "unit": "percent",
       "series_id": "CUUR0000SA0",
       "description": "Inflación general interanual · sin ajuste estacional",
-      "verified_at": "2026-12-24T06:21:01+00:00"
+      "verified_at": "2026-12-24T17:17:12+00:00"
     },
     "sp500": {
       "value": 7378.44,
@@ -59,7 +59,7 @@
       "url": "https://finance.yahoo.com/quote/%5EGSPC/",
       "unit": "index_points",
       "description": "Último cierre publicado · puntos del índice",
-      "verified_at": "2026-12-24T06:21:01+00:00"
+      "verified_at": "2026-12-24T17:17:12+00:00"
     },
     "wti": {
       "value": 77.73,
@@ -78,7 +78,7 @@
       "source": "Yahoo Finance · COMEX",
       "url": "https://finance.yahoo.com/quote/GC=F/",
       "description": "Futuros de oro · GC=F · último cierre diario · US$/onza troy",
-      "verified_at": "2026-12-24T06:21:01+00:00"
+      "verified_at": "2026-12-24T17:17:12+00:00"
     },
     "remittances_ytd": {
       "value": 10598.4,
@@ -91,57 +91,57 @@
       "verified_at": "2026-12-09T11:39:16+00:00"
     }
   },
-  "checked_at": "2026-12-24T06:21:01+00:00",
+  "checked_at": "2026-12-24T17:17:12+00:00",
   "source_health": {
     "wti": {
       "ok": false,
-      "checked_at": "2026-12-24T06:21:01+00:00",
+      "checked_at": "2026-12-24T17:17:12+00:00",
       "error": "EIA directa: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist/RWTCD.htm; FRED: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=35)"
     },
     "gold": {
       "ok": true,
-      "checked_at": "2026-12-24T06:21:01+00:00",
+      "checked_at": "2026-12-24T17:17:12+00:00",
       "error": null
     },
     "remittances_ytd": {
       "ok": false,
-      "checked_at": "2026-12-24T06:21:01+00:00",
+      "checked_at": "2026-12-24T17:17:12+00:00",
       "error": "Falta acumulado de remesas con comparación del mismo período"
     },
     "inflation_us_yoy": {
       "ok": true,
-      "checked_at": "2026-12-24T06:21:01+00:00",
+      "checked_at": "2026-12-24T17:17:12+00:00",
       "error": null
     },
     "sp500": {
       "ok": true,
-      "checked_at": "2026-12-24T06:21:01+00:00",
+      "checked_at": "2026-12-24T17:17:12+00:00",
       "error": null
     },
     "fed_rate": {
       "ok": true,
-      "checked_at": "2026-12-24T06:21:01+00:00",
+      "checked_at": "2026-12-24T17:17:12+00:00",
       "error": null
     },
     "treasury_10y": {
       "ok": true,
-      "checked_at": "2026-12-24T06:21:01+00:00",
+      "checked_at": "2026-12-24T17:17:12+00:00",
       "error": null
     },
     "ism_manufacturing": {
-      "ok": true,
-      "checked_at": "2026-12-24T06:21:01+00:00",
-      "error": null
+      "ok": false,
+      "checked_at": "2026-12-24T17:17:12+00:00",
+      "error": "La fuente exige acceso interactivo; se conserva el último dato verificado; 404 Client Error: Not Found for url: https://ecommerce.ismworld.org/SSO/Login.aspx?DPLF=Y&vi=10&vt=87ae494579c3fd6a703e849874629025b3d0e1fb5b93a210107c81612b3871e39603029d807ee2793b2b21fc15b487b2327e5e63e49dbae6d0d6b2f2a0e43ec718b56cf6410ae1a941db59970ffd2fd58a24924549ce96b79679ab0c22d421cc9d305880bdeaf1d280641e7f943b4c7b10f5c358ab469ad287fa1d87a64946e5; 403 Client Error: Forbidden for url: https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-5-october-2026-ism-manufacturing-pmi-report-302925617.html; 403 Client Error: Forbidden for url: https://www.prnewswire.com/news/institute-for-supply-management/"
     },
     "ism_services": {
-      "ok": true,
-      "checked_at": "2026-12-24T06:21:01+00:00",
-      "error": null
+      "ok": false,
+      "checked_at": "2026-12-24T17:17:12+00:00",
+      "error": "La fuente exige acceso interactivo; se conserva el último dato verificado; La fuente exige acceso interactivo; se conserva el último dato verificado; 403 Client Error: Forbidden for url: https://www.prnewswire.com/news-releases/services-pmi-at-54-5-october-2026-ism-services-pmi-report-302928112.html; 403 Client Error: Forbidden for url: https://www.prnewswire.com/news/institute-for-supply-management/"
     },
     "world_container_index": {
-      "ok": true,
-      "checked_at": "2026-12-24T06:21:01+00:00",
-      "error": null
+      "ok": false,
+      "checked_at": "2026-12-24T17:17:12+00:00",
+      "error": "429 Client Error:  for url: https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
     }
   }
 }

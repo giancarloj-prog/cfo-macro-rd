@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-24T06:24:13+00:00",
+  "checked_at": "2026-12-24T17:21:10+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,32 +23,32 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "fiscal": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28Hacienda+OR+DIGEPRES+OR+%22deuda+p%C3%BAblica%22+OR+%22presupuesto+nacional",
+      "count": 0
     },
     "dgii": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28DGII+OR+ITBIS+OR+%22reforma+fiscal%22+OR+%22impuestos+internos%22%29+%28%22",
       "count": 0
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "securities": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+val",
       "count": 0
     },
     "economy": {
-      "ok": true,
-      "error": null,
-      "count": 2
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportaciones)",
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -66,8 +66,8 @@
       "count": 2
     },
     "economist_raul": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Ra%C3%BAl+Ovalle%22+OR+%22Raul+Ovalle%22)+after:2026-12-16+before:2026-12-",
       "count": 0
     },
     "economist_jose_luis": {
@@ -82,6 +82,52 @@
     }
   },
   "items": [
+    {
+      "title": "Medio Ambiente y Superintendencia de Bancos desarrollarán plataforma sobre riesgos climáticos",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN0xJVXcwd3NXMnZBNjNheUE4NndGZGh5c3RhUm94blpPVmdSRkx0Mzl0RXNGRi1CeW1kemV3RDFmT3p5Tko0OTc3dFpNOUl6TklCQzlITFhEYW9kZzZQVzN3RUxDWk5UNHR5MHlNcWpZNjcxMkZtNHZsazcwNzZjVzdUR1hjQ1c4aXZqRGRXbm1feGpjQTUxUU9HUUxCQk9WcHRBQ29GQ2pDNGY2WjJfeV9LM3pNLW9tcFFVVFJ2NEJFcm84cmR2eTAzMHlXdlZFZUdB0gHTAUFVX3lxTFA3TElVdzB3c1cydkE2M2F5QTg2d0ZkaHlzdGFSb3huWk9WZ1JGTHQzOXRFc0ZGLUJ5bWR6ZXdEMWZPenlOSjQ5Nzd0Wk05SXpOSUJDOUhMWERhb2RnNlBXM3dFTENaTlQ0dHkweU1xalk2NzEyRm00dmxrNzA3NmNXN1RHWGNDVzhpdmpEZFdubV94amNBNTFRT0dRTEJCT1ZwdEFDb0ZDakM0ZjZaMl95X0szek0tb21wUVVUUnY0QkVybzhyZHZ5MDMweVd2VkVlR0E?oc=5",
+      "published_at": "2026-12-24T13:00:09+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Banco Central informa tasas de compra y venta del dólar para Nochebuena",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkNBdzlTWGFyeHo3LVctRzVweGxRN2hXRzFPT25kNFhoQWU1QzNDdV9lT01lNlRYcjRYWGtMc2VNS1FyeXR6MUhkaHc1RV9qQTJVWkJUZ0tqLVBGMEtJN2tyUXU2ZUZydDRsek5lelFvZWhyRDBKRjFEUW5CYVc5WEI2emgzTmI0MXcxYlQyQjFTb0tBMGdWRGJxRWw4Z3fSAaQBQVVfeXFMUDRJWUptVlVDTlBOdWt5Q1I5djF5bkJSSk8tb1J3dUxzMEE4ZE5mNGlzOFA3blRKWjM5VGZ6cFAxdG1zRWlyU1ZNRWJ0dUFKT2tBb0xfUlAtU1NPRjh5SXJTY2NSVkV5cnJvUVBwMDV0N2NoektsR1lObldTMFJOUXJFVnd6NmVZSXJVeFpGNThLZVdvdWVVSFlGX0F2WFJnYjVOdGQ?oc=5",
+      "published_at": "2026-12-24T13:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Balance de los actores principales de la actividad económica y sus interacciones",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmFRaC1jb2dfZ1VIdm5OazFiU0xnRXI0U1BEcGFGNXcxUXlQd0NxZ2hNb1I4QlJHaFpBbERQWjM4Q0ZjbUJodW1TcXRtY0RUNnN2cnZuSF90YWh1ZmZ3dG8xODdDQWFsOWlkMXhLQ0lGVk9iM0ptdVVHeklYUXNDTk9SX18ySGIzem5yU0JZb2NDcWdzT3pET0JXNmNDZ1RiQS1uTA?oc=5",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
     {
       "title": "Deuda pública dominicana: ¿cada qué tiempo se duplica?",
       "publisher": "Periódico elDinero",
