@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-24T17:21:11+00:00",
+  "checked_at": "2026-12-24T22:05:29+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,7 +19,7 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "mexico": {
       "ok": true,
@@ -29,26 +29,107 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 11
     },
     "global": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Abiopharmadive.com%29++after%3A2026-12-23+before%3A2026-12-26&hl=en-US&gl=US&ceid=US%3Aen",
-      "count": 2
+      "ok": true,
+      "error": null,
+      "count": 3
     }
   },
   "items": [
+    {
+      "title": "Más de 200 mil casos de dengue obligan a vacunación masiva de emergencia en Perú",
+      "publisher": "La Prensa Gráfica",
+      "publisher_url": "https://www.laprensagrafica.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSjNnMG5UdUczT0UzSEVFd2M2RWo5NkUwRnV3cER3dEpTd1o4YWxFVG9Od09zMjZ5SHdxdGVrc0Exdnk3dV96N2U4WlNaS2x2Y254SHVkdmFsQ3hkY1VMdUstaEViMDVKOGktLTFwUmlsYU1JUDJYUXRVNnh3bTNNTnBMSkNUbFpYNjdoNGFXWVRjbWZPQm9HSzhqcWhMSU1ic1BGUGE2ZWZzcjlsVHQ3MkVFdXNEUHpJNWo2WjVRRjR4SmhZZVNTaEVYSzJSTDB1OTlJbGRnT3dzQVNBTmc?oc=5",
+      "published_at": "2026-12-24T21:16:00+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2I0T0xGMGdzLTU3NHNKSGlkdGVJdjFWRlU1MElYbHFtdFc3ZXAwMF93UXRjUlFYRkM2SURLTFBrc2s4bG9HbGZkcTMyZHlQRkZ0M01MWXpmMHFsS1JGSjI2bDBIQ3BnSWNRYzFRSW9uUE0tNUdYVmprS0VFTkRCNDcyU2xoTjdmTDBhbjM1bEd6ZkxoLWxLc05VemRicm0xZzM4dnFCaGJOZENHWDFNLVhJaWQ?oc=5",
+      "published_at": "2026-12-24T21:09:27+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Farmacias y centros de salud que atenderán durante la Nochebuena en El Salvador",
+      "publisher": "elsalvador.com",
+      "publisher_url": "https://www.elsalvador.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFJXYTVTRzVhSTNzQ3V4aVAyTERlQlp6cGJrQXZmLUlSc1hEOHR2dktVS2wzVVFNLVNibTNsdWk2eThpYmhzcFRrUHNyeTMyalhPeVU2MmE2R2lLTmxDUE94OEdPanowUGN4R2w0LXlRM0k4bWJzR3dCMVpsamhBbEkzWmY2Uk96WEVGUy1BdFlKZVNabVBETzd2NFg?oc=5",
+      "published_at": "2026-12-24T18:57:35+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
+      "publisher": "Euronews.com",
+      "publisher_url": "https://www.euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcE5iNnJvMVJmX3JualNmUEZva19kRXEtRGtVZlJfTnhKWmVKd29PTlk4U2dpZVVPbmZjcEhwRU5CaEtzSVhpVm9TUDNrSXJyLWZuX2E4S0VUVm9kVnhWOUN6WXhnNENJWFRMell6ZnJIaHYzNDVKeTNKYzF3TGVUMklXWFNQZmZqUGlmTWVkbFQ5NFdtWFhKV3RhMmhLaWRYenVsS1FVcUJjeV9zMzExN1N2WEpDUnc0TVFrLWNoT0ZyMTNV?oc=5",
+      "published_at": "2026-12-24T17:33:09+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Macron obtains accelerated access in France to pancreatic cancer drug Rasonque",
+      "publisher": "Euronews.com",
+      "publisher_url": "https://www.euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUG1IVm9tRWg2TVdqYXpmQTZJZDRyNks0b3FFWF9IaUZNQ2tvdTJUMEcyd1J6SjAwWkF3cHdqN0tIY0tNa1FMdFdsUkd5WW5zUTJUQTZQOU9kXzdHR0ZpVzQwZGJrYWk2UU80NmRfTC1jUldNWktfS0prU3RWMjNSNmVUOU9LSXpxdnlxTHUtTDNPVlJ5aG94cGpGcVVGZ0dwc3ZOb1NROGI2SF9BZnNLRC1EVGk?oc=5",
+      "published_at": "2026-12-24T17:33:09+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "How has the US-Israel war with Iran changed the Middle East? | Drug-carrying drones in India's addiction-hit Punjab",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UdGFXZlBxTmUyQ2M2VWRTWWlyd3ExZmxLUk04cDN0V2VkdlJSelhLLXBTMzRaa3IzbDJ4UGJ0OFYyaTRGdnpBYjZVOEkxWWtGaE1MT0dXYm9PQQ?oc=5",
+      "published_at": "2026-12-24T16:32:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
     {
       "title": "China Pharma Holdings, Inc. Comments on Unusual Market Activity – Company Announcement",
       "publisher": "Financial Times",
       "publisher_url": "https://markets.ft.com",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0xMQ2o3b0pWVFdpSlRVNUtkT1FUX00wMThrbUpaZ0tpLTBPa1h1Q0x4R0cwTUFXbGhsQlhaSk1RSlRNN2VMbnJ3bE5rT1BFNmlpcVFRa0x6SkJ4U0lBX3N0TExMRldtS0NDVUdPZlJzVUhSU2JVUzFmaDRpMkwwQm5yUlBDQkphN3JRMHlJM0lKbEFmRXRGaw?oc=5",
       "published_at": "2026-12-24T13:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Dozens of pharmacies opening on Christmas Day",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TVTZRclFaMXZTSk1CYXM1S2J1U2lVMVNQb2t5QUttVmNXcW1iYlNNbGNPODNDOXdPd1A0WjdyNnZ3WWN1YjJRYUxYa3RlR1hGM3JLUkpDYXY5RTQ?oc=5",
+      "published_at": "2026-12-24T12:59:09+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORGVqemxMMzgyQTZhUlZ4My1pQXhKbGNVUGZzNzdkU1BrbDhvX0JHS211anF6VEFTSXpkUW5yT01xSFpQQTZKV0hRVEdyWlRWZ1ZHaFY5c2ZOOHlUbW9WMUs2S0xOMVFxM1FrNndTRWQ4VlZTejhVQzQ0aU5UNnlhSjZla211MlhJWVpLWXBTN0RQekFO?oc=5",
+      "published_at": "2026-12-24T12:05:00+00:00",
       "regions": [
         "europa"
       ]
@@ -119,7 +200,7 @@
       "publisher": "Financial Times",
       "publisher_url": "https://www.ft.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX0pxNXI1SExTeEFzWFQ2QldPWWpSOHYwUS1nYWJFWlpsZ3dVTTNnTm10Vk9ZRTJyRTFZa2s2bEh5OFdzVUp1SE9VbEh3VjBsNk9fb05kSnpvVGZEV3RmZTg3ZlpNVnpuenBqTm9iejUxQmhrck42NDhzVl9pTndIcTJ5bEw?oc=5",
-      "published_at": "2026-12-24T05:01:52+00:00",
+      "published_at": "2026-12-24T05:00:09+00:00",
       "regions": [
         "europa",
         "global"

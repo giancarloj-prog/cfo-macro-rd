@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-24T17:21:10+00:00",
+  "checked_at": "2026-12-24T22:05:28+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,32 +23,32 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "fiscal": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28Hacienda+OR+DIGEPRES+OR+%22deuda+p%C3%BAblica%22+OR+%22presupuesto+nacional",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "dgii": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28DGII+OR+ITBIS+OR+%22reforma+fiscal%22+OR+%22impuestos+internos%22%29+%28%22",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "securities": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22mercado+de+valores%22+OR+SIMV+OR+%22puestos+de+bolsa%22+OR+%22bolsa+de+val",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "economy": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportaciones)",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 4
     },
     "economist_andy": {
       "ok": true,
@@ -66,9 +66,9 @@
       "count": 2
     },
     "economist_raul": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Ra%C3%BAl+Ovalle%22+OR+%22Raul+Ovalle%22)+after:2026-12-16+before:2026-12-",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "economist_jose_luis": {
       "ok": true,
@@ -82,6 +82,39 @@
     }
   },
   "items": [
+    {
+      "title": "¿Cuáles actividades económicas crecieron más en República Dominicana durante noviembre?",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZnN4b0NIT0F4MENKWjZZSDU2M1hlNjI4TFNoRWFVTnhMZEp5S3RTRkNVbi1odWp6QmRZZkVUeFpOZmhfSnY2NGxuVXgwZlRyWktYajhqUG43ZVFRTFVxc3RjUXdqS0x4Qkl6VS01YURIMzJuTDk3RVJVYk1DM3pCWVkxanNYZTc4UGJicmJESlQ1TjUzMWxlMjNOeWtMLS1kZGFoMHdEYlZYczZjSkxoR0dCLUNFSzhUTk1iU29iQ2VBNHNkTVJIQ9IByAFBVV95cUxPZnN4b0NIT0F4MENKWjZZSDU2M1hlNjI4TFNoRWFVTnhMZEp5S3RTRkNVbi1odWp6QmRZZkVUeFpOZmhfSnY2NGxuVXgwZlRyWktYajhqUG43ZVFRTFVxc3RjUXdqS0x4Qkl6VS01YURIMzJuTDk3RVJVYk1DM3pCWVkxanNYZTc4UGJicmJESlQ1TjUzMWxlMjNOeWtMLS1kZGFoMHdEYlZYczZjSkxoR0dCLUNFSzhUTk1iU29iQ2VBNHNkTVJIQw?oc=5",
+      "published_at": "2026-12-24T19:00:53+00:00",
+      "topics": [
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "title": "Turismo dominicano crece 7.9 % pese a incertidumbre internacional, según el Banco Central",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPenREZlRGNDY3X1ZYT2FfR2lGbVc0M2syY1JmcHFxTDZCLXhXN1g1RUtSX3RTTWNhQzJJTURzN3BOUDRyY0EyWHh4a3I4VjJKa2N0TTBHUU5RdmxuZlVNME5MRG5MOHFmMTB4UEFYSGRJbjdRUmxSandLbjBXaEJtb2JrSEs4eHRyTktMQmFlZzZLOUhXWFgwNlQzd2tyNDFNc0kzS2xoVnYzRFFuQ1BUX3Y3QkZQd3RwWks2cy1jVjAwNm01LXRsTNIByAFBVV95cUxPenREZlRGNDY3X1ZYT2FfR2lGbVc0M2syY1JmcHFxTDZCLXhXN1g1RUtSX3RTTWNhQzJJTURzN3BOUDRyY0EyWHh4a3I4VjJKa2N0TTBHUU5RdmxuZlVNME5MRG5MOHFmMTB4UEFYSGRJbjdRUmxSandLbjBXaEJtb2JrSEs4eHRyTktMQmFlZzZLOUhXWFgwNlQzd2tyNDFNc0kzS2xoVnYzRFFuQ1BUX3Y3QkZQd3RwWks2cy1jVjAwNm01LXRsTA?oc=5",
+      "published_at": "2026-12-24T17:00:43+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
     {
       "title": "Medio Ambiente y Superintendencia de Bancos desarrollarán plataforma sobre riesgos climáticos",
       "publisher": "Acento",
@@ -111,6 +144,24 @@
       "economist_match": null,
       "searches": [
         "bcrd"
+      ]
+    },
+    {
+      "title": "Banco Vimenca fortalece su presencia en Santiago y amplía su oferta de servicios empresariales",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUjRmNFJUQlI0bFBRWFRTWHp0VFdNZDhOSDlHc2JkV2lRSWpFZWFzcE9rM29SYloyZ29XNmJneVBpTFVlMm9OTDhiWmE2OVhHdnE0Vl9kTE1iQjZPTWFZUnJiak9TcWRXWVBWYmNvS3UyaGZnNk5pQUVGNkRZMUNfSHZjUVZkZDNuY1RKTnZ6YWRZUWlvaVBSd3phS3JjS1ZzZVpCS0lZSXlBa1ZnRE5XQ2RnRlFCOHpOYmxvSG130gHDAUFVX3lxTE44alZMN0FBNndCZE5xT1JCa2piUmtCc2k4bTdRUEVGYy11TUg5M2hmYk1CcEJlOEcwODJVbDdjU1JnSWpNME9ZeElBaDZYRDdVWDhHMVVkbkdmaW4wR3RWZU03Y0lQdHllWkktYTdxT0Z2NzJLTmtTMVNSMy10THZScUF3cm4tWGdYczNYa0JMbHFabHVxd05GWk1qaXBmQXZBZ2o0QXBzRmgwUTh6Yk1pNVAtbEstNEdpMmI3cGNhamJhNA?oc=5",
+      "published_at": "2026-12-24T11:44:00+00:00",
+      "topics": [
+        "finance",
+        "opinion"
+      ],
+      "economists": [
+        "raul"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_raul"
       ]
     },
     {
@@ -145,6 +196,36 @@
         "bcrd",
         "economy",
         "fiscal"
+      ]
+    },
+    {
+      "title": "César Iglesias, en deuda con sus accionistas",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNE5ZbWhkUm9XZ09xTE9jYm1TQmotMmNpX0FEajBab0JoQUJVRWJCVmNhTWVXOVlFT3duNFNpSDhnd1RUR0NCdk1Jdk1LN3RLV2RvVENBWm1lZE1USkE5WjZYOGx1Y29YT1dYaUdzcFZPcDQtNDhHWDdrZlhubkJhYQ?oc=5",
+      "published_at": "2026-12-24T05:19:14+00:00",
+      "topics": [
+        "securities"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "securities"
+      ]
+    },
+    {
+      "title": "La inversión de EE. UU. en el país crece un 96 %; uno de cada tres dólares de la IED que llegó a RD",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMkFFTnlkTDFzSElkcUF6UTNVUUJGbEZaSTBERW5HVlZZS2llbU44QkIydDJkV3JhVzFjVlMyV01qb1lpVDlJbzdOVnFESU92NVY0SWlMTThnY042QVBFMFpZZXU3TFNSTzlGM2U0NzNmQkxLUW5pdnppVWtRdmU5SFBBajQ0VmNxX2VTYmczVDBwOVY0cVlKTGFNM0dvVWlmSUVWcG16YkxZUWU2OGp4bFVXQmtBTDg1ZFdpdDI0Nk52bnp2bkHSAcsBQVVfeXFMT2xhc1BsRmhnVjdQSFRkblRNN21STTkwbW0wWFdzR3hOb2xFVGZvWGJWOU9YVkhTcUgzczBQVWkxamdTWFJIOThMaUJheE1WU3h4TGVteEh6QVNXejIxRHFWX2pDSnc2ZjZneWdxYmdkLXVucGZGdEU4d1hUVXNOamJ6Z3NlaktNZ0pSQW1ETEpMR0ZDWTVXcjJsMzI5UVp4SERaZHhOZmF0TVFVSkRFR0N1MVYtaE9CNWJnaGpGRmdXR3dWV3VERjc4NjA?oc=5",
+      "published_at": "2026-12-24T04:05:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
       ]
     },
     {
