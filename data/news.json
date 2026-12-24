@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-23T23:01:43+00:00",
+  "checked_at": "2026-12-24T03:20:02+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -13,36 +13,76 @@
   "source_health": {
     "rd": {
       "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Alistindiario.com+OR+site%3Adiariolibre.com+OR+site%3Aacento.com.do%29++after%3A2026-12-22+before%3A2026-12-25&hl=es-419&gl=DO&ceid=DO%3Aes-419",
-      "count": 1
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:eldia.com.do+OR+site:elnuevodiario.com.do+OR+site:hoy.com.do)++after:2026-12-22+before:2026-12-25&hl=es-419&gl=US&ceid=US:es-419",
+      "count": 0
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "mexico": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aeluniversal.com.mx+OR+site%3Aeleconomista.com.mx+OR+site%3Aelfinanciero.com.mx%29++after%3A2026-12-22+before%3A2026-12-25&hl=es-419&gl=MX&ceid=MX%3Aes-419",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 3
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 14
+      "count": 13
     },
     "europa": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Areuters.com+OR+site%3Abbc.com+OR+site%3Abbc.co.uk%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Aft.com+OR+site%3Atheguardian.com+OR+site%3Aeuronews.com%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Adw.com+OR+site%3Aelpais.com+OR+site%3Aelmundo.es%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen",
-      "count": 5
+      "ok": true,
+      "error": null,
+      "count": 14
     },
     "global": {
       "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Atheguardian.com+OR+site%3Astatnews.com+OR+site%3Afiercepharma.com%29++after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Abiopharmadive.com%29++after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen",
-      "count": 8
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Atheguardian.com+OR+site%3Astatnews.com+OR+site%3Afiercepharma.com%29++after%3A2026-12-22+before%3A2026-12-25&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 9
     }
   },
   "items": [
+    {
+      "title": "IMSS-Bienestar reconoce problemas en almacenes de sus hospitales; Svarch descarta afectaciones al abasto de medicamentos",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSHRJcUZOVzhpaUlOdlNUbmtCZ1VZRXRXYVlNX3l2Ui1YZjZTMjBwd21uVHZrY0w5TUZtSEs0VVFWM0x4VWszYjFPRU5WaG9IRVVTNENQYUFPTTFzN0IxZ01fTG5BZVpkWUx0Y1NZemUyVDR1TEhpS1plZ1hBajFZdkRydlh4UWVRdC1ibTc5VnJGWkFnLVlqb2FXNVN1aDhad0pIaU0wVGYyUldodUhoR3RfWF9aNlEteGc3a3Itd01xd0tSN0JQU1lOTzZpZ3MyNzFKNUhZMTBZeFZqXzdiYmdqelBwQ3hxVE9wUzFsd9IBgwJBVV95cUxNQXRQT2NURWxaVlNuVTN2cVJmV1dZRGcyNkZUSFpmcW85Z3BPSkQzLVR3c2N1SHJ3czVYWkt5bTFsS3JhSncyRHN1OHNMSmtXUkk4WVBldDl3V28xWVF3WkxPRUg0cU80emRSczdYYnhPZHNhMDZ5WFljVVR2LThSYnkxc3NXVjl4TkgzbGdRc0R2bnJ1Vi1mdExjSEZtU2IwMXZqblZBNWxwOVNnWUp6Zm96VlFwb0hHTjFsdkwyS1ZBMTZfQUxIdWFEWUNjTFFrbGdOTjdhSVc5OVpvdmo1Uzl1OVUzUGw4M09CSWREc2ZCbllwamhrTHNiWTYzeFhqQ3hJ?oc=5",
+      "published_at": "2026-12-23T22:54:35+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Salud pide reforzar vacunación ante los 21 casos de sarampión que se registran en Honduras",
+      "publisher": "ElHeraldo.hn",
+      "publisher_url": "https://www.elheraldo.hn",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTXY2S2Q1WS1FX1JLUWNVcUxLVUVUN2QzcFpvcFlnNUpQNWNJRjk2dk56TXVIbXpKYlhZMHo1bjhEUFoyRy1lTGpKbmxEV2lhRUtYSjBzU1llbGFtTnYtXzYxWmgzQkcwTDJmd2pJeDZWdEpfMHFZVnNIODloQjUyemozelFmQkNZaU9US1docVRoNFJUSlBGa0NuZS1kaEZ5ODJPZFhvemFScG1iNDZ6VkdiSnBQdGM?oc=5",
+      "published_at": "2026-12-23T22:25:00+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Drugs trade",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kaG1NcTZUZjlZZHJEd0g0ODFSX05nc1lpYlhiRXRCbllYUldfZUYyNnBXNnMwdG5fWkhGWTJlQzlSV1VOdk9iM1FOQzJnQlNqSEtNRVBqOA?oc=5",
+      "published_at": "2026-12-23T20:49:50+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "PVEM pide castigar sustracción y venta de medicamentos del Sector Salud",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRTIxaGFYazJONEhIeVNXdFdlVUlMZjh0eHZVVV9CVE5VQ2JULVJLLTFIN3NjbWIwNFpwYlFrMlgxRWZ6MENOYzBZTzkwbEhfUzFKdk1MRjFQRnZmTVhxbDRxT2dHUEFDMmM2MEQzLXA5WXRHR2NORDZtTzRTeEJUY3NremwtUC1ZQUl4alQwWnZWZ1VZRVZ6Q3RXMkZucXR3VXo2ZEJsVGg3ODV6eTc0eHh0Y3oxVW5nQU1jUTBZcFhwVm93UFpXUDAyQmpHWG9mTFItRlVTRjZSR2dsUXkta0xB0gH2AUFVX3lxTFB5bmNib0d1UmVyYVU3anFsUFJoREFiWWRTNEhhQWdMQlRMbmtEMzB5emlMcXNYOXVFS21WWmJwLXlIdlhCc0tNRHVKYU4yOWc2aW9ib0psbEJnUUdqR0V6QlA4ejVTVE1MVWV2UlVSbnJCbVIwbGpsTWlIWUJrSjlvdTdnMU9iTnN5Wi1fUVpiaWxCUE5ZTHNPWDlLZGdkb3pZUWRvaFd6U2hRTFlRdTFJc1Y4ZFVOSEl2aFRJWDRsWkMza2J0bEFQNFA4dEV5R3hsQXlUM2ZIMTdLdmVCXzF6V1MtSERNOUZBN3c0eFFSWUY0WmF5UQ?oc=5",
+      "published_at": "2026-12-23T19:57:08+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
     {
       "title": "New vaccine tested in mice may prevent stomach cancer",
       "publisher": "STAT",
@@ -97,16 +137,6 @@
       ]
     },
     {
-      "title": "Police find 1 in 5 tested positive for drug-driving in festive period",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZYWNWcmJ1VWpZbS1lR2xTNHNOeWFMdmVvdkhFTnJRMmJiUjRKQ081eGNLSHYyeGZrWVBJSzJhT09qTkNubTZFV0JZNTQwWGt6N3JBbXZDaUFBYnhYanBZWEs2dWNBT1V1d3BzdQ?oc=5",
-      "published_at": "2026-12-23T16:06:23+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
       "title": "Italian antitrust regulator finds Genentech, Novartis and 2 other pharmas guilty of pay-for-delay scheme",
       "publisher": "Fierce Pharma",
       "publisher_url": "https://www.fiercepharma.com",
@@ -123,9 +153,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5",
       "published_at": "2026-12-23T15:36:26+00:00",
       "regions": [
-        "europa",
-        "global",
-        "usa"
+        "global"
       ]
     },
     {
@@ -158,16 +186,6 @@
       "published_at": "2026-12-23T14:29:17+00:00",
       "regions": [
         "usa"
-      ]
-    },
-    {
-      "title": "Police find one in five tested positive for drug-driving",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82RkpqZEdtQWNMb1NjaVU4NHZ2VF9VZ0tub1hTaUtNbExyRTduaEdzX2laQ1Y0aVh5Z1VaelJlMTVvU2ttak82TlhqNklQYnZHVW1WeA?oc=5",
-      "published_at": "2026-12-23T14:16:01+00:00",
-      "regions": [
-        "europa"
       ]
     },
     {
@@ -220,16 +238,6 @@
       "regions": [
         "europa",
         "global"
-      ]
-    },
-    {
-      "title": "Six men jailed over 'industrial scale' drugs lab near Bristol",
-      "publisher": "BBC",
-      "publisher_url": "http://news.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZM3VNRnhfbVRpVExQRm9IbW1DT3RZUTJ4WnhHTDYtel9nanAzVlhSUHBqU3NWTW1NWEM3a3VSMXU3ZklnT050TG84alRHazJES3Q3M2xqM3p1R2dnZmc?oc=5",
-      "published_at": "2026-12-23T13:16:14+00:00",
-      "regions": [
-        "europa"
       ]
     },
     {
@@ -353,16 +361,6 @@
       "regions": [
         "europa",
         "global"
-      ]
-    },
-    {
-      "title": "More than 350 on Merseyside arrested over drink and drug driving",
-      "publisher": "BBC",
-      "publisher_url": "http://news.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kaGZfU3FKTGstLW5QWTJsYWd3Xzl0dHI5cGpSdnJvUWtQRW5BNmRQYzVvMlVfXzNtWlpQVTdZQWVhT1Z4NG1oQ2J1TWNCb1FaaDZjUnJ6ay1qaFZoalE?oc=5",
-      "published_at": "2026-12-23T07:36:31+00:00",
-      "regions": [
-        "europa"
       ]
     },
     {

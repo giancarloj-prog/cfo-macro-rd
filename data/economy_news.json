@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-23T23:01:42+00:00",
+  "checked_at": "2026-12-24T03:20:01+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -33,37 +33,37 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 5
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "securities": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 6
     },
     "economist_andy": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Andy+Dauhajre%22+OR+%22Andy+Dahajre%22+OR+%22Andy+Dajuhare%22+OR+%22Andr",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "economist_jaime": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Jaime+Aristy%22+OR+%22Jaime+Aristy+Escuder%22)+after:2026-12-15+before:202",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economist_juan_ariel": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Juan+Ariel+Jim%C3%A9nez%22+OR+%22Juan+Ariel+Jimenez%22%29+after%3A2026-1",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 3
     },
     "economist_raul": {
       "ok": true,
@@ -76,12 +76,62 @@
       "count": 2
     },
     "economist_nassim": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Nassim+Alemany%22%29+after%3A2026-12-15+before%3A2026-12-24&hl=es-419&gl",
       "count": 0
     }
   },
   "items": [
+    {
+      "title": "DGII amplía límites para deducir gastos educativos en el Impuesto sobre la Renta",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTVzYUNqVlhhS2lUeU9NbHEtOFpITGZPem9KRzdWVWFtbTRBeEs0N21pNnVILUdkbU1ObFUxUnllZV9iYzFKaDhQRVpUVHhFSEYzWWU5OTZfajJrZUh2UVZBSDRKcC0xdWNfZkNZZXBxV1VuS1hFT1dyQUQ4d2F6U2l5QjNJRFlaTXdLdFZRejM3V2ZRRVZqTkhOSFRPS0FSZVNIV01lbHdTQdIBrwFBVV95cUxPMDFJRzJlWmU4MDM3bF9haGJqd2tuMFAzOUthVFJBNHU0elZxU2JySXpJcEdXbmM2YmxOcnhWV2hLTmZpUnZGS1JKU2NHaW9nTS1PaUxreDVHU2I1ajlHaEF4REt3TzM3OTBHQnlZYmV1M2pTOXh1Y0Q3N0JacUJKdUtNSlJ2czRQVHJJcW1PVVNpY0xGT2hVbTNUYmVNZWtvWFlpSG03UXFVeVVNQkVJ?oc=5",
+      "published_at": "2026-12-24T00:36:59+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "BCRD informa que la economía dominicana registra expansión interanual de 5.1 % en noviembre de 2026",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0NJblUxSlJTMXVBWDBmb2V0Y2JSTEVVOXNKLWIwR2MyUUxmTFJfclNjRjlwQzd0SkNrTlo0MDN4dW1TXzZwQWpjdjVGOGE5bnZtU1RNVy05Skttd2JGZXF5RVFjVldmUzg0MkJSVTVlQzNSYnhwT2E4SUo5TlIzWXNEOTRhSm5aOERtMW9oMWM3OGM5X0RlRG1TWTR3MktOaFhjS3RKSTUzald4ckc5c1haUnNrUlBCZkpUYVR3dGlySXpFTjNnTzdZbzJZSlE0cGfSAdcBQVVfeXFMT1ZWZEVjYjl4RkVlc0xoX0UtNEpFZF9VQ2Q0MzkzSXRiakJ2ZzJxNTBOTG5TTG96YjhVMVJOQ2R0U3JlWUVzaWY2NElTVU5MMVR4cUw2djBnLUJCNEtlbmRWWVBFYkpOOTRNS0ZzVG8yYjU2ZHlkLTdwQ0Y1MmdJQzRXaGtaSlBWUEM1YjdJTE9ma2E4MzZjamYzczlTMnhjeFdqMnM4VTMtbXhEX3FzdExIckJTOXRleVNYa0ZYeVd6ci1LZzJqM2hjSFRucUM4dUVJdVpOcTg?oc=5",
+      "published_at": "2026-12-24T00:10:30+00:00",
+      "topics": [
+        "bcrd",
+        "finance",
+        "securities"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance",
+        "securities"
+      ]
+    },
+    {
+      "title": "La economía dominicana alcanza un crecimiento de 4,8 % en el período enero-noviembre",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT193cFlWSFdubEp2OTh0ZW1Oc0hEUnloR3d2WjFfTk5ocUJkazZ1amZ4NWNNRzhBcFY1ODA1UDdxUmFQWmd5WC1sTDhRWFNFM2FRdlB3ZGVKS0UyYTRXNXM3aXRsOEljN21wcTNwdWZSY2pua3Z1Q3k2ckhuVkg1Q3FTVWtsSkNOd0x2S3EzZzF4YUdqckgzdFEzNkhIRllTT3ZQQk53?oc=5",
+      "published_at": "2026-12-23T23:53:31+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
     {
       "title": "Economía dominicana creció 5.1 % interanual en noviembre, según el BCRD",
       "publisher": "Acento",
@@ -161,7 +211,7 @@
       "publisher": "Periódico elDinero",
       "publisher_url": "https://eldinero.com.do",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZDM0TFV0WjlHWUVsb3FCUzh0bWtvZC1wdm5OUWd2NVVlUjhCMmdnTVNqVG5KbkFBajYta1d5QUVOQzZtdjlJZ3hUYmpwaU1OVGhkZzQ3cGVjV1JvMlI2cmV3WXk4bDk5SzdHc2pnd0tkRmtKRTVNM3I4YXh6SXJnX0hnbW1Jdy0xOFRiczFWMk5YdmFLVlJzQXJPMkxJRFVseTcwWi1qaExJQTY2eHFBb1l0aFVTcGc?oc=5",
-      "published_at": "2026-12-23T17:34:50+00:00",
+      "published_at": "2026-12-23T17:39:22+00:00",
       "topics": [
         "finance"
       ],
