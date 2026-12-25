@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-25T17:18:33+00:00",
+  "checked_at": "2026-12-25T22:01:26+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,37 +12,68 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aeldia.com.do+OR+site%3Aelnuevodiario.com.do+OR+site%3Ahoy.com.do%29++after%3A2026-12-24+before%3A2026-12-27&hl=es-419&gl=DO&ceid=DO%3Aes-419; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:elcaribe.com.do)++after:2026-12-24+before:2026-12-27&hl=es-419&gl=US&ceid=US:es-419",
       "count": 1
     },
     "centroamerica": {
-      "ok": true,
-      "error": null,
-      "count": 2
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Acrhoy.com+OR+site%3Alaprensagrafica.com+OR+site%3Aelsalvador.com%29++after%3A2026-12-24+before%3A2026-12-27&hl=es-419&gl=MX&ceid=MX%3Aes-419; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aelmundo.sv+OR+site%3Alaprensa.hn+OR+site%3Aelheraldo.hn%29++after%3A2026-12-24+before%3A2026-12-27&hl=es-419&gl=MX&ceid=MX%3Aes-419; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aprensa.com+OR+site%3Alaestrella.com.pa+OR+site%3Alaprensani.com%29++after%3A2026-12-24+before%3A2026-12-27&hl=es-419&gl=MX&ceid=MX%3Aes-419",
+      "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "usa": {
-      "ok": true,
-      "error": null,
-      "count": 0
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Astatnews.com+OR+site%3Afiercepharma.com+OR+site%3Abiopharmadive.com%29+%28FDA+OR+US+OR+USA+OR+%22United+States%22+OR+American%29+after%3A2026-12-24+before%3A2026-12-27&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 2
     },
     "europa": {
-      "ok": true,
-      "error": null,
-      "count": 2
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Aeldiario.es+OR+site%3Apharmaphorum.com%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-24+before%3A2026-12-27&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 5
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     }
   },
   "items": [
+    {
+      "title": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2I0T0xGMGdzLTU3NHNKSGlkdGVJdjFWRlU1MElYbHFtdFc3ZXAwMF93UXRjUlFYRkM2SURLTFBrc2s4bG9HbGZkcTMyZHlQRkZ0M01MWXpmMHFsS1JGSjI2bDBIQ3BnSWNRYzFRSW9uUE0tNUdYVmprS0VFTkRCNDcyU2xoTjdmTDBhbjM1bEd6ZkxoLWxLc05VemRicm0xZzM4dnFCaGJOZENHWDFNLVhJaWQ?oc=5",
+      "published_at": "2026-12-25T21:09:34+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Corgi Genomics & Precision Medicine ETF (GNMX.N) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IN3pvaUVFNy1CQ2Y5NFJTT0Fzd3ppTWE4VEN6MXR2TTREMGJkbzBsc0V1YlJMMDRPdFhkQWhzVW13OE5pY00yVWgwbDZCSzRzSmVvUmQwcW8?oc=5",
+      "published_at": "2026-12-25T20:41:48+00:00",
+      "regions": [
+        "global"
+      ]
+    },
+    {
+      "title": "Pulsos magnéticos contra la depresión resistente a medicamentos",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5",
+      "published_at": "2026-12-25T20:14:37+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
     {
       "title": "Entró en vigencia tope a precio de 356 medicamentos",
       "publisher": "CR Hoy",
@@ -64,11 +95,41 @@
       ]
     },
     {
+      "title": "Touyun Biotech Group Ltd (1332.HK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJUmxiQ2pkLTBkT3l2YTctSVAzNmRsbjNoNGZoZjQ1c1BYamdxcWFJUEhSM2licWZMYmtoaG1xTDhreWt2Yl9ZdzV1akpEYWRZaTJHel93SV9CbXROX3RvTG83U2pROXlqZFZYSw?oc=5",
+      "published_at": "2026-12-25T14:02:36+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Sartorius Stedim Biotech SA (SRTOY.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yaUhmT0otbEdNRmlaNUwybFRpOWZ3ckhCYmlnVGxHVmRpdmhRWWlCN1ZwaExrOHhydTFhaWJqbFozY0dtRllLakREYkJ5a1BiajQyWnNaS0kxandnY3JTYko2dnJ0OGNYOHBXOVRsT1M?oc=5",
+      "published_at": "2026-12-25T12:36:56+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
       "title": "Birmex adjudica 70% de las claves de compra complementaria de medicamentos 2027-2028",
       "publisher": "El Economista",
       "publisher_url": "https://www.eleconomista.com.mx",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOGNEUEZVSWJlQUUwZjZXYUlEVUUyMHdlZHdlRC1zaVZFLVZLeWpYX3VVaGZFTHUzWHFrRk9uMEtoVU1aYnh1eDRKYW9TVWthT2xVTzdBZ2Z6cUVXZ0pGSWxWSTNvQ1FuZDc4OGI4MlJYY3dxaE9ZVU43S09zdC0xbFhNN09nWjFudmpzb3gxcWtxTG5uczBTdGMzZFpybnVyS2lCZHNkazRFWkRqMV9GcTEzaGwtOUx1LURIMmNmclJod1h5Y0HSAcsBQVVfeXFMTzVpTzdWM0pDdUZEWWJOQVduWGFObGE5TjZ4cXNVQ0RNUmZGd3diX3VtSUtEdGtJQ0JaODU0MW1LMjVHbFlrSHl4WHVKNlBHRkFzMi1mQW5tUWhGMVhXOUNrT1VuVW1iQkdQTUk0bFJiZVZPakoyem1YVERVa2ZSYWJVYlpJMUV4bmh2VVNaV1AwalI4S09Ua0JtVWcyNFhpaktsTzVtQkQ5SVVBZng2a3dIMHZobEhvVDRZS0ZxUUZlU282Zmc4MmJwTDA?oc=5",
       "published_at": "2026-12-25T12:18:11+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Cupón Farmacias del Ahorro: hasta 70% en Diciembre 2026",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnI0QTNHaVkxbzBYemh6MWZfVjFvT2prNlU0SS1VVE54UHpiU196eTlBVS1zWk0wM3FNbXhrSWlxLXZLZkVjejZ0allBM2w4SFBlSE9BVEJybUVoYWdtRXJsMFlKYi1VNWtaY3gyVUVJQ0w2cmZIc21fRmxPOTBpRUJB?oc=5",
+      "published_at": "2026-12-25T11:38:00+00:00",
       "regions": [
         "mexico"
       ]
@@ -85,6 +146,16 @@
       ]
     },
     {
+      "title": "Cocrystal Pharma Inc (COCP.O) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zcnV3TXh0NWNsSUlEckJPQ1dtdE5mOHJkWHU5VFlZc2dsT1owNHZiSHBuanpCYTh0bUFEYlBvT0RDOXRNWWtNdHpPejVVR2R6VnlaRExFdDlWc3hkWUNNSW9UWnhYdTIxRGpYY3p3?oc=5",
+      "published_at": "2026-12-25T06:51:22+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
       "title": "Perú amplía la vacunación contra el dengue, tras reportar 196.000 casos y 296 muertos",
       "publisher": "Acento",
       "publisher_url": "https://acento.com.do",
@@ -92,6 +163,16 @@
       "published_at": "2026-12-25T06:00:30+00:00",
       "regions": [
         "rd"
+      ]
+    },
+    {
+      "title": "InnoCare Pharma Limited (33C.D) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KTVVtRnF6M0JSVU5yOWNhaVpHQTVGR1Y2T19rWFo1elhJY0NmZmlGclpIWG5XY1hxcjZISzkwR29PRm5lRFB3VVdRVWdMcjU3OXVJQUhwZHAtU2VqbGdZaDFaUGYxeXVwWkE?oc=5",
+      "published_at": "2026-12-25T05:24:14+00:00",
+      "regions": [
+        "europa"
       ]
     },
     {
