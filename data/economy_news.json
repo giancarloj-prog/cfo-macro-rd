@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-25T02:39:37+00:00",
+  "checked_at": "2026-12-25T06:26:34+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "dgii": {
       "ok": true,
@@ -38,17 +38,17 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "securities": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -63,7 +63,7 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_raul": {
       "ok": true,
@@ -73,7 +73,7 @@
     "economist_jose_luis": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 1
     },
     "economist_nassim": {
       "ok": true,
@@ -82,70 +82,6 @@
     }
   },
   "items": [
-    {
-      "title": "¿Cuáles actividades económicas crecieron más en República Dominicana durante noviembre?",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZnN4b0NIT0F4MENKWjZZSDU2M1hlNjI4TFNoRWFVTnhMZEp5S3RTRkNVbi1odWp6QmRZZkVUeFpOZmhfSnY2NGxuVXgwZlRyWktYajhqUG43ZVFRTFVxc3RjUXdqS0x4Qkl6VS01YURIMzJuTDk3RVJVYk1DM3pCWVkxanNYZTc4UGJicmJESlQ1TjUzMWxlMjNOeWtMLS1kZGFoMHdEYlZYczZjSkxoR0dCLUNFSzhUTk1iU29iQ2VBNHNkTVJIQ9IByAFBVV95cUxPZnN4b0NIT0F4MENKWjZZSDU2M1hlNjI4TFNoRWFVTnhMZEp5S3RTRkNVbi1odWp6QmRZZkVUeFpOZmhfSnY2NGxuVXgwZlRyWktYajhqUG43ZVFRTFVxc3RjUXdqS0x4Qkl6VS01YURIMzJuTDk3RVJVYk1DM3pCWVkxanNYZTc4UGJicmJESlQ1TjUzMWxlMjNOeWtMLS1kZGFoMHdEYlZYczZjSkxoR0dCLUNFSzhUTk1iU29iQ2VBNHNkTVJIQw?oc=5",
-      "published_at": "2026-12-24T19:00:53+00:00",
-      "topics": [
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "finance"
-      ]
-    },
-    {
-      "title": "Turismo dominicano crece 7.9 % pese a incertidumbre internacional, según el Banco Central",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPenREZlRGNDY3X1ZYT2FfR2lGbVc0M2syY1JmcHFxTDZCLXhXN1g1RUtSX3RTTWNhQzJJTURzN3BOUDRyY0EyWHh4a3I4VjJKa2N0TTBHUU5RdmxuZlVNME5MRG5MOHFmMTB4UEFYSGRJbjdRUmxSandLbjBXaEJtb2JrSEs4eHRyTktMQmFlZzZLOUhXWFgwNlQzd2tyNDFNc0kzS2xoVnYzRFFuQ1BUX3Y3QkZQd3RwWks2cy1jVjAwNm01LXRsTNIByAFBVV95cUxPenREZlRGNDY3X1ZYT2FfR2lGbVc0M2syY1JmcHFxTDZCLXhXN1g1RUtSX3RTTWNhQzJJTURzN3BOUDRyY0EyWHh4a3I4VjJKa2N0TTBHUU5RdmxuZlVNME5MRG5MOHFmMTB4UEFYSGRJbjdRUmxSandLbjBXaEJtb2JrSEs4eHRyTktMQmFlZzZLOUhXWFgwNlQzd2tyNDFNc0kzS2xoVnYzRFFuQ1BUX3Y3QkZQd3RwWks2cy1jVjAwNm01LXRsTA?oc=5",
-      "published_at": "2026-12-24T17:00:43+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Medio Ambiente y Superintendencia de Bancos desarrollarán plataforma sobre riesgos climáticos",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN0xJVXcwd3NXMnZBNjNheUE4NndGZGh5c3RhUm94blpPVmdSRkx0Mzl0RXNGRi1CeW1kemV3RDFmT3p5Tko0OTc3dFpNOUl6TklCQzlITFhEYW9kZzZQVzN3RUxDWk5UNHR5MHlNcWpZNjcxMkZtNHZsazcwNzZjVzdUR1hjQ1c4aXZqRGRXbm1feGpjQTUxUU9HUUxCQk9WcHRBQ29GQ2pDNGY2WjJfeV9LM3pNLW9tcFFVVFJ2NEJFcm84cmR2eTAzMHlXdlZFZUdB0gHTAUFVX3lxTFA3TElVdzB3c1cydkE2M2F5QTg2d0ZkaHlzdGFSb3huWk9WZ1JGTHQzOXRFc0ZGLUJ5bWR6ZXdEMWZPenlOSjQ5Nzd0Wk05SXpOSUJDOUhMWERhb2RnNlBXM3dFTENaTlQ0dHkweU1xalk2NzEyRm00dmxrNzA3NmNXN1RHWGNDVzhpdmpEZFdubV94amNBNTFRT0dRTEJCT1ZwdEFDb0ZDakM0ZjZaMl95X0szek0tb21wUVVUUnY0QkVybzhyZHZ5MDMweVd2VkVlR0E?oc=5",
-      "published_at": "2026-12-24T13:00:09+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Banco Central informa tasas de compra y venta del dólar para Nochebuena",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkNBdzlTWGFyeHo3LVctRzVweGxRN2hXRzFPT25kNFhoQWU1QzNDdV9lT01lNlRYcjRYWGtMc2VNS1FyeXR6MUhkaHc1RV9qQTJVWkJUZ0tqLVBGMEtJN2tyUXU2ZUZydDRsek5lelFvZWhyRDBKRjFEUW5CYVc5WEI2emgzTmI0MXcxYlQyQjFTb0tBMGdWRGJxRWw4Z3fSAaQBQVVfeXFMUDRJWUptVlVDTlBOdWt5Q1I5djF5bkJSSk8tb1J3dUxzMEE4ZE5mNGlzOFA3blRKWjM5VGZ6cFAxdG1zRWlyU1ZNRWJ0dUFKT2tBb0xfUlAtU1NPRjh5SXJTY2NSVkV5cnJvUVBwMDV0N2NoektsR1lObldTMFJOUXJFVnd6NmVZSXJVeFpGNThLZVdvdWVVSFlGX0F2WFJnYjVOdGQ?oc=5",
-      "published_at": "2026-12-24T13:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
     {
       "title": "Banco Vimenca fortalece su presencia en Santiago y amplía su oferta de servicios empresariales",
       "publisher": "Diario Libre",
@@ -162,101 +98,6 @@
       "economist_match": "search",
       "searches": [
         "economist_raul"
-      ]
-    },
-    {
-      "title": "Balance de los actores principales de la actividad económica y sus interacciones",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmFRaC1jb2dfZ1VIdm5OazFiU0xnRXI0U1BEcGFGNXcxUXlQd0NxZ2hNb1I4QlJHaFpBbERQWjM4Q0ZjbUJodW1TcXRtY0RUNnN2cnZuSF90YWh1ZmZ3dG8xODdDQWFsOWlkMXhLQ0lGVk9iM0ptdVVHeklYUXNDTk9SX18ySGIzem5yU0JZb2NDcWdzT3pET0JXNmNDZ1RiQS1uTA?oc=5",
-      "published_at": "2026-12-24T11:00:00+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Deuda pública dominicana: ¿cada qué tiempo se duplica?",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONks4dzlvQklpRHpoTEhDQVlQMWlqVjRDc19MZTZlYWdxdGtibEMwb1dBRk8xVVE4VWtEQW9seXRfeXR6N09PSnlBNmkxZUpXbzVmTVFkUUQ0RUlXMGVWc3M4WUVRbU5Yd2V4X0lwelFHaU1NNFdRbGl0Z3RPeFZyS19WZkhuOFFPaFJB?oc=5",
-      "published_at": "2026-12-24T05:54:40+00:00",
-      "topics": [
-        "bcrd",
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "César Iglesias, en deuda con sus accionistas",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNE5ZbWhkUm9XZ09xTE9jYm1TQmotMmNpX0FEajBab0JoQUJVRWJCVmNhTWVXOVlFT3duNFNpSDhnd1RUR0NCdk1Jdk1LN3RLV2RvVENBWm1lZE1USkE5WjZYOGx1Y29YT1dYaUdzcFZPcDQtNDhHWDdrZlhubkJhYQ?oc=5",
-      "published_at": "2026-12-24T05:19:14+00:00",
-      "topics": [
-        "securities"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "securities"
-      ]
-    },
-    {
-      "title": "La inversión de EE. UU. en el país crece un 96 %; uno de cada tres dólares de la IED que llegó a RD",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMkFFTnlkTDFzSElkcUF6UTNVUUJGbEZaSTBERW5HVlZZS2llbU44QkIydDJkV3JhVzFjVlMyV01qb1lpVDlJbzdOVnFESU92NVY0SWlMTThnY042QVBFMFpZZXU3TFNSTzlGM2U0NzNmQkxLUW5pdnppVWtRdmU5SFBBajQ0VmNxX2VTYmczVDBwOVY0cVlKTGFNM0dvVWlmSUVWcG16YkxZUWU2OGp4bFVXQmtBTDg1ZFdpdDI0Nk52bnp2bkHSAcsBQVVfeXFMT2xhc1BsRmhnVjdQSFRkblRNN21STTkwbW0wWFdzR3hOb2xFVGZvWGJWOU9YVkhTcUgzczBQVWkxamdTWFJIOThMaUJheE1WU3h4TGVteEh6QVNXejIxRHFWX2pDSnc2ZjZneWdxYmdkLXVucGZGdEU4d1hUVXNOamJ6Z3NlaktNZ0pSQW1ETEpMR0ZDWTVXcjJsMzI5UVp4SERaZHhOZmF0TVFVSkRFR0N1MVYtaE9CNWJnaGpGRmdXR3dWV3VERjc4NjA?oc=5",
-      "published_at": "2026-12-24T04:05:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Banco Central realiza acto sobre voluntariado",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNNVJUb1NOQ3J0RGNIODBpd2RRVWdJeW9vUDZrSFVnT19HT2RzbTRhMGFyWjZVOVJCYlVSMDZ2VDdfWm9idkdUU0NNSWdNZGdWcVFncVhVdjB1M0hyb05jS2h0RjZFU0tRak1BNnFFQlJaVEFmLUE?oc=5",
-      "published_at": "2026-12-24T04:01:00+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "La economía crece 4.8% entre enero y noviembre de este año",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmQ1TEIyQkVhS05HM25pMDhLLWhqVGNGbThySmUyTzg5c2NQcTZhVnNKaUZBOExYbG1LMFpZa2RCQ3l2NUR3bGlLbWZqR1c3X05ZbFdHbEYyWURzbElULVBocGVUbTlNZ0dMNFlxZHV0VTJrWmt5N1FBWjcxWGw0VmRaSmFwYWVOdUVSR2d4Zmo0V2c5VTNua9IBngFBVV95cUxOR1Z3X0k4UFlnSjEtV3JIdVZXdkQ5cWUxUmF5YnBQVnNyaW5SbndCX21nX3hOUWxvbUZCWVhJQ0hGZm9OOGJaa1dxbW54ODc4ZmpnZVZ5UHd6VXJnOF83aVFZZXNLSTJuWC1zV25qUFVoQ2NjNGpXYWpuc0FDcml2VVJWdGctS3h0NmlFSlU5TDhlemg5TjB5OUZIWWl2Zw?oc=5",
-      "published_at": "2026-12-24T04:00:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
       ]
     },
     {
@@ -325,42 +166,6 @@
       "economist_match": "search",
       "searches": [
         "economist_jaime"
-      ]
-    },
-    {
-      "title": "Paliza respalda proyecto que utiliza inteligencia artificial para investigar el alzhéimer en República Dominicana",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVp5Z3dfdVE5SEpaeDJZa1I3LWxYbmhQRWVrV2Z6UzdmSThyaW1aeGd0cklZQVE3dklaWXB2MzhmNXQtMWFBOGhNUkFxaFR0UlE1N0xJdHRDZ3JrNzJTbUdyT0VQbnRiSC1lYXNuUGJNQy1PQkxsMjZVd0trLUVwM0Vobi1FUTJzTnhNUjlPMG1DVG84a3ZRbDA4YU1BM3QzMHp3NG5TS2dEbmhMeTFPNmwxeDFQQjJDOWRoR0N5UDRrM0MtZjFoRWN5NXRMV05hSFp4aTc3V3ZZM1BkaTl4d2tWd19VUXF3RHfSAeoBQVVfeXFMUGVaeWd3X3VROUhKWngyWWtSNy1sWG5oUEVla1dmelM3Zkk4cmltWnhndHJJWUFRN3ZJWllwdjM4ZjV0LTFhQThoTVJBcWhUdFJRNTdMSXR0Q2dyazcyU21Hck9FUG50YkgtZWFzblBiTUMtT0JMbDI2VXdLay1FcDNFaG4tRVEyc054TVI5TzBtQ1RvOGt2UWwwOGFNQTN0MzB6dzRuU0tnRG5oTHkxTzZsMXgxUEIyQzlkaEdDeVA0azNDLWYxaEVjeTV0TFdOYUhaeGk3N1d2WTNQZGk5eHdrVndfVVFxd0R3?oc=5",
-      "published_at": "2026-12-19T00:45:02+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "jose_luis"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_jose_luis"
-      ]
-    },
-    {
-      "title": "AIRAC analiza perspectivas económicas de 2027 junto a sus cooperativas afiliadas",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0R5emV6WlhydXktRnJVb2g1RS11dHdDMHpBcTdUM3dnbU1uUEZ6eFQzbE16Yk9Kd2xDQnFpclVGVFZ4Y0pXUUExNVpzVXZjYThGYVA4WlJodTQ0NEVhUG9adGVFQklJUXkzNUJIWFpYRmozaDJLbjVraldGNnVfMkl4UEo2VmdnbmpLUGJnWUc5T1JOMGpJbjdRYk82R1BaZ0lEWDJnR1hha1p2OGhVRlBuampyUFVBTGNHUURaRXRHUdIBwgFBVV95cUxON0R5emV6WlhydXktRnJVb2g1RS11dHdDMHpBcTdUM3dnbU1uUEZ6eFQzbE16Yk9Kd2xDQnFpclVGVFZ4Y0pXUUExNVpzVXZjYThGYVA4WlJodTQ0NEVhUG9adGVFQklJUXkzNUJIWFpYRmozaDJLbjVraldGNnVfMkl4UEo2VmdnbmpLUGJnWUc5T1JOMGpJbjdRYk82R1BaZ0lEWDJnR1hha1p2OGhVRlBuampyUFVBTGNHUURaRXRHUQ?oc=5",
-      "published_at": "2026-12-18T06:00:28+00:00",
-      "topics": [
-        "finance",
-        "opinion"
-      ],
-      "economists": [
-        "juan_ariel"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_juan_ariel",
-        "finance"
       ]
     }
   ],
