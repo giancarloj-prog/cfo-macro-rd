@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-26T16:30:21+00:00",
+  "checked_at": "2026-12-26T20:58:23+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "fiscal": {
       "ok": true,
@@ -82,6 +82,51 @@
     }
   },
   "items": [
+    {
+      "title": "Conseguir el primer empleo sigue siendo una barrera para los jóvenes dominicanos",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlN1QWJyVFF6TC0tc2o0eGduMndMSDNhT3dkaWJlbDhXa0ZHTm4xVlpDRTJ5WVpUWG5SYXdiRFcxM1dmZ2dTN0ZGNi1nN1F2c216ZEtoZlBoRzJfVWN6ZEFkUkpuWGh2dXM4ZldYbkFLNDlHU0swUnRIN3piZ0ZHblVHSWNic3lTTW5nMzhkSFB3RTF1V0p6VDM2SktkR091SFNheA?oc=5",
+      "published_at": "2026-12-26T20:00:00+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Distrito Nacional concentra el 56.6% del crédito bancario destinado a la industria manufacturera",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZXB3c1lodjdvWnlrbHBOSUhaMlZHR3UyZ0h4RFd5N2twMGpCamxDMUJEeXZCUm81N0tNOVFZaF9SNmVzb0lMbWsxSGdjdHZzaFZraG54Zl9teVRXdXB6TXp0ZUZwVHFZRWFRYkVPQl9aQUE4M210RnFTSnZ0ekNrR0M3Zk5XVk5TZ0c3THdMLUtpZzNaalhnOWRLOC01T0hteHp1aXNjVWNvZE45aERMcG9xVktwOHl1WUlOdmkwTnI1eXFfQWc?oc=5",
+      "published_at": "2026-12-26T16:51:30+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Más allá de las remesas: el compromiso de una diáspora con su país",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUpwbE16UkRlT0NrckRTakpEaGY3dVpQb1NJcTBwVmJWX3JERjg0ZGJ1S094UkFtcWJwbzRqQThSYVhRUVJkY19LM3FqbHZpZC1qRFJJRS1mY1Zhb0ZScmNhOVJmeDVWRUZnSWMtNDRyVm05NUZ4SXZrQ3YzTEtHbFlRMFlZanA4WDZpcXdlLWV6N0Yza20zRi1lTQ?oc=5",
+      "published_at": "2026-12-26T16:41:45+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
     {
       "title": "Exportaciones nacionales aumentan un 21.62 % y superan los US$5,870 millones hasta noviembre",
       "publisher": "El Dia.com.do",
