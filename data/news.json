@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-26T02:25:07+00:00",
+  "checked_at": "2026-12-26T06:13:33+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,17 +14,17 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "usa": {
       "ok": true,
@@ -34,7 +34,7 @@
     "europa": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "global": {
       "ok": true,
@@ -42,107 +42,6 @@
       "count": 0
     }
   },
-  "items": [
-    {
-      "title": "Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcklMaEVCWlhvbldwUWpkVWVpLVkwQV9rZGYxVjRFcnN3V1VEY3BlMGR2LW1OOXBJdXNVY0N6Zmp2ZXRpMGVEY1ptU0liLWJmMjRsRzd5a0RYdE5nbTBoQlZkMG5hMWZhRFRkbTRWandpNkI1QmxSN18tN0NqRG9qc0FBMElzWXVmQzhJNmRieWRTS2RyWGZqU0pBM21hTFVZMkhRM1E1ZWhDWVhCRDg0?oc=5",
-      "published_at": "2026-12-26T01:20:52+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "Pulsos magnéticos contra la depresión resistente a medicamentos",
-      "publisher": "Milenio",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFd3REF0ZnBfcHVQSDVjYTU2bjhJU3h4TGxFY1VQRUlCSldrRDJxRlRfNHRJUjVfX2UxN18yUHpsSmFDYmVWdXlzXzRhMkQzOVR4dk9DaXY1MmNKRndnOTdOclVLcWNGeUs0bGVGMWRTZnN1UFVqZExNYlFOZ0VuekVzeWVTcGt6eHhJZTNsR3ZhTXBoM2oxLXlzOG0xQdIBngFBVV95cUxOdmJhdW9zdDlSOEdnN3pYMEF3TEJ1SkhfSlJNWVktd0JnT191aEQ4dTMzOTFycWpOUE1selVQZXlfMHNfVFdWUXM1UktRdXV4d25WU0g5R0VIQnlLRHFOUnp6VV9SQVZYZzBoWHB5NlJhdmpjWTh5SXVnWWRyd05IY19UVHZhVXVkQXNwLWlTb3lzSVljTHBVWlpfQnVFQQ?oc=5",
-      "published_at": "2026-12-25T20:14:37+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Entró en vigencia tope a precio de 356 medicamentos",
-      "publisher": "CR Hoy",
-      "publisher_url": "https://crhoy.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ3d6dGV4enBTODF2QzFBUGJUdktsTUk5NDZpZ3k4eGVvUzVmOWc5TTFwend3czZtVDlzWHRsYW1SYmpjaXJNMmhWZXBFYkl5ZEtSMHE0SjF0aEo4RmpFejY0U014Nkl2TUFyMUVGTWRka1Fac01FdnB4enVPclFYTDVPLVdjZS1J?oc=5",
-      "published_at": "2026-12-25T15:16:35+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "Junshi Biosciences Announces Publication of Six-Year JUPITER-02 Follow-Up Results in the Journal of Clinical Oncology – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQUFkMGdFajRtSHBhWWpaRmRlRTNQWUc0N1U3ZjFxOTVpMG5wQjdrQm9DN2Rxbjh6bW0zNUN3NkZwZWM5aWppRmZRME9oZXFOdXpqRnlabEZQejNoWEF5ZUdEbjluN2thVWlDcUNKM2t2Z1lUajZHYWFpYW15LU9VZUdYUFVPWFB3YzYwQXROYUw0LVlwNG5V?oc=5",
-      "published_at": "2026-12-25T14:51:35+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "CStone Pharmaceuticals (2616.HK) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83TTU3aFNNSUVSVkZIaE81ZFZFdy1QZy1kTlcyTDdYQ01qZVgzTGx6NngyX2NoY2JPb1U0NFRDRC1KejZ5aUZHMnBLUElVejNtemNGSGxJRWVCX01UU0FLTl9pTE0zTlFZY2NwZjU1dw?oc=5",
-      "published_at": "2026-12-25T13:50:38+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Birmex adjudica 70% de las claves de compra complementaria de medicamentos 2027-2028",
-      "publisher": "El Economista",
-      "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOGNEUEZVSWJlQUUwZjZXYUlEVUUyMHdlZHdlRC1zaVZFLVZLeWpYX3VVaGZFTHUzWHFrRk9uMEtoVU1aYnh1eDRKYW9TVWthT2xVTzdBZ2Z6cUVXZ0pGSWxWSTNvQ1FuZDc4OGI4MlJYY3dxaE9ZVU43S09zdC0xbFhNN09nWjFudmpzb3gxcWtxTG5uczBTdGMzZFpybnVyS2lCZHNkazRFWkRqMV9GcTEzaGwtOUx1LURIMmNmclJod1h5Y0HSAcsBQVVfeXFMTzVpTzdWM0pDdUZEWWJOQVduWGFObGE5TjZ4cXNVQ0RNUmZGd3diX3VtSUtEdGtJQ0JaODU0MW1LMjVHbFlrSHl4WHVKNlBHRkFzMi1mQW5tUWhGMVhXOUNrT1VuVW1iQkdQTUk0bFJiZVZPakoyem1YVERVa2ZSYWJVYlpJMUV4bmh2VVNaV1AwalI4S09Ua0JtVWcyNFhpaktsTzVtQkQ5SVVBZng2a3dIMHZobEhvVDRZS0ZxUUZlU282Zmc4MmJwTDA?oc=5",
-      "published_at": "2026-12-25T12:18:11+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Cupón Farmacias del Ahorro: hasta 70% en Diciembre 2026",
-      "publisher": "El Universal",
-      "publisher_url": "https://www.eluniversal.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnI0QTNHaVkxbzBYemh6MWZfVjFvT2prNlU0SS1VVE54UHpiU196eTlBVS1zWk0wM3FNbXhrSWlxLXZLZkVjejZ0allBM2w4SFBlSE9BVEJybUVoYWdtRXJsMFlKYi1VNWtaY3gyVUVJQ0w2cmZIc21fRmxPOTBpRUJB?oc=5",
-      "published_at": "2026-12-25T11:38:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Active Biotech AB publ (ACTI.ST) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jMThNWHpQNTdNQW15NmV0YTljVTJNX1otZmZPX0hoNjdGMVBJVTRHamdVNV9MWFdSV3FfXzdlV3h2NjdNclViVjJpQ2hsemV2ektaTjVXNWx3dm9XUXdsRzNWZW9wQUZTSEZ5YQ?oc=5",
-      "published_at": "2026-12-25T07:14:21+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Perú amplía la vacunación contra el dengue, tras reportar 196.000 casos y 296 muertos",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbTVOV2U5SVIxZmRZLTA4SWR1SUt5TGNKUUxhU3lkaVNiZ2JWb1h5M3kzOUxRVEstZm5Ra1BreHJ4YV9ydFBxeFZIY1FlRnIzaGlxR3pJS3JYQW9WQ2N2ckIwWUhOdXk2Uy1yUVBKSEVWa2pkRkdlellFU2NsbUNKa1VqZ241eUFEZjhmeXl0VjhnVWNBNG1GTmtURkEwSlZZTmV0eHUxRm42eE9ud1FNdzRaSm9DMjRNWnk0U1VyVUdSWlFGeHdpcmd1WmY2UdIBzgFBVV95cUxPbTVOV2U5SVIxZmRZLTA4SWR1SUt5TGNKUUxhU3lkaVNiZ2JWb1h5M3kzOUxRVEstZm5Ra1BreHJ4YV9ydFBxeFZIY1FlRnIzaGlxR3pJS3JYQW9WQ2N2ckIwWUhOdXk2Uy1yUVBKSEVWa2pkRkdlellFU2NsbUNKa1VqZ241eUFEZjhmeXl0VjhnVWNBNG1GTmtURkEwSlZZTmV0eHUxRm42eE9ud1FNdzRaSm9DMjRNWnk0U1VyVUdSWlFGeHdpcmd1WmY2UQ?oc=5",
-      "published_at": "2026-12-25T06:00:30+00:00",
-      "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "Dejar medicamentos en el carro durante paseos de fin de año puede reducir su efectividad",
-      "publisher": "CR Hoy",
-      "publisher_url": "https://crhoy.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTEpBZWtsWWVEUThHcDlQdnlDdGxwM25tdExkSVpES1ktdUtmUTdraE5UR3duRGpMZkJUam5DYmxRT3hPanFuR0Z2NXBNelcxUi1LSGlFVDZfQkFVcW10eDdDbGNvWkFOQ1pyZTRzWlhERkNWQTNYVVh1Y0ROVVVsSUJQZlVNQ3NQRGdhSFcwaDJBSm9KckNIdDRDeUo0Nl9FMGtIb0RraEUtQVZwczJRV3dFaUIwZmhwSVE?oc=5",
-      "published_at": "2026-12-25T04:11:25+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    }
-  ],
+  "items": [],
   "discovery": "Google News RSS · medios seleccionados; enlaces al agregador redirigen a la publicación original"
 }

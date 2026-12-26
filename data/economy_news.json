@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-26T02:25:06+00:00",
+  "checked_at": "2026-12-26T06:13:32+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -82,38 +82,6 @@
     }
   },
   "items": [
-    {
-      "title": "Banco Santa Cruz alcanza 700,000 clientes y amplía su red a 54 centros de negocios",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0JrUllpSFpiWDR4LUNic1huZ1RtQmNxQUNmUV9CT1FIMjZkdjJkbDZDbzdFRjJXQkNFdi1oZWVvSzFfQ3hWamdPeUNxNVlHTVB1eV8ycHU5UU5LMnZiN2FjNktaZ3lNMExxU3dPdXRfRllFV28xWnhvSGtHekdoRVRVVlpvT3dDcGZpOXUxb0F6UERQOUxaczloT3BxNTNxc0lrVGFnZzc4TXhxTGRkcEplTVExazM1VDA1UUwtcFd3SFnSAcMBQVVfeXFMTjdCa1JZaUhaYlg0eC1DYnNYbmdUbUJjcUFDZlFfQk9RSDI2ZHYyZGw2Q283RUYyV0JDRXYtaGVlb0sxX0N4VmpnT3lDcTVZR01QdXlfMnB1OVFOSzJ2YjdhYzZLWmd5TTBMcVN3T3V0X0ZZRVdvMVp4b0hrR3pHaEVUVVZab093Q3BmaTl1MW9BelBEUDlMWnM5aE9wcTUzcXNJa1RhZ2c3OE14cUxkZHBKZU1RMWszNVQwNVFMLXBXd0hZ?oc=5",
-      "published_at": "2026-12-26T01:00:01+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Exportaciones agropecuarias suman 664,529 toneladas, según la ONE",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjJmazJlTUJTRG5Ya2lKNTlPVTM3OUlTSmsyNVhlUnJPSndQcDFtcE9fSGtUYkxlRXBwbG85ZTdvY1JhWll0d05LakZ1OVJsc29obzNpRHBfNlcyREtUSFN2ZDZLeDY3cS11bkotLWM5ODZpZEgxZDBkSHhNcUs1MGN4YVhnbnpCXzV2STNvZFNnQkNGYUE2NloyUWlMWjBMMml4YmJJV2o0eGfSAasBQVVfeXFMTTIyZmsyZU1CU0RuWGtpSjU5T1UzNzlJU0prMjVYZVJyT0p3UHAxbXBPX0hrVGJMZUVwcGxvOWU3b2NSYVpZdHdOS2pGdTlSbHNvaG8zaURwXzZXMkRLVEhTdmQ2S3g2N3EtdW5KLS1jOTg2aWRIMWQwZEh4TXFLNTBjeGFYZ256Ql81dkkzb2RTZ0JDRmFBNjZaMlFpTFowTDJpeGJiSVdqNHhn?oc=5",
-      "published_at": "2026-12-26T00:00:05+00:00",
-      "topics": [
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "finance"
-      ]
-    },
     {
       "title": "Banco Vimenca fortalece su presencia en Santiago y amplía su oferta de servicios empresariales",
       "publisher": "Diario Libre",
