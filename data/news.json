@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-26T06:13:33+00:00",
+  "checked_at": "2026-12-26T16:30:21+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,7 +19,7 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "mexico": {
       "ok": true,
@@ -29,19 +29,94 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 6
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 4
     }
   },
-  "items": [],
+  "items": [
+    {
+      "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjlwZXBrbTRaLWdKUkZHazNiVzlPMzEwMXBDczk1VzN2eklTLXNoZ2N1dTdWdHA2YUVHZkhJcmFsTVJEVXJQY0xjczZOSlJkaFRVcWJLOHpyNkJrU0psZDY3MmFoMi1sR0NBT01rM05tUFRxVG9RdTlaeUY4My1RRHFnLTdBYnYtc2xOWVVwN0ZjT1VrTkE?oc=5",
+      "published_at": "2026-12-26T16:02:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Direxion Daily S&P Biotech Bear 3X ETF (LABD.N) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Pd2x6bllnckJxbUtrZ0NweEoyMlhLaFFRY3pYd1pyNkpGWTFUNVlnTlpnQTZEUGpReFpBYTlxbE9jUTVMZEpwdi1QbkVBeUU2OWwySkpseEE?oc=5",
+      "published_at": "2026-12-26T10:15:13+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Dicot Pharma AB (DICOT.ST) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xLWRjLVBBelh6S0sxcUNaYThuUGFtV0hQdlRoNThqbjFjZUFZdUdPb2l2c0FXNHJrM0ZXeUxCdzVSVjdEMWNUYkFYSVhFQU9XOTlVYm9lY25HRnVZV1ozOGN6aXlKR0dBeHVOMjNfMzk?oc=5",
+      "published_at": "2026-12-26T08:25:10+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "BG Medicine Inc (BGMD.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44RHd4bDlZWkkwLVMzRTJkZWpOZDhhNjc3U2xDRWhWOWNTa29zWHF2VVZkZHh2cldNTk5OS3BKQnhHdTJkTWNqeWxoMFZaUVZuRjlHLU1tN1RZM2pqakVmM2RYQzlZTmNqVXRlVnRGVQ?oc=5",
+      "published_at": "2026-12-26T07:53:43+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Solo 84 de 349 medicamentos bajarían de precio con topes del Gobierno, según investigación",
+      "publisher": "CR Hoy",
+      "publisher_url": "https://crhoy.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNem4tOGJWTHBEOHNSN1FNMnJNT0dSNlctMWxmQzhWd0lvTUNHWEUwM1E4TkxzendjaUdTZDhtaS1pVFdaVEMwMnllUTUzX3RoM2NEOXEtNUpxWTJ5NU1yRUVaNWhnVWl0TzJlZUh3UVFNSFp1S0MyLWI3MlZzQ083ZGdoT0MxbmY5Qzl3MS13aEx5YVBEUmg3RFdQdFFrUkU1UmstQ0p4UVZPNnM1Tzdmb0FuZE9HQk51WFUw?oc=5",
+      "published_at": "2026-12-26T06:34:49+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Sun Pharmaceutical Industries Limited",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40NHM0TVB6VHhqeF9JWDFmRWw0ZEl0UGdDbk5VNV95dUxab0FueUY5dm1fMEt1bDF3MjJuMzc5d3NCeDRpcVFjOUw5WGZOMFlzelhGWGVPYVpCSnc3S0gtb0RJYnllYjEwbnZsaVhlNDRXSWZmVmdINQ?oc=5",
+      "published_at": "2026-12-26T05:25:22+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Raphael Pharmaceutical Inc (RAPH.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15eDFJZzRhX1RHV1gxWEJxNko0RnBBYnpwSWN0TzZWX2tPeUpfakpoUXZ3dndJbUpVRGZ2ZndHV1VBeDVFVE8tNktBRzkwWXFwYWtFd2FxRk5ZWkJHX1lxTHZrVi1OUmJ5S1FZZQ?oc=5",
+      "published_at": "2026-12-26T04:11:35+00:00",
+      "regions": [
+        "europa"
+      ]
+    }
+  ],
   "discovery": "Google News RSS · medios seleccionados; enlaces al agregador redirigen a la publicación original"
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-26T06:13:32+00:00",
+  "checked_at": "2026-12-26T16:30:21+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -48,12 +48,12 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economist_jaime": {
       "ok": true,
@@ -82,6 +82,58 @@
     }
   },
   "items": [
+    {
+      "title": "Exportaciones nacionales aumentan un 21.62 % y superan los US$5,870 millones hasta noviembre",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmh3eldjWjBOd3djN2xreHE3ZDVObEVoWm9VSmx4cEx6OWg0S0hBUm5FZGhwZmp1YkxCMVVmQVM2aEFqTmxMRC1VeGlGY2ZVdFZtUS1MQVlmeXBmRkdaRFZGUWR1cm9VTFpiYnRvVmlPdVdLc19PQjNxR0lmQ2d5RG9ZOWpKbzlVRl9BbDhOd2piYUZrSXcwck8xRVl2TnNfQi16bjEweTkxM0trSUhB?oc=5",
+      "published_at": "2026-12-26T15:00:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Cinco partidas absorben el 91% de los impuestos en RD",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTm9VRTJRcDZlZVgza1R5VXozOUdfYlh6dmdTSFFQSUN4LVR1QmJRb0RlLXlHcHZhRFdiR2UwSDI3WDRtM1J6dzBjNHcwWndjNHhtNi1UZ1RKUXdPYjZUTmtYV1R2WXVOMXUtc0VXdUk0aDg1TVVackdZZWhRSFlZWUdaWGlsb1VKU3Budw?oc=5",
+      "published_at": "2026-12-26T12:21:36+00:00",
+      "topics": [
+        "dgii",
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy",
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Remesas en República Dominicana: suman US$ 11,613 millones hasta noviembre de 2026",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzhsMDJ6TmFHdWI0N0VJREVsdlB6Tk5BY3gzT001Q2dNS3Qyd0E3enB0ZXU4VVJXMGZtMlVhelRZYzdmQ0g0aDdsR28wRnE2dF8zaEpyc0tBdmUzcDkzaHpRU0hwRWdYLTdRMW96c2p2dDRwcURMV28za2IySXBEckthTlJ0TVl3eVUybk5mUXg0eDEzY1ZtcldOZElNQU92UmZVWmlDaDJTT0VqZW5UemUxRjVNeHV3dFhSZXRSNms?oc=5",
+      "published_at": "2026-12-26T07:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy",
+        "finance"
+      ]
+    },
     {
       "title": "Banco Vimenca fortalece su presencia en Santiago y amplía su oferta de servicios empresariales",
       "publisher": "Diario Libre",
