@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-27T17:01:50+00:00",
+  "checked_at": "2026-12-27T21:30:44+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -21,9 +21,9 @@
   },
   "source_health": {
     "bcrd": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Banco+Central%22+OR+BCRD+OR+%22pol%C3%ADtica+monetaria%22)+(%22Rep%C3%BAbl",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 2
     },
     "fiscal": {
       "ok": true,
@@ -36,9 +36,9 @@
       "count": 0
     },
     "finance": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(banca+OR+%22sector+financiero%22+OR+%22superintendencia+de+bancos%22+OR+%22ta",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "securities": {
       "ok": true,
@@ -56,8 +56,8 @@
       "count": 1
     },
     "economist_jaime": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Jaime+Aristy%22+OR+%22Jaime+Aristy+Escuder%22%29+after%3A2026-12-19+befo",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economist_juan_ariel": {
@@ -71,9 +71,9 @@
       "count": 1
     },
     "economist_jose_luis": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22%29+after%3A2",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "economist_nassim": {
       "ok": true,
@@ -89,12 +89,16 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTnVCN0xHWDlWMVhMWnZKZ0dxQXhMM0prN2FzNDByNFFIRGpsNDVFaFpKNmo5TXBhRjFYc2tjbEhiZlBrOTlQRzgwRUIybTZQSE5IcUVuOUtkVWpOZWhHdGpvWXpJTFJRdzIyTE5NU0NvQmU0bW9Wb3h4Z0VTQ1Iza20xQzNBNm4y?oc=5",
       "published_at": "2026-12-27T16:22:34+00:00",
       "topics": [
-        "economy"
+        "bcrd",
+        "economy",
+        "finance"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "economy"
+        "bcrd",
+        "economy",
+        "finance"
       ]
     },
     {
@@ -110,6 +114,21 @@
       "economist_match": null,
       "searches": [
         "economy"
+      ]
+    },
+    {
+      "title": "La economía del bienestar crece 8 % y proyecta alcanzar los US$ 10 billones en 2030",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV1BHU3VJa0RfNVl5LVY4eGYwNmx1Wk9kSTBnNjVrUXlaNGRBTlE2dDZZY0xnSTdrZ1hGR2lDN3ExUXlvaU5YQzNDLVJ1eU52cmJTaDU1MnRGS0REUHh5OEV2cG5NU1VSSWNtbnNTd3UxNUxXbUx6V3o1V3FObHlWYWxxLUw1dDRKcW5SSUhROEdYdEd3Sy1vUDhjSXpJOG43S1VQaThOM2ppbWhTYWFmSktmUzFHWUNiX3l5ZkpZLTnSAcABQVVfeXFMUFdQR1N1SWtEXzVZeS1WOHhmMDZsdVpPZEkwZzY1a1F5WjRkQU5RNnQ2WWNMZ0k3a2dYRkdpQzdxMVF5b2lOWEMzQy1SdXlOdnJiU2g1NTJ0RktERFB4eThFdnBuTVNVUkljbW5zU3d1MTVMV21Meld6NVdxTmx5VmFscS1MNXQ0SnFuUklIUThHWHRHd0stb1A4Y0l6SThuN0tVUGk4TjNqaW1oU2FhZkpLZlMxR1lDYl95eWZKWS05?oc=5",
+      "published_at": "2026-12-27T11:00:17+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
       ]
     },
     {

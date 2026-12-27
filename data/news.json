@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-27T17:01:51+00:00",
+  "checked_at": "2026-12-27T21:30:45+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,13 +12,13 @@
   },
   "source_health": {
     "rd": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:listindiario.com+OR+site:diariolibre.com+OR+site:acento.com.do)++after:2026-12-26+before:2026-12-29&hl=es-419&gl=US&ceid=US:es-419; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:elcaribe.com.do)++after:2026-12-26+before:2026-12-29&hl=es-419&gl=US&ceid=US:es-419",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "centroamerica": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aprensalibre.com+OR+site%3Alahora.gt+OR+site%3Anacion.com%29++after%3A2026-12-26+before%3A2026-12-29&hl=es-419&gl=MX&ceid=MX%3Aes-419; 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aconfidencial.digital%29++after%3A2026-12-26+before%3A2026-12-29&hl=es-419&gl=MX&ceid=MX%3Aes-419",
+      "ok": true,
+      "error": null,
       "count": 1
     },
     "mexico": {
@@ -29,20 +29,79 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 8
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 11
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 11
     }
   },
   "items": [
+    {
+      "title": "Direxion Daily S&P Biotech Bull 3X ETF (LABU.N) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDUThneFY2alhwQlpGVHZyVElicHItbkJUcC1XWVhJUWFBZFZ0Yjh0T2VzM0dkamFfY0hqU2RRbUljenAwUGxxVldTRFJNZm9VQjZXUXlRTzZOTzlIWVVNdW5xc3RRY1Bwc3I0?oc=5",
+      "published_at": "2026-12-27T18:14:07+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3ZUTm5MTlZocVhGd2wzZWRHY1dETUdFRHJkR3BWYXNXVWl5VENYQWJIMXZpNWlGdjl6TlRYLW9QaVkybFA3MUZPekx6bkgxR2pNMmhIdWhWeXZBYUtxaUFYcjlya2ExeXlreVFOaHNBM3hYeHNrcmJtS3M2UkdZMFRzVHBTNHdDaEc1a1JEQ0hRWEdRTi1WcUh5R29Vd190Mkx4QXpzbGM3NzdOZllobE8wdnJDbTFQVFRha3JxQ2IwMW5LTldR?oc=5",
+      "published_at": "2026-12-27T17:36:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Jinghua Pharmaceutical Group Co Ltd (002349.SZ) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9udXlCZEdPRUl5SXd1UDJubEN3NkhmTGJ6OWEzOFJxQVRtNC1VeXdwWXF3blViTFNJQlFlcEhfZXhxQ0llZEF0aklQRWhkTVZYdkdSNmVIeGxROVpMSllqNWV4RlI4UWFaRFREd3owWHN0Zw?oc=5",
+      "published_at": "2026-12-27T15:40:59+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Trinity Biotech PLC (TRIBY.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQdWx4MWZOMkhEZ3ktaFpvOVJvaGtuNHoyNjlUZWgwdGo3WnRheEdBS25NWW14YzJwd1ZCdkFybUozWXkwZ01WRTh6XzJBQ1g0cGNRSkdMeWpfWHNZU24yNA?oc=5",
+      "published_at": "2026-12-27T15:36:55+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Gland Pharma Ltd (GLAD.M3) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lR1pueVRsX0FvZUVUaG9NaDYwVXRkWWl6YlVxRkMyaDhHd2Q5M05PSmhMRlhCalF0bjNRZXF3UmpZMTNuQTRpM2FBelQ0dUYwcHpKc3BBV0R5bU53VC1sZ0s4b1p2QjY1WWpXeA?oc=5",
+      "published_at": "2026-12-27T15:13:38+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
     {
       "title": "Drug-driving has a high price – but rollout of roadside tests offers hope",
       "publisher": "The Guardian",
@@ -66,14 +125,15 @@
       ]
     },
     {
-      "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3ZUTm5MTlZocVhGd2wzZWRHY1dETUdFRHJkR3BWYXNXVWl5VENYQWJIMXZpNWlGdjl6TlRYLW9QaVkybFA3MUZPekx6bkgxR2pNMmhIdWhWeXZBYUtxaUFYcjlya2ExeXlreVFOaHNBM3hYeHNrcmJtS3M2UkdZMFRzVHBTNHdDaEc1a1JEQ0hRWEdRTi1WcUh5R29Vd190Mkx4QXpzbGM3NzdOZllobE8wdnJDbTFQVFRha3JxQ2IwMW5LTldR?oc=5",
-      "published_at": "2026-12-27T12:38:00+00:00",
+      "title": "Eom Pharmaceutical Holdings Inc (IMUC.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IZnYxVlNIQnRXeVU4X0tkOWhySzJUbFBTaXEtNVJpUGJ6TEQ1ZzFmM1RGRGZzR1Nza0tYWmxCTmVud2xXX0VQSFV2ZEtIc2RlNm4tX1BrbFNiZW9walZKVmtaM1N6dUtqMUxPTQ?oc=5",
+      "published_at": "2026-12-27T12:32:48+00:00",
       "regions": [
         "europa",
-        "global"
+        "global",
+        "usa"
       ]
     },
     {
@@ -83,7 +143,9 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02OS1KV0U3M3JNVEltWjU2b1BJVVF6UHRMWXlGSXpuWGZCMWJQeWZ1azF0cXBYai1ZV0pOekthODZjalZrbGRlQ1BPcTJjZWZvSnlna3F4Y0NoMC1ENXptZDJhWXhuRVg2bHc?oc=5",
       "published_at": "2026-12-27T10:13:41+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global",
+        "usa"
       ]
     },
     {
@@ -93,6 +155,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YZWpRdC16Sk42d1gzZUpBc1pOUDItTmVIelhRSTRiSTUtdFloWElTSDlndTdEM3FNSzVjWnBxX1BSZ28wbTlqM3dYQXhvUThpcmcxNlNHYzNlOXJnYTBqaHo1WlJ6RnFvTTZlbEtsNA?oc=5",
       "published_at": "2026-12-27T09:47:07+00:00",
       "regions": [
+        "europa",
         "global",
         "usa"
       ]
