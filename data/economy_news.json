@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-27T06:01:03+00:00",
+  "checked_at": "2026-12-27T17:01:50+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -21,8 +21,8 @@
   },
   "source_health": {
     "bcrd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Banco+Central%22+OR+BCRD+OR+%22pol%C3%ADtica+monetaria%22)+(%22Rep%C3%BAbl",
       "count": 0
     },
     "fiscal": {
@@ -36,8 +36,8 @@
       "count": 0
     },
     "finance": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(banca+OR+%22sector+financiero%22+OR+%22superintendencia+de+bancos%22+OR+%22ta",
       "count": 0
     },
     "securities": {
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
@@ -56,8 +56,8 @@
       "count": 1
     },
     "economist_jaime": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Jaime+Aristy%22+OR+%22Jaime+Aristy+Escuder%22%29+after%3A2026-12-19+befo",
       "count": 0
     },
     "economist_juan_ariel": {
@@ -66,22 +66,67 @@
       "count": 1
     },
     "economist_raul": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Ra%C3%BAl+Ovalle%22+OR+%22Raul+Ovalle%22)+after:2026-12-19+before:2026-12-",
-      "count": 0
-    },
-    "economist_jose_luis": {
       "ok": true,
       "error": null,
       "count": 1
     },
-    "economist_nassim": {
+    "economist_jose_luis": {
       "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Nassim+Alemany%22%29+after%3A2026-12-19+before%3A2026-12-28&hl=es-419&gl",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22%29+after%3A2",
+      "count": 0
+    },
+    "economist_nassim": {
+      "ok": true,
+      "error": null,
       "count": 0
     }
   },
   "items": [
+    {
+      "title": "Crecimiento económico de 2027 estará bajo presión por deuda, inflación y conflictos externos",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTnVCN0xHWDlWMVhMWnZKZ0dxQXhMM0prN2FzNDByNFFIRGpsNDVFaFpKNmo5TXBhRjFYc2tjbEhiZlBrOTlQRzgwRUIybTZQSE5IcUVuOUtkVWpOZWhHdGpvWXpJTFJRdzIyTE5NU0NvQmU0bW9Wb3h4Z0VTQ1Iza20xQzNBNm4y?oc=5",
+      "published_at": "2026-12-27T16:22:34+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "República Dominicana lideró exportaciones de bebidas del Caribe en 2025, con 33 % del mercado",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWsxdXVJSkI2bmVSSTNWV09NMXRUUWJ0SWRXaG92NGFJLWQyZ0lya1ZXX1d4MVRKbmRwT2w0OFFBcW1uSGxTcGVjdV9nUmxOM0FPejA3RFVlZVpHWklWU0x1RVV0Vko3NFBudDN2dk0wNnozVzlhRFNvNjZPb2phdkFZTXI1YmxJZV9udUczWVdkbXkwV0lzM2NCMElwRC1PYUVzeERUcGhNUTRQQTJhY2E1TVAxOXZ3dG1JT1BHb0M4amU4cDU4RW1wODAyeHfSAc8BQVVfeXFMT0VrMXV1SUpCNm5lUkkzVldPTTF0VFFidElkV2hvdjRhSS1kMmdJcmtWV19XeDFUSm5kcE9sNDhRQXFtbkhsU3BlY3VfZ1JsTjNBT3owN0RVZWVaR1pJVlNMdUVVdFZKNzRQbnQzdnZNMDZ6M1c5YURTbzY2T29qYXZBWU1yNWJsSWVfbnVHM1lXZG15MFdJczNjQjBJcEQtT2FFc3hEVHBoTVE0UEEyYWNhNU1QMTl2d3RtSU9QR29DOGplOHA1OEVtcDgwMnh3?oc=5",
+      "published_at": "2026-12-27T14:00:09+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "República Dominicana busca elevar el valor agregado de sus exportaciones y atraer inversión de mayor impacto",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMW5nNGZ5czFBTkJJcTYxdlEwOEtHMFJkTTloQlBQSi1tNGRmbHNRdDg4RjZtNHRZNU1EUENyajR4UGZXdDRaNHJiYWtqU3lHVHlscHNsRjZmZG0tejFTZFpnSjh4bW5LOWFUNTEtQllDZHhCQVJIWnc3OWRGVW9kR3gxR3BfWXREZW1XWk1fQVlCX0lORFh1WWNsbnByZTRjcVFENVZtWnE0TEI0aldGb1lIM2R5TWRoZ3dXOWVSMWo5d3IwVmU5dmsydHJSNkxZZzkxdlZlc0h3VlJIR0xqRXh5RmJnOUHSAecBQVVfeXFMTTFuZzRmeXMxQU5CSXE2MXZRMDhLRzBSZE05aEJQUEotbTRkZmxzUXQ4OEY2bTR0WTVNRFBDcmo0eFBmV3Q0WjRyYmFralN5R1R5bHBzbEY2ZmRtLXoxU2RaZ0o4eG1uSzlhVDUxLUJZQ2R4QkFSSFp3NzlkRlVvZEd4MUdwX1l0RGVtV1pNX0FZQl9JTkRYdVljbG5wcmU0Y3FRRDVWbVpxNExCNGpXRm9ZSDNkeU1kaGd3VzllUjFqOXdyMFZlOXZrMnRyUjZMWWc5MXZWZXNId1ZSSEdMakV4eUZiZzlB?oc=5",
+      "published_at": "2026-12-27T09:00:05+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
     {
       "title": "Banco Vimenca fortalece su presencia en Santiago y amplía su oferta de servicios empresariales",
       "publisher": "Diario Libre",
