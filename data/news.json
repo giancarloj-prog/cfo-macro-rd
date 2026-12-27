@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-27T00:54:45+00:00",
+  "checked_at": "2026-12-27T06:01:04+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,144 +14,43 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 0
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 0
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 0
     }
   },
   "items": [
     {
-      "title": "Reciente en medicamentos insumos",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zeE5IbmtsVU1sTHB4VWtUYXpyWVNGNWprb1pySTNNVVh6T3M5OHJxRlBXQnlZWWlPMC1wbHUwVGNwOGNJOFR4OFc3YXFIOFlqSi0xSFJZcnZMMlIyTExmWVFxVXZtQzI2S2Yzag?oc=5",
-      "published_at": "2026-12-26T23:15:06+00:00",
+      "title": "¿Tendrás que tomar medicamentos para bajar de peso para siempre?",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmc0a1JfZ2gxdnN4aHNQZmFlVE4tRGpad2JsbWxEam9LcDZ5QlRjS2ljYkZJNlczeFp0Q21pOURocWczSWxJRmlYUDFneVhJQ0JTTnNza1BlcERYN3pFNW1Oc3Jsc0g4cldzT1BlS3R1Nk5pVlM2WEVaUmxfUC1GXzBGUkQwdjNKaEMtcU55U1N4XzdreGJKT2JzSTNVQlhnS0l1UdIBpAFBVV95cUxQUlFkOElESWpVMkV1UWxoN25sdTFMMlpzM3o3NmFGd2Z6OVZVdjBNbGFsRlBKYXllMDJZMjY1UnU3TFlPSURfQlZEQi1Gc3ZmYmhuZ3plN2I2empKNUVCaU9vNXdqQXFyeHpPTk9lNlpOejlISThYQ3I0T0d0M0xqOHNmaFpSLTdBT1dNYVBkNWlxV1hBLWtSRl93WldtT3Z4OXNpeA?oc=5",
+      "published_at": "2026-12-27T05:23:00+00:00",
       "regions": [
-        "rd"
-      ]
-    },
-    {
-      "title": "Desinformación y noticias falsas afectaron la vacunación en Honduras",
-      "publisher": "ElHeraldo.hn",
-      "publisher_url": "https://www.elheraldo.hn",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGZjdG5XTVdReEVvT0szRnhjbWpJaWFiQUlUV01pYjI2Zzg0b01ydUFWVEhCa3RSWTZ0Tm1JbXZPNE1uMmxxMGJRVzBrOUJ2SjZ6QS12c0Y2c0Z2YXlOcHF2bWlYdXFxRUdRa3FZSzlDU2w4bENvMXJpQy0tcVNpczVkQkFsbWtTdzNPVWIxTVI4bHBIYXpBNWU5dGhxNHpRNlZ0X0huT1ZnY28?oc=5",
-      "published_at": "2026-12-26T18:55:00+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "Competencia Perfecta: Medicamentos, mejor diagnóstico, la misma receta",
-      "publisher": "La Nación Costa Rica",
-      "publisher_url": "https://www.nacion.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEV4Ykx1dlNfTThVTWdhbkcySGtCdGd1bW1Sb1NiUV96VjNhX3pIdk1XWVFoSkJwZE5NbmpTb1ptcktSWDBZRVBCNnRhTWt5Q09nc1FCZEJ5RTlhYWttaFFzdzR5b0lkUjdVMkNxXzVjVjNBdlI3U25pbkNhR0Q4R2pwaWFzM2ZFenFyeDdfNzQ0OVpRbHFoUFU1YnczekdVekRxSWxZeTA?oc=5",
-      "published_at": "2026-12-26T16:37:31+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjlwZXBrbTRaLWdKUkZHazNiVzlPMzEwMXBDczk1VzN2eklTLXNoZ2N1dTdWdHA2YUVHZkhJcmFsTVJEVXJQY0xjczZOSlJkaFRVcWJLOHpyNkJrU0psZDY3MmFoMi1sR0NBT01rM05tUFRxVG9RdTlaeUY4My1RRHFnLTdBYnYtc2xOWVVwN0ZjT1VrTkE?oc=5",
-      "published_at": "2026-12-26T16:02:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Hansoh Pharmaceutical Group Company Limited (3KY.F) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TQ0NSTmhBMjFCanZvcGRCUVlNOE1KUTgtY0xFVlJGOS1CMzRBUTNYU1FkU0o0SldZTjE4d2x2TkxobHVacnRuZzVsZER5dEJ6MkJTWmRIU1N3dVYyU0dHRU13bkhYNFVYLXc?oc=5",
-      "published_at": "2026-12-26T10:19:31+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Direxion Daily S&P Biotech Bear 3X ETF (LABD.N) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Pd2x6bllnckJxbUtrZ0NweEoyMlhLaFFRY3pYd1pyNkpGWTFUNVlnTlpnQTZEUGpReFpBYTlxbE9jUTVMZEpwdi1QbkVBeUU2OWwySkpseEE?oc=5",
-      "published_at": "2026-12-26T10:15:13+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Dicot Pharma AB (DICOT.ST) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xLWRjLVBBelh6S0sxcUNaYThuUGFtV0hQdlRoNThqbjFjZUFZdUdPb2l2c0FXNHJrM0ZXeUxCdzVSVjdEMWNUYkFYSVhFQU9XOTlVYm9lY25HRnVZV1ozOGN6aXlKR0dBeHVOMjNfMzk?oc=5",
-      "published_at": "2026-12-26T08:25:10+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "BG Medicine Inc (BGMD.PK) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44RHd4bDlZWkkwLVMzRTJkZWpOZDhhNjc3U2xDRWhWOWNTa29zWHF2VVZkZHh2cldNTk5OS3BKQnhHdTJkTWNqeWxoMFZaUVZuRjlHLU1tN1RZM2pqakVmM2RYQzlZTmNqVXRlVnRGVQ?oc=5",
-      "published_at": "2026-12-26T07:53:43+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Solo 84 de 349 medicamentos bajarían de precio con topes del Gobierno, según investigación",
-      "publisher": "CR Hoy",
-      "publisher_url": "https://crhoy.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNem4tOGJWTHBEOHNSN1FNMnJNT0dSNlctMWxmQzhWd0lvTUNHWEUwM1E4TkxzendjaUdTZDhtaS1pVFdaVEMwMnllUTUzX3RoM2NEOXEtNUpxWTJ5NU1yRUVaNWhnVWl0TzJlZUh3UVFNSFp1S0MyLWI3MlZzQ083ZGdoT0MxbmY5Qzl3MS13aEx5YVBEUmg3RFdQdFFrUkU1UmstQ0p4UVZPNnM1Tzdmb0FuZE9HQk51WFUw?oc=5",
-      "published_at": "2026-12-26T06:34:49+00:00",
-      "regions": [
-        "centroamerica"
-      ]
-    },
-    {
-      "title": "Raphael Pharmaceutical Inc (RAPH.PK) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15eDFJZzRhX1RHV1gxWEJxNko0RnBBYnpwSWN0TzZWX2tPeUpfakpoUXZ3dndJbUpVRGZ2ZndHV1VBeDVFVE8tNktBRzkwWXFwYWtFd2FxRk5ZWkJHX1lxTHZrVi1OUmJ5S1FZZQ?oc=5",
-      "published_at": "2026-12-26T04:11:35+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
+        "mexico"
       ]
     }
   ],

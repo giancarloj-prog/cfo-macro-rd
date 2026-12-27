@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-27T00:54:44+00:00",
+  "checked_at": "2026-12-27T06:01:03+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -66,9 +66,9 @@
       "count": 1
     },
     "economist_raul": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Ra%C3%BAl+Ovalle%22+OR+%22Raul+Ovalle%22)+after:2026-12-19+before:2026-12-",
+      "count": 0
     },
     "economist_jose_luis": {
       "ok": true,
@@ -76,109 +76,12 @@
       "count": 1
     },
     "economist_nassim": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Nassim+Alemany%22%29+after%3A2026-12-19+before%3A2026-12-28&hl=es-419&gl",
       "count": 0
     }
   },
   "items": [
-    {
-      "title": "Conseguir el primer empleo sigue siendo una barrera para los jóvenes dominicanos",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlN1QWJyVFF6TC0tc2o0eGduMndMSDNhT3dkaWJlbDhXa0ZHTm4xVlpDRTJ5WVpUWG5SYXdiRFcxM1dmZ2dTN0ZGNi1nN1F2c216ZEtoZlBoRzJfVWN6ZEFkUkpuWGh2dXM4ZldYbkFLNDlHU0swUnRIN3piZ0ZHblVHSWNic3lTTW5nMzhkSFB3RTF1V0p6VDM2SktkR091SFNheA?oc=5",
-      "published_at": "2026-12-26T20:00:00+00:00",
-      "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Distrito Nacional concentra el 56.6% del crédito bancario destinado a la industria manufacturera",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZXB3c1lodjdvWnlrbHBOSUhaMlZHR3UyZ0h4RFd5N2twMGpCamxDMUJEeXZCUm81N0tNOVFZaF9SNmVzb0lMbWsxSGdjdHZzaFZraG54Zl9teVRXdXB6TXp0ZUZwVHFZRWFRYkVPQl9aQUE4M210RnFTSnZ0ekNrR0M3Zk5XVk5TZ0c3THdMLUtpZzNaalhnOWRLOC01T0hteHp1aXNjVWNvZE45aERMcG9xVktwOHl1WUlOdmkwTnI1eXFfQWc?oc=5",
-      "published_at": "2026-12-26T16:51:30+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Más allá de las remesas: el compromiso de una diáspora con su país",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUpwbE16UkRlT0NrckRTakpEaGY3dVpQb1NJcTBwVmJWX3JERjg0ZGJ1S094UkFtcWJwbzRqQThSYVhRUVJkY19LM3FqbHZpZC1qRFJJRS1mY1Zhb0ZScmNhOVJmeDVWRUZnSWMtNDRyVm05NUZ4SXZrQ3YzTEtHbFlRMFlZanA4WDZpcXdlLWV6N0Yza20zRi1lTQ?oc=5",
-      "published_at": "2026-12-26T16:41:45+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Exportaciones nacionales aumentan un 21.62 % y superan los US$5,870 millones hasta noviembre",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUmh3eldjWjBOd3djN2xreHE3ZDVObEVoWm9VSmx4cEx6OWg0S0hBUm5FZGhwZmp1YkxCMVVmQVM2aEFqTmxMRC1VeGlGY2ZVdFZtUS1MQVlmeXBmRkdaRFZGUWR1cm9VTFpiYnRvVmlPdVdLc19PQjNxR0lmQ2d5RG9ZOWpKbzlVRl9BbDhOd2piYUZrSXcwck8xRVl2TnNfQi16bjEweTkxM0trSUhB?oc=5",
-      "published_at": "2026-12-26T15:00:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Cinco partidas absorben el 91% de los impuestos en RD",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTm9VRTJRcDZlZVgza1R5VXozOUdfYlh6dmdTSFFQSUN4LVR1QmJRb0RlLXlHcHZhRFdiR2UwSDI3WDRtM1J6dzBjNHcwWndjNHhtNi1UZ1RKUXdPYjZUTmtYV1R2WXVOMXUtc0VXdUk0aDg1TVVackdZZWhRSFlZWUdaWGlsb1VKU3Budw?oc=5",
-      "published_at": "2026-12-26T12:21:36+00:00",
-      "topics": [
-        "dgii",
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy",
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Remesas en República Dominicana: suman US$ 11,613 millones hasta noviembre de 2026",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzhsMDJ6TmFHdWI0N0VJREVsdlB6Tk5BY3gzT001Q2dNS3Qyd0E3enB0ZXU4VVJXMGZtMlVhelRZYzdmQ0g0aDdsR28wRnE2dF8zaEpyc0tBdmUzcDkzaHpRU0hwRWdYLTdRMW96c2p2dDRwcURMV28za2IySXBEckthTlJ0TVl3eVUybk5mUXg0eDEzY1ZtcldOZElNQU92UmZVWmlDaDJTT0VqZW5UemUxRjVNeHV3dFhSZXRSNms?oc=5",
-      "published_at": "2026-12-26T07:00:00+00:00",
-      "topics": [
-        "bcrd",
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy",
-        "finance"
-      ]
-    },
     {
       "title": "Banco Vimenca fortalece su presencia en Santiago y amplía su oferta de servicios empresariales",
       "publisher": "Diario Libre",
@@ -246,23 +149,6 @@
       "economist_match": "search",
       "searches": [
         "economist_andy"
-      ]
-    },
-    {
-      "title": "Cuidado con el encaje",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjRXam45bkdLSkliSHdvUjVla2VDcHI1VmRDWWE2TWtNdDk1cEpGNm9abjIyT0FKODJlQk85VktmcnpDSnNVSC1TaGRUb09wLTlBSXhBVEJmTWN6MXRFeDBqTTNkWEloREFTb2RDczZSaV9rSlQxSDZJZEJJcUdvNlNoOFNjMl9YM3ZOYTM5TGR6YWQxLTBKMi1TclNHd9IBowFBVV95cUxNTWd3emxaQmRqUUNPRVB6NVRrczNjRWVtbWZuTjhRRTdqSGZrWmN0alVqblZUM1J1eEZldFc4NFZNUVRzX3BPUTdjMzhxX29wUXNyTDhPcWRfUFZxXzF1dFBOd3R3SDRNSDNNS2V3X0Qtbi1jRjBNdW9iMmdDdmpiVExlRXZJR0JvckMyejRLSk9EOGZrRXdqc0xWMFRiYU5MdUpF?oc=5",
-      "published_at": "2026-12-21T03:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "jaime"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_jaime"
       ]
     }
   ],
