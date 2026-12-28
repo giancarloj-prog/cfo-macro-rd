@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-28T06:57:38+00:00",
+  "checked_at": "2026-12-28T20:53:42+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,32 +23,32 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 5
     },
     "securities": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 7
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,160 @@
     }
   },
   "items": [
+    {
+      "title": "Cuba,Haití y volatilidad del petróleo añaden incertidumbre a las perspectivas económicas dominicanas",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbGZESmgtM0hIS2VDRnpCV180T3FhNndUdG13eEx3WkR0UENYSm96czZTOVd3Sms1ZnYzd3lQcG5TVVh5VzVEemtQUEd4bTdBdFhfdzFjLTlRSzZBR2UzY1FiM0s3UmFWY09GX09Pc0lpMmFGYzQ3dm9Bcm5NUHVpOGgxaDdFQWZkOFRSaDNtR1N4NU80SXo0MDF6ZVpJeElqZDgxcEFTZmh3azBBTmowM1NlWG9PRF8wbldwODJ3?oc=5",
+      "published_at": "2026-12-28T19:28:56+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "¡Que no te tomen por inocente!: Engaños financieros que pueden salir caros para su bolsillo",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcFdnSkx5ZTlnYVBfdU9MbDF6bVhIS050ZDZqdTBxYk93eEJrLTBXLXp4a1pVVjVtWU92TzJiWTdodE9ucVNSZ214R0NuQ1JYcEtCTEl4alVKUWE1NURsUHk1dDJLdGNyQ0otNV9KQTFsdWR3dzNUSy1JNE01aWZ0MHF3Ym1tMHlzandIX1QydVFlVHg2VTJoenVFLVdqdjJOT2M5bDg1MWN1amVVaW92YkN4Uk1PZ3RoOUpDeA?oc=5",
+      "published_at": "2026-12-28T18:37:37+00:00",
+      "topics": [
+        "securities"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "securities"
+      ]
+    },
+    {
+      "title": "Presupuesto 2027 prioriza proyectos de transporte, transformación digital, electricidad, agua y saneamiento",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNUhWbWEyLXlfODByQWQxMkJHbkZOMUd4RkJRZDluamktaTVZQlJBc0V1ZVp1VEp6MFlQdGZST3FSTDVFdmE4N2VHN3I3aGkxWm82bHZSTnlmbm9FRWNFWk5qQ1RKQTY2cFNMX0dRYnJlZFZsc3ZkUE9oNkIwZWhoR1QyQkxWZ1hCZS00ejlfUWRLd1pFVjRmREttZEo4WDItSTBGTUVuWDMzV0lWTlZzdFZLN0pienpNOElzN082cXJJb0xYc3R4ZHgxWTBOSC1XNWc?oc=5",
+      "published_at": "2026-12-28T17:57:37+00:00",
+      "topics": [
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "SB dispone la devolución de RD$144 millones a usuarios financieros entre enero y noviembre de 2026",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONmZ5WVllZ3BxUFZKTGFTUHFvNDNKOWdBM2hVQkxYdkRFcDF0Mmw2YUZlbzBrY3NOV1RSV1F2VWVwQm1fYTZ4Wm5sWXlzR3VvNV9IY3NFd1JaOUhfd2dTVm83eWlIYjFjcDk3dEd1NkVwOGduaTQ2MDhOUW1Xa0d4N0FMTXBqd3RTcFhScVRDM2dHSjFpbk5JUEptaXFvOXdwaTk4dk9FSjJkRndJU294aXRabVJ2Z3Z5R01WYVlxTmhhS2U4NGxjUQ?oc=5",
+      "published_at": "2026-12-28T17:53:08+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "DGII advierte sobre plazo de facilidades de pago y anuncia cambios tributarios en gravámenes e hipotecas",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQmZaVlVmNkNOS00ydHZDcmFQRFNqb053bzJ5S0JGTnBxV3pRSFhoOGhiZzBScWRsZ3V3MGl6MWtCRWRPQzJuNnpRbUIzYnhpNzRlYXpEa25yQVJUS3pLcURPcFR5YkRhY3lDV0hrNVlCcXBsb3JXczNzOGNhXzZabGhPOHpwV2d1R0hEQ3RYV2t6RjdNTGFSeU1uS1N5ZXVZRlV2dDEwYnpibFFIQnUwZWtKb2FUd1ZGZnZCMzVUVU40NldR?oc=5",
+      "published_at": "2026-12-28T17:21:44+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Israel Abre: El crecimiento económico es real, pero no es suficiente para lograr desarrollo",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjdHTmY5QU5DeFRmNk10YnpDdHFYV3loczFJOTdJd3g2TV8wdEt4UEhCRHR6bEYwd0ZyQndqZk1oVlB2WWdDbzdGd3RCSmxKek1tOVltZDM4TXFTYjVoOFI4VXpMdEN2ZzFGSm9uQnpzZzJSRmlTSXBWQy1NbXlCTWxhX1Naakk2UWdDZFU5RnRfRHRkRFpoc0FIbG45TWRvdUNhZUVPcFE3VUQwQWpuamVfSE1FWF9TOV9r?oc=5",
+      "published_at": "2026-12-28T17:17:23+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Proponen tres claves financieras para cerrar el 2026 y comenzar el 2027 con estabilidad económica",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbjItd3I2aGx4MnZFMGFVc3Y5Q1czRkxBeFloNElFZWk1dE9VeVRCM1owTTlEUkwzZVFrb1BBMmFsNkE2dkJGcXdJOFpGMW1GOE5pdUFaaEZheENELURucW1CN0ZMaXB1SnA1eXJrNFU2eURMUDdYcHhwZlFnX29tRmRoWnN6bFpCLWppZ2RWOVMtN3A1aENRbDZMX0lxcVZUOTI3UTJBOER1M2FzY1NFZFpQMlRPTW9mSzl0M1Zn0gHDAUFVX3lxTE9Wdzl6MlFKRmM2RGJNLWhnQkFEdzhMMzBkeUpxUl9CRzIwdGJZOXk0VEtwMDhCNHltaDJreUItVFAwckt4OHhBVXR4WjRQUllKVWxyQnd3bzBRZzVvb2pYUU1GaXBQY0d6dlI1eG90UC04MHgyeU91NndyOTVIZXg2Y1E4QXRsaEVMMmlnSDZrQVBiQmE1eDYwVHhpYmtrZ29yTWc0QWRqd1VOZThwLXdMQnY3UTNYT01hMHhYMVhHUERDOA?oc=5",
+      "published_at": "2026-12-28T17:00:16+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Superintendencia de Bancos ordena devolver RD$ 144 millones a usuarios financieros en 2026",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONDMwYmJIX1VFUXI0QmJjTkx1dV9zQlpjWWxiM3UzR18tZjMySVZQQXduZEdQLWhvRllpcGxGbkZqWHl1RVF1QXQ2dWszTnl6MmV6NkdOWlNqQnRvdjVtVHAyZVNUVV9JYWVoenVSLUdxVVBHWVVackVDYmVXSzFuYTEzbkFvWE51b2MyY0dkWWpMc0txaE5hc0VvNHNEUUNfOUdXMk9weV9RaldRVXB1dEFXMF9xNGtkZE1sc1RIOXVQX0Y5cklBR2lNOUg5UdIBzgFBVV95cUxONDMwYmJIX1VFUXI0QmJjTkx1dV9zQlpjWWxiM3UzR18tZjMySVZQQXduZEdQLWhvRllpcGxGbkZqWHl1RVF1QXQ2dWszTnl6MmV6NkdOWlNqQnRvdjVtVHAyZVNUVV9JYWVoenVSLUdxVVBHWVVackVDYmVXSzFuYTEzbkFvWE51b2MyY0dkWWpMc0txaE5hc0VvNHNEUUNfOUdXMk9weV9RaldRVXB1dEFXMF9xNGtkZE1sc1RIOXVQX0Y5cklBR2lNOUg5UQ?oc=5",
+      "published_at": "2026-12-28T15:47:48+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "El mito del crecimiento económico, no se traduce a la población",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYjBUbk9DdGt2anNTZDBieDBEYnRrVG42WWtvc0xKR0RBRVpEbkxNQ1VSYjRGZkZMeUZldHFhcVoyUkdMaTUtQW9uOVVHRU5UNl9LN3h1LUhCQ0ZwQnZTOWFwSlFROWIzaXplTXlMRmVtN215X0R0VG85dGFsMjBfUDdNNU9PNVhBaERSSg?oc=5",
+      "published_at": "2026-12-28T14:48:33+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "Banco Central frente a las tensiones comerciales y financieras",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdHJPOUFyVUhDVjY3TWM2dWtFME1zWkl6bWlfcHJQcXdkOXlkMk5HbGYwNDdMRURJM1U3dDNKTEoxbGJ2VXFITnlZQ2FrckpTUUI4QUh4VkRLeTVMbWlOaS1OY1YzazlDQ2Q4V0ZzQ0Z1ektJbjRobVRRZWdCTXc5VlJlYlVYUE1VN0FQbw?oc=5",
+      "published_at": "2026-12-28T12:06:23+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "finance"
+      ]
+    },
     {
       "title": "Diputado: República Dominicana pagaría RD$1,271 millones cada día intereses de deuda",
       "publisher": "Hoy Digital",

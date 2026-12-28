@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-28T06:57:39+00:00",
+  "checked_at": "2026-12-28T20:53:43+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,30 +19,246 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 5
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 16
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     }
   },
   "items": [
+    {
+      "title": "How integrated biology is reshaping drug discovery",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzdveDY1cVctc1o0NXlOa2plVjB5eGdYUU42MEEyd1VNXzNYcm9wWXRQZFJMeWY2VGQtbkU4aVdjdGpmLUY2Nktya1Z6N0hnQnVlY1B1WFB0WGtwM2VCWFEwLXExNEhoOWtYaTlYYm1NeWFmOEFTZzlhRGJzdU9aOFhZODhnWW1uLTgxbElrUQ?oc=5",
+      "published_at": "2026-12-28T20:11:24+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUJpR01vYVl2NVh4XzdjcEYwUlZicWI5dFc5UDR0YnEzQXpwRTV4dVlhOTV4QlNtN0kyakFVMnhoRHFPcnM2VDdLclB2cmk2cWRPN3VWeTcxYm9kSmlZeTZHMlhfX0dRbGFIMldnelA1Z281a2NYTG9aMDU1TzVsV2d1akVrSVpWMWtidWZVQzR5SWlrTTU0VjVNOTFhYy11Zkc0NkpLV0RWZw?oc=5",
+      "published_at": "2026-12-28T19:51:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Arrests continue in drink and drug driving crackdown",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ad3EwQ2w2cmNBZGFkZzlFazZ3VFdvRF93QkwxU0RzRHA5RjR5NFNMME1EUi1kZ0VvMmI1LW5aR2dBYTZ5SlRQNHJvajcxSjk1Y0I3emVNWFlWczA?oc=5",
+      "published_at": "2026-12-28T19:09:52+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "US FDA ends all COVID-19 medical device emergency use authorizations",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1Q2U2NhZHFLY1JHUUVVOURqT2FMaElxYlhFX2twWm5jdmhZUFNXenJDZ0ZvWWprQ2pGSlNfcFU2aFVsTnBrRnR1MmJrZzNWYV93R2xPWmpyMUhoNjBQRE5DZWNXcXc0NHBVX1VZNE81dzZfTkVBcGZmYVNobGpTMi1vVy0wOV9UXzJiVmdFNWQtQzkwUWMwVXhaUTYwMlNkYjRnWEplRHRQSW5pbE5pc1BhVFc4RmI0WjBpUDFn?oc=5",
+      "published_at": "2026-12-28T18:23:14+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRE10ekFCdkVmbXFYZE03bmh1dkRhbEk2eGR0TTg4VUdOcnZzWFNDVEY3WHQ2bTZYV2txaGRRN3lCOXMzbXZaYlJwTXZqRXcxa1licVZ1dkY3WmxjVE5QNU10SFpUcG9qdWhZRzdkNU9BSjR0R0ZmMnZ3WThmX0R3OV9DR0RLcFNYSHl0V1A3SXp0U1p5em1qajg5WExfbkp0djV3?oc=5",
+      "published_at": "2026-12-28T17:34:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "THX Pharma SA (ALTHX.PA) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCLURkYXhlaF9VOFJ5QV96Rm1hOHZlaFEwdXFkcF9uM0U5eUEwZW5GNk1zUXJBTEdPU0tXX3B4cElwRFZ2dkVmZy1ha1psUmwtajBpdG9iT1VrYS14U2w0TE9ydGlUZlkzYV96cG13?oc=5",
+      "published_at": "2026-12-28T17:26:57+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Niurka Marcos se quejó del Gobierno de Cuba: ‘No hay medicamentos, las casas se están cayendo’",
+      "publisher": "El Financiero",
+      "publisher_url": "https://www.elfinanciero.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEZsS1ZON3pkeXRGNWpzNVVWSEhmejlkeWdUTnVPQ2FpR0R1YzhhY0NreER5WlJfbW85cldQWHh5bTFNSlA2ejRjb0VPOTctd2ZWdmNoUGJZc253VS1YQ19YVmUtbTRQTExTMU5kT1FpX2tqQS04c2RwSnJoZ2w3VmgtcWVWWG9mRWUtWWhobHRNU2RGeW53MUVFWHFMMEdoMkVfUG96eEU4MC05ajVTQy1PeHBRN1YtamlJZ1ltUkJySzVkbE8xZl9aMFZWS3VrTUZMRHRhV2ZsMDIz?oc=5",
+      "published_at": "2026-12-28T15:50:59+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Kairos Pharma Year-End Letter to Shareholders Recaps 2026 and Looks Ahead to Formative 2027",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWDBxTlVSR2ZfdlZ0YjRJWUp5X25SOEZpYUpnblM2UFFSTWhQczB5cDdESWtjRzVtcjA2WUJIcmdkWXp1YnUxcmdpaTJMOV92NzRNelRmZE1EWWdEUmRma09xa1I4dk5DNDl6cEJmZEZCYk1FMllvZFNQUm1fai1nRktYN25VU3JHUGxqTWFpUy16al9YczdCSmtBeVo0ZzZfbTRmV0ZR?oc=5",
+      "published_at": "2026-12-28T13:30:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Sudeep Pharma Ltd (SUDP.NS) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ObFRfYzZLNVV4WENMaGc2MkJYUmN1cXlKWWdhaXd5SmRYY3VVLTZiRkw3dG1veExwN2VoUW92cE8zUzFienhtVmVmMXZ0MHF1aloweFJDZFgxQVZFbzVCcGlnbTFNQ3RY?oc=5",
+      "published_at": "2026-12-28T12:47:33+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Genmab, Long in Big Pharma’s Shadow, Charts Its Own Path",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXhVdzhSS2VNTS1mbzRQQzlxRkRnNHVibjAzMjBCVUVUdEh5NzRlUnl3aE5NcHhtRU52WUhRWFBLTVFFTF9qUE1Mc1pyVkZ2Z25ZMlJLZVlyaEhOanZoeld0WFF6TTJTc0NUY0pJSFVNQ1JaUHlCWlVmUlpucVpjY0oxem1EOThtQ2duNkdxMkhJalBWbTRHOGY4YUI?oc=5",
+      "published_at": "2026-12-28T12:38:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Moderna/Recordati mRNA drug hits the mark in rare disease PA",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaXp1aGxzNlZucGJyenVhc2lvX0RRSjJrTVA1Z2VQNktWWG5iM1dUMXowelFMaUVld0k5SVNvSEJIR1ltVFN0bU9MNjVMcHhvYlVGMzlHdW1kZmNEcExhSnRiclBTMTQyS1J5Ymo2OTBqWE1jR1VzV1RoS3IxTW5NNGdKVjM4LThLclE?oc=5",
+      "published_at": "2026-12-28T12:17:13+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Ironwood Pharmaceuticals Appoints Ted Myles as Chief Operating Officer and Chief Financial Officer",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYkJBVmR6Q09qLTByYVEtQ3ViUUNfOUVmejJsZEVkNUVrYl9EaGlicWpWdUJkVWdEdUV4NWZZRU41bmZJNmdHWXhYMS1yZkEweW9KYUZtWEZOYTkwUnk1a3lQNll1d0ZxVTZMMU1kZzZSOEN1Y2ZFRGg2aWI1MnJ0NkRRYjZfNl9qMjZQVkpXOEExRk9GVmJEc1ZjUFdWazktMGxScjZB?oc=5",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Medicus Pharma Receives FDA Feedback Supporting Initial Stage of Teverelix® Phase 2b/3 Registrational Intent Advanced Prostate Cancer Study – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHpReWgybnAyTmpYY1dNWkdxZ2E3ZmlKT2Z1aUZ1SW5XdnpERUxMQ3V2a1dBUkpZNWZuYUctbm4tWm84ZE0wZDdoSVRhbTFSeWhFN0gwMVJadFhNbVplVU1OYXBzZGRORTBaUjhHUWNEVWo3OE0zOG8xRXdyYndPc0lub1R2cndnVlVpdVlHVVJtS1NySnBr?oc=5",
+      "published_at": "2026-12-28T11:30:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "VERAXA Biotech Completes Full Repayment of High Trail Senior Secured Note – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbG04aGZBalJNTjVDNnN5U2lkekgxazlGZmFZMkd5SlZUQ2pSVUJBY01aVlZVbnZGY0I0cGYwVmZmdk91UVlYOUpUbDlvNm9ZdXh3S2E4ODBfZnd4WlFsN2JNOUpiSFp5OXBvMHZlUVM0VWE1bW5OX3I1YldkUk1BV1RHZDdVaWJLS0NNd3BCd1pFeF96aHp1ckExWQ?oc=5",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "El Salvador importa $655.7 millones en medicamentos hasta noviembre",
+      "publisher": "Diario El Mundo",
+      "publisher_url": "https://diario.elmundo.sv",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGE5OFNZbWN0LUlHTFNWQThwQ1ZBdEl5THRYNmJ2V3Zpa1JETVB0RXNiQ05ZYV9lb1QtRW1NSl9ON0l6Z0hkZjlsSXh3XzlCMGkzUFhNUmVCLURsUkpxMC1BUDRQaGVRQmhTMVVkQkNrb2gxbHN1NlZQVVZCZ21ENmJwQWlSeWl3UFAwR1p4VVk1N3R2R19hMHdCTms4UXJXUWpN0gGuAUFVX3lxTE9VT2VMVTVvZzVKYkduZElEQmZvTHRsWlZnOE1WdkNrb0JFZjdMQ0Y5T29pOVh0S3RXYXg2RzdNNW5NSzZQM3h2Ti1UWnFQd01rOHhMN2o4Uk9FZXdXVGktbTZCUFBXOW5yelVvREF6T2hBM1E1MXROZTVtdTVVdVpudllnTTcybzZReWcwdHRqMEpfUXo2bHJYb2ZfdnczWkZPcm9TelZMT0FYdktnQQ?oc=5",
+      "published_at": "2026-12-28T10:53:25+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Sudeep Pharma Ltd",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yc0xtT3ppSW9zS2lNbVl4djZBcDVPWksyNFY1bEZkcVhrUGhkU2tGUTh4LUQ2amkyS0FEc0lZTXBhb2hNbDF6Q2J2X1dWVlNtTVhkSm1zQU1MMl9zMkM0?oc=5",
+      "published_at": "2026-12-28T10:23:13+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Sierra Leone: Tracking a drug kingpin",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KckxLLVdIZVp6SXBnRXYyaGhkeE9OdFN1Yk1LNE9WdVpZRGN1MHZXOUpfVkJRX2Y2Q0IyTHpPMDhkUWlYOW9TUEctSU1oQWtzVVhV?oc=5",
+      "published_at": "2026-12-28T08:42:24+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Alterola Biotech Inc (ABTI.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFUjMtOURaU3Q2dW1pY0tPZGdoQ3BCb0lYVFZDU25FRVQtRm5CWlNTSGdyeGFmWGV5b1IwZTZrc3phdW1LRTVDVlJNcnBWU3IybmZRcmg0VkJQZ211OFJOUHpmLWY5SFU2MUNtZUxSVQ?oc=5",
+      "published_at": "2026-12-28T08:42:14+00:00",
+      "regions": [
+        "europa",
+        "usa"
+      ]
+    },
+    {
+      "title": "Cupón Farmacias del Ahorro: hasta 70% en Diciembre 2026",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVnI0QTNHaVkxbzBYemh6MWZfVjFvT2prNlU0SS1VVE54UHpiU196eTlBVS1zWk0wM3FNbXhrSWlxLXZLZkVjejZ0allBM2w4SFBlSE9BVEJybUVoYWdtRXJsMFlKYi1VNWtaY3gyVUVJQ0w2cmZIc21fRmxPOTBpRUJB?oc=5",
+      "published_at": "2026-12-28T08:03:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Nanexa extends collaboration with a major pharmaceutical company for further development of long-acting PharmaShell® formulations – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEp4YUtFNDFSVkJtRWlTU2VzTlR3N2R4WmtGVGwzZ2dPMjNtam1XakV6WFBHeWNEYW8xU1lxOFFHQWc0ZXYxeDh0OF9CMWtsZExFVm4xZjdFUkFvdGRmM3pUbVR5eXlCbHlTcko4ZnpxT0N0aWdhWDZPcks5bkpTWWlBbmhpUHFOYlNOWVBuMkxGQ1A0TzhhLWc3RU04QXRuaVBDdnRxOHFHZEhqVGtwcFdfTEp1c2xrUnZJ?oc=5",
+      "published_at": "2026-12-28T07:30:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Medicine Man Technologies Inc (SHWZ.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSVhWUnZqV3ptWW11OVA5a3k2X09xeHUwWTFNVm1XU0hKNUw1Q1h4TUNPRjVmUVZRdWRlR2duMEZfbDY3Yk9temRPMk50aWw0SzVqdDljWENMZ21PcmJxRXEyc1RJX0d1SHBIcENDcw?oc=5",
+      "published_at": "2026-12-28T06:31:18+00:00",
+      "regions": [
+        "europa",
+        "usa"
+      ]
+    },
     {
       "title": "Colegio Médico alerta sobre problemas de medicamentos y mora quirúrgica para 2027",
       "publisher": "www.laprensa.hn",
@@ -54,24 +270,13 @@
       ]
     },
     {
-      "title": "Drug driving, aid money 'farce', 'PAWS for thought'",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HdkY1bmVHS2U5YkFWRGxvOE1QaWk5MXdtMkdrM1JqMGhldjMxOUYtSWtsZC1EcmhEbEFSdmhfYW5zeTRHMHo5djk0b1M5cmJZdDhTZg?oc=5",
-      "published_at": "2026-12-28T06:12:13+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
       "title": "Santhera’s Licensing Partner, Nxera Pharma Announces AGAMREE® (Vamorolone) has received Orphan Drug Designation in Japan for the Treatment of Duchenne Muscular Dystrophy – Company Announcement - FT.com",
       "publisher": "Financial Times",
       "publisher_url": "https://markets.ft.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGxycXdWRnU1MVVCR0I1WXIwUGFqaHl2cTdhSVZwUjFyMnloRzdkeF9sYlVyREF6aHpuMU8yeUt2d2VvamdMUFZrREpwWVZUdnFZdjRna0JNTXhtOEZmcXpWQ3pkMVhUdHRGRXdGdEtBUHJ4ZTNtQ3Y4cUZHYnVJZGFPbUZkSVhrWk5pVWs0RFNGa20tMHg1aUdGcw?oc=5",
       "published_at": "2026-12-28T05:00:00+00:00",
       "regions": [
-        "europa",
-        "global"
+        "europa"
       ]
     }
   ],
