@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-27T21:30:45+00:00",
+  "checked_at": "2026-12-28T02:13:29+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,25 +24,91 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 8
+      "count": 11
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 11
+      "count": 14
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 11
+      "count": 15
     }
   },
   "items": [
+    {
+      "title": "Everest Medicines secures China rights to experimental antibody drug for inflammatory diseases",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQajRRTF9qVjdpaXROQ05kdUlSVXVzOWhmVUVBSjNWTlNEY2U3ZVIyN1RTMl9LUTFMbGkxeXRPT19ISmhnU2dKbktRNmsyUXBjakFjTlNoRXpvLUE5empRdG5jVTBEa0xWS1dwQkE0YkxraG91TTdldmMwMFdsbDA0Rzd4VkM5RUg1MktmUDBOT2pfXy1JTzZXUVk3dUdOU2hKRW1xSlV1VzN3Q1hVU1FNdk1oMFBsTVR1X29TUDc3WHVUSmZRTUY4bl9wQQ?oc=5",
+      "published_at": "2026-12-28T01:02:06+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Innovent Announces NMPA Acceptance of a New Drug Application for Efdamrofusp Alfa (VEGFR/CR1), a First-in-class Bispecific Antibody for nAMD – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmMwVVBpMDhUTXQ1d0YzWkdMWEhRVGVjN2Jyd2dBWFRMYmZuTnVRSndZRElqRzB4cDgyNGRUOGQzR1EwVmYtZGpXZWpFWFZ1ZmRiVm5JenBzNkNnNlM5Vl9NQk0wVktxMlFkZElROUdSbkUtMHFVZGRxVlVnc1BEUDA0MDhEa1Y3V1hlc0psRFloeXMzOHlSMQ?oc=5",
+      "published_at": "2026-12-28T00:04:17+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3ZUTm5MTlZocVhGd2wzZWRHY1dETUdFRHJkR3BWYXNXVWl5VENYQWJIMXZpNWlGdjl6TlRYLW9QaVkybFA3MUZPekx6bkgxR2pNMmhIdWhWeXZBYUtxaUFYcjlya2ExeXlreVFOaHNBM3hYeHNrcmJtS3M2UkdZMFRzVHBTNHdDaEc1a1JEQ0hRWEdRTi1WcUh5R29Vd190Mkx4QXpzbGM3NzdOZllobE8wdnJDbTFQVFRha3JxQ2IwMW5LTldR?oc=5",
+      "published_at": "2026-12-27T23:40:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
+      "publisher": "WSJ",
+      "publisher_url": "https://www.wsj.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2I0T0xGMGdzLTU3NHNKSGlkdGVJdjFWRlU1MElYbHFtdFc3ZXAwMF93UXRjUlFYRkM2SURLTFBrc2s4bG9HbGZkcTMyZHlQRkZ0M01MWXpmMHFsS1JGSjI2bDBIQ3BnSWNRYzFRSW9uUE0tNUdYVmprS0VFTkRCNDcyU2xoTjdmTDBhbjM1bEd6ZkxoLWxLc05VemRicm0xZzM4dnFCaGJOZENHWDFNLVhJaWQ?oc=5",
+      "published_at": "2026-12-27T22:39:48+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Entre tensiones de EU contra la isla... Cuba aprueba medicamento para tratar el Alzheimer leve o moderado",
+      "publisher": "Milenio",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzdvX2NSUGhrMklBTG9rUy1qakFadmdwaTl4Qk44Z3VVR2RoMWVNdzhodTlfNTFZZHdJd1JhVjNObDJtamkxZS1RV2xsZTgya2RUNS1aNGliMnRCQ3Q5QVJOMnFXTmg2ZTR0c29pNkNfbE9yZUtZRjNkOVpiQjZabXRqcGQ5Zk9KV2F2Y0xkWHY3RktkMlZXd2xUZFDSAZwBQVVfeXFMUGR0cVlLZFpEei1td211SVBPT0h5b0RQT013ZmVUN2ExMjl2Q2FWcm1KdjhlYjBUeUNNZ2l2T3BFczQ5Z2dkXzlaZFB6djd3YzNfMG1NYkRpUnlpM3VYNm1lSGd2bmhCMVpzUDlhTmpVUEhtRVR3MXhrclVLUXhWTUlxOVJpWlF0bVhmTlhaQ012NHFHRGdPR3NMYXVX?oc=5",
+      "published_at": "2026-12-27T22:13:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Drug-driving has a high price – but rollout of roadside tests offers hope",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjZIYVFhLWk4aVgxQl9IRG5HX0gySC1wWkVhRG9yU1c1Y1pCQ1RsbVdWa3FBaVIzdXNqNXpiOEtFRHpfX3VDRVpmRXFUUXh0cVFmYVNHSGlPeXByYlJwS2wxTjBhS2Y2N1UwcnZNVzVocU5Yd3p0OUp4dWVrbkp2cnZVU0ZRYW4xWkhqbXh3TTFGTDI3SEo4WWVWZnhQX0pFQnFRXzlHQzNOWnJuR0h6c2gyUQ?oc=5",
+      "published_at": "2026-12-27T20:56:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
     {
       "title": "Direxion Daily S&P Biotech Bull 3X ETF (LABU.N) | Stock Price & Latest News",
       "publisher": "Reuters",
@@ -53,17 +119,6 @@
         "europa",
         "global",
         "usa"
-      ]
-    },
-    {
-      "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3ZUTm5MTlZocVhGd2wzZWRHY1dETUdFRHJkR3BWYXNXVWl5VENYQWJIMXZpNWlGdjl6TlRYLW9QaVkybFA3MUZPekx6bkgxR2pNMmhIdWhWeXZBYUtxaUFYcjlya2ExeXlreVFOaHNBM3hYeHNrcmJtS3M2UkdZMFRzVHBTNHdDaEc1a1JEQ0hRWEdRTi1WcUh5R29Vd190Mkx4QXpzbGM3NzdOZllobE8wdnJDbTFQVFRha3JxQ2IwMW5LTldR?oc=5",
-      "published_at": "2026-12-27T17:36:00+00:00",
-      "regions": [
-        "europa",
-        "global"
       ]
     },
     {
@@ -100,17 +155,6 @@
         "europa",
         "global",
         "usa"
-      ]
-    },
-    {
-      "title": "Drug-driving has a high price – but rollout of roadside tests offers hope",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjZIYVFhLWk4aVgxQl9IRG5HX0gySC1wWkVhRG9yU1c1Y1pCQ1RsbVdWa3FBaVIzdXNqNXpiOEtFRHpfX3VDRVpmRXFUUXh0cVFmYVNHSGlPeXByYlJwS2wxTjBhS2Y2N1UwcnZNVzVocU5Yd3p0OUp4dWVrbkp2cnZVU0ZRYW4xWkhqbXh3TTFGTDI3SEo4WWVWZnhQX0pFQnFRXzlHQzNOWnJuR0h6c2gyUQ?oc=5",
-      "published_at": "2026-12-27T13:05:00+00:00",
-      "regions": [
-        "europa",
-        "global"
       ]
     },
     {
@@ -168,6 +212,18 @@
       "published_at": "2026-12-27T08:13:04+00:00",
       "regions": [
         "centroamerica"
+      ]
+    },
+    {
+      "title": "Hansoh Pharmaceutical Group Company Limited (3KY.D) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HTzF5ME9kYlYtSGFaOUxVN1JUeE9NalJfRjdfUUQ2OVY5V1hsOUZ3Ym1yLU50UE9raW5VN1NWNXhvcm9oWkxyRnN4RFItMXFCZmttQjQzVUpFbDRFanEyLV9aR3oxN2kzTUE?oc=5",
+      "published_at": "2026-12-27T07:41:08+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
       ]
     },
     {
