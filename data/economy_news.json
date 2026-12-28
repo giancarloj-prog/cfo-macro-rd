@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-28T02:13:28+00:00",
+  "checked_at": "2026-12-28T06:57:38+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "dgii": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 4
     },
     "economist_andy": {
       "ok": true,
@@ -58,7 +58,7 @@
     "economist_jaime": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "economist_juan_ariel": {
       "ok": true,
@@ -73,7 +73,7 @@
     "economist_jose_luis": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_nassim": {
       "ok": true,
@@ -83,30 +83,43 @@
   },
   "items": [
     {
-      "title": "Crecimiento económico de 2027 estará bajo presión por deuda, inflación y conflictos externos",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTnVCN0xHWDlWMVhMWnZKZ0dxQXhMM0prN2FzNDByNFFIRGpsNDVFaFpKNmo5TXBhRjFYc2tjbEhiZlBrOTlQRzgwRUIybTZQSE5IcUVuOUtkVWpOZWhHdGpvWXpJTFJRdzIyTE5NU0NvQmU0bW9Wb3h4Z0VTQ1Iza20xQzNBNm4y?oc=5",
-      "published_at": "2026-12-27T16:22:34+00:00",
+      "title": "Diputado: República Dominicana pagaría RD$1,271 millones cada día intereses de deuda",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnQ5X0lYbHA3UFN3Q0tqdUtidExPSFVtaVAwaUlaNnBUUU4ta3plWk5pSkMzQ2JaRVRsVF9LNms4V2g1SWU5OHhENzdaSUpMUmVaOTJVSmo2aHRrM2xTN1BZbTZsUGJ0ZGFZM1pDQ09Rd2QzSWZSMzV5ZlpyNHVrb1dOaWt6VElZUnVMVGN5cUxRa29zbVR0RzJ5WVlmUEVIc2JrNkp1dVBJa1k5dVJ2M3o3UHRIZ9IBuwFBVV95cUxNeklpZHZYeENUS2dnUUxTbUFVVkFGSXc4V296M3hWMlJhaU1STU9uc2JUcDhGRnUyS3lESWJBUnpQRWI4LVM5Wl95X2ZHWmNYQ3VEWWxaSVcwU013bjRHYWpoaEV4bnZNbHFtSzgzbm5DNGI1bVpJQmhjQ0VsdjRmWmdCdmNoU0dyOTAzUHV3MHpDOXdhV0NzV2VnR3JHbWZoSktGcmplc1loeVh2U3FESV9FRlhKbFRFU1Rv?oc=5",
+      "published_at": "2026-12-28T04:00:00+00:00",
       "topics": [
-        "bcrd",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Economía dominicana: De la resiliencia a un 2027 preelectoral",
+      "publisher": "Listín Diario",
+      "publisher_url": "https://listindiario.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3FjU01VSUhqZjBydDZQdUoxaDgyZGp4cDdIRGUyX3VaOU9xZW1BOHdkNm0tOXQ1TXBDSEZpS1lMWm1QQ2w3T1J0Ml9scE8xZzU1U0J5a2gwcHRDQnBFRk96c253NTFMejF0SnBmYUF5bnRGUWkzTW5tWGpqNG9XOUM4d0otZFhFZTMzbnIzV0xyWVpzZU42RWp3UGo4ZVhZZGZwZUlTd9IBrAFBVV95cUxPeUxjekd4Q2Z1U2xEcGU3eFJRUmRKbTVFQmpIYkFBMWxwX0ZFRkhwMFNMdzZ1WVNmaUR5UU1DMnJrUmIxblJzcnpmX202VnNWeWZKYjhGZmNuZnVKY2U1Y2pidTNzYVFVWXZtb1NhU25WaUo1amhjZ0NsNVRReUY0bDkteHFDc2JjOTlXaGRRTGlMd2ZBTWliSjB0cXl4aVQtb1RBWFlRaDh4SVg0?oc=5",
+      "published_at": "2026-12-28T04:00:00+00:00",
+      "topics": [
         "economy",
         "finance"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "bcrd",
         "economy",
         "finance"
       ]
     },
     {
-      "title": "República Dominicana lideró exportaciones de bebidas del Caribe en 2025, con 33 % del mercado",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRWsxdXVJSkI2bmVSSTNWV09NMXRUUWJ0SWRXaG92NGFJLWQyZ0lya1ZXX1d4MVRKbmRwT2w0OFFBcW1uSGxTcGVjdV9nUmxOM0FPejA3RFVlZVpHWklWU0x1RVV0Vko3NFBudDN2dk0wNnozVzlhRFNvNjZPb2phdkFZTXI1YmxJZV9udUczWVdkbXkwV0lzM2NCMElwRC1PYUVzeERUcGhNUTRQQTJhY2E1TVAxOXZ3dG1JT1BHb0M4amU4cDU4RW1wODAyeHfSAc8BQVVfeXFMT0VrMXV1SUpCNm5lUkkzVldPTTF0VFFidElkV2hvdjRhSS1kMmdJcmtWV19XeDFUSm5kcE9sNDhRQXFtbkhsU3BlY3VfZ1JsTjNBT3owN0RVZWVaR1pJVlNMdUVVdFZKNzRQbnQzdnZNMDZ6M1c5YURTbzY2T29qYXZBWU1yNWJsSWVfbnVHM1lXZG15MFdJczNjQjBJcEQtT2FFc3hEVHBoTVE0UEEyYWNhNU1QMTl2d3RtSU9QR29DOGplOHA1OEVtcDgwMnh3?oc=5",
-      "published_at": "2026-12-27T14:00:09+00:00",
+      "title": "República Dominicana amplía su dimensión económica en la región",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0ttbjNnVjRCbkgyazF4QXk1YTRVSEUtUHpzYU9HWHFIaVVmcGN0SHNJRHhZcnBoekMyWVBqZzVwNnNndDRicFRxZXhqeERLOVR6eENGTXF2ZWVnOE9HSXc5Q3Y4RU9HVUxWVEo4VWdzRnUyeEFTWm8wTlZwX29yZEpqbUhrRHZiZV95VTdYOFVYLWxUdXJkcDJCSdIBoAFBVV95cUxPWFQ0SFB6NG1ZRk96WHl3UWdnN2FWaXNVMjVhTFB0RGN5NmNXMjI4TElzcFdvMG04QmdrRE9OMFlPbENnT1BDbnJScWVhM3dCU3cyQ3VscWV1RHRBY080RDdQa0pmMEdDUnlHeUFfLWdxZnBNcWg4bXVBeDV3cFJfdEJ3T2JqUW94RG8xNXlWa3gwRkNsQkVxX1UzdEd3aDhR?oc=5",
+      "published_at": "2026-12-28T04:00:00+00:00",
       "topics": [
         "economy"
       ],
@@ -117,26 +130,26 @@
       ]
     },
     {
-      "title": "La economía del bienestar crece 8 % y proyecta alcanzar los US$ 10 billones en 2030",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV1BHU3VJa0RfNVl5LVY4eGYwNmx1Wk9kSTBnNjVrUXlaNGRBTlE2dDZZY0xnSTdrZ1hGR2lDN3ExUXlvaU5YQzNDLVJ1eU52cmJTaDU1MnRGS0REUHh5OEV2cG5NU1VSSWNtbnNTd3UxNUxXbUx6V3o1V3FObHlWYWxxLUw1dDRKcW5SSUhROEdYdEd3Sy1vUDhjSXpJOG43S1VQaThOM2ppbWhTYWFmSktmUzFHWUNiX3l5ZkpZLTnSAcABQVVfeXFMUFdQR1N1SWtEXzVZeS1WOHhmMDZsdVpPZEkwZzY1a1F5WjRkQU5RNnQ2WWNMZ0k3a2dYRkdpQzdxMVF5b2lOWEMzQy1SdXlOdnJiU2g1NTJ0RktERFB4eThFdnBuTVNVUkljbW5zU3d1MTVMV21Meld6NVdxTmx5VmFscS1MNXQ0SnFuUklIUThHWHRHd0stb1A4Y0l6SThuN0tVUGk4TjNqaW1oU2FhZkpLZlMxR1lDYl95eWZKWS05?oc=5",
-      "published_at": "2026-12-27T11:00:17+00:00",
+      "title": "En 2026 aceleró el ritmo de crecimiento de las actividades económicas",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTZyRXl1dVpISFJ6YTlzZnFSVzF1a21YUHQ2TUprTm55cGpvV0VjYnpZTUdzbjB4UGhCaUVhRGVjTmRHY2xITFlvUnY5Z3Z5ZDVNQ3FvaHFhLWE2SFdiRlVZRzZwYVAta2ZDbGt2MzkxWWFURjNPM1FwMVo3QXhMeTV5U2FQRGRnanFjeTFwZEhSOUZhZW40eNIBngFBVV95cUxPRGV0cDRKbVY0cG9FNjMtb0Q3RmplNDViZTVuaTlqU0laWC13eVpvRnBKNXRMR1I3OWxPOXExQzNGbTRBSU16QmNyZlBVWWU3OWh2MmJhX3hpMVZhQ0ZhRVU4b0NQQ2hoTTlDUkQ4UGlTaHN2SzU2TFJEVFNFT0poanB3cGQtMmdqU3E1ODFfVDdfT2ZnMk5LdEllbzBzZw?oc=5",
+      "published_at": "2026-12-28T04:00:00+00:00",
       "topics": [
-        "bcrd"
+        "economy"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "bcrd"
+        "economy"
       ]
     },
     {
-      "title": "República Dominicana busca elevar el valor agregado de sus exportaciones y atraer inversión de mayor impacto",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMW5nNGZ5czFBTkJJcTYxdlEwOEtHMFJkTTloQlBQSi1tNGRmbHNRdDg4RjZtNHRZNU1EUENyajR4UGZXdDRaNHJiYWtqU3lHVHlscHNsRjZmZG0tejFTZFpnSjh4bW5LOWFUNTEtQllDZHhCQVJIWnc3OWRGVW9kR3gxR3BfWXREZW1XWk1fQVlCX0lORFh1WWNsbnByZTRjcVFENVZtWnE0TEI0aldGb1lIM2R5TWRoZ3dXOWVSMWo5d3IwVmU5dmsydHJSNkxZZzkxdlZlc0h3VlJIR0xqRXh5RmJnOUHSAecBQVVfeXFMTTFuZzRmeXMxQU5CSXE2MXZRMDhLRzBSZE05aEJQUEotbTRkZmxzUXQ4OEY2bTR0WTVNRFBDcmo0eFBmV3Q0WjRyYmFralN5R1R5bHBzbEY2ZmRtLXoxU2RaZ0o4eG1uSzlhVDUxLUJZQ2R4QkFSSFp3NzlkRlVvZEd4MUdwX1l0RGVtV1pNX0FZQl9JTkRYdVljbG5wcmU0Y3FRRDVWbVpxNExCNGpXRm9ZSDNkeU1kaGd3VzllUjFqOXdyMFZlOXZrMnRyUjZMWWc5MXZWZXNId1ZSSEdMakV4eUZiZzlB?oc=5",
-      "published_at": "2026-12-27T09:00:05+00:00",
+      "title": "Miches acumula inversión turística de US$1,250 MM",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMmRMblQ0cE1ZZEs4NThnWnpoSDc4bzJKT0xRLTd6UzV4OHpqT05PVzJ2Tnp3VGVOUnVUc2NZeTZhTllqN0lMbTFvVVZYTVFfWHBlRUtRX2pUcmZLM2t3V05xWF9vQS1obHlwNkZVWjJjN1RTLVZ1N3VPMWNSLWp6WXhoaGV5VEI2YmRvcGV1M1J6SGhFX2Q3cFEyVUpxbjMzWjNkTFlXc3lTX0HSAbABQVVfeXFMT0R3T1N0WmZrMW5QdGdqV2JRRHJKa2lKTnc1V2VOdGNSMTlCaW15b1JpWFkxUzJuWVkybm9TLXdZMUkzZDVsWEVhQXJuSUdEOUF4bVcwYjNkdkJkWjJwVlFXMm9RME50dVlqbGVNeXEzS0FFVXp4Wk9iRHZ4ZE9abkJiSVBXX3RvS1hiX3FyMnhJVV9MSTcySVFyR3M1WG1saU1yU2hhMG5Ibjc4SGdGYWo?oc=5",
+      "published_at": "2026-12-28T04:00:00+00:00",
       "topics": [
         "economy"
       ],
@@ -144,6 +157,40 @@
       "economist_match": null,
       "searches": [
         "economy"
+      ]
+    },
+    {
+      "title": "La República Bipolar",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ZzNabHVIOGRFckZxR2ZzRk9ORE1SeGRuSTFmY0lFeklQUjR0Nm1vZXlHN1RRUmpyRDhLN2REMXVLcnNKRHRMYWZBemRTQmRFcmNRYTNrUXMxSUpGaVVDb2JpMjhZUDljVm0yWlp4YWYxT3c?oc=5",
+      "published_at": "2026-12-28T04:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "andy"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_andy"
+      ]
+    },
+    {
+      "title": "El camino a Waterloo",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZVhxSTJtODlwZS1LZEhpWl9uM3ZxdWhUOG9nRm4xU2ZNSW52RFNNWF9UUlZtSjM3a2F4THNEZG9IVmpyQ1I5aGFXcDdYMzNFbmVWQkU2TU5RRmpvX01zRHhHQW5XbThnZ1o1V0t1U1RqSWg2Z2gzWHplcjNOZXg2MGRoMnNlOHJ6ZTJGS2NyakE4X183VzhtRVhVRGNoUTQ5dXBJ0gGoAUFVX3lxTE55djM2TFZkUDBHZG9kcF9MWDJ1V3dFczliT0ZwWTZjS0xwUG5fSjJlb25kXzJ2djNaTTRCNjczLTdUd2ZZTTFScFJlbi1xZFJndlYybzlzMld3dWFRUlp3UGN4TnZJZ3lqZkJyV2dYNXg4T0x1dXMyY0JYQmZlMmRwX0tScG93TmhuNmlGSDRaejRfN0dHaGxqYVdsZ25xaW91cmMyb1picQ?oc=5",
+      "published_at": "2026-12-28T03:00:00+00:00",
+      "topics": [
+        "opinion"
+      ],
+      "economists": [
+        "jaime"
+      ],
+      "economist_match": "search",
+      "searches": [
+        "economist_jaime"
       ]
     },
     {
@@ -179,40 +226,6 @@
       "economist_match": "search",
       "searches": [
         "economist_juan_ariel"
-      ]
-    },
-    {
-      "title": "Paliza respalda investigación con inteligencia artificial para desarrollar terapias contra el alzhéimer",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanZST3A1M1pvdXJlYVp6UWFPZ1VsdlpTYzBhMnozcXhZdWdUd0RoOG9vb184a2xEOURQdk1LLWIyUjdoa2ZwUm9jbXR5X2Vkb04tSHBUSFlsbnFmWXFUWm55NDZBeTVDeTV3Wlp4dDdCZHE0ajB2QWRjeEpYUU5EMGIzdDQ1ZHR0TFNPa2lsY1p4QmlwMzRxODNLZWlITlJIaWhKSkJlLUc1c2tsbnpGV2NYekpCMF9oaXRGQlhJWnl6d9IBxwFBVV95cUxNc0txVi1TNEhQalhDOUc1MHEwbkF1eWVPZ2F4SWtOV2VjMHFDUXh6aUxibXZUa2NITmdJaUFqUkt0Ymp4SHlIb3h1Q2RSZHJGMDZ2cFBQMm05eW9aMVI3UU5ZcHI5RmNzM2ZPMDYzVEo3YlM2dDNMa21TWjVDUnRBcklnUHZWTVpkT0tSQUI5elFma1ZuRXdfZGFuQno2THcwbWd2MU1qeWNWTURSNGNiX0REQkgzVk42YzZtQ1RfZmxHbVI5bWNJ?oc=5",
-      "published_at": "2026-12-21T14:33:23+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "jose_luis"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_jose_luis"
-      ]
-    },
-    {
-      "title": "La Navidad, ¿está fría o caliente?",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRW9wemVrdnpKZEhlRkg0Q2NYalZzN2FDZXI1OV9RQmtKT3VJdE1GQXpEalhZd2kxdjV3SEFwX1drb29MMEF6QTVGRzliSmpiZTlyUVpmWk0xbmxFVkZCZGtfT0JmdkRicFNCQlhGVU9jTmI5Ul9CSUNmX0hmSWVpck93?oc=5",
-      "published_at": "2026-12-21T04:00:00+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "andy"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_andy"
       ]
     }
   ],

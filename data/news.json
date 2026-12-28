@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-28T02:13:29+00:00",
+  "checked_at": "2026-12-28T06:57:39+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,228 +24,54 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 11
+      "count": 0
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 14
+      "count": 2
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 15
+      "count": 1
     }
   },
   "items": [
     {
-      "title": "Everest Medicines secures China rights to experimental antibody drug for inflammatory diseases",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQajRRTF9qVjdpaXROQ05kdUlSVXVzOWhmVUVBSjNWTlNEY2U3ZVIyN1RTMl9LUTFMbGkxeXRPT19ISmhnU2dKbktRNmsyUXBjakFjTlNoRXpvLUE5empRdG5jVTBEa0xWS1dwQkE0YkxraG91TTdldmMwMFdsbDA0Rzd4VkM5RUg1MktmUDBOT2pfXy1JTzZXUVk3dUdOU2hKRW1xSlV1VzN3Q1hVU1FNdk1oMFBsTVR1X29TUDc3WHVUSmZRTUY4bl9wQQ?oc=5",
-      "published_at": "2026-12-28T01:02:06+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Innovent Announces NMPA Acceptance of a New Drug Application for Efdamrofusp Alfa (VEGFR/CR1), a First-in-class Bispecific Antibody for nAMD – Company Announcement - FT.com",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmMwVVBpMDhUTXQ1d0YzWkdMWEhRVGVjN2Jyd2dBWFRMYmZuTnVRSndZRElqRzB4cDgyNGRUOGQzR1EwVmYtZGpXZWpFWFZ1ZmRiVm5JenBzNkNnNlM5Vl9NQk0wVktxMlFkZElROUdSbkUtMHFVZGRxVlVnc1BEUDA0MDhEa1Y3V1hlc0psRFloeXMzOHlSMQ?oc=5",
-      "published_at": "2026-12-28T00:04:17+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3ZUTm5MTlZocVhGd2wzZWRHY1dETUdFRHJkR3BWYXNXVWl5VENYQWJIMXZpNWlGdjl6TlRYLW9QaVkybFA3MUZPekx6bkgxR2pNMmhIdWhWeXZBYUtxaUFYcjlya2ExeXlreVFOaHNBM3hYeHNrcmJtS3M2UkdZMFRzVHBTNHdDaEc1a1JEQ0hRWEdRTi1WcUh5R29Vd190Mkx4QXpzbGM3NzdOZllobE8wdnJDbTFQVFRha3JxQ2IwMW5LTldR?oc=5",
-      "published_at": "2026-12-27T23:40:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2I0T0xGMGdzLTU3NHNKSGlkdGVJdjFWRlU1MElYbHFtdFc3ZXAwMF93UXRjUlFYRkM2SURLTFBrc2s4bG9HbGZkcTMyZHlQRkZ0M01MWXpmMHFsS1JGSjI2bDBIQ3BnSWNRYzFRSW9uUE0tNUdYVmprS0VFTkRCNDcyU2xoTjdmTDBhbjM1bEd6ZkxoLWxLc05VemRicm0xZzM4dnFCaGJOZENHWDFNLVhJaWQ?oc=5",
-      "published_at": "2026-12-27T22:39:48+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Entre tensiones de EU contra la isla... Cuba aprueba medicamento para tratar el Alzheimer leve o moderado",
-      "publisher": "Milenio",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzdvX2NSUGhrMklBTG9rUy1qakFadmdwaTl4Qk44Z3VVR2RoMWVNdzhodTlfNTFZZHdJd1JhVjNObDJtamkxZS1RV2xsZTgya2RUNS1aNGliMnRCQ3Q5QVJOMnFXTmg2ZTR0c29pNkNfbE9yZUtZRjNkOVpiQjZabXRqcGQ5Zk9KV2F2Y0xkWHY3RktkMlZXd2xUZFDSAZwBQVVfeXFMUGR0cVlLZFpEei1td211SVBPT0h5b0RQT013ZmVUN2ExMjl2Q2FWcm1KdjhlYjBUeUNNZ2l2T3BFczQ5Z2dkXzlaZFB6djd3YzNfMG1NYkRpUnlpM3VYNm1lSGd2bmhCMVpzUDlhTmpVUEhtRVR3MXhrclVLUXhWTUlxOVJpWlF0bVhmTlhaQ012NHFHRGdPR3NMYXVX?oc=5",
-      "published_at": "2026-12-27T22:13:00+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Drug-driving has a high price – but rollout of roadside tests offers hope",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjZIYVFhLWk4aVgxQl9IRG5HX0gySC1wWkVhRG9yU1c1Y1pCQ1RsbVdWa3FBaVIzdXNqNXpiOEtFRHpfX3VDRVpmRXFUUXh0cVFmYVNHSGlPeXByYlJwS2wxTjBhS2Y2N1UwcnZNVzVocU5Yd3p0OUp4dWVrbkp2cnZVU0ZRYW4xWkhqbXh3TTFGTDI3SEo4WWVWZnhQX0pFQnFRXzlHQzNOWnJuR0h6c2gyUQ?oc=5",
-      "published_at": "2026-12-27T20:56:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Direxion Daily S&P Biotech Bull 3X ETF (LABU.N) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDUThneFY2alhwQlpGVHZyVElicHItbkJUcC1XWVhJUWFBZFZ0Yjh0T2VzM0dkamFfY0hqU2RRbUljenAwUGxxVldTRFJNZm9VQjZXUXlRTzZOTzlIWVVNdW5xc3RRY1Bwc3I0?oc=5",
-      "published_at": "2026-12-27T18:14:07+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Jinghua Pharmaceutical Group Co Ltd (002349.SZ) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9udXlCZEdPRUl5SXd1UDJubEN3NkhmTGJ6OWEzOFJxQVRtNC1VeXdwWXF3blViTFNJQlFlcEhfZXhxQ0llZEF0aklQRWhkTVZYdkdSNmVIeGxROVpMSllqNWV4RlI4UWFaRFREd3owWHN0Zw?oc=5",
-      "published_at": "2026-12-27T15:40:59+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Trinity Biotech PLC (TRIBY.PK) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQdWx4MWZOMkhEZ3ktaFpvOVJvaGtuNHoyNjlUZWgwdGo3WnRheEdBS25NWW14YzJwd1ZCdkFybUozWXkwZ01WRTh6XzJBQ1g0cGNRSkdMeWpfWHNZU24yNA?oc=5",
-      "published_at": "2026-12-27T15:36:55+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Gland Pharma Ltd (GLAD.M3) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lR1pueVRsX0FvZUVUaG9NaDYwVXRkWWl6YlVxRkMyaDhHd2Q5M05PSmhMRlhCalF0bjNRZXF3UmpZMTNuQTRpM2FBelQ0dUYwcHpKc3BBV0R5bU53VC1sZ0s4b1p2QjY1WWpXeA?oc=5",
-      "published_at": "2026-12-27T15:13:38+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JSVlSRDFyaHBROW95a0VJQ3FjNE1QbVVkQ2w2ZHRUM2JUb0x2YnZMQW5IMU1kYjMzZ2ctLUxHaHA0R0RUR2xJWExQYWk4QjFGa010aFFIY0Z1OExCd21XcTJDQlJGaXlIQzNKOWl2Um5nSy1lOWxB?oc=5",
-      "published_at": "2026-12-27T12:46:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Eom Pharmaceutical Holdings Inc (IMUC.PK) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IZnYxVlNIQnRXeVU4X0tkOWhySzJUbFBTaXEtNVJpUGJ6TEQ1ZzFmM1RGRGZzR1Nza0tYWmxCTmVud2xXX0VQSFV2ZEtIc2RlNm4tX1BrbFNiZW9walZKVmtaM1N6dUtqMUxPTQ?oc=5",
-      "published_at": "2026-12-27T12:32:48+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "State Street SPDR S&P Biotech ETF (XBI.P) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02OS1KV0U3M3JNVEltWjU2b1BJVVF6UHRMWXlGSXpuWGZCMWJQeWZ1azF0cXBYai1ZV0pOekthODZjalZrbGRlQ1BPcTJjZWZvSnlna3F4Y0NoMC1ENXptZDJhWXhuRVg2bHc?oc=5",
-      "published_at": "2026-12-27T10:13:41+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Harbin Medisan Pharmaceutical Co Ltd (002900.SZ) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YZWpRdC16Sk42d1gzZUpBc1pOUDItTmVIelhRSTRiSTUtdFloWElTSDlndTdEM3FNSzVjWnBxX1BSZ28wbTlqM3dYQXhvUThpcmcxNlNHYzNlOXJnYTBqaHo1WlJ6RnFvTTZlbEtsNA?oc=5",
-      "published_at": "2026-12-27T09:47:07+00:00",
-      "regions": [
-        "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Pacientes de la CCSS pueden quedarse sin medicamentos por fallas en inventarios",
-      "publisher": "CR Hoy",
-      "publisher_url": "https://crhoy.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1lsU1R0UFBEd3F6ckp3X3lON2hXWjY2UEZyZnZaRVNkSHZiUTJRX2sydHBYeDRLMmNmUGkwajlQUWJEZnlRbmFGeklWdDB5N3lrSVU2NkljaDZZODFZVWpvXzRzM3VsbmMzbVRydE9Ta2NTNmJBbDlDaUg4ZWNHZUlmNWNzc2ctTDR2bl9ZTVY2RzlhekRpcUVGUG5VYld6YlJMYXlDZGZ0R2lsUGc?oc=5",
-      "published_at": "2026-12-27T08:13:04+00:00",
+      "title": "Colegio Médico alerta sobre problemas de medicamentos y mora quirúrgica para 2027",
+      "publisher": "www.laprensa.hn",
+      "publisher_url": "https://www.laprensa.hn",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN04zUnBqVm0yckotdXpqRjlGenhLNThHSkRod0ZnR2dJakhMRXl1ZEpaVXY5UElGTlduMVBpVm5VaXBnWWlJVXhZWHluaU5HaEpTQndCTHVkZjI5VVpHOFVfeE9ZbVNUX2ZtUlFWS1lqVnZ5SjJaS2pOZ1hOWERFWDZucFh1TlRUUWJSQmpXSGZuVkFvYjZCLS1wdEVMeXZ4RW45em8zRm05VWpMQmc?oc=5",
+      "published_at": "2026-12-28T06:13:10+00:00",
       "regions": [
         "centroamerica"
       ]
     },
     {
-      "title": "Hansoh Pharmaceutical Group Company Limited (3KY.D) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HTzF5ME9kYlYtSGFaOUxVN1JUeE9NalJfRjdfUUQ2OVY5V1hsOUZ3Ym1yLU50UE9raW5VN1NWNXhvcm9oWkxyRnN4RFItMXFCZmttQjQzVUpFbDRFanEyLV9aR3oxN2kzTUE?oc=5",
-      "published_at": "2026-12-27T07:41:08+00:00",
+      "title": "Drug driving, aid money 'farce', 'PAWS for thought'",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HdkY1bmVHS2U5YkFWRGxvOE1QaWk5MXdtMkdrM1JqMGhldjMxOUYtSWtsZC1EcmhEbEFSdmhfYW5zeTRHMHo5djk0b1M5cmJZdDhTZg?oc=5",
+      "published_at": "2026-12-28T06:12:13+00:00",
       "regions": [
-        "europa",
-        "global",
-        "usa"
+        "europa"
       ]
     },
     {
-      "title": "Ascelia Pharma AB (ACELP.ST) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCZ19LcDJDT2VKYjU2ZnRJdkFidWNmaGhuVUF5SnZVeWxQMWZoNV9BQlRGT0htOUR4cmc1elRYOF9TaDEwd1o1cFNoX1JHaEI0V013R1ZreVdYcnVnclQ3RWo2RVVNVGd6QlJaMWdYNmk?oc=5",
-      "published_at": "2026-12-27T05:26:59+00:00",
+      "title": "Santhera’s Licensing Partner, Nxera Pharma Announces AGAMREE® (Vamorolone) has received Orphan Drug Designation in Japan for the Treatment of Duchenne Muscular Dystrophy – Company Announcement - FT.com",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGxycXdWRnU1MVVCR0I1WXIwUGFqaHl2cTdhSVZwUjFyMnloRzdkeF9sYlVyREF6aHpuMU8yeUt2d2VvamdMUFZrREpwWVZUdnFZdjRna0JNTXhtOEZmcXpWQ3pkMVhUdHRGRXdGdEtBUHJ4ZTNtQ3Y4cUZHYnVJZGFPbUZkSVhrWk5pVWs0RFNGa20tMHg1aUdGcw?oc=5",
+      "published_at": "2026-12-28T05:00:00+00:00",
       "regions": [
         "europa",
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "¿Tendrás que tomar medicamentos para bajar de peso para siempre?",
-      "publisher": "Milenio",
-      "publisher_url": "https://amp.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUlFkOElESWpVMkV1UWxoN25sdTFMMlpzM3o3NmFGd2Z6OVZVdjBNbGFsRlBKYXllMDJZMjY1UnU3TFlPSURfQlZEQi1Gc3ZmYmhuZ3plN2I2empKNUVCaU9vNXdqQXFyeHpPTk9lNlpOejlISThYQ3I0T0d0M0xqOHNmaFpSLTdBT1dNYVBkNWlxV1hBLWtSRl93WldtT3Z4OXNpeNIBpAFBVV95cUxQUlFkOElESWpVMkV1UWxoN25sdTFMMlpzM3o3NmFGd2Z6OVZVdjBNbGFsRlBKYXllMDJZMjY1UnU3TFlPSURfQlZEQi1Gc3ZmYmhuZ3plN2I2empKNUVCaU9vNXdqQXFyeHpPTk9lNlpOejlISThYQ3I0T0d0M0xqOHNmaFpSLTdBT1dNYVBkNWlxV1hBLWtSRl93WldtT3Z4OXNpeA?oc=5",
-      "published_at": "2026-12-27T05:23:00+00:00",
-      "regions": [
-        "mexico"
+        "global"
       ]
     }
   ],
