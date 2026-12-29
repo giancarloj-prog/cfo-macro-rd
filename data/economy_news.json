@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-29T18:06:57+00:00",
+  "checked_at": "2026-12-29T23:43:49+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "fiscal": {
       "ok": true,
@@ -33,7 +33,7 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 4
     },
     "finance": {
       "ok": true,
@@ -83,6 +83,36 @@
   },
   "items": [
     {
+      "title": "Advierten sobre posibles repercusiones económicas para RD ante escalada militar entre EEUU y Cuba",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObXc5SUNqVlpySjdOYTJscGh2d2kxWnY3bTBfUnpRU21lb1dTeTVtTm1uTl96RDVHbm9wT1Jac2pQLVZVRl9QcGwtMzBPMnhsdWpxSVJONGFRbnllTFZrNkJQMTdUUDhMS05yb1hfRFFrLVFick9KQ1Q3alYtLUkyZ09DWnR3RTQ4NGNxSGR6aWxJMmRpc3AwckxnRnA1anczckowTmJYQzZRNFBMZDA4ZF9xNHlGcHZRdEdFQmR2dWg2VnBxRlE?oc=5",
+      "published_at": "2026-12-29T21:24:40+00:00",
+      "topics": [
+        "bcrd"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "MICM y DGII automatizan el registro y levantamiento de oposición a vehículos en garantía",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaktfNWxqbGE5M0s4cV8yRXJERzFRSmQ5eHl4cDY5ZlpaUEhoMjJBekZ5S0hRVk0tVnJRdnV1ck1wREtxODhBNVd2WDBQcVN5VGJUNXhRSXlJZmNaVkd2SFFQT2NDTUwxeF9KYjNDYndPOW5zbGdrN042ZWU4dXUwQjNtMVg5eGlLU2pZR1VEdC1wUU5yV0FrUXJaczlSQlFTRlBiNjRJZXJkcVY3UzhXa19QNFRkNUdCbHdxekdXOVo4LWJvczlSZHJIQ0kxUFnSAc8BQVVfeXFMT2pLXzVsamxhOTNLOHFfMkVyREcxUUpkOXh5eHA2OWZaWlBIaDIyQXpGeUtIUVZNLVZyUXZ1dXJNcERLcTg4QTVXdlgwUHFTeVRiVDV4UUl5SWZjWlZHdkhRUE9jQ01MMXhfSmIzQ2J3Tzluc2xnazdONmVlOHV1MEIzbTFYOXhpS1NqWUdVRHQtcFFOcldBa1FyWnM5UkJRU0ZQYjY0SWVyZHFWN1M4V2tfUDRUZDVHQmx3cXpHVzlaOC1ib3M5UmRySENJMVBZ?oc=5",
+      "published_at": "2026-12-29T18:59:07+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
       "title": "MICM y DGII se interconectan para automatizar la inscripción y el levantamiento de oposición a vehículos en garantía",
       "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
@@ -110,6 +140,21 @@
       "economist_match": null,
       "searches": [
         "economy"
+      ]
+    },
+    {
+      "title": "MICM y DGII automatizarán inscripción y levantamiento de oposiciones a vehículos en garantía",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3FFNW45LVhGWlBMMGFDSlZZSGxtMXRwR3AzdHRLYTlPa3R1cVh6Sy1DYnppN0dPSEJ3bGQ0ci12U2hrdUMtWENOZFIza0tfVWFmd1EwV3NxTmdKREI4Tmt6cmxpWDNWQVBIRE9nRGxFRnJnZ1pWcTc0LW5aXzdxTjFJLTZtOVhGX1Rfd2oxc2RIMDNmdTE2YTFINjRlN0VhczNaZWVmWkFrUWpaT01zVnNtejUtMW8ycnVKWU1Ebw?oc=5",
+      "published_at": "2026-12-29T16:51:13+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
       ]
     },
     {

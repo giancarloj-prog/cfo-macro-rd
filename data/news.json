@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-29T18:06:58+00:00",
+  "checked_at": "2026-12-29T23:43:49+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,30 +19,115 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "mexico": {
-      "ok": true,
-      "error": null,
-      "count": 2
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Amilenio.com+OR+site%3Aexpansion.mx+OR+site%3Aforbes.com.mx%29++after%3A2026-12-28+before%3A2026-12-31&hl=es-419&gl=MX&ceid=MX%3Aes-419",
+      "count": 1
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 8
     },
     "europa": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Aeldiario.es+OR+site%3Apharmaphorum.com%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-28+before%3A2026-12-31&hl=en-US&gl=US&ceid=US%3Aen",
-      "count": 12
+      "ok": true,
+      "error": null,
+      "count": 20
     },
     "global": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Atheguardian.com+OR+site%3Astatnews.com+OR+site%3Afiercepharma.com%29++after%3A2026-12-28+before%3A2026-12-31&hl=en-US&gl=US&ceid=US%3Aen",
-      "count": 5
+      "ok": true,
+      "error": null,
+      "count": 11
     }
   },
   "items": [
+    {
+      "title": "Waverley Pharma Announces Change in Year End",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVWpCeUtpMXp0ejVRMTBUVm9aUk1MZTdfZlA5aTQyc1lYU3hpdC02eEhXb05RUV9SV1dIc2ZmUTRDczhQRjloWE1UZ1d0VHVHRWd2V0F5d2pYSG1ScGRiYzg4cWlSazZLeW9yRXg4emRfOVJXLTVybHBFckdPTm9GX3JFX1piSmtHMWxBMEhSLWRvbEkxaHc?oc=5",
+      "published_at": "2026-12-29T22:20:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Largas filas saturan consulta externa y farmacia del Hospital Escuela en Tegucigalpa",
+      "publisher": "ElHeraldo.hn",
+      "publisher_url": "https://www.elheraldo.hn",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYjBybExfdjh0OU92R3NaUFVpZFdTNThIX0Q1cThxczc5SV9NTjZUa1dQYUh3WUJ0TnBUNXFKNWtkM2JQQUVKZ25NU2dqTHlHVDVMVENKVzRieF9oZTNidlZTQUpKTlY1Y0lfa3FQdjF2SjQxdlJNOU5VTHFOS2NZYWJycW9qdjNpQmhHeUNvT2puV1JIOEVveG9YWnFUbkNDWjdyWWRWdVBWaFQ5c25VQ0g5ZUIybDl5UE9YQnE5dmZTbk9IQnc?oc=5",
+      "published_at": "2026-12-29T21:45:00+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Entre filas y espera, pacientes buscan sus medicamentos en el Hospital Escuela",
+      "publisher": "ElHeraldo.hn",
+      "publisher_url": "https://www.elheraldo.hn",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNEZwdzlqTDhGdU5hNmx1UDlVMjRvWXhyUnZGb3NYTi1MdEx0X0JJdDdPU2NFckZTRXFES3VtQ2dmeUY2cDlsWktLYU9Rc0VnRFFUT2M3VEJRY0NXOEU1a0JYd0F4ODVRX2VPVGo2T0RxVEtONE5HZTc2N1JfVVpCQzU5N3RsMHFkWGg5bVEwc0R0cjRkaGJ0SS00eHhNdEpLNThVWHhEQlFDY3JxLWFaX21IOEFSVDlWUURuWmRiSjJUbXdiQmsteWxlSTI?oc=5",
+      "published_at": "2026-12-29T20:46:00+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Ask your doctor: How prescription drug ads took over the US airwaves",
+      "publisher": "AP News",
+      "publisher_url": "https://apnews.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUWZlR29fMlVJT185UFlLVUNfcjg1RUMweHZVM2ViTUNZTVdDYy1MVmZEVldSRm9BS0wtX3B1RENpRDZBNEtXaURfRGZKR1JfQTE5WWIyOHF5a3h2UWRKdG1idV80RWl2Q2V6bHQ2VHk1enFEYVhobzVFT3QwTzlyX3V5Z2pNYUJsdnJ1MHloaXVBV3cwMkVPT3VIWUs?oc=5",
+      "published_at": "2026-12-29T20:28:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Drug trafficker vanishes after court error forces prison release",
+      "publisher": "Euronews.com",
+      "publisher_url": "https://www.euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVlpiYkwtMnNVTkx1WEN1UHhhNFVTMkF2alZBcHBjX0x1LTFadmo3ZXlzMG51Q1hVcDRxbEV4NE9MaVVIVVlDTEp1Ty16MTJkdmptWC1zMkFYMmhQRld0NWxfay10X3NiX2NHWnV2SFZ4cE5XVDM2Q2hBenJ2bnZLUTZsUkVxLUQ2bzJoZURjYzVyY1NuTkRQS1BHQWVfSXkzdnBSVXhEOXV1bDI5d3ZFWE51dlBSVm9tTXpQMDZoOA?oc=5",
+      "published_at": "2026-12-29T20:25:13+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmt3MHowS1RhR0tRdmxseE41YU5ldThtQlRPcDJOdEhKZVBMV3pUOUFaTFJaa0FYODZvOXQydlU3bWtna0xFQWgwekZjUGtVQWxBWV9uR2paMTdQUGpRdnZ1M0FGbFdadVB6MWlBaGY2Z0dTaUFfamwxX3N4ZnZQb3BXMW9JSDFEcGc?oc=5",
+      "published_at": "2026-12-29T20:23:58+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
+      "published_at": "2026-12-29T19:17:06+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "US FDA issues third warning to Medline over manufacturing quality violations",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1dHamdPWTBLZXRnQnh5YmxGanU3bHFmZnRhajZ0ZHJnczJGajVQa0xzOF85XzVUbEtHdmxmNFM5REJVTW41VkNyckRlMEl0Q1JOcC1LNkpfTlcwSTBHdzhTQWZUWXppcU9wX1JXNEZPT29MSUY2Z3ZBUTUzcnJhZVFWdjJob25PaTJjSmxyT3Z0VjBNa3ZWRU1VXzNFdk9Yb21TWXFXUHBjUFhEWk1fYXB0RERrSHhxWE5CNk83a1R6azg3?oc=5",
+      "published_at": "2026-12-29T18:18:22+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
     {
       "title": "Amadita lleva jornada de vacunación contra la varicela al Hogar Renacer y a Ministerios Asociados Elim",
       "publisher": "El Nuevo Diario",
@@ -62,6 +147,16 @@
       "regions": [
         "europa",
         "global"
+      ]
+    },
+    {
+      "title": "La Luna, la IA y las vacunas marcaron la ciencia en 2026",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFZWbDRHMDJDVnJFc3BySExhYmJMVUp0eDY5My1GR1F4aG45UlhjZi1sb3N0Q194SkFmdzdFUXpBOEJ0cGJORnh6MmgtTTJ4dERCMHVRZFRJY0NEOWlPUW9HUFJXdDhNX2I3SEFUYVZudzhHU1hXSDRYY0MwUDhUcmNCdkJzOHg4cEdzcm5DR1hNekVqMmFqdEZSUQ?oc=5",
+      "published_at": "2026-12-29T15:22:00+00:00",
+      "regions": [
+        "mexico"
       ]
     },
     {
@@ -95,6 +190,16 @@
       ]
     },
     {
+      "title": "SynAct says dengue drug shows promise in phase 2",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMURKQ2tCd0tZdEIxV0NZSm5zeUdaTDNyU0hsS2U0Q0toZXA2V1hTeDk0UUc4U3Y5b3N6QlNoRl9rLUI4c1cwOUdtc3puMFRXZy1TNng3OEFtXzlYQ01wbHFnX0JjVGpPX2trRWVWOTJhUmFvM01tZUpXWXdrS0pPaA?oc=5",
+      "published_at": "2026-12-29T13:24:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
       "title": "US drug prosecutions fall sharply in state hit hardest by fentanyl and meth",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
@@ -113,6 +218,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5",
       "published_at": "2026-12-29T13:00:00+00:00",
       "regions": [
+        "global",
         "usa"
       ]
     },
@@ -157,13 +263,13 @@
       ]
     },
     {
-      "title": "Collegium Pharmaceutical, Inc. (COLL.B) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZcWVXaGlJbmdUellKd0RaZkp0dHNvNGFQbGQ3YzBBRnU1RmJkeTd6aTB3bVB2bGtFa05kZlBVbkdUcExQNVNMZktuS2VZOUM3SnBqOHBXSEwwbTI3aXVlbnA5eFU0V3prajI0eXV3?oc=5",
-      "published_at": "2026-12-29T09:50:35+00:00",
+      "title": "Beyond the green light: What HHS’ peptide policy means for pharmacies and patients",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmRteEp6TlVpVmtGaHV1RkwweTdNc2RsUXY2SC05NEhYcnBMV0tTemkwNVV3S093YmlPaU5MX1BTLTZJQUs1cWtvNGQ4b1Z5a0x4N1liMnljbVZSMXRPZVJIUEtGMHBuYmlqcVRNMkFZX1NHdEdGTXlZcHhYX0lOWDBoeU04SmF6YkEtTVZSVm1kNTRoenFwWXNrbi1JS2xMNVE?oc=5",
+      "published_at": "2026-12-29T10:00:00+00:00",
       "regions": [
-        "global"
+        "europa"
       ]
     },
     {
@@ -173,6 +279,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGRNb0RWTmlwQkhTczdVRGZ3M095eno5MldwOG92aEV2NnhyNHg3UjliZFl1SzVHUW56ZUhvRWg1Zlk1MjBWQmdkOVR5OW1Uc1ZpSXhteHdYNWZVWU9TdEdLTVpYMUsxWGNPLXUyRlpwM2xjTlJkR1VrNkJCMWJMSHlnWWhpZjduQnN3Vm1ZUkF3aUlkTVNyR2FR?oc=5",
       "published_at": "2026-12-29T09:34:38+00:00",
       "regions": [
+        "global",
         "usa"
       ]
     },
@@ -183,37 +290,28 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZFViY1JwZXJYaVg0bE5KVUg3U0JiXzhyeDZiN1piR3J1UGFKc1RINGJCVmgzVkxod0FXTWZRVTAwZUtXUHNnc2laY3kzcUQ5RFVvNlhzZXQyS1I5aERpNVZ0WjhWbDY4eWdOQ2ZzQTVkSENFaDloR3Izb0FuQ3VVci0zQ2YtUnh4NGd3cnpqSzA0dFNzdXhOc2pxUkVXZw?oc=5",
       "published_at": "2026-12-29T09:34:38+00:00",
       "regions": [
+        "global",
         "usa"
       ]
     },
     {
       "title": "Drug-driving arrest after crash closes motorway near Wakefield",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04QU5DQmRyTU5PRVk2Z2lCSHdwUlc5THotUXQxdXRiU1JoQVZGZTdhS01NSkdkQ29VM2M1UkF5T3ZsWXlzRWVTRTUtZTdSUURFMHRUdHk2bFh3Z1JxLUE?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaSktpNk1LdHhYYjFkODdFTC1FWVFESTVXQUZfZ3lfMDBrVHYxbjh3WE9wb0xTbXFjemd4QUYzS2EyYmhuUzBRSDhPbWdJVjZMclI0RTBVYXJYeXc?oc=5",
       "published_at": "2026-12-29T08:40:42+00:00",
       "regions": [
         "europa"
       ]
     },
     {
-      "title": "La Luna, la IA y las vacunas marcaron la ciencia en 2026",
-      "publisher": "El Universal",
-      "publisher_url": "https://www.eluniversal.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFZWbDRHMDJDVnJFc3BySExhYmJMVUp0eDY5My1GR1F4aG45UlhjZi1sb3N0Q194SkFmdzdFUXpBOEJ0cGJORnh6MmgtTTJ4dERCMHVRZFRJY0NEOWlPUW9HUFJXdDhNX2I3SEFUYVZudzhHU1hXSDRYY0MwUDhUcmNCdkJzOHg4cEdzcm5DR1hNekVqMmFqdEZSUQ?oc=5",
-      "published_at": "2026-12-29T08:31:00+00:00",
+      "title": "Shanghai Henlius Biotech, Inc. (SGBCF.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FbjJzZUhXZldKcFhNRmxNZjZBNzQ4QlZORUVqQTMwWk5tNHZBM01iRjZOX0x5Rk95TklYMTBMUTZQUldLRXhMV2xKSzduNXFkV0VVWm9EUFVOMjJyenFVbkN6RTZjc0FndDFxT3pLdXQ?oc=5",
+      "published_at": "2026-12-29T07:00:12+00:00",
       "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "How integrated biology is reshaping drug discovery",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzdveDY1cVctc1o0NXlOa2plVjB5eGdYUU42MEEyd1VNXzNYcm9wWXRQZFJMeWY2VGQtbkU4aVdjdGpmLUY2Nktya1Z6N0hnQnVlY1B1WFB0WGtwM2VCWFEwLXExNEhoOWtYaTlYYm1NeWFmOEFTZzlhRGJzdU9aOFhZODhnWW1uLTgxbElrUQ?oc=5",
-      "published_at": "2026-12-29T07:06:33+00:00",
-      "regions": [
-        "global"
+        "europa"
       ]
     },
     {
@@ -248,13 +346,13 @@
       ]
     },
     {
-      "title": "Fortress Biotech Inc. 9.375% Cum. Pfd. Series A (FBIOP) Historical Prices - The Wall Street Journal",
-      "publisher": "WSJ",
-      "publisher_url": "https://www.wsj.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YWThEMmQ3UC1pTGhudGotZE5XMlRzT2ZsYmJxYmJ5MmozUG1tUnhKcWJKZFlZTk55VU9hVDNlVURWQS1fZ2NXdTdsTnllMy1LNWV6R0RObEduNE4wWk45anMzMWRYNFhZdmR6Uk5B?oc=5",
-      "published_at": "2026-12-29T06:05:21+00:00",
+      "title": "Legend Biotech Corporation (9LBy.D) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52T1RsNU5HVHMzdWFOcEt4aDF1R1QxWVpmN0hfQUFGWW1zWXB0V3kyOVpDWkZVTlhER1U4aVpUUkRTQXhyTHVScEhSeXZscVYyV1Y1aVhUZTRqUGVhWjd4ZnppYWlveVBWS1ZpV053?oc=5",
+      "published_at": "2026-12-29T05:35:20+00:00",
       "regions": [
-        "global"
+        "europa"
       ]
     },
     {
@@ -273,7 +371,7 @@
       "publisher": "Financial Times",
       "publisher_url": "https://www.ft.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTUwNDlVTVdqdnFJWWRRX0hmLVg3RmoycFNVUUI5SFpTbUQtVXVvTTVBT3J2RFZSODRUcE94Q0ZkZ3RKOG9LQlJOb1pGejFuNmRtdHQ0dVNDVzdYX2ZldVI4alZxQmR4SVlDWGJXRmczZGRTaEF3b1RwUGR6eDU0VjNXSzk?oc=5",
-      "published_at": "2026-12-29T05:00:03+00:00",
+      "published_at": "2026-12-29T05:04:55+00:00",
       "regions": [
         "europa",
         "global"
