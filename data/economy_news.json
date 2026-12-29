@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-29T07:24:49+00:00",
+  "checked_at": "2026-12-29T18:06:57+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,17 +23,17 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "finance": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 5
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,116 @@
     }
   },
   "items": [
+    {
+      "title": "MICM y DGII se interconectan para automatizar la inscripción y el levantamiento de oposición a vehículos en garantía",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV21HZmd0alJScnBEeVFDWXhraldhMks4bG1veXF0aGhUbUxTTUtkZUlZdUR4UDRtYURvTXdKS3JxSWpVcV9oN0RwV19SMjBrN0ctV1ZmeW5UZlh0YS1Fc1hEeE1rbDRrREZtT1FneVBUX2U1d2RtemxnUGl0cHJzck90TG1lclZJeHhZYmd4dS1BSTc5c2dnLUJvQTZoZG1QZVR6ZE4xSjE5UDNiQnhNVjZqZ1dZOUs2cExvOHhOTWQ1bHFLODJnNDJfczk0ODFON0tCeA?oc=5",
+      "published_at": "2026-12-29T17:04:12+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Economía de la propaganda vs economía del supermercado: una desaceleración del 50 %",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdUZfQ3F2QTRDZXlSUmZLaEk5eG4yS0tDdk1pVnh6UWZvUU03dTdOT2pmUjF4MThSTlRyRm5uTDNSaGRLX2s0RVFMYzUwQUhoLURiU2lrdDRkbk1GWXpjM3ltdHN5MFRyaG1EM1pZb2QyTWdjWFFjWEJsSTNDV3pJemo4RFBwUlpQRlpvNlJDYXI3M2J1Y0U5bjJfbzVhMDJ3enBZRlI4VlV6Rk9tamNn?oc=5",
+      "published_at": "2026-12-29T16:53:57+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Conflicto entre Estados Unidos y Cuba introduce nuevos riesgos para la economía dominicana",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2VYYUtrYzJ4Mno1cTNJT00ybGw2ZnNOMXcwUVFzem5oOXc4NEVMb2VIU2hrSWlTOEhYYkZGdElkQ3h6am91bTJRcmItbjEtTGdSdWRET0k0Y0dSUXFLQ2l3SXFVa04wQmF4QTZVQm52N2lDVG10THg2bC1uUzZscWFPU3JrRG5KMExPbXI5TXM0QlZralZoNVJ2Uk91MTN6aVZ6aUJYUktLNEdGLWdfSkFB?oc=5",
+      "published_at": "2026-12-29T16:19:45+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Aseguran crecimiento económico ha mejorado condiciones de vida de población",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMkYxTkFkZjJpamZfb2szdURBM1NiVzc5TjNjazFMeWVTblF2Q0FrSlVQWnhBZ3g1Tll0VnA2TExwX1JidDBxaVVjbi1MN0lKckhhNjdVdlkwVG9PV2E5bzZ4dHhsLTczQkJIZVd4eUFleXkyQTlpOUtoc0RQZERYM1c3Q29aemNGdXFvZHJUdy1sdDVoQ2llNFJEbE5Sd1lUbGxwSkJGXzc?oc=5",
+      "published_at": "2026-12-29T15:43:01+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Banco Central y medidas de ajuste para 2027",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CRXJJVndvTi1vc2ZWTTMwRmpMYjE4OVI1S1J5R2NqdUhSUWZiYkJBUVVqeXhOaXJMSFJybWhtdDVTSVZaMmp2WGw3NnlONS1yTWlFUTA2MTBhWDJ2SXhVRnBZVEJucC1BNkY3UmpCcWtUM3lFQTEyMWxWS3Nvdw?oc=5",
+      "published_at": "2026-12-29T15:17:58+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Construcción crece 8.1 % y destaca su aporte a la economía dominicana",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVR6TnJ3ZjdBU3kxdllGOVlNTmQ5dFZxUnBMT0V4UHlTdnhGZUMycXVQNlhQR09scG9ybVpnbzl4NlNvM29RdXVKbk1sZzM5MUxEczJvN1htS2c3VVBTc1hzcmVTWEd0MG5XM1pYT2hVM2JveDN3T2RvbUVKR3BDcjJpNnBER3hkYzNzNUlyaDc2NG1IZ2N2SGxLOXROUQ?oc=5",
+      "published_at": "2026-12-29T14:03:30+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "Ingresos de hasta RD$40,000 mensuales no pagarán Impuesto Sobre la Renta en 2027",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDZhNGtiQlZqblVHTTZiQjExeHlnZEczVHJQQ3kwaWQ1cTRmMTQyZ2l0SFlGeXZxVXRpUUdaNzZjTVNJMTRDSk1oN2s1bWZxVGhhSzFYT2JFaWZCeUhCYnp4OUczMlBLaE13RURscEV0anZrVnhuWUREa1dweVNVTjVuM3l4R1c3T2ZMRWlJR2xock5teGQ1RFQ5aVNubVQxTkE?oc=5",
+      "published_at": "2026-12-29T13:31:08+00:00",
+      "topics": [
+        "dgii",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii",
+        "fiscal"
+      ]
+    },
     {
       "title": "Economía dominicana crecería hasta 5 %, pero enfrenta riesgos",
       "publisher": "eldia.com.do",

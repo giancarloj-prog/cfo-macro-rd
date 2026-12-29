@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-29T07:24:50+00:00",
+  "checked_at": "2026-12-29T18:06:58+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,7 +14,7 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "centroamerica": {
       "ok": true,
@@ -24,25 +24,188 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 4
     },
     "europa": {
-      "ok": true,
-      "error": null,
-      "count": 3
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Aeldiario.es+OR+site%3Apharmaphorum.com%29+%28Europe+OR+Europa+OR+European+OR+EU+OR+EMA+OR+UK%29+after%3A2026-12-28+before%3A2026-12-31&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 12
     },
     "global": {
-      "ok": true,
-      "error": null,
-      "count": 4
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28pharma+OR+drug+OR+biotech+OR+pharmaceutical+OR+medicine%29+%28site%3Atheguardian.com+OR+site%3Astatnews.com+OR+site%3Afiercepharma.com%29++after%3A2026-12-28+before%3A2026-12-31&hl=en-US&gl=US&ceid=US%3Aen",
+      "count": 5
     }
   },
   "items": [
+    {
+      "title": "Amadita lleva jornada de vacunación contra la varicela al Hogar Renacer y a Ministerios Asociados Elim",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaEZoY0lmWmlhbzVNOWZmOGhnM0N3TWVxUDZZbk00LVdfdkNBSHJ6WFBNY0Iwb29mMVB3LVAxWkpDdWgzMUl2MWdFQ0xDU3dUWC1peVVIOTdPZlo5bUwyRWpTYl8tTGMzM3NJcFhodXJ3cjd0UUdGZ2FLaFJvU19CU3otaFRqYktwbFNsSU1lVFY5c0dGMm8zMmozQXVCNWpEekNsQXJCaGl6WmVIamVNRk5Bc3NRU0cyVHA3LVJXM0NqSl9oc2JBNTJhNGw?oc=5",
+      "published_at": "2026-12-29T16:55:07+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "Mayfair club closed over drugs and spiking fears",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82eVpmSXpHRnRuOS14WXEyX2xwX0FtblJLaXZkU19tbU9ydU5LOFpWRkZ3Y1JYRW5UaXhFMTVFeEUxd2Q3cXk3aGJWVGRpbGNkSS02ZDhxVGlFdk0?oc=5",
+      "published_at": "2026-12-29T16:18:10+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Evolus Announces FDA Approval of Evolysse® Sculpt Injectable Hyaluronic Acid Gel Product",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDZWTDFEcXBoNjgyTHpRZVNuZmp4UExwaHhxV3VjSnpnSngtaDA2TlJEZVVtSU1TM1MyTzlCUWllM2g1cEYzN3ItQm9KaUZNR1ZLbmRjXzhXRnJHVldPWXVOTXBNeGJQOEJQeWZDaWtuMUc1ejJuRTJzQVhJODN3eUdCS19zLXB0V3hKM3M4ZTNfVTl3UUd3eVoxRjRLWEFqQThDcmRR?oc=5",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Xspray Pharma resubmits its NDA for Nilopki™ to the FDA – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVlp4eUlrTmxUQmdVeUVya3JNWXFNaHkzZ25oakFpMEdWSVdzSXpSS2VtdE9TRms0OHdsalRsYW5CbmRvYkdLR1hWNUZDVE5ZSTlSX2NQeGlyR3FuR19zbjg0RlN1eWRjTUNqVWt5UldSUFRITVFfTjVOVnRZOGxPbXhwSFN2eG5XSzk2VGJmSVdQQmRGaUNjbDNIekdGMjF3UngzbWFRNVJ1c1lTaGVzdXhMNGk3MlZnOVRn?oc=5",
+      "published_at": "2026-12-29T14:35:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnVTYUhSSjJwaXYtWGlNTnBEMk5RLWMySnhHMS1VdWR4MllhbW5aWllKN1BjNVRuWnYza3VDMzRZd3k4VnB1cUhyaXpGd1ZkUl9FRC05TEY1WWx6anhzSjFxOFRlREV5dXY3ZlZXTFBMVF91blRpSWp6ZEttbnUza0RQQkh2V3Q0aEk3MGd3bzZzbTEx?oc=5",
+      "published_at": "2026-12-29T13:35:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "US drug prosecutions fall sharply in state hit hardest by fentanyl and meth",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdHVhQXMwMFpIR09pOHhkRk92MWtGWU5idWlXbnZUYVRtM3RWSHZyVGJjTk5EZ3d0WTJMb2IxNllOR2tqSDZYN2JqMVpFazVaVHR6LVptU3lfckdqS1o0eHM2b1RjZks2VmlKY0FaQ1pLTzQyZUFNVzhxbTZGeVhJWkpKSFB0TDdmbmxKNklwbk14QXBKaTNWQmZxWi1VQ0pJY3BDZTZhamVIbGZzSzZjM3VCS3E1Q3FQY3J2NDZB?oc=5",
+      "published_at": "2026-12-29T13:05:56+00:00",
+      "regions": [
+        "europa",
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "La resaca no se cura con medicamentos: médicos desmontan mitos navideños",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmluZ0F3SENZUUpGZ1BvSFYwT0NSUlQ1X2FKOXF6Z0g5Y1VmNXNQcWsydm83Y0VwMFRWRTVXQXMwTEVLNHNJemR4MEFNeGhIYnJWR0tTU3ZFMTdYZ2pjS3h0c2RwaUxzVHVBM2FPSmpjN3FDMDhQRzBfSkZLSGJOajVrSzhIaXlJanBjY0pEMFNTVUxxcUFaR2pVXzXSAaIBQVVfeXFMTnBGNTBmaDZqUDVrRW50LWJfWmdMMVQyRlRhdEZhaHRaZjRxZFk0TVp4N2tjS2tDaVlFQms2Q0ZhZ3ZCMnJIQ0pKcUNQYkhhMW5iVXFtNkEwYWJuMTY0QUZwcDFvemVSbEdzOXFDNWgwUXlhdFRGMEROS0Fob3B3dzVmcTlTNTJ0WUdpY3l1S0xFZi1QMnJBZWI5MHpnRzJyREVR?oc=5",
+      "published_at": "2026-12-29T12:25:54+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "Vector Science & Therapeutics Announces FDA 510(k) Submission for VectorMist™ Atomization Catheter",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQy04V3g0LTVoY3l2bHBQUFdoVmhhM3piZnUtQm9JSzBfTkFmeEdMUk05NkZEVzh6U0x0OTRBbnhuQzM1QUU4NWFTZWpISFZBcnZ0MTY5MXBGTWZoQUNSVWNxMTdYM1lSQXhkUmc0M3FFNmQxMXp6TEkyMnl2Zl9lY2R2OGg0LWRCYTNkMU1NdWFlbGEtREplLQ?oc=5",
+      "published_at": "2026-12-29T12:05:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "U.S. FDA Accepts for Review BLA for SB27, Samsung Bioepis' Proposed Biosimilar to Keytruda (Pembrolizumab)",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdFlNbkhWcWU4VE5QOHB1c1VhRzFhd3Q4ZU8zWHdjcnJUME1JSGFuXzVERF93TERFRGJpVDBfTXhHVmhEbGZCSG5OT3prcXNzdS1EU0ZLNGxKeklEel9mbkdWanc5QUtoOTEzUFdWS3VkSkQ5dWQ5MUNoVXg0Wk1DNE1YdFdyQkF0eXkxUmw0cGo2aTlCMFd5OVlrZk11TGlhRV96b2dn?oc=5",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Saniona submits clinical trial application in the EU for SAN2668 in severe pediatric epilepsies",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUGY0MkhwalRCZTBpbi0xMnFHUEtpMXZkM3RFVERtTVRsSTJxNFQzdTJieUxyaUV1SzlZY3MyenVwcjh5ZDk5dE9HQldwRFZsbHlWdzc2TFU2dTVTSURIRXZMLVpXbXFKNk5HWjE4dWtpc0Jwcmx3bW9yVjZOdm1oMUZGYldDaHVIRy1DNGxPQ1BwUVZiOHNESDFhWWI3UXFlMGNkZDZ0cnV1SFpRNkM4WjJlakFxTWNPVWtN?oc=5",
+      "published_at": "2026-12-29T10:10:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Collegium Pharmaceutical, Inc. (COLL.B) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZcWVXaGlJbmdUellKd0RaZkp0dHNvNGFQbGQ3YzBBRnU1RmJkeTd6aTB3bVB2bGtFa05kZlBVbkdUcExQNVNMZktuS2VZOUM3SnBqOHBXSEwwbTI3aXVlbnA5eFU0V3prajI0eXV3?oc=5",
+      "published_at": "2026-12-29T09:50:35+00:00",
+      "regions": [
+        "global"
+      ]
+    },
+    {
+      "title": "3 questions about drug and addiction policy to watch",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGRNb0RWTmlwQkhTczdVRGZ3M095eno5MldwOG92aEV2NnhyNHg3UjliZFl1SzVHUW56ZUhvRWg1Zlk1MjBWQmdkOVR5OW1Uc1ZpSXhteHdYNWZVWU9TdEdLTVpYMUsxWGNPLXUyRlpwM2xjTlJkR1VrNkJCMWJMSHlnWWhpZjduQnN3Vm1ZUkF3aUlkTVNyR2FR?oc=5",
+      "published_at": "2026-12-29T09:34:38+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "We taught Americans to quit smoking. We can do the same for drugs",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZFViY1JwZXJYaVg0bE5KVUg3U0JiXzhyeDZiN1piR3J1UGFKc1RINGJCVmgzVkxod0FXTWZRVTAwZUtXUHNnc2laY3kzcUQ5RFVvNlhzZXQyS1I5aERpNVZ0WjhWbDY4eWdOQ2ZzQTVkSENFaDloR3Izb0FuQ3VVci0zQ2YtUnh4NGd3cnpqSzA0dFNzdXhOc2pxUkVXZw?oc=5",
+      "published_at": "2026-12-29T09:34:38+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Drug-driving arrest after crash closes motorway near Wakefield",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04QU5DQmRyTU5PRVk2Z2lCSHdwUlc5THotUXQxdXRiU1JoQVZGZTdhS01NSkdkQ29VM2M1UkF5T3ZsWXlzRWVTRTUtZTdSUURFMHRUdHk2bFh3Z1JxLUE?oc=5",
+      "published_at": "2026-12-29T08:40:42+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "La Luna, la IA y las vacunas marcaron la ciencia en 2026",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFZWbDRHMDJDVnJFc3BySExhYmJMVUp0eDY5My1GR1F4aG45UlhjZi1sb3N0Q194SkFmdzdFUXpBOEJ0cGJORnh6MmgtTTJ4dERCMHVRZFRJY0NEOWlPUW9HUFJXdDhNX2I3SEFUYVZudzhHU1hXSDRYY0MwUDhUcmNCdkJzOHg4cEdzcm5DR1hNekVqMmFqdEZSUQ?oc=5",
+      "published_at": "2026-12-29T08:31:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
     {
       "title": "How integrated biology is reshaping drug discovery",
       "publisher": "Fierce Pharma",
@@ -50,18 +213,28 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzdveDY1cVctc1o0NXlOa2plVjB5eGdYUU42MEEyd1VNXzNYcm9wWXRQZFJMeWY2VGQtbkU4aVdjdGpmLUY2Nktya1Z6N0hnQnVlY1B1WFB0WGtwM2VCWFEwLXExNEhoOWtYaTlYYm1NeWFmOEFTZzlhRGJzdU9aOFhZODhnWW1uLTgxbElrUQ?oc=5",
       "published_at": "2026-12-29T07:06:33+00:00",
       "regions": [
-        "global",
-        "usa"
+        "global"
+      ]
+    },
+    {
+      "title": "Sanar una Nación destinó más de RD$ 775 millones a medicamentos y nutrición en 2026",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNm9YLWpoT3ZLY1k1cnFuQlkyZEZMVUw3cTFLNDlKZ0x0QUFaZi1fNjhiZ194V3M5dWxlU21ycjJVZGFXWWpGTW5uVEpOdWJNci1xREcxa0Rac1dyLUFFbXJ3cHp1ekJ5T2I3R29pTjg1NW5wbmkzVUM1Q29NTV9ydk5aaVBXMzRqSk5uMkZieU9WdzM5LTdxQjN4LVBVS3FPT01keld5MDgwcFc0ZkVLYWVCNFlLU0FzWHJIcUtxZzY5M3Z6Q1M00gHHAUFVX3lxTE82b1gtamhPdktjWTVycW5CWTJkRkxVTDdxMUs0OUpnTHRBQVpmLV82OGJnX3hXczl1bGVTbXJyMlVkYVdZakZNbm5USk51Yk1yLXFERzFrRFpzV3ItQUVtcndwenV6QnlPYjdHb2lOODU1bnBuaTNVQzVDb01NX3J2TlppUFczNGpKTm4yRmJ5T1Z3MzktN3FCM3gtUFVLcU9PTWR6V3kwODBwVzRmRUthZUI0WUtTQXNYckhxS3FnNjkzdnpDUzQ?oc=5",
+      "published_at": "2026-12-29T07:00:06+00:00",
+      "regions": [
+        "rd"
       ]
     },
     {
       "title": "Essex social worker reflects on drugs support through the decades",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ta2RqZlVCS2JfUVdXa0NTcjZFTHZJd29hV240NmNwdDZvQ2VqMFFCaHZud3pCdEZhTjRhSEZXUzVrRkJteGVXbzR1N2JZSWpTMExhU0N2bTQ1aGRyY1E?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QREtIVlQydi1YV1RSbkNkNFcycnhHX2c0TjBwbThfM2RHNWhDajdGMnZyeEhka1BFZ2ZOaXVXZ3FuaVZNUGhrdV9rcFVtT19sQ1pFejcwTF9mU1U?oc=5",
       "published_at": "2026-12-29T06:53:01+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     },
     {
@@ -85,22 +258,22 @@
       ]
     },
     {
-      "title": "Drugmakers snap up Chinese medicines in record licensing spree",
-      "publisher": "Financial Times",
-      "publisher_url": "https://www.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTUwNDlVTVdqdnFJWWRRX0hmLVg3RmoycFNVUUI5SFpTbUQtVXVvTTVBT3J2RFZSODRUcE94Q0ZkZ3RKOG9LQlJOb1pGejFuNmRtdHQ0dVNDVzdYX2ZldVI4alZxQmR4SVlDWGJXRmczZGRTaEF3b1RwUGR6eDU0VjNXSzk?oc=5",
-      "published_at": "2026-12-29T05:04:55+00:00",
+      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTRfSjZvNm12U2p1RVhOeXlzQUFSZVd6Z2tWYUpKeTlObzdxQnJuQUtVOVFsTEc0NC1LelZFakNLNUY0NE9XYVgwTW5TVEtQcjFPTmxDbUJPMWxyaXlQQ1k5WWd0U05BX21rb2tSM3BJODNSclJiTkN4YUJwWFhETmJGT0FDRVczVE5FTEpxbkJkUm1qNFNHMUpJbUpMQnR2bzlhaWVVdExITkx2TVRfY0JzWGlhd3FpT2VsMEFIQUNGa0dnd0lwV1ZJcENtS3JpcXdYQ2pn?oc=5",
+      "published_at": "2026-12-29T05:22:00+00:00",
       "regions": [
         "europa",
         "global"
       ]
     },
     {
-      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdTRfSjZvNm12U2p1RVhOeXlzQUFSZVd6Z2tWYUpKeTlObzdxQnJuQUtVOVFsTEc0NC1LelZFakNLNUY0NE9XYVgwTW5TVEtQcjFPTmxDbUJPMWxyaXlQQ1k5WWd0U05BX21rb2tSM3BJODNSclJiTkN4YUJwWFhETmJGT0FDRVczVE5FTEpxbkJkUm1qNFNHMUpJbUpMQnR2bzlhaWVVdExITkx2TVRfY0JzWGlhd3FpT2VsMEFIQUNGa0dnd0lwV1ZJcENtS3JpcXdYQ2pn?oc=5",
-      "published_at": "2026-12-29T04:57:00+00:00",
+      "title": "Drugmakers snap up Chinese medicines in record licensing spree",
+      "publisher": "Financial Times",
+      "publisher_url": "https://www.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTUwNDlVTVdqdnFJWWRRX0hmLVg3RmoycFNVUUI5SFpTbUQtVXVvTTVBT3J2RFZSODRUcE94Q0ZkZ3RKOG9LQlJOb1pGejFuNmRtdHQ0dVNDVzdYX2ZldVI4alZxQmR4SVlDWGJXRmczZGRTaEF3b1RwUGR6eDU0VjNXSzk?oc=5",
+      "published_at": "2026-12-29T05:00:03+00:00",
       "regions": [
         "europa",
         "global"
