@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-28T20:53:43+00:00",
+  "checked_at": "2026-12-29T03:46:29+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,8 +12,8 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:listindiario.com+OR+site:diariolibre.com+OR+site:acento.com.do)++after:2026-12-27+before:2026-12-30&hl=es-419&gl=US&ceid=US:es-419",
       "count": 0
     },
     "centroamerica": {
@@ -29,17 +29,17 @@
     "usa": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 3
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 16
+      "count": 17
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 6
     }
   },
   "items": [
@@ -48,7 +48,7 @@
       "publisher": "Fierce Pharma",
       "publisher_url": "https://www.fiercepharma.com",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzdveDY1cVctc1o0NXlOa2plVjB5eGdYUU42MEEyd1VNXzNYcm9wWXRQZFJMeWY2VGQtbkU4aVdjdGpmLUY2Nktya1Z6N0hnQnVlY1B1WFB0WGtwM2VCWFEwLXExNEhoOWtYaTlYYm1NeWFmOEFTZzlhRGJzdU9aOFhZODhnWW1uLTgxbElrUQ?oc=5",
-      "published_at": "2026-12-28T20:11:24+00:00",
+      "published_at": "2026-12-29T02:15:02+00:00",
       "regions": [
         "global",
         "usa"
@@ -66,13 +66,14 @@
       ]
     },
     {
-      "title": "Arrests continue in drink and drug driving crackdown",
+      "title": "Arrests continue in Hampshire drink and drug driving crackdown",
       "publisher": "BBC",
       "publisher_url": "https://www.bbc.com",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ad3EwQ2w2cmNBZGFkZzlFazZ3VFdvRF93QkwxU0RzRHA5RjR5NFNMME1EUi1kZ0VvMmI1LW5aR2dBYTZ5SlRQNHJvajcxSjk1Y0I3emVNWFlWczA?oc=5",
       "published_at": "2026-12-28T19:09:52+00:00",
       "regions": [
-        "europa"
+        "europa",
+        "global"
       ]
     },
     {
@@ -82,6 +83,8 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1Q2U2NhZHFLY1JHUUVVOURqT2FMaElxYlhFX2twWm5jdmhZUFNXenJDZ0ZvWWprQ2pGSlNfcFU2aFVsTnBrRnR1MmJrZzNWYV93R2xPWmpyMUhoNjBQRE5DZWNXcXc0NHBVX1VZNE81dzZfTkVBcGZmYVNobGpTMi1vVy0wOV9UXzJiVmdFNWQtQzkwUWMwVXhaUTYwMlNkYjRnWEplRHRQSW5pbE5pc1BhVFc4RmI0WjBpUDFn?oc=5",
       "published_at": "2026-12-28T18:23:14+00:00",
       "regions": [
+        "europa",
+        "global",
         "usa"
       ]
     },
@@ -114,6 +117,16 @@
       "published_at": "2026-12-28T15:50:59+00:00",
       "regions": [
         "mexico"
+      ]
+    },
+    {
+      "title": "BridgeBio Pharma, Inc. (2CL.D) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOTJ5X3I0aVZGRlBXa2ZXX2syWC1qcDJSVXM0YUhBSk1VX3BiY3RBUll1cmJnQ0RzZnQzR05CSmJTWEU3blBnYzh0UWhXd0N6QkZpbi0zSnUxXy1vS1B1V3E2MjRlaGs4NjdJOQ?oc=5",
+      "published_at": "2026-12-28T14:29:50+00:00",
+      "regions": [
+        "europa"
       ]
     },
     {
@@ -208,24 +221,13 @@
       ]
     },
     {
-      "title": "Sierra Leone: Tracking a drug kingpin",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KckxLLVdIZVp6SXBnRXYyaGhkeE9OdFN1Yk1LNE9WdVpZRGN1MHZXOUpfVkJRX2Y2Q0IyTHpPMDhkUWlYOW9TUEctSU1oQWtzVVhV?oc=5",
-      "published_at": "2026-12-28T08:42:24+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
       "title": "Alterola Biotech Inc (ABTI.PK) | Stock Price & Latest News",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFUjMtOURaU3Q2dW1pY0tPZGdoQ3BCb0lYVFZDU25FRVQtRm5CWlNTSGdyeGFmWGV5b1IwZTZrc3phdW1LRTVDVlJNcnBWU3IybmZRcmg0VkJQZ211OFJOUHpmLWY5SFU2MUNtZUxSVQ?oc=5",
       "published_at": "2026-12-28T08:42:14+00:00",
       "regions": [
-        "europa",
-        "usa"
+        "europa"
       ]
     },
     {
@@ -255,8 +257,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSVhWUnZqV3ptWW11OVA5a3k2X09xeHUwWTFNVm1XU0hKNUw1Q1h4TUNPRjVmUVZRdWRlR2duMEZfbDY3Yk9temRPMk50aWw0SzVqdDljWENMZ21PcmJxRXEyc1RJX0d1SHBIcENDcw?oc=5",
       "published_at": "2026-12-28T06:31:18+00:00",
       "regions": [
-        "europa",
-        "usa"
+        "europa"
       ]
     },
     {

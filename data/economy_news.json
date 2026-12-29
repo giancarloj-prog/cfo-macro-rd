@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-28T20:53:42+00:00",
+  "checked_at": "2026-12-29T03:46:28+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "fiscal": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 7
+      "count": 5
     },
     "economist_andy": {
       "ok": true,
@@ -76,8 +76,8 @@
       "count": 0
     },
     "economist_nassim": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Nassim+Alemany%22%29+after%3A2026-12-20+before%3A2026-12-29&hl=es-419&gl",
       "count": 0
     }
   },
@@ -95,6 +95,21 @@
       "economist_match": null,
       "searches": [
         "economy"
+      ]
+    },
+    {
+      "title": "SB dispone la devolución de RD$144 millones a usuarios financieros entre enero y noviembre de 2026",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONmZ5WVllZ3BxUFZKTGFTUHFvNDNKOWdBM2hVQkxYdkRFcDF0Mmw2YUZlbzBrY3NOV1RSV1F2VWVwQm1fYTZ4Wm5sWXlzR3VvNV9IY3NFd1JaOUhfd2dTVm83eWlIYjFjcDk3dEd1NkVwOGduaTQ2MDhOUW1Xa0d4N0FMTXBqd3RTcFhScVRDM2dHSjFpbk5JUEptaXFvOXdwaTk4dk9FSjJkRndJU294aXRabVJ2Z3Z5R01WYVlxTmhhS2U4NGxjUQ?oc=5",
+      "published_at": "2026-12-28T19:22:35+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
       ]
     },
     {
@@ -125,21 +140,6 @@
       "economist_match": null,
       "searches": [
         "fiscal"
-      ]
-    },
-    {
-      "title": "SB dispone la devolución de RD$144 millones a usuarios financieros entre enero y noviembre de 2026",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONmZ5WVllZ3BxUFZKTGFTUHFvNDNKOWdBM2hVQkxYdkRFcDF0Mmw2YUZlbzBrY3NOV1RSV1F2VWVwQm1fYTZ4Wm5sWXlzR3VvNV9IY3NFd1JaOUhfd2dTVm83eWlIYjFjcDk3dEd1NkVwOGduaTQ2MDhOUW1Xa0d4N0FMTXBqd3RTcFhScVRDM2dHSjFpbk5JUEptaXFvOXdwaTk4dk9FSjJkRndJU294aXRabVJ2Z3Z5R01WYVlxTmhhS2U4NGxjUQ?oc=5",
-      "published_at": "2026-12-28T17:53:08+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
       ]
     },
     {
@@ -203,7 +203,7 @@
       ]
     },
     {
-      "title": "El mito del crecimiento económico, no se traduce a la población",
+      "title": "El mito del crecimiento económico no se traduce a la población",
       "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYjBUbk9DdGt2anNTZDBieDBEYnRrVG42WWtvc0xKR0RBRVpEbkxNQ1VSYjRGZkZMeUZldHFhcVoyUkdMaTUtQW9uOVVHRU5UNl9LN3h1LUhCQ0ZwQnZTOWFwSlFROWIzaXplTXlMRmVtN215X0R0VG85dGFsMjBfUDdNNU9PNVhBaERSSg?oc=5",
@@ -234,6 +234,23 @@
       "searches": [
         "bcrd",
         "finance"
+      ]
+    },
+    {
+      "title": "Miches acumula inversión turística de US$1,250 MM",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMmRMblQ0cE1ZZEs4NThnWnpoSDc4bzJKT0xRLTd6UzV4OHpqT05PVzJ2Tnp3VGVOUnVUc2NZeTZhTllqN0lMbTFvVVZYTVFfWHBlRUtRX2pUcmZLM2t3V05xWF9vQS1obHlwNkZVWjJjN1RTLVZ1N3VPMWNSLWp6WXhoaGV5VEI2YmRvcGV1M1J6SGhFX2Q3cFEyVUpxbjMzWjNkTFlXc3lTX0HSAbABQVVfeXFMT0R3T1N0WmZrMW5QdGdqV2JRRHJKa2lKTnc1V2VOdGNSMTlCaW15b1JpWFkxUzJuWVkybm9TLXdZMUkzZDVsWEVhQXJuSUdEOUF4bVcwYjNkdkJkWjJwVlFXMm9RME50dVlqbGVNeXEzS0FFVXp4Wk9iRHZ4ZE9abkJiSVBXX3RvS1hiX3FyMnhJVV9MSTcySVFyR3M1WG1saU1yU2hhMG5Ibjc4SGdGYWo?oc=5",
+      "published_at": "2026-12-28T04:00:00+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
       ]
     },
     {
@@ -288,21 +305,6 @@
       "publisher": "Hoy Digital",
       "publisher_url": "https://hoy.com.do",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTZyRXl1dVpISFJ6YTlzZnFSVzF1a21YUHQ2TUprTm55cGpvV0VjYnpZTUdzbjB4UGhCaUVhRGVjTmRHY2xITFlvUnY5Z3Z5ZDVNQ3FvaHFhLWE2SFdiRlVZRzZwYVAta2ZDbGt2MzkxWWFURjNPM1FwMVo3QXhMeTV5U2FQRGRnanFjeTFwZEhSOUZhZW40eNIBngFBVV95cUxPRGV0cDRKbVY0cG9FNjMtb0Q3RmplNDViZTVuaTlqU0laWC13eVpvRnBKNXRMR1I3OWxPOXExQzNGbTRBSU16QmNyZlBVWWU3OWh2MmJhX3hpMVZhQ0ZhRVU4b0NQQ2hoTTlDUkQ4UGlTaHN2SzU2TFJEVFNFT0poanB3cGQtMmdqU3E1ODFfVDdfT2ZnMk5LdEllbzBzZw?oc=5",
-      "published_at": "2026-12-28T04:00:00+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Miches acumula inversión turística de US$1,250 MM",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMmRMblQ0cE1ZZEs4NThnWnpoSDc4bzJKT0xRLTd6UzV4OHpqT05PVzJ2Tnp3VGVOUnVUc2NZeTZhTllqN0lMbTFvVVZYTVFfWHBlRUtRX2pUcmZLM2t3V05xWF9vQS1obHlwNkZVWjJjN1RTLVZ1N3VPMWNSLWp6WXhoaGV5VEI2YmRvcGV1M1J6SGhFX2Q3cFEyVUpxbjMzWjNkTFlXc3lTX0HSAbABQVVfeXFMT0R3T1N0WmZrMW5QdGdqV2JRRHJKa2lKTnc1V2VOdGNSMTlCaW15b1JpWFkxUzJuWVkybm9TLXdZMUkzZDVsWEVhQXJuSUdEOUF4bVcwYjNkdkJkWjJwVlFXMm9RME50dVlqbGVNeXEzS0FFVXp4Wk9iRHZ4ZE9abkJiSVBXX3RvS1hiX3FyMnhJVV9MSTcySVFyR3M1WG1saU1yU2hhMG5Ibjc4SGdGYWo?oc=5",
       "published_at": "2026-12-28T04:00:00+00:00",
       "topics": [
         "economy"
