@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-30T17:44:37+00:00",
+  "checked_at": "2026-12-30T23:42:16+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,8 +12,8 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas%29+%28site%3Aelcaribe.com.do%29++after%3A2026-12-29+before%3A2027-01-01&hl=es-419&gl=DO&ceid=DO%3Aes-419",
       "count": 3
     },
     "centroamerica": {
@@ -24,7 +24,7 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 7
     },
     "usa": {
       "ok": true,
@@ -34,15 +34,97 @@
     "europa": {
       "ok": true,
       "error": null,
-      "count": 10
+      "count": 12
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 6
+      "count": 7
     }
   },
   "items": [
+    {
+      "title": "Building a Pragmatic E&L Framework for New Modalities, Free Samsung Biologics White Paper",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://fp-resources.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYTFzRUIwRUg3QWZwY2ZiSXNHcTB4WFI1YnNFVWlyWkZCTUlkRzRQcGVCNXlzamxNamNibHhoVlpWdVNkWUljTUhTVlREenY3bHJkYzlxd0dCU2lWaDJSdk1WUXp1WFJJdnhNNlVzRzY5RHlRQUFsQk5KOFBINGN0LXNlSDhBX01WalJLY0VFZklQMUtRbnV1V2dqTG4?oc=5",
+      "published_at": "2026-12-30T20:59:26+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Servicio Universal de Salud inicia en enero con urgencias y vacunas",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFp0U0FxYnU2QWZuOENBdkVrNG1wMnd3U3pVaG9oN1VwdmZsOGVLbkZMd29BY0Frb3REdUttbk9RMmR2NzJqUWdmRi10QjhJYlNZZTZzMlpLNUJwSXQxRVdXRk9yNDVkNUVhUnBjMUZOcXdGSFM4N1V4XzZ6b0FTR2RWQ29Odjl1LTJDTXhxdDg2X282OXZoSlFESFhMWUQ5dVBPeUFiRjBQcUHSAasBQVVfeXFMT2NqQjduVHdYVDkzSldpLWpJNHBGY3lsQjBYd20tQVExcllyRVdRenVlYktSVllvZm1TSlk0ZDA4bzU4NFdZNkR2UWFnbm1SWVJ0OXRzd1FXWUIycUVnemp1UUFIekZZeWhqWjYtaVNHMXQwVVJfbjhUTGNXQjAwRmJvdUZfYU1zVHJma0ZwZU9wYUlRSDhmOWFRcWpydktxWEhVbG5UbkZvb3lJ?oc=5",
+      "published_at": "2026-12-30T20:41:03+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Certificado electrónico de vacunación llegará a IMSS e ISSSTE",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjhGTmhHWm45MDJNaEY2MDRJZi1BVXg0T21fcHl0Vk5lNmluUmhZWnlJZ1phT0MxMVBCRjRLVDhUSk1maUY3UDF1OElRY1FKRTJxZnBhaE8zZXBpQUV4QTRMTFljcnRuNkhSa0Yyd3RFMHc2NzNLT3N1aGVKU3RJTFBheXFiZ192UjJEWDdrZ2dFMjN6U0VodnVDVnp4Q0Y3bEx4ZW8xaDlhLXRJMVJ5dHhGS1VQUdIBtgFBVV95cUxNTFRCNC1Wa25MTTR5b19ZQU9MX2pMazRlU0RKeVNwUXgtWHMyYkt5TDVZYVZ2b1Q5WDZtd2pUTVhWN0Q0TVZGWWo0ZWNPdEhFNDg3eFZUTDVmcFY0ekd5Wm5oUGliS3ZhcDdaY3FWWWdxdE5TRUR5dWhUYnVqZFRSOXI2Q2hlamRwX3MtMTlXTkstZVR5WHYwQU0zMjRGcHB6am90UGxGOW9sRF9MYUc5VXhGN054QQ?oc=5",
+      "published_at": "2026-12-30T20:35:31+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHp4a2NLX2tHS2QtS21reWZJMHhBNFNxTktHVnBTZTYtNnl5N2RhdllEbWhuS2o2QmUtNDREdEUzcTIxMmFoMWw4ekFQYzN2bVlNcmtKN2hnSkt2RlB3Mm9fb0NiNkN6eFcxZTRHenZGZWFNYVpCS0FOYW5ad2drS0taaGdCejRVZDZSX0QzVUhNREpjd3FXeXJJem83MXNzM3VWYVlwaGwwTkdu?oc=5",
+      "published_at": "2026-12-30T20:16:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Vacuna contra influenza: 17 millones de dosis siguen disponibles",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUUp1LXg5NHJlZW5rY1p2V0syRVdOeDIwRm1DeGRBWllMeTdWQzAtV1phbGdJdTM2YWd6NzBjLUZWeTc0dnhzNl9tZ25mSWc3M3A0YjQ3bTV2RHVTb2lkZHdhcHVITzVWT0R3RDB1RTJPZWlPcVpiNEpNbk1CSVlNZlRMc0hrMHdYVDdBSHJtWGZJT3JRN0RfN0xkVzU0YW1TT3fSAaIBQVVfeXFMTkRqdEZrU1RIOU1ha3lHeUdGUmg3M0xobGRHYTV5YTEtZzhfR1l6RXREckNqQWZSRjh6ZmRMVm5hWDRYTXFqdXI2dGlQaEJISE1xWXFYc3lnaEY5TFVONGdodC1Ja3NPNXhzbm5RZXJkem40N2F3QkFxcHY2OXFkalIxMWdhR1g5RHVYMEN0M2NxV2NlX2NLOHZyOUdTU0FMUF9n?oc=5",
+      "published_at": "2026-12-30T20:13:25+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "No hay vacuna: por MERS-Cov: Salud emite aviso preventivo a mexicanos que viajen a China",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdmpkLW53T2drWXdlSmtreGRQeE9lMlBLSDAtSFd6ZzRCeVpFdWx2MnY4MzdlUENia21TUGVXdXRJZTFHWjJLaGduUnhZcjN3WnU4aGxTNEJrNkJNZTFRSnJMc1BZRnM1ajRnU0xxZGVnM0xYc0d0bzhubkFWMTlFeDIwUENjTkJneWVWSjdVZFV3eTFnZVFwdUQ3WjNBU3p6YUZ0WEw1RW5FUURkVTlrSXlqanB3SXU5VDBsc2l6QnpDRllGY2FMSFhWUU1QXy1FS25xTF9BckZoYmJkSDlMX0hnSmY0XzVGOFVnYk130gGCAkFVX3lxTE9GLURULVNIdDdib0dNV3NVSU5Qb3o3bm1KbmJGMk9vb2dRWmswbDFjcEdpbWlPcXVDSW5kamluSktNT3MwaXZZQ0U3MkNBSC0zZS1wWXY0SWZ4a3FIUHhONnRWVVRGSk9EOURGQ1h4MFk4R3JjbGNVVmdpS0owa3lBNldZSEhUY3hTOGwxdlAwLXd5TkgydVFtQXZFTm1KbGtNaWJVTGlUUFhYYWh1Q01KQnJ2Z1pJV1hzVVVXQlBlTkhnRVhJV2F2ZHhjSU90TUNDN3dwX3B4Vkoyb1pxS1RUcUQtbkNuYmZnRHBweVNDMl9rS2pGYllMTWJwcjdzSFF1Zw?oc=5",
+      "published_at": "2026-12-30T19:31:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Amadita realiza jornada de vacunación contra la varicela",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1ZTVVYtU1lFdnhlRU5zWTJiT2RsRDRnZk5nbVBYOWFCREUwWVFFcHU4T0xxcmxaRzBJNnNqTEczVUo5S2xXc0ZzUHJaN3lYWTNZaVN4V0psYkZ3RUJ3M2xBVG1RNUhzQXBoY1RJN1l6SVdYaGt3bFhWMGVtVGVMbW1iM0wtc2lLZjgwWE9PdVBsSnNKZkY3ZkZlTzZpREJKTkgtRFFTQ0N6UmJyVUhUMllrNnVHVTJs0gG-AUFVX3lxTFAzeUdqREhqY0ZUajRoaEVXTkZoYjd2WVBGM0lRQTRMdFpnUFRtYjVXMzNwMGlISkJLNTh1YjJIUW5heU5PYkF6OWs0eFJMMUtUVHBrR1RTQjFtTTRvM2VrNFEwdWh1TFE4MkdpMlJUaDdlaERqelY5OFV6cWZLX2VYUl9YWTFIb1dXVmt4VEFTX3RraFV5N0w2eXM2QTJzaWU4V1JSdDRFYTkwZUoyWHhTUHBzTHRhdTY2ZmhKZXc?oc=5",
+      "published_at": "2026-12-30T19:06:00+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFucmZFN29mRU5hc3VwM25oRlFlUGtXMUlHcnNyaVdEa2tYcVJhNm9RSG1oYlNURl8yWTV2MnJQWHNIX3UwY3NwdktPNUN2ekhycFZlVXU0aXJ5aVZncXNWa0todXVuRU9lUlAxSXczdGFrUHI2SlJpMTFKbWVKMzFNNFZMazJ2eU1ZOQ?oc=5",
+      "published_at": "2026-12-30T18:29:29+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
     {
       "title": "Acciones de Moderna se disparan 90% por vacuna contra el cáncer",
       "publisher": "MILENIO",
@@ -74,6 +156,16 @@
       ]
     },
     {
+      "title": "Un medicamento experimental contra el alcoholismo recibe un reconocimiento histórico de la FDA",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Fbkk5NlZaS1YweDZJMVRWUldYZVQxX3pjZGduT2J6dG9lMEVwRzhKdkFOS3BIdUw0Z0IxVzVMSVF1Ym5VcVlKMy1mYkhka2lBSy1ZOW9qWE95dE5VeXc3TEhWZ1FCUUktc1JfX2xXME4zeGQ0aTk5ZmpB?oc=5",
+      "published_at": "2026-12-30T16:02:57+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
       "title": "FDA reconoce nuevo fármaco contra el alcoholismo",
       "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
@@ -84,6 +176,16 @@
       ]
     },
     {
+      "title": "As Mpox Clade Ib Cases Rise in the USA, Treatment With NV-387 Oral Gummies Shows Promise in a Phase II Clinical Trial – Phase IIa Stage Is Successfully Completed With Demonstration of Safety and Tolerability",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdThJMlduNFNieGRXQUVsclhMaTk2N1VrV2N6YTNMdFE0bTkwLTB3bW02NS0tRTJTeXBSWXluMnM0YUYtNGFlcFFLYUhPQXVRNktxMTJyZHRNT3dKTWx5Q1F3UjR4UHFfWE40bmZYMDd5Tk9xd3JvQnhzUFVwbTUzQ2hrYU9SWW1xeFhtMmJmbVRrUkJQUTVqaWVhZklxQnNwSTF3YU5SeThlSXJYYjFSdk1n?oc=5",
+      "published_at": "2026-12-30T15:58:47+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
       "title": "New number of shares and votes in Xspray Pharma in December 2026 – Company Announcement",
       "publisher": "Financial Times",
       "publisher_url": "https://markets.ft.com",
@@ -91,17 +193,6 @@
       "published_at": "2026-12-30T14:00:00+00:00",
       "regions": [
         "europa"
-      ]
-    },
-    {
-      "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHp4a2NLX2tHS2QtS21reWZJMHhBNFNxTktHVnBTZTYtNnl5N2RhdllEbWhuS2o2QmUtNDREdEUzcTIxMmFoMWw4ekFQYzN2bVlNcmtKN2hnSkt2RlB3Mm9fb0NiNkN6eFcxZTRHenZGZWFNYVpCS0FOYW5ad2drS0taaGdCejRVZDZSX0QzVUhNREpjd3FXeXJJem83MXNzM3VWYVlwaGwwTkdu?oc=5",
-      "published_at": "2026-12-30T13:57:00+00:00",
-      "regions": [
-        "europa",
-        "global"
       ]
     },
     {
@@ -136,31 +227,11 @@
       ]
     },
     {
-      "title": "FDA review, post-election power shifts to shape US abortion battles in 2027",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQnJCUHF5RXBpMFV3VVVYbTYzM3FwcEw0MXRzYi1HcnVuQVkzM3ZaYld0c2k0NmphQnBTYXctOEtXblBrVm0zSU4tZGE2YzVheHVvUU9KZ1VraVNtcGE0VktJYlpmeXozQzFPRktFdV9Gc3NqSGNCTDhGMFJiaVJqa3p6M0ZUMGhJcXMwdjlUUlBmMmZPdmMwZFVkRlh4eTU4bkR6eEVjVGc4QmhYY2lYWC1RbjhVdzV3WUU3Vm53?oc=5",
-      "published_at": "2026-12-30T11:31:06+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
       "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
       "publisher": "The New York Times",
       "publisher_url": "https://www.nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1QwbEZ3Vk5yMmU5YVNXQ1duM1RwbTBPTGdfSml5TUxTOHVacW1ONUctaTdhb1RvN0Foa0dOU01DM2tHVTZJdFRESkFaSW1ta2NrczVVZktOUmJoY090RFNZb3JKb0UzQ3d4U2Nla2FGbUp5ejB4Uy1Bb2lzZG9wQVNRU3lSUE9FRHdZ?oc=5",
       "published_at": "2026-12-30T10:01:36+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "America Is Making Drugs Again. Thank GLP-1s.",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFucmZFN29mRU5hc3VwM25oRlFlUGtXMUlHcnNyaVdEa2tYcVJhNm9RSG1oYlNURl8yWTV2MnJQWHNIX3UwY3NwdktPNUN2ekhycFZlVXU0aXJ5aVZncXNWa0todXVuRU9lUlAxSXczdGFrUHI2SlJpMTFKbWVKMzFNNFZMazJ2eU1ZOQ?oc=5",
-      "published_at": "2026-12-30T10:01:33+00:00",
       "regions": [
         "usa"
       ]
@@ -178,7 +249,7 @@
     },
     {
       "title": "Three scientific shifts that will shape oncology in 2027",
-      "publisher": "pharmaphorum",
+      "publisher": "Pharmaphorum",
       "publisher_url": "https://pharmaphorum.com",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTEM3bDJNZW5DRlhPMjhfT1o5MDJCSHlFT1p4c0Q1NGVJT0ROZlpGSG93LUR4eUlYU0RCNnlxU25XWjdCcGVqY3hfdzd5b1E5dm9VTzRlb05zTk9hZmN0ZGktZlhGRngwRHAxaklGQlZCWDdPY2hIQm5vbGlXX1ZzTkkyZVlaMm1Ra2c?oc=5",
       "published_at": "2026-12-30T10:00:00+00:00",
@@ -206,6 +277,16 @@
       "regions": [
         "global",
         "usa"
+      ]
+    },
+    {
+      "title": "Trinity Biotech PLC (TRIBY.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtQlAxaWdaMlBsWTFMckltcnRHTmNMTDRqZkFpdHpVQXo4NHotbk1SVndSWmlhYzhmWVZXamVTMGFUYlliTjI0ci1oREJyUkswNEc0aUdIdEFDWWZscG1NWm1ocjVvTW1Qelg1LWR6M0g4QzlT?oc=5",
+      "published_at": "2026-12-30T08:08:32+00:00",
+      "regions": [
+        "europa"
       ]
     },
     {

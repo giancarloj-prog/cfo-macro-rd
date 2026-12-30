@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-30T17:44:36+00:00",
+  "checked_at": "2026-12-30T23:42:15+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,22 +23,22 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "fiscal": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(Hacienda+OR+DIGEPRES+OR+%22deuda+p%C3%BAblica%22+OR+%22presupuesto+nacional%2",
       "count": 0
     },
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 5
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 3
     },
     "securities": {
       "ok": true,
@@ -46,14 +46,14 @@
       "count": 0
     },
     "economy": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportaciones)",
-      "count": 0
-    },
-    "economist_andy": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
+    },
+    "economist_andy": {
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Andy+Dauhajre%22+OR+%22Andy+Dahajre%22+OR+%22Andy+Dajuhare%22+OR+%22Andr%C",
+      "count": 0
     },
     "economist_jaime": {
       "ok": true,
@@ -83,6 +83,102 @@
   },
   "items": [
     {
+      "title": "DGII mantiene sin cambios montos del Impuesto Selectivo al Consumo para enero de 2027",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeDFxbi1uQnNZZjRmcDd6Qklrb2dOdUpSYmNCOTFjUXluUGpObmtONjdwUmVxcGU1cTZEemlLVmxHNlJwTDVCTnNsZ1kyVVpLWFJzb1FJVVlRR0ZWZ3RkRFVYZkVNUjlTc3ltYkVfV3lRRWV4Z1pueGpyREdkQWlNc3QtZGFJMmNEWnRxNTd3dE5weTZQTjAwa0NmeEVXdjNVWkp3MHplMkNEbnM?oc=5",
+      "published_at": "2026-12-30T23:30:43+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "DGII recuerda que plazo para regularizar deudas tributarias con amnistía fiscal vence este jueves",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPblV2Z1RjRzhwaThYZmk3SkF4VS1wb0c1ZXltWWlXZjVnTmY3XzhKX01aU0JLRUdZdGEta3B2U0E2Rmx5VHVqMGxSa0xTUDBzOEFHekZRREZZWWVLajRYcFZWR3o0OFZHbjVQOEJLVkJYVmhkb1prbUE3dG9UTDIweTZvM1VwMHRGanhtaGtwTHJqSkdtVm5uRnMzQ3FINFFyQTRaZ0E5Tl96bWU3M3lvcU1aYTlBVGFBZDBzYVhDMFozakxWckE?oc=5",
+      "published_at": "2026-12-30T22:43:00+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Banco Central sube su tasa de política monetaria de 5.50% a 5.75 % anual",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV21PU0VjSTdPblVxdm1PTDdpMFJhYnpXMVY1T3k0dXhGc1Vkd2lpaGx3WmRaQjBYVkxzN05IODlfWjRvZFFGb1A3NENONHdXeUM5RkpTUWlIZTJ4aS1rYlBXR3hRQW5LcW01YWM3RmVaTXJaTFFSSXQ5SDU2dnU3d0dPZzZad3lPVTlUWldXZ0RnX2JpTG1CWlozS2dOcEXSAaQBQVVfeXFMTjhCMkw4TkxNUjFhRTRESk5seDhPZ0xQODN3SGVlcUUycWpCSXBlMjFJcjNaQXZOOGhPRWJNd2treGR4dUZfeGZkaEtKbmFzc1RqdlB3UE9NcWMtUlpkRUZSalVSOTk5eHRZNmUwYzlyeGJjaFJ4QWRYdmItaXgxYnhmcFpZVnZJVzl4eC1DQzY5YXdPbVNncnQ1MXV5Ny1iN3FXbzc?oc=5",
+      "published_at": "2026-12-30T21:40:45+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd"
+      ]
+    },
+    {
+      "title": "Banco Central aumenta tasa de política monetaria a 5.75 %",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzU1bk8zYjMzNFU5VFdKVlhvUlVWTi05REl6TE4zVndpdnBlLVJQQkdyUDE4R2NEaXRIR1lVeVFTTmw4SzNaMmxnbUROV2s4cExBenp1bUFuMy1US3dsRlVtNnNtR2NSS3Jaa2N2TDVWR0MxbkNrWFFFdVdtaWdJN09iX1owVTN3RmZvMC0wZ3U1MWFfaGw1ZlFR?oc=5",
+      "published_at": "2026-12-30T20:52:30+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "El Banco Central aumenta su tasa de política monetaria a 5.75 % anual",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ1BNSERQZ3VycVhobzhvc2tWOVlzRmhxVElpc3c1MkZWejhoRUtqZklyZ2ZkRWltNXdPOGV1NWJ4bGZrMHowbnpPMldINFY2VmhvZHBJaUlCendyWkN0a2xYUHl6VElFV1QwMk8wekhzOEJPRHdvNEswdzJRMF96WWZkZXdJMWZTc0lpMFNsVUtiR0daRkFDZWxycXIwcWdWcmdUQ2dwcXN1cjNqTXVNeGlKdUhFcktr0gG-AUFVX3lxTE12M2gyNHBCZXkyQy0yZzhwd01tNHFhQ2VJaDhpR2FIY0VmQUkxYzNzYmV0LW92RE00U2JpVndLN0s1RjVYM2JyOFNrNExpTzdDekdaN1NWTW5ySG1Nb05SeXE5WGYxaUZybVpOd3FQT0F6S3NTY2M0NnYzT1htbVFfc25GdW5DNFN1a1dpOTFVNHl4VEljVE5jSFJrc1VPTTNIZ2ZKTS1jazFka01iYjhCUzdTVnc5aXYwampyMnc?oc=5",
+      "published_at": "2026-12-30T20:48:00+00:00",
+      "topics": [
+        "bcrd",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "finance"
+      ]
+    },
+    {
+      "title": "DGII mantiene para enero de 2027 los montos del Impuesto Selectivo al Consumo vigentes en el último trimestre de 2026",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOemhQZmJFLVZZTmFMLTJxQXNsOXI4OG1NYzh4a0FZa3lUeWtzRHBjUHRrcXAyZnBOQ25adGVTTXVLdmxJWnQ3aE9wSllvc2Nuem9zMWduejV2cjhjNmcxaE5GcUloMGtreDd3SGU4cHVxUXRzMGQ3a2Y4eGJrR0FqbTlHUFVyZkRiYm1Zbk1QamwzeTB5WF9idkQwY0NiMURfSmJraEdBVTVxOG1QOHJrMm9zRkVzVjk4ZmM2VEk5MlRFT1RUdGdSNkdFSVZmalZrVUgxQ1RPZnFEd3RCSVZUdA?oc=5",
+      "published_at": "2026-12-30T20:11:01+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
       "title": "Banco Popular destaca trabajo conjunto entre sector público y privado para impulsar turismo y hacer historia con 12.5 millones de visitantes",
       "publisher": "El Nuevo Diario",
       "publisher_url": "https://elnuevodiario.com.do",
@@ -95,6 +191,21 @@
       "economist_match": null,
       "searches": [
         "finance"
+      ]
+    },
+    {
+      "title": "República Dominicana cierra año 2026 con grandes obras y récord en exportaciones",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGJXYzVkd29nVTlPYmRpai0zaU1NTy1HYVNidFIybmQzVG5wR2lxY2ZVWHF4cmpLc1JiYXNPZHBKYm1WMFgyVmNXQUhKUWhVbUdobDhDY3UxTFJ1b19pZ1pzU0lSTXQ1Z01WMHdfd09zTHB4RDc0QTRkdnlWTVFfR0U0VEprbG1nandESjV4Q3ZKU0RJcGdrSG5xWHVuS3BxQTZRSUFLMmpfRzJEbGdR?oc=5",
+      "published_at": "2026-12-30T15:20:12+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
       ]
     },
     {
