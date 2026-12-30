@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-30T06:49:40+00:00",
+  "checked_at": "2026-12-30T17:44:36+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -28,7 +28,7 @@
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "securities": {
       "ok": true,
@@ -46,9 +46,9 @@
       "count": 0
     },
     "economy": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(econom%C3%ADa+OR+inflaci%C3%B3n+OR+PIB+OR+empleo+OR+remesas+OR+exportaciones)",
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,36 @@
     }
   },
   "items": [
+    {
+      "title": "Banco Popular destaca trabajo conjunto entre sector público y privado para impulsar turismo y hacer historia con 12.5 millones de visitantes",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdnM1SGpRdFI2UElJYkt3WUJ4TkFYWm9KX1BKQ01GMTFVNFRGVkM2MDdkQi1TTGtOY0R2blRtRm5vc1hzMWVyaEFBNHM5cnMxa0dOZFA1d2gybXVqSVhvNkR6UkN2R1N0ZGo5UUkwZXVkb2Q0cVNYMHRTWXd0ODlZS3VEcVpOSGxES1kxUXI1aUl6MU5XSGNwbEQ5VU9rRFFvU0hXLWh0b1NXbU5kYmh4dGlFeEhvQ0NMN2sxanpXMjVPTEp6d1UtLU9wdFNyVjhNZnNEWHJ0bjI4bnZseEFsZTRYZHNjTWtSMGU0Nksybzk4TzhkeWtMbFZzQS1TLWc?oc=5",
+      "published_at": "2026-12-30T16:16:28+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "Perspectivas de Riesgos 2027: una guía para las entidades de intermediación financiera.",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONkpsVy1iYUFPX0NDdFR0ejdYeHZTRmduQVNBaERSVGxuY1NZX2RwOGZVWERzeC1XXzNBMlRNYmpHTFF3Q09yYXFsVmU2cE9jVF9ZUTRWenlEaEhoT0dMbU9UTHJpWFBfcDdmSWZhTnFycGFNcWs5NmwwRVdEcGpDT3dJU1czQlVISFpzVWpWcndrZ29TZzhnc19kZU5kTU9TWWJjWXoyVGllZ0JxNUdBbWJVdU05dw?oc=5",
+      "published_at": "2026-12-30T14:33:56+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
     {
       "title": "Gestión de Abinader duplicó el presupuesto para defensa",
       "publisher": "Diario Libre",

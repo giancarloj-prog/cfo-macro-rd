@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-30T06:49:41+00:00",
+  "checked_at": "2026-12-30T17:44:37+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -14,7 +14,7 @@
     "rd": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "centroamerica": {
       "ok": true,
@@ -24,25 +24,220 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 7
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 10
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 6
     }
   },
   "items": [
+    {
+      "title": "Acciones de Moderna se disparan 90% por vacuna contra el cáncer",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPandtdEh6aGR1RGdrRUlaWTdqYWE0QnktVS1Ia2ZucFR3WF92eTNWaV90dUtNd1BwWGVmQ2RDSjNVQ0dvTmRNUGp2OXVWRG9rMFpMX1BPRktiMU1IeElNd0NkYVZpSE10NU00bU9EdWJzUXE1VnpJUmFUUlFjRkJkLXRwWnBVS0htdUJMUWtYdjFtS0xMWWNJQTZXWUlQczVNeUtnSXFuZlVncWVmUTJDcNIBsAFBVV95cUxNcVJBeE9RTXdNM3VOd0Y5TENIZEc2MjREUWtoYlVvUmZkZTBwTmEyYTVOQTVsNnRfbmZEMWNGUmlwRFY2NzNYX3NXOGplT3dId1lSaElwY0RKb2JNUnJLaGtqSVo2WWZzOEw1cDdFS0g0SHlZRHdlcHQzOW5maU5mQldNcUNfQUotdjA1UUJsb3I2RElFaHp1eEFfUENhVjRGRVVFOVktaVRKTDNkd3N5LQ?oc=5",
+      "published_at": "2026-12-30T16:56:57+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Influenza en México ya suma más de 50 muertes en la temporada: Estados con más casos y dónde vacunarse",
+      "publisher": "Expansión Política",
+      "publisher_url": "https://politica.expansion.mx",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSUdTR2YzVlEtY1ktd0EzR2ktM0o0S3BfcTg1RmxoeVFpRDhib3Z3VTlPRjlRN2hVM0RUVWVZYktDd1pTeThxYWY5Y1lLaC1HMWVlN3ByN2c4RER4SzdGSnAwN2tkVUwxR0FWSldCbUFZQnd0TzV5cnVObWQzYldOT2d5SmprdW9RMnFHTjBWZ1FRRERwZ2NZdnVHdEtSNktpb2hOeHNn0gGzAUFVX3lxTE5mMUdFejM1Y0JxUFMzTGZLSXJ5cDRKYUpKMHM5LVlDR1R3TmI4VXRkZ1BEUEloZ05fWXhlcF81MVZ1ZjRXdkNSVGJ2UWowTFAyWFNKNWxRMElwTjk3b0RPV2NHNjJaN0tMS3hJQmNRcG9iLVRENy1uUlE3WDRJU0Y2T3VvZmdzb3RyRlVmemtyMUxEQXpGdVE0SFAxTmhVdF9XREp4U09yNWxNVGhvMVUyTnZV?oc=5",
+      "published_at": "2026-12-30T16:49:00+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Directora del Hugo Mendoza califica de maltrato infantil no vacunar a niños",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX0J2eU9TNDhhUTd3bi1QRUxxM2hjYXRLczJVZW42NXJuNVoxNXlmNmRSSm9lMWFndkRkWlZSV056Nm5hdkV0ZXdCSFE5b0RYMnhTdmItRWxLaEFaNU1tSHJlTXJKQThlZjBPWTdWRVBwYzB3dXRVMjRUcHRCWEZiN0ZGajZRa3NuVTdJVmN4ckVlR1Rtd0pQWU41MFJ6dG4zY2pPR1JvZG5Ya1lWbHdhelFTLUxreF9OOHc?oc=5",
+      "published_at": "2026-12-30T16:23:11+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "FDA reconoce nuevo fármaco contra el alcoholismo",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Fbkk5NlZaS1YweDZJMVRWUldYZVQxX3pjZGduT2J6dG9lMEVwRzhKdkFOS3BIdUw0Z0IxVzVMSVF1Ym5VcVlKMy1mYkhka2lBSy1ZOW9qWE95dE5VeXc3TEhWZ1FCUUktc1JfX2xXME4zeGQ0aTk5ZmpB?oc=5",
+      "published_at": "2026-12-30T16:02:57+00:00",
+      "regions": [
+        "rd"
+      ]
+    },
+    {
+      "title": "New number of shares and votes in Xspray Pharma in December 2026 – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRk5hbnlQb09QQmtjclBmVXVuc1VwYXVQSWtBTE9UMnVNbmlvM1NUQjRMVV9iTUF5Q3hIU0hIVGFHVi1IQVRfSlJxNVREbHRSanZQdVNYSUE5b1FnUUpTQjlEd0FKdmNXbkxQdHd0Ql9qUDJXUF9ieTJTVFBjZElPd0JaUEJRRkpBRWotWlUwRGdCbzZYa2lLdmJraXZ4Y2hyS1FQNXlyWGdpWlY2X2VmRmxkbU0yVGtTYjVr?oc=5",
+      "published_at": "2026-12-30T14:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHp4a2NLX2tHS2QtS21reWZJMHhBNFNxTktHVnBTZTYtNnl5N2RhdllEbWhuS2o2QmUtNDREdEUzcTIxMmFoMWw4ekFQYzN2bVlNcmtKN2hnSkt2RlB3Mm9fb0NiNkN6eFcxZTRHenZGZWFNYVpCS0FOYW5ad2drS0taaGdCejRVZDZSX0QzVUhNREpjd3FXeXJJem83MXNzM3VWYVlwaGwwTkdu?oc=5",
+      "published_at": "2026-12-30T13:57:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Xspray Pharma resubmits its NDA for Dasynoc™ to the FDA – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVVlDSTczMWxLZ1lzNy1YbG5YZkVoMnVDNENxTk5GbjZidU5lQUhBQWxWOGxNaU9oQmZZcVJlWG0xVDNDajY5YmZ4REJDUkhaampkdk8zalgtb3p4Y01BVWJQZzhITWtvRDdobW1DTWlrV0w3TTZhSHZFdmYta0ZhSmhkdzg5M0dydlFWRHFOMzh6VjlEbVFWc3phRG5iM2lfRUxrMHlrVVl3R2FUSW1NS003NTNDVmVCWjln?oc=5",
+      "published_at": "2026-12-30T13:56:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1VydUlJMW5IU0hPcWxuaTV3YnpWSU1XOWwzdjN1eXpZLWFLaWYtVnJ5MGpWZGkxX0owUl8waVJtdWt2Qk1pb1lfQXRzWDN1SFMwd3NwdDMxY1g5TGRvOE5yZTV0blBCM1FtZmd6SjI5R1NUejdjTVhrUUxSdE5KdXBTdmlJRDZuYmZYM3VhbXIydnJ5?oc=5",
+      "published_at": "2026-12-30T13:47:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Patient groups protest federal efforts to ‘shut off accurate information’ with new drug ad rules",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRTZCWFFiQkxSVFNZNDVtNjE2Y0NhNkZwSXNYakY0M3lrcVhSTF9PYWhlczZRQUtvM0gxTFJVdFd6R25YUm5pMlEwUmdsa1pXNjBkVi1jRmdHUTAwR3ZaMnRIMXdMX3ZFekVxUUR2Ym1WTThtUmlQUFJFalVUd1BRVFVNdmxNVWlOMzJ3YWFPaWY4N1hDclVsMXVRblJEX1ZVZzRhcEF2NmFjOUU3TWk2Uy13TXVBVU5JRFBnZUJtMjM?oc=5",
+      "published_at": "2026-12-30T13:14:00+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "FDA review, post-election power shifts to shape US abortion battles in 2027",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQnJCUHF5RXBpMFV3VVVYbTYzM3FwcEw0MXRzYi1HcnVuQVkzM3ZaYld0c2k0NmphQnBTYXctOEtXblBrVm0zSU4tZGE2YzVheHVvUU9KZ1VraVNtcGE0VktJYlpmeXozQzFPRktFdV9Gc3NqSGNCTDhGMFJiaVJqa3p6M0ZUMGhJcXMwdjlUUlBmMmZPdmMwZFVkRlh4eTU4bkR6eEVjVGc4QmhYY2lYWC1RbjhVdzV3WUU3Vm53?oc=5",
+      "published_at": "2026-12-30T11:31:06+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1QwbEZ3Vk5yMmU5YVNXQ1duM1RwbTBPTGdfSml5TUxTOHVacW1ONUctaTdhb1RvN0Foa0dOU01DM2tHVTZJdFRESkFaSW1ta2NrczVVZktOUmJoY090RFNZb3JKb0UzQ3d4U2Nla2FGbUp5ejB4Uy1Bb2lzZG9wQVNRU3lSUE9FRHdZ?oc=5",
+      "published_at": "2026-12-30T10:01:36+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "America Is Making Drugs Again. Thank GLP-1s.",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFucmZFN29mRU5hc3VwM25oRlFlUGtXMUlHcnNyaVdEa2tYcVJhNm9RSG1oYlNURl8yWTV2MnJQWHNIX3UwY3NwdktPNUN2ekhycFZlVXU0aXJ5aVZncXNWa0todXVuRU9lUlAxSXczdGFrUHI2SlJpMTFKbWVKMzFNNFZMazJ2eU1ZOQ?oc=5",
+      "published_at": "2026-12-30T10:01:33+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Her baby was born in drug withdrawal. Here’s her warning about kratom and 7-OH",
+      "publisher": "CNN",
+      "publisher_url": "https://www.cnn.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vUTY3VkJSOTZiOF9QQ3pHYW5JbjRIWjctaUU0NzFoUENIaTVPYUw2anRrSGJEdFBSSkIwSE1xSmlnelJ5d1JiVVcyaG4ybjJaZlZVRkw0Zk9mVzZqdkQwR2d6QThLZkpLZGhiRVQtLWVHbElxYnpz?oc=5",
+      "published_at": "2026-12-30T10:00:20+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Three scientific shifts that will shape oncology in 2027",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTEM3bDJNZW5DRlhPMjhfT1o5MDJCSHlFT1p4c0Q1NGVJT0ROZlpGSG93LUR4eUlYU0RCNnlxU25XWjdCcGVqY3hfdzd5b1E5dm9VTzRlb05zTk9hZmN0ZGktZlhGRngwRHAxaklGQlZCWDdPY2hIQm5vbGlXX1ZzTkkyZVlaMm1Ra2c?oc=5",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "3 key issues to watch at the FDA in 2027",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOWY3ZVNqSUhCb2JXNG5lOUJ3aVBGSjd2Ym9fdGhLU0Z1cE16UWtnQmhmZ29QS3FHMUxyR0hxOURJVVg4cWtqd2E1a2hJUS0wSVZNZThxX2F1VVc5dTR2NnFMQ1JRaml3NWFMQWdaenlBbk8zY29nZm16dEp6cTF6UVgxTDlLSFdZR1VxUDljV1dST2JScXBGVw?oc=5",
+      "published_at": "2026-12-30T09:34:48+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "STAT readers’ hottest takes on medicine in 2026",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUlndXl5eXZpT1cwZl9hUDlhVldDVFdIRVdoR0Z2QzBySExxRHVyM1gwNVo4Q29DWlJuZ2NXaG84VU1yay03M1BOdGllSEZrd0Y3MDFZUEZTNDEyQjZxYXpPOUh2SW5TYjFMay1yVGpvc1ZVQVRXRHJ4SEp3WnI1Ug?oc=5",
+      "published_at": "2026-12-30T09:32:33+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Sudeep Pharma Ltd (SUDP.NS) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ObFRfYzZLNVV4WENMaGc2MkJYUmN1cXlKWWdhaXd5SmRYY3VVLTZiRkw3dG1veExwN2VoUW92cE8zUzFienhtVmVmMXZ0MHF1aloweFJDZFgxQVZFbzVCcGlnbTFNQ3RY?oc=5",
+      "published_at": "2026-12-30T07:50:30+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Increase in number of shares and votes in Vicore Pharma – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2xYU2M1TFM4TkY2TjZPaThia2g5bUV3Y0p4NXpmUUZqX2NQVXJUa0J5V3d6bGZyaWoyOEJ5MEZ2THZmTzQ2OGd0cFBfemdqOFMzNlhVZWRCV2t3XzRCM2dxUnpMUEUzVHJXU2lPQm8zZU5TYkNWUGZWWG5PWUp1bGFOOWhyZm02SFlnR1FXRGxhT2NVc3hiSWFKTEFGRHZtY1hGQW0xZV9EdGdwWXNOeVJWZm9WQXJoUGJR?oc=5",
+      "published_at": "2026-12-30T07:00:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "SGD Pharma",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqUjRlWXliYWNjN2JvU1ViN0w5RjAxSXJtcW1FUE5JZ3U0Nzdpak1tUlZsNXVtOUpXMzZIY0pDZXU2N1R5T3JXb1dpNVEzbG1C?oc=5",
+      "published_at": "2026-12-30T06:07:52+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
     {
       "title": "El Mpox repunta: hay vacuna, pero ¿alcanza la que tiene México?",
       "publisher": "El Economista",
@@ -66,8 +261,8 @@
     {
       "title": "Drink and drug-driving figures 'mind-blowing', say Essex Police",
       "publisher": "BBC",
-      "publisher_url": "https://www.bbc.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwYWE3SGoxbFBYREVKcEZkVTZsSDdPWU5tQ01mX1F3TW9kdFd2cHQwbDF6NVVsUnFrX2c2SUJLcXM3TzRJTU9pZk5mclVoT29mVHJMZ1NJUnlVemhhZGc?oc=5",
+      "publisher_url": "https://www.bbc.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15OEg1RGE3alVPNEZpVmg5bE1KUnRrMnV6WVpDQmFxV2I0cUpoWk5DS2NVV3RIbWp0Qzc5d2FwcW9zcldZZnhrN1ZRbjVmTWtuTElKSG9TSFhTMHc?oc=5",
       "published_at": "2026-12-30T05:19:20+00:00",
       "regions": [
         "europa",
