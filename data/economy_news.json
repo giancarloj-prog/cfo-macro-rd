@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-29T23:43:49+00:00",
+  "checked_at": "2026-12-30T06:49:40+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,7 +23,7 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 1
     },
     "fiscal": {
       "ok": true,
@@ -33,12 +33,12 @@
     "dgii": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 2
     },
     "finance": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 1
     },
     "economist_andy": {
       "ok": true,
@@ -63,7 +63,7 @@
     "economist_juan_ariel": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "economist_raul": {
       "ok": true,
@@ -83,190 +83,80 @@
   },
   "items": [
     {
-      "title": "Advierten sobre posibles repercusiones económicas para RD ante escalada militar entre EEUU y Cuba",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObXc5SUNqVlpySjdOYTJscGh2d2kxWnY3bTBfUnpRU21lb1dTeTVtTm1uTl96RDVHbm9wT1Jac2pQLVZVRl9QcGwtMzBPMnhsdWpxSVJONGFRbnllTFZrNkJQMTdUUDhMS05yb1hfRFFrLVFick9KQ1Q3alYtLUkyZ09DWnR3RTQ4NGNxSGR6aWxJMmRpc3AwckxnRnA1anczckowTmJYQzZRNFBMZDA4ZF9xNHlGcHZRdEdFQmR2dWg2VnBxRlE?oc=5",
-      "published_at": "2026-12-29T21:24:40+00:00",
+      "title": "Gestión de Abinader duplicó el presupuesto para defensa",
+      "publisher": "Diario Libre",
+      "publisher_url": "https://www.diariolibre.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPenlKYzNZaWhtQnhZXzJ3RGpndjVyc1BKX2RTbEF4VkRJamZYWENnVWVKVFhUN2JSX2Z4NkF3ZU40VDZZd29RZmJ0VGVidUVmVkZIMEJlMlpORTlYbVJ6eFBSS050c0dzQmF5dURIMHVHM2NIdndXNUhJVXoyTFVtZjJxSG5JUFlyQWxGN09NUnZIbkg2VTRRNEtTQUxhQzV4SDM4Y2JzTFdjX0p1N2ZaR0hhSmxYSC01WkRUdlY4Ul_SAcYBQVVfeXFMTi0zYlJsbzdrc0JlLXVXNWJXTDdvWFVnalhBZFFsdE03bGdDVkQxZWJxZG9pWEtrRFB5WU8tMk1Ca29zcC0wMnVrd3NUcWEzMVJzczJFZWlMSFFTTlVOWHVic3E1ZjVYVFJXYjJ3UHBIWk4tbGZxODAxbXY4SkxaVS14bHNrc2xvWnplSXJPb1Z3cDVZTTVwSk84OGpsQmdmX0o2cVRHdEJ6UUJnU3NZb01TenltTjNZSjZfOWlwOXhSMmd2Y05B?oc=5",
+      "published_at": "2026-12-30T05:14:51+00:00",
       "topics": [
-        "bcrd"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "MICM y DGII automatizan el registro y levantamiento de oposición a vehículos en garantía",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaktfNWxqbGE5M0s4cV8yRXJERzFRSmQ5eHl4cDY5ZlpaUEhoMjJBekZ5S0hRVk0tVnJRdnV1ck1wREtxODhBNVd2WDBQcVN5VGJUNXhRSXlJZmNaVkd2SFFQT2NDTUwxeF9KYjNDYndPOW5zbGdrN042ZWU4dXUwQjNtMVg5eGlLU2pZR1VEdC1wUU5yV0FrUXJaczlSQlFTRlBiNjRJZXJkcVY3UzhXa19QNFRkNUdCbHdxekdXOVo4LWJvczlSZHJIQ0kxUFnSAc8BQVVfeXFMT2pLXzVsamxhOTNLOHFfMkVyREcxUUpkOXh5eHA2OWZaWlBIaDIyQXpGeUtIUVZNLVZyUXZ1dXJNcERLcTg4QTVXdlgwUHFTeVRiVDV4UUl5SWZjWlZHdkhRUE9jQ01MMXhfSmIzQ2J3Tzluc2xnazdONmVlOHV1MEIzbTFYOXhpS1NqWUdVRHQtcFFOcldBa1FyWnM5UkJRU0ZQYjY0SWVyZHFWN1M4V2tfUDRUZDVHQmx3cXpHVzlaOC1ib3M5UmRySENJMVBZ?oc=5",
-      "published_at": "2026-12-29T18:59:07+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "MICM y DGII se interconectan para automatizar la inscripción y el levantamiento de oposición a vehículos en garantía",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV21HZmd0alJScnBEeVFDWXhraldhMks4bG1veXF0aGhUbUxTTUtkZUlZdUR4UDRtYURvTXdKS3JxSWpVcV9oN0RwV19SMjBrN0ctV1ZmeW5UZlh0YS1Fc1hEeE1rbDRrREZtT1FneVBUX2U1d2RtemxnUGl0cHJzck90TG1lclZJeHhZYmd4dS1BSTc5c2dnLUJvQTZoZG1QZVR6ZE4xSjE5UDNiQnhNVjZqZ1dZOUs2cExvOHhOTWQ1bHFLODJnNDJfczk0ODFON0tCeA?oc=5",
-      "published_at": "2026-12-29T17:04:12+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Economía de la propaganda vs economía del supermercado: una desaceleración del 50 %",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdUZfQ3F2QTRDZXlSUmZLaEk5eG4yS0tDdk1pVnh6UWZvUU03dTdOT2pmUjF4MThSTlRyRm5uTDNSaGRLX2s0RVFMYzUwQUhoLURiU2lrdDRkbk1GWXpjM3ltdHN5MFRyaG1EM1pZb2QyTWdjWFFjWEJsSTNDV3pJemo4RFBwUlpQRlpvNlJDYXI3M2J1Y0U5bjJfbzVhMDJ3enBZRlI4VlV6Rk9tamNn?oc=5",
-      "published_at": "2026-12-29T16:53:57+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "MICM y DGII automatizarán inscripción y levantamiento de oposiciones a vehículos en garantía",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3FFNW45LVhGWlBMMGFDSlZZSGxtMXRwR3AzdHRLYTlPa3R1cVh6Sy1DYnppN0dPSEJ3bGQ0ci12U2hrdUMtWENOZFIza0tfVWFmd1EwV3NxTmdKREI4Tmt6cmxpWDNWQVBIRE9nRGxFRnJnZ1pWcTc0LW5aXzdxTjFJLTZtOVhGX1Rfd2oxc2RIMDNmdTE2YTFINjRlN0VhczNaZWVmWkFrUWpaT01zVnNtejUtMW8ycnVKWU1Ebw?oc=5",
-      "published_at": "2026-12-29T16:51:13+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Conflicto entre Estados Unidos y Cuba introduce nuevos riesgos para la economía dominicana",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2VYYUtrYzJ4Mno1cTNJT00ybGw2ZnNOMXcwUVFzem5oOXc4NEVMb2VIU2hrSWlTOEhYYkZGdElkQ3h6am91bTJRcmItbjEtTGdSdWRET0k0Y0dSUXFLQ2l3SXFVa04wQmF4QTZVQm52N2lDVG10THg2bC1uUzZscWFPU3JrRG5KMExPbXI5TXM0QlZralZoNVJ2Uk91MTN6aVZ6aUJYUktLNEdGLWdfSkFB?oc=5",
-      "published_at": "2026-12-29T16:19:45+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Aseguran crecimiento económico ha mejorado condiciones de vida de población",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMkYxTkFkZjJpamZfb2szdURBM1NiVzc5TjNjazFMeWVTblF2Q0FrSlVQWnhBZ3g1Tll0VnA2TExwX1JidDBxaVVjbi1MN0lKckhhNjdVdlkwVG9PV2E5bzZ4dHhsLTczQkJIZVd4eUFleXkyQTlpOUtoc0RQZERYM1c3Q29aemNGdXFvZHJUdy1sdDVoQ2llNFJEbE5Sd1lUbGxwSkJGXzc?oc=5",
-      "published_at": "2026-12-29T15:43:01+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Banco Central y medidas de ajuste para 2027",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CRXJJVndvTi1vc2ZWTTMwRmpMYjE4OVI1S1J5R2NqdUhSUWZiYkJBUVVqeXhOaXJMSFJybWhtdDVTSVZaMmp2WGw3NnlONS1yTWlFUTA2MTBhWDJ2SXhVRnBZVEJucC1BNkY3UmpCcWtUM3lFQTEyMWxWS3Nvdw?oc=5",
-      "published_at": "2026-12-29T15:17:58+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Construcción crece 8.1 % y destaca su aporte a la economía dominicana",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVR6TnJ3ZjdBU3kxdllGOVlNTmQ5dFZxUnBMT0V4UHlTdnhGZUMycXVQNlhQR09scG9ybVpnbzl4NlNvM29RdXVKbk1sZzM5MUxEczJvN1htS2c3VVBTc1hzcmVTWEd0MG5XM1pYT2hVM2JveDN3T2RvbUVKR3BDcjJpNnBER3hkYzNzNUlyaDc2NG1IZ2N2SGxLOXROUQ?oc=5",
-      "published_at": "2026-12-29T14:03:30+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "Ingresos de hasta RD$40,000 mensuales no pagarán Impuesto Sobre la Renta en 2027",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDZhNGtiQlZqblVHTTZiQjExeHlnZEczVHJQQ3kwaWQ1cTRmMTQyZ2l0SFlGeXZxVXRpUUdaNzZjTVNJMTRDSk1oN2s1bWZxVGhhSzFYT2JFaWZCeUhCYnp4OUczMlBLaE13RURscEV0anZrVnhuWUREa1dweVNVTjVuM3l4R1c3T2ZMRWlJR2xock5teGQ1RFQ5aVNubVQxTkE?oc=5",
-      "published_at": "2026-12-29T13:31:08+00:00",
-      "topics": [
-        "dgii",
         "fiscal"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "dgii",
         "fiscal"
       ]
     },
     {
-      "title": "Economía dominicana crecería hasta 5 %, pero enfrenta riesgos",
-      "publisher": "eldia.com.do",
+      "title": "El doble sueldo, remesas y créditos dinamizan consumo",
+      "publisher": "El Dia.com.do",
       "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51Tk1ON25MRTVBQzBYdmdlQVhrUC1TalJoS2Rabl9OSG9Damg3bEluODlHQTROQ3dEOENCanVCOFo2WTM2emc?oc=5",
-      "published_at": "2026-12-29T04:16:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lUUVIWC10UFI4eUx5TU1HQ1NFMjF1VUJZUS1jM0lZSDRaOS1DbmVELUVDbUpFbnJLNnFRTGpUSnV0RHI5TFRvOERab1RGX2RyYlg3WURGdm14bm9oZXB5RVA3TlVXNjNyMGNoRE80Vk9fQ3ppVFRCdHBUcW1yLWM?oc=5",
+      "published_at": "2026-12-30T04:19:00+00:00",
       "topics": [
-        "economy",
+        "bcrd",
         "finance"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "economy",
-        "finance"
+        "bcrd"
       ]
     },
     {
-      "title": "Revelan desafíos de la banca dominicana para el 2027",
+      "title": "Ministerio y DGII acuerdan automatizar el levantamiento de oposición a vehículos",
       "publisher": "Listín Diario",
       "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUnFMODlTdlViQmNTVXIxLWs3cHkxZWhjd2FLY2JjVnc2WTgzNUF2OTBHd052UXhHWk9LMkNRNEM0R3FCRUJvVWFzaF9CeFhZWHRoeFhnNWNlOVVoNDY5bFZaVUhQeVExQnV2ZG52QUdfYkN0ZWZkY0dBLUkySG9WWk5WQkhEMEtNRnNQTnE2Yl9FUjE2U3Bjb2IxeFpzRFZnY19UddIBqgFBVV95cUxNUi1JdmxiUjN3WmVrcVV5RXJJN2FjNGxaUnFqSzNTU0tOdUtYNmUtb3V2OHZhckhYdTNzNWxKM1ktcHA4LUFhOUJJdEdZVWo1Ynhvc0VFSUtrVmljZ0tON1Y2SWlyWXQ1emljWi1vT3gtMzNKQnowQkR1bDVkc09fcjBtVUNjcjdESU40MjJ3aVRORTVsYnk1Z0d5Zy02c1oxbUZUcFI0Z1pLdw?oc=5",
-      "published_at": "2026-12-29T04:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHFGZ0VhT1FmYXRrX2g4NzhvNWQzcDhBUVdxVXhqck9Xbm9hTkJZRnJyMjMwS1Z5RFF5YmhvbVFPdG5BZnlJcExaZjdoRTZvSUVQSXZmWWtfR2VlQllTNWc1ZkFxZGdsOS1sVEpsRFI3VWx4T1VqY3RZdld5U0E5NnpHNlJOaGxfb2xVNVRSR2RXanhpOGtOQmY0dkR0cGdpMm0tS0NLYnNOWXlOT2JhZV9zQjRJNXRoZUJvRXRMZnRxa2_SAcgBQVVfeXFMTXdaX1lPeFctRmVJR0t0VU9JTVBuMjRVTFJDc3dCem81SDVLN0lKUGU1WjliSGRqcG1nMnNrX25qMDVCR2VLZ3I2T1ZHdDFEbXJ5N3dhYWFNejhmOVZ3a2JJdG04VUdNNXEtZFFYaEFaaDE2eVZNYTJXREM4UlJ0RjZDdFp3dWkySE9kNm1KVW5ubWE5R2xaNy1MTWhnckEyQjNsZ3RFRl9lX1FqSHpqUVU4WEVFR2hobWc0OUFucjlNVGZxMmJYNDM?oc=5",
+      "published_at": "2026-12-30T04:00:00+00:00",
       "topics": [
-        "finance"
+        "dgii"
       ],
       "economists": [],
       "economist_match": null,
       "searches": [
-        "finance"
+        "dgii"
+      ]
+    },
+    {
+      "title": "Notas impositivas de la DGII",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yN3hHNUphWXZKWWFBZmZWVkVscEM0Vk5DMWVSbGYzRjM3empXUVZzVFBSVG9xdloyRmFTalF6UG9QZlBiRG1ydTJod0VwSE9ybjE1Z0VKbW9jYjdYUWdtaUtRVTF6bEdkbnIyb0NrV1rSAXZBVV95cUxOWkdUYXNnRHZYNWZrMmVvQlJHdnBtZlpfcERRdG43OXJ4c0hwQVpUNVlEeVFVaWMycGhFTHlTNEYxZTgybzBxdjVTWV9NTmVvc0RodzMwVjFjNkttR1JuWF8zaG9fLWhGOXRmWXd6ZmRSc1VORURB?oc=5",
+      "published_at": "2026-12-30T04:00:00+00:00",
+      "topics": [
+        "dgii"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "dgii"
+      ]
+    },
+    {
+      "title": "Importancia de los supuestos al formular un presupuesto",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkdwUUV5UjhDcktZWDVGQWpmWXAwM1hQYU80c1NXLWxpMlVuQWpzZ1lQS3g3OXRnemlwN3h5SGRWNUU4cHdwLWwwNTRtVWtQR3A1VW4ycFBuWGZjLVlsVl82bTVMUWhrQkhLNFRwSW93bHdqcklLUEZMVURKMks3akp3YVRoLXdYYnfSAY8BQVVfeXFMTzJSNnBLckVIeTFMVkZBOVhMNFZNRzVyTDR2UlpwSDcyS0pBWFA1OWtiMGRqeUJ3OEFWZUFOMEt5S3dIMDFhRDEtZWZubld4cG5PUDNtYnIwUUdUYXNZWGd4amRYOXZ5YUlFcFdZUzAxa0pJVy1OdTlaMDBFS2ppaFRUdnVaWkJGQk1IaUxYX1k?oc=5",
+      "published_at": "2026-12-30T04:00:00+00:00",
+      "topics": [
+        "economy",
+        "fiscal"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
       ]
     },
     {
@@ -319,23 +209,6 @@
       "economist_match": "search",
       "searches": [
         "economist_raul"
-      ]
-    },
-    {
-      "title": "Ocupación en el sector agropecuario disminuyó 5.8% en 2025",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUlNbkNsdFNrOHVoZ3JuejRBa01MTjA2bmhCMTF4dnRJQUVXV3ZZLTFTMktxcGk4aWh5SWl5MjhNNmROM0wwcWtTUWozZFRwd2xtNXNTc0pNUTMzOW5oaExfREFGLTYxMU84aW84clpRaWlGTGllTklVZUlPdjFhYzk4cEdxdnd0ZHY4SkVSb0NtdUU?oc=5",
-      "published_at": "2026-12-23T13:03:52+00:00",
-      "topics": [
-        "opinion"
-      ],
-      "economists": [
-        "juan_ariel"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_juan_ariel"
       ]
     }
   ],
