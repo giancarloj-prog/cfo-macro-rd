@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-31T17:58:36+00:00",
+  "checked_at": "2026-12-31T23:41:53+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -34,7 +34,7 @@
     "europa": {
       "ok": true,
       "error": null,
-      "count": 7
+      "count": 8
     },
     "global": {
       "ok": true,
@@ -149,11 +149,21 @@
       ]
     },
     {
-      "title": "OKYO Pharma Ltd (OKYO.O) | Stock Price & Latest News",
+      "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3MzeHlscmRrMHRHa2hoT3pIckdnT3RqRDBwenEzQzRzSldFNFRvUWd0TGFNNE8zS2Z6YkdSanRBQ0hlMVpGdHdUZDBQWFRCbzNQbDVGMTJ0V2R4MEVSbnpwZ2dIc043OU5TX0J6LVE5X2d1Wm5VNkgwNmVieC1PeENOSTlyZzBoVEZseEZnWkl3YmRP?oc=5",
+      "published_at": "2026-12-31T12:34:00+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Sinovac Biotech Ltd (SVA.A) | Stock Price & Latest News",
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YR3lmUFJCbjBrMjNCdW5HMDZvcHF2b1FEeFhaMTFmbmlfZW1XRzZmVjVyOWRTeXhjMXhYc1JKU0hyeVNZMU9SLWNXcXFXWV9ncTFYeGlfb3NydWJZZEc3U1NnR2c2MFhma00yUUdR?oc=5",
-      "published_at": "2026-12-31T08:05:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VM29VWnpkUEsxQnVrdFF6S3FuclNOejNfbTd1SzMyM3JFUm9ZeVlGNkxycHcxOGUwZHFmM3pfc2Y5RFhLekhaRGZDMmNrWGJFMnI3ZzEtdmNXZ3JDeUtIa3NCZHhsOUcwZmc?oc=5",
+      "published_at": "2026-12-31T12:18:13+00:00",
       "regions": [
         "europa"
       ]

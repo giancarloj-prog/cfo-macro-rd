@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-31T17:58:35+00:00",
+  "checked_at": "2026-12-31T23:41:52+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 4
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,36 @@
     }
   },
   "items": [
+    {
+      "title": "La economía dominicana: cierre 2026 y perspectivas 2027",
+      "publisher": "El Dia.com.do",
+      "publisher_url": "https://eldia.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQWhTVjZ6MFRSa0lpUDJZazFWc19IZzdHd01kZkRGMjhpVVJRZXdYWkhLbVdzUXpDbG9fWVBzWGJVeERoVmtlUEhUMXB2c0FVbjBQUWUyVXp0UndFRGtsb1huSFluNE5Pcm9wWWcyMFN4alI2LXFlWFJqYVNyQnRDOU9n?oc=5",
+      "published_at": "2026-12-31T18:33:12+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Industrias de bebidas no alcohólicas en RD impactan economía y sostenibilidad de pequeños negocios",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWFzRl9yemZwOVNLTFROa3Y2dUJuX3BsMzBHVWZjbnBlbzdVNWdDblJheVVCaW01eHE3d0ZWZkc0ZFF2bllJcmdoUHNuaUhRUGhJNTUxVjloRDRVNm1TZHE1a3lrOTRsSHk1NXZhRUxpM25VU05ueXhnMXNiT1Z6dE5Db2NrQkdYMVRsT0hFV0hMTTM1d3pTTml6VllCOUdud2h4NDg3bnViNkpjRm5WMGlwbEF4WDQ3Qlo3cXRPUmlzVTBQYlFXWnhR?oc=5",
+      "published_at": "2026-12-31T18:15:05+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
     {
       "title": "Banco Central eleva tasa de política monetaria de 5.50 % a 5.75 %",
       "publisher": "Acento",
