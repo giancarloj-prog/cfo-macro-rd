@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-31T06:48:29+00:00",
+  "checked_at": "2026-12-31T17:58:36+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,36 +12,182 @@
   },
   "source_health": {
     "rd": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Alistindiario.com%2BOR%2Bsite%253Adiariolibre.com%2BOR%2Bsite%253Aacento.com.do%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DDO%26ceid%3DDO%253Aes-419&hl=es-419&q=EgQDKdKFGLz119kGIjAbttk8AcFr7YVldjCbm8itYwMs-kH4n_KK2yysIwVHnvr019z6DPX57t6pPtm9KcgyAnJSWgFDYKC549-izKS-Sg; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Aeldia.com.do%2BOR%2Bsite%253Aelnuevodiario.com.do%2BOR%2Bsite%253Ahoy.com.do%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DDO%26ceid%3DDO%253Aes-419&hl=es-419&q=EgQDKdKFGLz119kGIjAPW6Q3EBYZ5NwP76rem00N9QHQy_85FguTe8oqeQYiE8zGHBuF_HAzvwfnRhqyKSUyAnJSWgFDYNDsi6-836D8pgE; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Aelcaribe.com.do%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DDO%26ceid%3DDO%253Aes-419&hl=es-419&q=EgQDKdKFGLz119kGIjDWH_2J9_ot7tFjirh8vyHr_i-vqAuh0N-dYijYcTJCfR1ZzZ0Wot0AzCmMea9QlHAyAnJSWgFDYJGVndaN5ZaTLQ",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "centroamerica": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Aprensalibre.com%2BOR%2Bsite%253Alahora.gt%2BOR%2Bsite%253Anacion.com%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DMX%26ceid%3DMX%253Aes-419&hl=es-419&q=EgQDKdKFGLz119kGIjBK4__kA2mczZd6FS0p064eQ3WKGcSIuA5lKotOPPCMGakqEueITKTyQVw1xV8VwjQyAnJSWgFDYIeInKrnpKOmNQ; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Acrhoy.com%2BOR%2Bsite%253Alaprensagrafica.com%2BOR%2Bsite%253Aelsalvador.com%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DMX%26ceid%3DMX%253Aes-419&hl=es-419&q=EgQDKdKFGLz119kGIjC0NRhPbycsqwAC8iiuBef1nN44TgGEhv7b2GmLkgl6llN-w0vFX4O4frj73LY10psyAnJSWgFDYL-MlKzxl5-gqQE; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Aelmundo.sv%2BOR%2Bsite%253Alaprensa.hn%2BOR%2Bsite%253Aelheraldo.hn%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DMX%26ceid%3DMX%253Aes-419&hl=es-419&q=EgQDKdKFGLz119kGIjCWj-m7_-5twDGi56l4klkjHca7_LZhgHiGa4anLRAQzwIREwjUJZYEoGv2C0-3gEQyAnJSWgFDYIvJ4cifvYrzmwE; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Aprensa.com%2BOR%2Bsite%253Alaestrella.com.pa%2BOR%2Bsite%253Alaprensani.com%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DMX%26ceid%3DMX%253Aes-419&hl=es-419&q=EgQDKdKFGL3119kGIjDykHzLfp_QEqmyEqtbS_5XTW9f2YNxm18yGtLBKsr8yF82QQILgF3hE5BqHQo42aYyAnJSWgFDYKDQ4NyMqvitowE; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Aconfidencial.digital%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DMX%26ceid%3DMX%253Aes-419&hl=es-419&q=EgQDKdKFGL3119kGIjC2ojPLrVgfOn4JpB0qKsFXKYipsi_LkvxridWzsMWdnZ1QbQ3o1QptKL08QWiVI9cyAnJSWgFDYIyhutaMhYrYowE",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "mexico": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Aeluniversal.com.mx%2BOR%2Bsite%253Aeleconomista.com.mx%2BOR%2Bsite%253Aelfinanciero.com.mx%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DMX%26ceid%3DMX%253Aes-419&hl=es-419&q=EgQDKdKFGLz119kGIjCvsXVlD6IS8H7_4Ui-d41z9lcfU8EXUAaBWQqt0JUTwJUbnc_Fynq6bnkZemXtGXgyAnJSWgFDYMrgmKr3qdrOgQE; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528medicamentos%2BOR%2Bfarmac%25C3%25A9utica%2BOR%2Bfarmacia%2BOR%2Bvacunas%2529%2B%2528site%253Amilenio.com%2BOR%2Bsite%253Aexpansion.mx%2BOR%2Bsite%253Aforbes.com.mx%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Des-419%26gl%3DMX%26ceid%3DMX%253Aes-419&hl=es-419&q=EgQDKdKFGLz119kGIjBR-Ek2NDQhmF2l5NAEEr-2V0UpD2mmtNt0B6xs9Av0KODBRYo9NEauZ-S3_ubwbooyAnJSWgFDYKO9-JLomvWxlAE",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 2
     },
     "usa": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Areuters.com%2BOR%2Bsite%253Aapnews.com%2BOR%2Bsite%253Acnn.com%2529%2B%2528FDA%2BOR%2BUS%2BOR%2BUSA%2BOR%2B%2522United%2BStates%2522%2BOR%2BAmerican%2529%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjCJbOvZNKj3981U5JraCx5XjXr8pO3apK8leswnyuAFGtY5Kt9kOQ4WERs2Ruegw0wyAnJSWgFDYNrBp4nErPfy2wE; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Awsj.com%2BOR%2Bsite%253Acnbc.com%2BOR%2Bsite%253Anytimes.com%2529%2B%2528FDA%2BOR%2BUS%2BOR%2BUSA%2BOR%2B%2522United%2BStates%2522%2BOR%2BAmerican%2529%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjBimmQfXmdK__dkQO7uGU1t-g03ryK8wZHeVvHcIdP2iZAaVF929Glbuf0hH6RFTE0yAnJSWgFDYK7uprTqnbbIfQ; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Astatnews.com%2BOR%2Bsite%253Afiercepharma.com%2BOR%2Bsite%253Abiopharmadive.com%2529%2B%2528FDA%2BOR%2BUS%2BOR%2BUSA%2BOR%2B%2522United%2BStates%2522%2BOR%2BAmerican%2529%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjCE14ViW-SZ61LC8OKKe4aHPZsO60zUvv_zrOWMp0BVPwYg4cuMJ21xBBQKdZUfaFUyAnJSWgFDYNfRo6TFj4mfuQE",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 5
     },
     "europa": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Areuters.com%2BOR%2Bsite%253Abbc.com%2BOR%2Bsite%253Abbc.co.uk%2529%2B%2528Europe%2BOR%2BEuropa%2BOR%2BEuropean%2BOR%2BEU%2BOR%2BEMA%2BOR%2BUK%2529%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjBGlfSbKiRqDbDjzU9yxdWMLuHWLVnnRSt871SavtyrAGam0mOODocdHAXg4_RLPEEyAnJSWgFDYJ29wrnX69GOoQE; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Aft.com%2BOR%2Bsite%253Atheguardian.com%2BOR%2Bsite%253Aeuronews.com%2529%2B%2528Europe%2BOR%2BEuropa%2BOR%2BEuropean%2BOR%2BEU%2BOR%2BEMA%2BOR%2BUK%2529%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjB3BTkMjP9BeuT6url4mKyQ0hfwHAydtj5DCYuN_J4zl8hGani6mETxehm1IAmhHjAyAnJSWgFDYIKg-NKKn_yctAE; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Adw.com%2BOR%2Bsite%253Aelpais.com%2BOR%2Bsite%253Aelmundo.es%2529%2B%2528Europe%2BOR%2BEuropa%2BOR%2BEuropean%2BOR%2BEU%2BOR%2BEMA%2BOR%2BUK%2529%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjBi6UgyMBKxrLBrd8t0Sn9EyFki2O21hGVvQaynQ6nfor0ppXDjR9MAO2jWI6XlGFgyAnJSWgFDYKnVsK-5mK-gZw; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Aeldiario.es%2BOR%2Bsite%253Apharmaphorum.com%2529%2B%2528Europe%2BOR%2BEuropa%2BOR%2BEuropean%2BOR%2BEU%2BOR%2BEMA%2BOR%2BUK%2529%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjC0rj0GlE5XyNeZLjhkt0SR6my3MDu5cmFCZw22m4YqGpGJQN-NPVaWnSMmKKkRPCoyAnJSWgFDYLri3O6aqfaIKQ",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 7
     },
     "global": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Areuters.com%2BOR%2Bsite%253Aapnews.com%2BOR%2Bsite%253Acnn.com%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjCGX9zzrpltLn3PJ8w24L3U141vRedXGM1Z7KdjRz1Na-ZL8DeD2aqy3GrHWBSsfrAyAnJSWgFDYJPiu-LQtLTd1gE; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Awsj.com%2BOR%2Bsite%253Aft.com%2BOR%2Bsite%253Abbc.com%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjCGDz1VChnzbk0PGh5guOiEyu053yZHGe2CpQgBaf1tR0Jai4De0F0qVqy925o5mr0yAnJSWgFDYND-guLH9ZyDFA; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Atheguardian.com%2BOR%2Bsite%253Astatnews.com%2BOR%2Bsite%253Afiercepharma.com%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjCQrSKFltbqR0EWcRJYVWppAu57HvW0iCv183uQTMAbMJX6wG1N-Tl8Vk8j_T8e4royAnJSWgFDYInO94b_8e7gYg; 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528pharma%2BOR%2Bdrug%2BOR%2Bbiotech%2BOR%2Bpharmaceutical%2BOR%2Bmedicine%2529%2B%2528site%253Abiopharmadive.com%2529%2B%2Bafter%253A2026-12-30%2Bbefore%253A2027-01-02%26hl%3Den-US%26gl%3DUS%26ceid%3DUS%253Aen&hl=en-US&q=EgQDKdKFGLz119kGIjDrou4D05Ln-S_LUSjHVyWn9H9ZA7IJCcZyWkmp6RKTuRlgZgN7Cvo5gpzBC1rqYkwyAnJSWgFDYP66wbWJlJuSAg",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 5
     }
   },
-  "items": [],
+  "items": [
+    {
+      "title": "The FDA’s next user-fee deal is a miss for one of medicine’s fastest-moving fields",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXBOWk9yM3BtY19kSEwwYWJvTVlKXzJMNF9xZVVKY0NGbThDXzg0UXc4OEprczMxRGRzRHh5djJPRHJyVHcwRmlvUUpyS0lGRnBhT1A1N2VKV1VhSzFDUVF0bU1TZXVWT0RlQUZONFN4aUVZQTBwejd0WFN2WDY0a1JRcUl4aHBraEs1VVhZbldISXFyOHhpNlRsUmd6UGgzT01jdlpn?oc=5",
+      "published_at": "2026-12-31T17:30:05+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Telix Pharmaceuticals",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HY00yMGJaN0p1V2JzTHI0MTRUZFRqQWtnanRsTU9zNWU2azdCNXE5dDdCbEhrYllGb3dlMDRoQlVBalFIODNzMnJZU1A2eWNZNGhQeE9DOFB4WS1XejFqb014QmpxVnFMSnc?oc=5",
+      "published_at": "2026-12-31T17:29:41+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFucmZFN29mRU5hc3VwM25oRlFlUGtXMUlHcnNyaVdEa2tYcVJhNm9RSG1oYlNURl8yWTV2MnJQWHNIX3UwY3NwdktPNUN2ekhycFZlVXU0aXJ5aVZncXNWa0todXVuRU9lUlAxSXczdGFrUHI2SlJpMTFKbWVKMzFNNFZMazJ2eU1ZOQ?oc=5",
+      "published_at": "2026-12-31T16:06:00+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFlaNUMxWFNvMHZZbG5VUnJ0X0RkQVZJa1NBNUlkNGdDSzdFQkdBQjNkaXotT08xZjJNaXU1aXF5LWVuQ19CbWF6dVlxR1N0SXI5c2ZGVHREdFJFVG1Gb2YyWUJBSWJ3TThiWkVqV0xfalJiR2cwWWhoaHR4NEo0SFE4aVdTOWl3Nkk5MzRyN0RCeGw5THAtZjRUVlRYV2FnQTRaSVpxZ1otS0s2M0E?oc=5",
+      "published_at": "2026-12-31T16:01:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "Samsung Biologics concludes strike saga as CDMO reaches agreement with Korean labor union",
+      "publisher": "Fierce Pharma",
+      "publisher_url": "https://www.fiercepharma.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTdCSUV5NnRfRHhFRWt3Nzh4RFAtQlFnOXlza2JUanBUTDdRdzN2MUZIYlROVzJZN3g4NG9FbFR6ak9WZnM5ZGMxbGtKU19tZ3FvbjNEUS1zc3l5SE92U2pwS2VwQXg0TkVvclhKMEVvbC1hNXRfUTRSbTVKUzNrclNmS3dyR2dacTRpSkE4WDJJR19SSGZGVldNeE5qZlV3NXRyQ0E1NTZPTi15ejdST3huQnh4YVQ0?oc=5",
+      "published_at": "2026-12-31T15:42:51+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Aseguran medicamentos caducos y sin registro en Clínica de Guaymas",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnZXTXBlcFgzcFVvUEpoWThfdmQ1V25feWotZ0FLUnBqdFFaLUdWaGctOEVtcVZ6SDgtdzNLeXNZWHBsM3VzSHl2azhDRU9xQVJHM2NOZ2ZmNVh1d3NqcGd5ZzFySDVyN2FLcWJhNFdmaTYtU3ZVal9ESkVLNEM2Znl1TTFRZnpLNlFpQ2VQcWFGTmh0TVRuUEpCdHpVVTViXzRNZXkzdDVXektlek03MEVyRkZXd9IBtgFBVV95cUxPQkhVYXQ3dzlGWmJXSEN0UjlUd3lrUHQ5SElhZVNCN2hGOUM4YjRJN1FEdHJ1XzAzZm1EUlAxaTYxSC1LRHNMS2NkUE9PcjZTTmtnbEcydmJUR1p2di12QXBLWkQ1SlNFOVBTRE1Xb0JQUEtTWHEtYU1JRmptNU9DSVZ6UmhDd2ZXM241VDNLSW96QU1wMFdhNTI5VVFEal9USmZfNVhLc0hLdXpXZ1otSGR2MGQtQQ?oc=5",
+      "published_at": "2026-12-31T15:28:57+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Pharma Equity Group A/S revises its financial guidance for 2026 – negotiations continue – Company Announcement",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONnZnZmk3Z3gzTjhxd3JtdmZhc21sV0R4V2p5Q0tkNnhQQjRsOUEyOGFpVDhybXVEcExsMUYyMWVSWEhMMnYyLU9tVnN2V1ZNUEw4eVVDaTI4RnNYbjBHaTBuRkgtQkxlaDd6UFdJSnd5c05zMmRZRkw2Y0ljck9wTGdSMlhUbHdRYW93NThINmYzRWZDeHRMLWt1QQ?oc=5",
+      "published_at": "2026-12-31T15:17:59+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Pharma Equity Group A/S justerer de finansielle forventninger til 2026 – forhandlinger fortsætter",
+      "publisher": "Financial Times",
+      "publisher_url": "https://markets.ft.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOF9aRFVRaF9VU19rNFBIN1M0T2FCT0NSQTNCU0s4QlN2MGs3d3dJS0FVODVDdjNCZTVnM2VUczdROHhQWFJudHpxeFh1enNHdEl5X01sRUlKME9sN0FlemJFbzNXMDVyV0Q5djU5X2ZZcFFQZWhyd2VkLVJ2T2JsTGt5V1NvQ3hyTHA1Q29pNFZTN2hoUEYyQXA1OA?oc=5",
+      "published_at": "2026-12-31T15:17:59+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "FDA's novel drug approvals are sky-high in 2026",
+      "publisher": "pharmaphorum",
+      "publisher_url": "https://pharmaphorum.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNZFgwcWVGSzAwWnBYVTE5T25ITkc4cjFqLTQ3S1lXR2NySDhTSUhXeW9TTHZkZG9QRTJFcEU5M1duU1ZwcWpGTGxlcWdTX1ZiaTZqN1h0c0FWTHoyT2lCQmlaZ1l0dmdmX2l6SzRHcmpkRGFBbWVzZnlkbUE3UQ?oc=5",
+      "published_at": "2026-12-31T14:28:31+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTF1SjloRUpQX2cyeEszTXdrSVN0enNoeVg4U3NuVDI2b0NzaUVvMEo2U24yLVFreXV4SU9NTTVYODFMckRjVThIQUF2QUlpRnFqUndnbURkT3F4VjNMSDZqV1B0N29nYTVwajl0VHByRTl4LXNRNko1RzZON2FSU0daYkFrZEpvV0NoUlEyZWJyRUNhN2FDU2E2YzBQd2JQclYwUQ?oc=5",
+      "published_at": "2026-12-31T13:16:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "OKYO Pharma Ltd (OKYO.O) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YR3lmUFJCbjBrMjNCdW5HMDZvcHF2b1FEeFhaMTFmbmlfZW1XRzZmVjVyOWRTeXhjMXhYc1JKU0hyeVNZMU9SLWNXcXFXWV9ncTFYeGlfb3NydWJZZEc3U1NnR2c2MFhma00yUUdR?oc=5",
+      "published_at": "2026-12-31T08:05:02+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Ascletis Pharma Inc. (2VJ.SG) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84bE9oSTYtRTZOREtXMGNYOWRxRjEyQTBBNmpqdW45VTk3N0xScmhYTHB0UGVIMWhCSm5CSVE1UXhJYmdHZFktOUk5NWJnV1piQWJla21BUWN0MXpzc09BeGw1ZFBnOHhaQVc0?oc=5",
+      "published_at": "2026-12-31T08:03:21+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Abasto de medicamentos, entre los retos de industria farmacéutica para 2027",
+      "publisher": "El Economista",
+      "publisher_url": "https://www.eleconomista.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQREpSOW9UUWg5T2MzaE1TZVFhOUc0NUY2eDdpQ3dFTWxmTXp3Vlk3MVBST2RpbDNIRDd0RDhkS1JHRHFlSXQ1dHFnTzFZdUhJdmtBN1FyOWhWMmd2S0lydDdhMUE5SU9uWncwc0hubU5iM25JMnoxWWRCX1VPTEFOX1pKeTdTRDJjNEhNWmItbGtMem9BLVVEbm1uaVc4RjJWdVRYRDdscnA5SVhqQzk00gG0AUFVX3lxTE1UOWxMdmNBLTcwNVlwZUZJcUZXLUVLVXNuZWlLd25TejdvcWJNX1NjUVlydEtFT2UtMnhacUFfMEtVVlpkeHU2YVNjZzByWVZzZkx3MW5tdkFfTmZsVE9zOTRHelBkemM5X0pza1BieVUtVzNMZkpqWmZuRHZtckpPc2dqWUdMMjNYb24xcmFOanNoUnV6UmNqRHlQdnU2alN1TlhSSEg1VU43UWFFRjBHRUM3Vw?oc=5",
+      "published_at": "2026-12-31T06:13:45+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "publisher": "CNBC",
+      "publisher_url": "https://www.cnbc.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGSDVlcnFGaWY5cGpCblBic1ktOWFra2Z3eERZaThjeUl0OVRCTkhhN29kMjJJaUt5eF85eDJCUFJyQUE0ei1sdnJLQ2J3eXd6eWZfNDBHUktpTHI0dUZPWXRKM1ZGVjJqS0Qwdk81UWtrdTA5Skh3SNIBfkFVX3lxTE0xamZPbUQxUHpLLS1rUks1UXpZajB6eTE0S2FfY1ZhQ3NqUzM1dXl4bkdaUHFDcUNvVVY2djhidUg3WmhBU3ozVGFjajNvamNaSGxISVR6cU1Rc0pPRUs3MDR4M1hRUGQ4RmRRVlo1NHAyOHdRZG9xckRlWjM3dw?oc=5",
+      "published_at": "2026-12-31T06:00:01+00:00",
+      "regions": [
+        "usa"
+      ]
+    }
+  ],
   "discovery": "Google News RSS · medios seleccionados; enlaces al agregador redirigen a la publicación original"
 }

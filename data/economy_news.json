@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-31T06:48:28+00:00",
+  "checked_at": "2026-12-31T17:58:35+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -21,67 +21,133 @@
   },
   "source_health": {
     "bcrd": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Banco%2BCentral%2522",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 2
     },
     "fiscal": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528Hacienda%2BOR%2BDIGEPRES%",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "dgii": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528DGII%2BOR%2BITBIS%2BOR%2B",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "finance": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528banca%2BOR%2B%2522sector%",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "securities": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522mercado%2Bde%2Bvalor",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economy": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528econom%25C3%25ADa%2BOR%2B",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 2
     },
     "economist_andy": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Andy%2BDauhajre%2522",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "economist_jaime": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Jaime%2BAristy%2522%",
-      "count": 0
+      "ok": true,
+      "error": null,
+      "count": 1
     },
     "economist_juan_ariel": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Juan%2BAriel%2BJim%2",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economist_raul": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Ra%25C3%25BAl%2BOval",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economist_jose_luis": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22%29+after%3A2",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "economist_nassim": {
-      "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Nassim%2BAlemany%252",
+      "ok": true,
+      "error": null,
       "count": 0
     }
   },
   "items": [
+    {
+      "title": "Banco Central eleva tasa de política monetaria de 5.50 % a 5.75 %",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXVLNnY1VXh2TTdWVTdDbE54RDVwZlBqN0ctajMyNFYxREdYb3p0d0pic3RqT2E2TEVmS2ZhOEsySnN0ZGdrTDZHQ2FIRE9nRmFzdk5oX3B1dnZhMXRXNDlqMklzSGR1eTNoRzBsMUJhUFlad2hOckpOWEI0Wm9aYjI0V19ZSllnSmhvZldQX0dHT3c4T0o0RXpTZUdLYy1LWndsSVh0UEPSAagBQVVfeXFMUFF1SzZ2NVV4dk03VlU3Q2xOeEQ1cGZQajdHLWozMjRWMURHWG96dHdKYnN0ak9hNkxFZktmYThLMkpzdGRna0w2R0NhSERPZ0Zhc3ZOaF9wdXZ2YTF0VzQ5ajJJc0hkdXkzaEcwbDFCYVBZWndoTnJKTlhCNFpvWmIyNFdfWUpZZ0pob2ZXUF9HR093OE9KNEV6U2VHS2MtS1p3bElYdFBD?oc=5",
+      "published_at": "2026-12-31T16:00:37+00:00",
+      "topics": [
+        "bcrd",
+        "economy",
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
+    {
+      "title": "Cinco bancos concentran el 92% del crédito destinado a la industria manufacturera en RD",
+      "publisher": "Periódico elDinero",
+      "publisher_url": "https://eldinero.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcHR3Rm5iMUQ1MGRWU3Z3UWF2LWpCbF9sVUViZjBWVGlfZGlPVC05OVQ2MkZWcDc5LUVfMzBuR1VvNm1LYVFVWHBJUEJIZnZRVDc5X0xRWl9BaVdHZXZ1UnBCbE1maFNrYkpoUTR2TjFJalhkZHlhR1NwWEFnZV9yenl2ay1iZ2FJS1EtcW5CemhpWVJOVERKTkJhM3V2R3oxWGZtbWdXUmVBQ3pxWXhUWWpOZ052OEdIUkE?oc=5",
+      "published_at": "2026-12-31T15:59:05+00:00",
+      "topics": [
+        "finance"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "finance"
+      ]
+    },
+    {
+      "title": "El análisis económico y la contrastación con el mundo real",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdUZNQ0lSR3l6QzJ6azNBbl9jUHhZQkhtLU9CWDlsTmNTdksxLWhjOE13WG5nMk9veVFqaTdZMVhDODQwWlZpVUF3aTh2OEFPelNzY2RPbVhkc2drd2V4YVNYWVBYZjB4ZmkxaFo5RnhWZ09BaERNOG5rMXBqaFZ5NGhwOW1fcW9PbjlPQS1xUzdsUQ?oc=5",
+      "published_at": "2026-12-31T15:55:53+00:00",
+      "topics": [
+        "fiscal",
+        "opinion"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "fiscal"
+      ]
+    },
+    {
+      "title": "Economía dominicana en 2026: qué impulsó el crecimiento y cuánto costó sostener los precios",
+      "publisher": "Acento",
+      "publisher_url": "https://acento.com.do",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTZMaU1VWGZaNkNMejh6WktmZzRlR0M2YnNDTEtJVEk5TU9UOWlEd3JvemdfTEdWS182NzRsSmFQaXV5MzR4b19icEJyRFVDa202aUZheGhqU0Q0SGo2a2VxOWQtTFE0UkgzR1cyVFFWX0pUUzAtejZxU3E4MVVGN2dCODNmTzZpcUwwOXM2STA3Sm9ibnhWUzJJT2NwaHVsYmNUNmIwUlZReEhvVWU0eEVfU2NWZmNEcWx4aXdBYmNHNVhJMHNHZUsxZUR2NUnSAc8BQVVfeXFMTnE2TGlNVVhmWjZDTHo4elpLZmc0ZUdDNmJzQ0xLSVRJOU1PVDlpRHdyb3pnX0xHVktfNjc0bEphUGl1eTM0eG9fYnBCckRVQ2ttNmlGYXhoalNENEhqNmtlcTlkLUxRNFJIM0dXMlRRVl9KVFMwLXo2cVNxODFVRjdnQjgzZk82aXFMMDlzNkkwN0pvYm54VlMySU9jcGh1bGJjVDZiMFJWUXhIb1VlNHhFX1NjVmZjRHFseGl3QWJjRzVYSTBzR2VLMWVEdjVJ?oc=5",
+      "published_at": "2026-12-31T07:00:41+00:00",
+      "topics": [
+        "bcrd",
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "bcrd",
+        "economy"
+      ]
+    },
     {
       "title": "La República Bipolar",
       "publisher": "El Caribe",
