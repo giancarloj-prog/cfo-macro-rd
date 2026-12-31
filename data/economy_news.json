@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-30T23:42:15+00:00",
+  "checked_at": "2026-12-31T06:48:28+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -21,285 +21,67 @@
   },
   "source_health": {
     "bcrd": {
-      "ok": true,
-      "error": null,
-      "count": 3
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Banco%2BCentral%2522",
+      "count": 0
     },
     "fiscal": {
       "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(Hacienda+OR+DIGEPRES+OR+%22deuda+p%C3%BAblica%22+OR+%22presupuesto+nacional%2",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528Hacienda%2BOR%2BDIGEPRES%",
       "count": 0
     },
     "dgii": {
-      "ok": true,
-      "error": null,
-      "count": 5
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528DGII%2BOR%2BITBIS%2BOR%2B",
+      "count": 0
     },
     "finance": {
-      "ok": true,
-      "error": null,
-      "count": 3
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528banca%2BOR%2B%2522sector%",
+      "count": 0
     },
     "securities": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522mercado%2Bde%2Bvalor",
       "count": 0
     },
     "economy": {
-      "ok": true,
-      "error": null,
-      "count": 2
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528econom%25C3%25ADa%2BOR%2B",
+      "count": 0
     },
     "economist_andy": {
       "ok": false,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(%22Andy+Dauhajre%22+OR+%22Andy+Dahajre%22+OR+%22Andy+Dajuhare%22+OR+%22Andr%C",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Andy%2BDauhajre%2522",
       "count": 0
     },
     "economist_jaime": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Jaime%2BAristy%2522%",
+      "count": 0
     },
     "economist_juan_ariel": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Juan%2BAriel%2BJim%2",
       "count": 0
     },
     "economist_raul": {
-      "ok": true,
-      "error": null,
-      "count": 1
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Ra%25C3%25BAl%2BOval",
+      "count": 0
     },
     "economist_jose_luis": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Jos%C3%A9+Luis+de+Ram%C3%B3n%22+OR+%22Jose+Luis+de+Ramon%22%29+after%3A2",
       "count": 0
     },
     "economist_nassim": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://news.google.com/rss/search%3Fq%3D%2528%2522Nassim%2BAlemany%252",
       "count": 0
     }
   },
   "items": [
-    {
-      "title": "DGII mantiene sin cambios montos del Impuesto Selectivo al Consumo para enero de 2027",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeDFxbi1uQnNZZjRmcDd6Qklrb2dOdUpSYmNCOTFjUXluUGpObmtONjdwUmVxcGU1cTZEemlLVmxHNlJwTDVCTnNsZ1kyVVpLWFJzb1FJVVlRR0ZWZ3RkRFVYZkVNUjlTc3ltYkVfV3lRRWV4Z1pueGpyREdkQWlNc3QtZGFJMmNEWnRxNTd3dE5weTZQTjAwa0NmeEVXdjNVWkp3MHplMkNEbnM?oc=5",
-      "published_at": "2026-12-30T23:30:43+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "DGII recuerda que plazo para regularizar deudas tributarias con amnistía fiscal vence este jueves",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPblV2Z1RjRzhwaThYZmk3SkF4VS1wb0c1ZXltWWlXZjVnTmY3XzhKX01aU0JLRUdZdGEta3B2U0E2Rmx5VHVqMGxSa0xTUDBzOEFHekZRREZZWWVLajRYcFZWR3o0OFZHbjVQOEJLVkJYVmhkb1prbUE3dG9UTDIweTZvM1VwMHRGanhtaGtwTHJqSkdtVm5uRnMzQ3FINFFyQTRaZ0E5Tl96bWU3M3lvcU1aYTlBVGFBZDBzYVhDMFozakxWckE?oc=5",
-      "published_at": "2026-12-30T22:43:00+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Banco Central sube su tasa de política monetaria de 5.50% a 5.75 % anual",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV21PU0VjSTdPblVxdm1PTDdpMFJhYnpXMVY1T3k0dXhGc1Vkd2lpaGx3WmRaQjBYVkxzN05IODlfWjRvZFFGb1A3NENONHdXeUM5RkpTUWlIZTJ4aS1rYlBXR3hRQW5LcW01YWM3RmVaTXJaTFFSSXQ5SDU2dnU3d0dPZzZad3lPVTlUWldXZ0RnX2JpTG1CWlozS2dOcEXSAaQBQVVfeXFMTjhCMkw4TkxNUjFhRTRESk5seDhPZ0xQODN3SGVlcUUycWpCSXBlMjFJcjNaQXZOOGhPRWJNd2treGR4dUZfeGZkaEtKbmFzc1RqdlB3UE9NcWMtUlpkRUZSalVSOTk5eHRZNmUwYzlyeGJjaFJ4QWRYdmItaXgxYnhmcFpZVnZJVzl4eC1DQzY5YXdPbVNncnQ1MXV5Ny1iN3FXbzc?oc=5",
-      "published_at": "2026-12-30T21:40:45+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Banco Central aumenta tasa de política monetaria a 5.75 %",
-      "publisher": "El Caribe",
-      "publisher_url": "https://www.elcaribe.com.do",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzU1bk8zYjMzNFU5VFdKVlhvUlVWTi05REl6TE4zVndpdnBlLVJQQkdyUDE4R2NEaXRIR1lVeVFTTmw4SzNaMmxnbUROV2s4cExBenp1bUFuMy1US3dsRlVtNnNtR2NSS3Jaa2N2TDVWR0MxbkNrWFFFdVdtaWdJN09iX1owVTN3RmZvMC0wZ3U1MWFfaGw1ZlFR?oc=5",
-      "published_at": "2026-12-30T20:52:30+00:00",
-      "topics": [
-        "bcrd",
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "El Banco Central aumenta su tasa de política monetaria a 5.75 % anual",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ1BNSERQZ3VycVhobzhvc2tWOVlzRmhxVElpc3c1MkZWejhoRUtqZklyZ2ZkRWltNXdPOGV1NWJ4bGZrMHowbnpPMldINFY2VmhvZHBJaUlCendyWkN0a2xYUHl6VElFV1QwMk8wekhzOEJPRHdvNEswdzJRMF96WWZkZXdJMWZTc0lpMFNsVUtiR0daRkFDZWxycXIwcWdWcmdUQ2dwcXN1cjNqTXVNeGlKdUhFcktr0gG-AUFVX3lxTE12M2gyNHBCZXkyQy0yZzhwd01tNHFhQ2VJaDhpR2FIY0VmQUkxYzNzYmV0LW92RE00U2JpVndLN0s1RjVYM2JyOFNrNExpTzdDekdaN1NWTW5ySG1Nb05SeXE5WGYxaUZybVpOd3FQT0F6S3NTY2M0NnYzT1htbVFfc25GdW5DNFN1a1dpOTFVNHl4VEljVE5jSFJrc1VPTTNIZ2ZKTS1jazFka01iYjhCUzdTVnc5aXYwampyMnc?oc=5",
-      "published_at": "2026-12-30T20:48:00+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "finance"
-      ]
-    },
-    {
-      "title": "DGII mantiene para enero de 2027 los montos del Impuesto Selectivo al Consumo vigentes en el último trimestre de 2026",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOemhQZmJFLVZZTmFMLTJxQXNsOXI4OG1NYzh4a0FZa3lUeWtzRHBjUHRrcXAyZnBOQ25adGVTTXVLdmxJWnQ3aE9wSllvc2Nuem9zMWduejV2cjhjNmcxaE5GcUloMGtreDd3SGU4cHVxUXRzMGQ3a2Y4eGJrR0FqbTlHUFVyZkRiYm1Zbk1QamwzeTB5WF9idkQwY0NiMURfSmJraEdBVTVxOG1QOHJrMm9zRkVzVjk4ZmM2VEk5MlRFT1RUdGdSNkdFSVZmalZrVUgxQ1RPZnFEd3RCSVZUdA?oc=5",
-      "published_at": "2026-12-30T20:11:01+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Banco Popular destaca trabajo conjunto entre sector público y privado para impulsar turismo y hacer historia con 12.5 millones de visitantes",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdnM1SGpRdFI2UElJYkt3WUJ4TkFYWm9KX1BKQ01GMTFVNFRGVkM2MDdkQi1TTGtOY0R2blRtRm5vc1hzMWVyaEFBNHM5cnMxa0dOZFA1d2gybXVqSVhvNkR6UkN2R1N0ZGo5UUkwZXVkb2Q0cVNYMHRTWXd0ODlZS3VEcVpOSGxES1kxUXI1aUl6MU5XSGNwbEQ5VU9rRFFvU0hXLWh0b1NXbU5kYmh4dGlFeEhvQ0NMN2sxanpXMjVPTEp6d1UtLU9wdFNyVjhNZnNEWHJ0bjI4bnZseEFsZTRYZHNjTWtSMGU0Nksybzk4TzhkeWtMbFZzQS1TLWc?oc=5",
-      "published_at": "2026-12-30T16:16:28+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "República Dominicana cierra año 2026 con grandes obras y récord en exportaciones",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeGJXYzVkd29nVTlPYmRpai0zaU1NTy1HYVNidFIybmQzVG5wR2lxY2ZVWHF4cmpLc1JiYXNPZHBKYm1WMFgyVmNXQUhKUWhVbUdobDhDY3UxTFJ1b19pZ1pzU0lSTXQ1Z01WMHdfd09zTHB4RDc0QTRkdnlWTVFfR0U0VEprbG1nandESjV4Q3ZKU0RJcGdrSG5xWHVuS3BxQTZRSUFLMmpfRzJEbGdR?oc=5",
-      "published_at": "2026-12-30T15:20:12+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Perspectivas de Riesgos 2027: una guía para las entidades de intermediación financiera.",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONkpsVy1iYUFPX0NDdFR0ejdYeHZTRmduQVNBaERSVGxuY1NZX2RwOGZVWERzeC1XXzNBMlRNYmpHTFF3Q09yYXFsVmU2cE9jVF9ZUTRWenlEaEhoT0dMbU9UTHJpWFBfcDdmSWZhTnFycGFNcWs5NmwwRVdEcGpDT3dJU1czQlVISFpzVWpWcndrZ29TZzhnc19kZU5kTU9TWWJjWXoyVGllZ0JxNUdBbWJVdU05dw?oc=5",
-      "published_at": "2026-12-30T14:33:56+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "Gestión de Abinader duplicó el presupuesto para defensa",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPenlKYzNZaWhtQnhZXzJ3RGpndjVyc1BKX2RTbEF4VkRJamZYWENnVWVKVFhUN2JSX2Z4NkF3ZU40VDZZd29RZmJ0VGVidUVmVkZIMEJlMlpORTlYbVJ6eFBSS050c0dzQmF5dURIMHVHM2NIdndXNUhJVXoyTFVtZjJxSG5JUFlyQWxGN09NUnZIbkg2VTRRNEtTQUxhQzV4SDM4Y2JzTFdjX0p1N2ZaR0hhSmxYSC01WkRUdlY4Ul_SAcYBQVVfeXFMTi0zYlJsbzdrc0JlLXVXNWJXTDdvWFVnalhBZFFsdE03bGdDVkQxZWJxZG9pWEtrRFB5WU8tMk1Ca29zcC0wMnVrd3NUcWEzMVJzczJFZWlMSFFTTlVOWHVic3E1ZjVYVFJXYjJ3UHBIWk4tbGZxODAxbXY4SkxaVS14bHNrc2xvWnplSXJPb1Z3cDVZTTVwSk84OGpsQmdmX0o2cVRHdEJ6UUJnU3NZb01TenltTjNZSjZfOWlwOXhSMmd2Y05B?oc=5",
-      "published_at": "2026-12-30T05:14:51+00:00",
-      "topics": [
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "El doble sueldo, remesas y créditos dinamizan consumo",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lUUVIWC10UFI4eUx5TU1HQ1NFMjF1VUJZUS1jM0lZSDRaOS1DbmVELUVDbUpFbnJLNnFRTGpUSnV0RHI5TFRvOERab1RGX2RyYlg3WURGdm14bm9oZXB5RVA3TlVXNjNyMGNoRE80Vk9fQ3ppVFRCdHBUcW1yLWM?oc=5",
-      "published_at": "2026-12-30T04:19:00+00:00",
-      "topics": [
-        "bcrd",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd"
-      ]
-    },
-    {
-      "title": "Ministerio y DGII acuerdan automatizar el levantamiento de oposición a vehículos",
-      "publisher": "Listín Diario",
-      "publisher_url": "https://listindiario.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMHFGZ0VhT1FmYXRrX2g4NzhvNWQzcDhBUVdxVXhqck9Xbm9hTkJZRnJyMjMwS1Z5RFF5YmhvbVFPdG5BZnlJcExaZjdoRTZvSUVQSXZmWWtfR2VlQllTNWc1ZkFxZGdsOS1sVEpsRFI3VWx4T1VqY3RZdld5U0E5NnpHNlJOaGxfb2xVNVRSR2RXanhpOGtOQmY0dkR0cGdpMm0tS0NLYnNOWXlOT2JhZV9zQjRJNXRoZUJvRXRMZnRxa2_SAcgBQVVfeXFMTXdaX1lPeFctRmVJR0t0VU9JTVBuMjRVTFJDc3dCem81SDVLN0lKUGU1WjliSGRqcG1nMnNrX25qMDVCR2VLZ3I2T1ZHdDFEbXJ5N3dhYWFNejhmOVZ3a2JJdG04VUdNNXEtZFFYaEFaaDE2eVZNYTJXREM4UlJ0RjZDdFp3dWkySE9kNm1KVW5ubWE5R2xaNy1MTWhnckEyQjNsZ3RFRl9lX1FqSHpqUVU4WEVFR2hobWc0OUFucjlNVGZxMmJYNDM?oc=5",
-      "published_at": "2026-12-30T04:00:00+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Notas impositivas de la DGII",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yN3hHNUphWXZKWWFBZmZWVkVscEM0Vk5DMWVSbGYzRjM3empXUVZzVFBSVG9xdloyRmFTalF6UG9QZlBiRG1ydTJod0VwSE9ybjE1Z0VKbW9jYjdYUWdtaUtRVTF6bEdkbnIyb0NrV1rSAXZBVV95cUxOWkdUYXNnRHZYNWZrMmVvQlJHdnBtZlpfcERRdG43OXJ4c0hwQVpUNVlEeVFVaWMycGhFTHlTNEYxZTgybzBxdjVTWV9NTmVvc0RodzMwVjFjNkttR1JuWF8zaG9fLWhGOXRmWXd6ZmRSc1VORURB?oc=5",
-      "published_at": "2026-12-30T04:00:00+00:00",
-      "topics": [
-        "dgii"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "dgii"
-      ]
-    },
-    {
-      "title": "Importancia de los supuestos al formular un presupuesto",
-      "publisher": "Hoy Digital",
-      "publisher_url": "https://hoy.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkdwUUV5UjhDcktZWDVGQWpmWXAwM1hQYU80c1NXLWxpMlVuQWpzZ1lQS3g3OXRnemlwN3h5SGRWNUU4cHdwLWwwNTRtVWtQR3A1VW4ycFBuWGZjLVlsVl82bTVMUWhrQkhLNFRwSW93bHdqcklLUEZMVURKMks3akp3YVRoLXdYYnfSAY8BQVVfeXFMTzJSNnBLckVIeTFMVkZBOVhMNFZNRzVyTDR2UlpwSDcyS0pBWFA1OWtiMGRqeUJ3OEFWZUFOMEt5S3dIMDFhRDEtZWZubld4cG5PUDNtYnIwUUdUYXNZWGd4amRYOXZ5YUlFcFdZUzAxa0pJVy1OdTlaMDBFS2ppaFRUdnVaWkJGQk1IaUxYX1k?oc=5",
-      "published_at": "2026-12-30T04:00:00+00:00",
-      "topics": [
-        "economy",
-        "fiscal"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
     {
       "title": "La República Bipolar",
       "publisher": "El Caribe",
@@ -332,24 +114,6 @@
       "economist_match": "search",
       "searches": [
         "economist_jaime"
-      ]
-    },
-    {
-      "title": "Banco Vimenca fortalece su presencia en Santiago y amplía su oferta de servicios empresariales",
-      "publisher": "Diario Libre",
-      "publisher_url": "https://www.diariolibre.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUjRmNFJUQlI0bFBRWFRTWHp0VFdNZDhOSDlHc2JkV2lRSWpFZWFzcE9rM29SYloyZ29XNmJneVBpTFVlMm9OTDhiWmE2OVhHdnE0Vl9kTE1iQjZPTWFZUnJiak9TcWRXWVBWYmNvS3UyaGZnNk5pQUVGNkRZMUNfSHZjUVZkZDNuY1RKTnZ6YWRZUWlvaVBSd3phS3JjS1ZzZVpCS0lZSXlBa1ZnRE5XQ2RnRlFCOHpOYmxvSG130gHDAUFVX3lxTE44alZMN0FBNndCZE5xT1JCa2piUmtCc2k4bTdRUEVGYy11TUg5M2hmYk1CcEJlOEcwODJVbDdjU1JnSWpNME9ZeElBaDZYRDdVWDhHMVVkbkdmaW4wR3RWZU03Y0lQdHllWkktYTdxT0Z2NzJLTmtTMVNSMy10THZScUF3cm4tWGdYczNYa0JMbHFabHVxd05GWk1qaXBmQXZBZ2o0QXBzRmgwUTh6Yk1pNVAtbEstNEdpMmI3cGNhamJhNA?oc=5",
-      "published_at": "2026-12-24T11:44:00+00:00",
-      "topics": [
-        "finance",
-        "opinion"
-      ],
-      "economists": [
-        "raul"
-      ],
-      "economist_match": "search",
-      "searches": [
-        "economist_raul"
       ]
     }
   ],
