@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2027-01-01T07:14:55+00:00",
+  "checked_at": "2027-01-01T18:17:43+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,43 +12,116 @@
   },
   "source_health": {
     "rd": {
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:eldia.com.do+OR+site:elnuevodiario.com.do+OR+site:hoy.com.do)++after:2026-12-31+before:2027-01-03&hl=es-419&gl=US&ceid=US:es-419",
+      "ok": true,
+      "error": null,
       "count": 0
     },
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 1
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 3
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     }
   },
   "items": [
     {
-      "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFucmZFN29mRU5hc3VwM25oRlFlUGtXMUlHcnNyaVdEa2tYcVJhNm9RSG1oYlNURl8yWTV2MnJQWHNIX3UwY3NwdktPNUN2ekhycFZlVXU0aXJ5aVZncXNWa0todXVuRU9lUlAxSXczdGFrUHI2SlJpMTFKbWVKMzFNNFZMazJ2eU1ZOQ?oc=5",
-      "published_at": "2027-01-01T07:07:01+00:00",
+      "title": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
+      "publisher": "The Guardian",
+      "publisher_url": "https://www.theguardian.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemI1Z3Y4dFV5TDRBcWN4aWJTWHlFQ0RCWDE4dEFIVlNKMGFnQ2V3di1ELVF6eVRyYkQySWhfVENhY01lMlZMVjhUS3l0MHdOblZIclg4VFRNZDRla2JnUi1mUTNoS1l0QkM1ZWtrekluVE5DQzFJamlKc1pkSlJPMWJ5R08yLVJNSE9aNnRjRzdlNkJBUzl2MHhEd3NsU0tYcDdwQjZ3?oc=5",
+      "published_at": "2027-01-01T16:44:00+00:00",
+      "regions": [
+        "europa",
+        "global"
+      ]
+    },
+    {
+      "title": "PNC y MP realizan allanamientos en establecimientos farmacéuticos del mercado La Terminal, zona 4",
+      "publisher": "La Hora",
+      "publisher_url": "https://lahora.gt",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNUNRd01aZFJEVlF6VzA4ZlpTSk5XOU1zYTNwN096eGRtZVFrdUhQZ1pXY0duZ3AtaDQ3V2JnNm1HWGFMWDctQ1I5dnVHOUg0ZUpfeFp4R0RMeGU0R0Y3OGNmcDRZR0tDUU11c1F3NmppS3I3azdQM0JicXdTcnFLOE44bnZwb1pJREVEMzRKVFh5OGwzbHphN2tpbFpIZlo1SW9DbEx3?oc=5",
+      "published_at": "2027-01-01T15:49:08+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "How AI is changing oncology drug development",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUdwVU9kM1BBMnd1RWRWQUNwdlRVYlZuOHNaRUNoampnbFUzRGV0TlBFaTdLeVpIb3hwblJwNnVweUg1LVFGX19fSmpNR0w0TXljbTVyWmtjVk5uNktpcVdmMmJwOUhWLUpDdGN1QUFhbEpRMTVHTHozbHJJNld0NGVFS3NmRWVpRjhLeWttSkpncWM?oc=5",
+      "published_at": "2027-01-01T15:10:30+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Building infrastructure to accelerate discovery of genetic medicines for young patients",
+      "publisher": "STAT",
+      "publisher_url": "https://www.statnews.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM29JVmhfUjNNU25Bbmg2RUoySkxqRUdlb3dQay0zaUtmeElLVUlHeHViSlNtYWhsQmNhRl9XdWpMcjhPdFEyQU1QQV9ZaExuTGU4Y3dIR1hOcnBfT3JrS0tUcU5tUGlJelFWSERiZF9Ca1ZZRzhWNjQxYks0anBRVnY5VGtKNEVXU1VuZ1gwYmU3NWc4dUpDa1M5djZJcTUxdG03YnUzVC1nazAtdGZ6SmlvNGpUbUgtaUpkZ08xRl9OM1gzUXV1MV84U3A?oc=5",
+      "published_at": "2027-01-01T15:10:30+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Certificado electrónico de vacunación llegará a IMSS e ISSSTE",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjhGTmhHWm45MDJNaEY2MDRJZi1BVXg0T21fcHl0Vk5lNmluUmhZWnlJZ1phT0MxMVBCRjRLVDhUSk1maUY3UDF1OElRY1FKRTJxZnBhaE8zZXBpQUV4QTRMTFljcnRuNkhSa0Yyd3RFMHc2NzNLT3N1aGVKU3RJTFBheXFiZ192UjJEWDdrZ2dFMjN6U0VodnVDVnp4Q0Y3bEx4ZW8xaDlhLXRJMVJ5dHhGS1VQUdIBtgFBVV95cUxNTFRCNC1Wa25MTTR5b19ZQU9MX2pMazRlU0RKeVNwUXgtWHMyYkt5TDVZYVZ2b1Q5WDZtd2pUTVhWN0Q0TVZGWWo0ZWNPdEhFNDg3eFZUTDVmcFY0ekd5Wm5oUGliS3ZhcDdaY3FWWWdxdE5TRUR5dWhUYnVqZFRSOXI2Q2hlamRwX3MtMTlXTkstZVR5WHYwQU0zMjRGcHB6am90UGxGOW9sRF9MYUc5VXhGN054QQ?oc=5",
+      "published_at": "2027-01-01T14:54:30+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Desarrollan cateos en inmuebles vinculados a establecimientos farmacéuticos en La Terminal, zona 4",
+      "publisher": "Prensa Libre",
+      "publisher_url": "https://www.prensalibre.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc3dzVVpqQjRyTExINnpIb1QxbmJYLUc0cEhzSlhZeDMtNjhRWkcyd3BEU2tENmdwYWJDLTEwZ3dUYUc5WE5fR1k3OW9NYjlvay1QeDlKRXU0amNmQ0NuSmc3N2M3LXNxOVk4WUxFZU5ZbVFRbHk5cmtCOW14WFNLc2hRVTExdXlpNURURnFPWTJZbnlfa1U0a1lrTS1mNnFSa3l0VmNLUmNlRDZrMHFzYVVnMi10akl1emdDSHZjb1FkdHo1YzhHbi1iSU82Vl9Ca05rMF8xeGszT2NTc0hLWGwxd19oQQ?oc=5",
+      "published_at": "2027-01-01T14:28:56+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "ARK Biotech Innovation ETF (ARKH.N) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Eb2xEZUJpUHZoZlh6ZVJ0SjEzU2ZoMTVsQUNJdWZZbFFPZUxQVXQ5aVdUdlh2dV9lOXVnVlFlRURSS3pnYXJyS2U2MGdNVUx4NVY0TlZsbXJrcWdsQzl0eW5NdWk5OWZ0LTBYSQ?oc=5",
+      "published_at": "2027-01-01T12:23:59+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Adaptive Biotechnologies Corporation (ADPT.B) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yVHNOY1IzUmV0S25uRkxUN2VnMU5nVmpJRTRaYUtrT1l0TU92eENxdklIY0JKT0dLUzZDQmdNYkVURE9xaHhZT1lvZDdZdE9jMWVUVGVmWjZpTXhXRjRMSXVtcFBXQzAyYXBpeHNn?oc=5",
+      "published_at": "2027-01-01T05:27:04+00:00",
       "regions": [
         "usa"
       ]
