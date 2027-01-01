@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2027-01-01T18:17:43+00:00",
+  "checked_at": "2027-01-01T23:49:14+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -19,17 +19,17 @@
     "centroamerica": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 5
     },
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 2
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 2
     },
     "europa": {
       "ok": true,
@@ -39,10 +39,50 @@
     "global": {
       "ok": true,
       "error": null,
-      "count": 3
+      "count": 0
     }
   },
   "items": [
+    {
+      "title": "MP decomisa más de 3 mil cajas de medicamentos presuntamente falsificados en La Terminal",
+      "publisher": "La Hora",
+      "publisher_url": "https://lahora.gt",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd3ZyaTk0QmZWTlo5MHB1ZmRqeDZYbGtFd05vZ2xGZk1CNnhLZWtwZF9PS28waWluN01ERHlaX01TbUYtZGxDdDh5SGJoMUMtQ2ZoVm9IUS1KdHIwN0VGc2JwcFVNaE5mOVlYNFd5YmpyVVhLbEJGaDJfeFEwWjRnX3Y3S1ZXaXl2X2lOX2dhWk1nU3BmSFZ6UDlYU004ejJRTHVKSnJ6TGFxZ3ZkT2tHVGw5WUN4NEhrUlV4REdwQVZZTjRKcklqeEk2Sjh4OGV5Nmw3YzRCWm5rWkE?oc=5",
+      "published_at": "2027-01-01T21:17:09+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "MP incauta más de 3 mil 800 cajas de medicamentos presuntamente falsificados",
+      "publisher": "Prensa Libre",
+      "publisher_url": "https://www.prensalibre.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeDNkVkMtVDhQSERHOG8zTk9mVTJjOHUzN2s3dlM1S3lHWUp1Z1hPNWc3UU9zZ1k2MVJXc0J6LUY4UTJMdUl3QktNYXJjX01GWUE2UFJjenlsTG80YmtWZV9icmVQTEotY0NESVdsNG9RZWNadkx1Z3JzdS1xQVRqckJoNTFZZ0xqTDdnUzJWSWJ6YlM3VFlNdTJvZkFoVTVoclRZalY0ZTZJdWVUNzVFVzJtZjJFeXJIbVVLWjRxMzljY2UydGRBMUhLZm1Jdw?oc=5",
+      "published_at": "2027-01-01T21:16:35+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
+    {
+      "title": "Servicio Universal de Salud inicia en enero con urgencias y vacunas",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFp0U0FxYnU2QWZuOENBdkVrNG1wMnd3U3pVaG9oN1VwdmZsOGVLbkZMd29BY0Frb3REdUttbk9RMmR2NzJqUWdmRi10QjhJYlNZZTZzMlpLNUJwSXQxRVdXRk9yNDVkNUVhUnBjMUZOcXdGSFM4N1V4XzZ6b0FTR2RWQ29Odjl1LTJDTXhxdDg2X282OXZoSlFESFhMWUQ5dVBPeUFiRjBQcUHSAasBQVVfeXFMT2NqQjduVHdYVDkzSldpLWpJNHBGY3lsQjBYd20tQVExcllyRVdRenVlYktSVllvZm1TSlk0ZDA4bzU4NFdZNkR2UWFnbm1SWVJ0OXRzd1FXWUIycUVnemp1UUFIekZZeWhqWjYtaVNHMXQwVVJfbjhUTGNXQjAwRmJvdUZfYU1zVHJma0ZwZU9wYUlRSDhmOWFRcWpydktxWEhVbG5UbkZvb3lJ?oc=5",
+      "published_at": "2027-01-01T18:26:32+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Por qué la PNC y el MP realizan allanamientos en inmuebles vinculados con farmacias en La Terminal",
+      "publisher": "Prensa Libre",
+      "publisher_url": "https://www.prensalibre.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORW8yWXYxSWp3WXhHVHJKTG5uR2plcFFiWUhJLUk2OEcyV29DRmpWYUJmWm5MbXJLMEZ4U2VJeGRlRGtQeHFOTmRoOEVwUHNfWUZZTUQ2T2Y4emVzWnlpRUxBNzJ5NWlYQndxZHdoWVh4akN3elQ3TXJMREM4SVYyRFRnYXZwMG1uYWI2dEg2cEp2aGJraGwzaDZhY2tEbmwwUEVLRk9VYUdHWTM2REt0eUlTbTZSTE94RHE3NnlqemFoQnc0ZF84TDAtSFdVYUlfV0pOVGRhTFppWGFJSkIzSDlUM2M4RnppcXhj?oc=5",
+      "published_at": "2027-01-01T17:51:09+00:00",
+      "regions": [
+        "centroamerica"
+      ]
+    },
     {
       "title": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
       "publisher": "The Guardian",
@@ -50,8 +90,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemI1Z3Y4dFV5TDRBcWN4aWJTWHlFQ0RCWDE4dEFIVlNKMGFnQ2V3di1ELVF6eVRyYkQySWhfVENhY01lMlZMVjhUS3l0MHdOblZIclg4VFRNZDRla2JnUi1mUTNoS1l0QkM1ZWtrekluVE5DQzFJamlKc1pkSlJPMWJ5R08yLVJNSE9aNnRjRzdlNkJBUzl2MHhEd3NsU0tYcDdwQjZ3?oc=5",
       "published_at": "2027-01-01T16:44:00+00:00",
       "regions": [
-        "europa",
-        "global"
+        "europa"
       ]
     },
     {
@@ -71,7 +110,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUdwVU9kM1BBMnd1RWRWQUNwdlRVYlZuOHNaRUNoampnbFUzRGV0TlBFaTdLeVpIb3hwblJwNnVweUg1LVFGX19fSmpNR0w0TXljbTVyWmtjVk5uNktpcVdmMmJwOUhWLUpDdGN1QUFhbEpRMTVHTHozbHJJNld0NGVFS3NmRWVpRjhLeWttSkpncWM?oc=5",
       "published_at": "2027-01-01T15:10:30+00:00",
       "regions": [
-        "global",
         "usa"
       ]
     },
@@ -82,7 +120,6 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM29JVmhfUjNNU25Bbmg2RUoySkxqRUdlb3dQay0zaUtmeElLVUlHeHViSlNtYWhsQmNhRl9XdWpMcjhPdFEyQU1QQV9ZaExuTGU4Y3dIR1hOcnBfT3JrS0tUcU5tUGlJelFWSERiZF9Ca1ZZRzhWNjQxYks0anBRVnY5VGtKNEVXU1VuZ1gwYmU3NWc4dUpDa1M5djZJcTUxdG03YnUzVC1nazAtdGZ6SmlvNGpUbUgtaUpkZ08xRl9OM1gzUXV1MV84U3A?oc=5",
       "published_at": "2027-01-01T15:10:30+00:00",
       "regions": [
-        "global",
         "usa"
       ]
     },
@@ -114,16 +151,6 @@
       "published_at": "2027-01-01T12:23:59+00:00",
       "regions": [
         "europa"
-      ]
-    },
-    {
-      "title": "Adaptive Biotechnologies Corporation (ADPT.B) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yVHNOY1IzUmV0S25uRkxUN2VnMU5nVmpJRTRaYUtrT1l0TU92eENxdklIY0JKT0dLUzZDQmdNYkVURE9xaHhZT1lvZDdZdE9jMWVUVGVmWjZpTXhXRjRMSXVtcFBXQzAyYXBpeHNn?oc=5",
-      "published_at": "2027-01-01T05:27:04+00:00",
-      "regions": [
-        "usa"
       ]
     }
   ],
