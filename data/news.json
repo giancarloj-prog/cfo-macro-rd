@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-31T23:41:53+00:00",
+  "checked_at": "2027-01-01T07:14:55+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -12,8 +12,8 @@
   },
   "source_health": {
     "rd": {
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(medicamentos+OR+farmac%C3%A9utica+OR+farmacia+OR+vacunas)+(site:eldia.com.do+OR+site:elnuevodiario.com.do+OR+site:hoy.com.do)++after:2026-12-31+before:2027-01-03&hl=es-419&gl=US&ceid=US:es-419",
       "count": 0
     },
     "centroamerica": {
@@ -24,176 +24,31 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 1
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 8
+      "count": 0
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 5
+      "count": 0
     }
   },
   "items": [
-    {
-      "title": "The FDA’s next user-fee deal is a miss for one of medicine’s fastest-moving fields",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXBOWk9yM3BtY19kSEwwYWJvTVlKXzJMNF9xZVVKY0NGbThDXzg0UXc4OEprczMxRGRzRHh5djJPRHJyVHcwRmlvUUpyS0lGRnBhT1A1N2VKV1VhSzFDUVF0bU1TZXVWT0RlQUZONFN4aUVZQTBwejd0WFN2WDY0a1JRcUl4aHBraEs1VVhZbldISXFyOHhpNlRsUmd6UGgzT01jdlpn?oc=5",
-      "published_at": "2026-12-31T17:30:05+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Telix Pharmaceuticals",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HY00yMGJaN0p1V2JzTHI0MTRUZFRqQWtnanRsTU9zNWU2azdCNXE5dDdCbEhrYllGb3dlMDRoQlVBalFIODNzMnJZU1A2eWNZNGhQeE9DOFB4WS1XejFqb014QmpxVnFMSnc?oc=5",
-      "published_at": "2026-12-31T17:29:41+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
     {
       "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
       "publisher": "The New York Times",
       "publisher_url": "https://www.nytimes.com",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFucmZFN29mRU5hc3VwM25oRlFlUGtXMUlHcnNyaVdEa2tYcVJhNm9RSG1oYlNURl8yWTV2MnJQWHNIX3UwY3NwdktPNUN2ekhycFZlVXU0aXJ5aVZncXNWa0todXVuRU9lUlAxSXczdGFrUHI2SlJpMTFKbWVKMzFNNFZMazJ2eU1ZOQ?oc=5",
-      "published_at": "2026-12-31T16:06:00+00:00",
-      "regions": [
-        "usa"
-      ]
-    },
-    {
-      "title": "My ME diagnosis left me questioning why medicine is so quick to doubt women’s biology | JJ Fox",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFlaNUMxWFNvMHZZbG5VUnJ0X0RkQVZJa1NBNUlkNGdDSzdFQkdBQjNkaXotT08xZjJNaXU1aXF5LWVuQ19CbWF6dVlxR1N0SXI5c2ZGVHREdFJFVG1Gb2YyWUJBSWJ3TThiWkVqV0xfalJiR2cwWWhoaHR4NEo0SFE4aVdTOWl3Nkk5MzRyN0RCeGw5THAtZjRUVlRYV2FnQTRaSVpxZ1otS0s2M0E?oc=5",
-      "published_at": "2026-12-31T16:01:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "Samsung Biologics concludes strike saga as CDMO reaches agreement with Korean labor union",
-      "publisher": "Fierce Pharma",
-      "publisher_url": "https://www.fiercepharma.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTdCSUV5NnRfRHhFRWt3Nzh4RFAtQlFnOXlza2JUanBUTDdRdzN2MUZIYlROVzJZN3g4NG9FbFR6ak9WZnM5ZGMxbGtKU19tZ3FvbjNEUS1zc3l5SE92U2pwS2VwQXg0TkVvclhKMEVvbC1hNXRfUTRSbTVKUzNrclNmS3dyR2dacTRpSkE4WDJJR19SSGZGVldNeE5qZlV3NXRyQ0E1NTZPTi15ejdST3huQnh4YVQ0?oc=5",
-      "published_at": "2026-12-31T15:42:51+00:00",
-      "regions": [
-        "global",
-        "usa"
-      ]
-    },
-    {
-      "title": "Aseguran medicamentos caducos y sin registro en Clínica de Guaymas",
-      "publisher": "MILENIO",
-      "publisher_url": "https://www.milenio.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnZXTXBlcFgzcFVvUEpoWThfdmQ1V25feWotZ0FLUnBqdFFaLUdWaGctOEVtcVZ6SDgtdzNLeXNZWHBsM3VzSHl2azhDRU9xQVJHM2NOZ2ZmNVh1d3NqcGd5ZzFySDVyN2FLcWJhNFdmaTYtU3ZVal9ESkVLNEM2Znl1TTFRZnpLNlFpQ2VQcWFGTmh0TVRuUEpCdHpVVTViXzRNZXkzdDVXektlek03MEVyRkZXd9IBtgFBVV95cUxPQkhVYXQ3dzlGWmJXSEN0UjlUd3lrUHQ5SElhZVNCN2hGOUM4YjRJN1FEdHJ1XzAzZm1EUlAxaTYxSC1LRHNMS2NkUE9PcjZTTmtnbEcydmJUR1p2di12QXBLWkQ1SlNFOVBTRE1Xb0JQUEtTWHEtYU1JRmptNU9DSVZ6UmhDd2ZXM241VDNLSW96QU1wMFdhNTI5VVFEal9USmZfNVhLc0hLdXpXZ1otSGR2MGQtQQ?oc=5",
-      "published_at": "2026-12-31T15:28:57+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Pharma Equity Group A/S revises its financial guidance for 2026 – negotiations continue – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONnZnZmk3Z3gzTjhxd3JtdmZhc21sV0R4V2p5Q0tkNnhQQjRsOUEyOGFpVDhybXVEcExsMUYyMWVSWEhMMnYyLU9tVnN2V1ZNUEw4eVVDaTI4RnNYbjBHaTBuRkgtQkxlaDd6UFdJSnd5c05zMmRZRkw2Y0ljck9wTGdSMlhUbHdRYW93NThINmYzRWZDeHRMLWt1QQ?oc=5",
-      "published_at": "2026-12-31T15:17:59+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Pharma Equity Group A/S justerer de finansielle forventninger til 2026 – forhandlinger fortsætter",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOF9aRFVRaF9VU19rNFBIN1M0T2FCT0NSQTNCU0s4QlN2MGs3d3dJS0FVODVDdjNCZTVnM2VUczdROHhQWFJudHpxeFh1enNHdEl5X01sRUlKME9sN0FlemJFbzNXMDVyV0Q5djU5X2ZZcFFQZWhyd2VkLVJ2T2JsTGt5V1NvQ3hyTHA1Q29pNFZTN2hoUEYyQXA1OA?oc=5",
-      "published_at": "2026-12-31T15:17:59+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "FDA's novel drug approvals are sky-high in 2026",
-      "publisher": "pharmaphorum",
-      "publisher_url": "https://pharmaphorum.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNZFgwcWVGSzAwWnBYVTE5T25ITkc4cjFqLTQ3S1lXR2NySDhTSUhXeW9TTHZkZG9QRTJFcEU5M1duU1ZwcWpGTGxlcWdTX1ZiaTZqN1h0c0FWTHoyT2lCQmlaZ1l0dmdmX2l6SzRHcmpkRGFBbWVzZnlkbUE3UQ?oc=5",
-      "published_at": "2026-12-31T14:28:31+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-      "publisher": "The Guardian",
-      "publisher_url": "https://www.theguardian.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTF1SjloRUpQX2cyeEszTXdrSVN0enNoeVg4U3NuVDI2b0NzaUVvMEo2U24yLVFreXV4SU9NTTVYODFMckRjVThIQUF2QUlpRnFqUndnbURkT3F4VjNMSDZqV1B0N29nYTVwajl0VHByRTl4LXNRNko1RzZON2FSU0daYkFrZEpvV0NoUlEyZWJyRUNhN2FDU2E2YzBQd2JQclYwUQ?oc=5",
-      "published_at": "2026-12-31T13:16:00+00:00",
-      "regions": [
-        "europa",
-        "global"
-      ]
-    },
-    {
-      "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
-      "publisher": "Financial Times",
-      "publisher_url": "https://markets.ft.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3MzeHlscmRrMHRHa2hoT3pIckdnT3RqRDBwenEzQzRzSldFNFRvUWd0TGFNNE8zS2Z6YkdSanRBQ0hlMVpGdHdUZDBQWFRCbzNQbDVGMTJ0V2R4MEVSbnpwZ2dIc043OU5TX0J6LVE5X2d1Wm5VNkgwNmVieC1PeENOSTlyZzBoVEZseEZnWkl3YmRP?oc=5",
-      "published_at": "2026-12-31T12:34:00+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Sinovac Biotech Ltd (SVA.A) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VM29VWnpkUEsxQnVrdFF6S3FuclNOejNfbTd1SzMyM3JFUm9ZeVlGNkxycHcxOGUwZHFmM3pfc2Y5RFhLekhaRGZDMmNrWGJFMnI3ZzEtdmNXZ3JDeUtIa3NCZHhsOUcwZmc?oc=5",
-      "published_at": "2026-12-31T12:18:13+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Ascletis Pharma Inc. (2VJ.SG) | Stock Price & Latest News",
-      "publisher": "Reuters",
-      "publisher_url": "https://www.reuters.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84bE9oSTYtRTZOREtXMGNYOWRxRjEyQTBBNmpqdW45VTk3N0xScmhYTHB0UGVIMWhCSm5CSVE1UXhJYmdHZFktOUk5NWJnV1piQWJla21BUWN0MXpzc09BeGw1ZFBnOHhaQVc0?oc=5",
-      "published_at": "2026-12-31T08:03:21+00:00",
-      "regions": [
-        "europa"
-      ]
-    },
-    {
-      "title": "Abasto de medicamentos, entre los retos de industria farmacéutica para 2027",
-      "publisher": "El Economista",
-      "publisher_url": "https://www.eleconomista.com.mx",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQREpSOW9UUWg5T2MzaE1TZVFhOUc0NUY2eDdpQ3dFTWxmTXp3Vlk3MVBST2RpbDNIRDd0RDhkS1JHRHFlSXQ1dHFnTzFZdUhJdmtBN1FyOWhWMmd2S0lydDdhMUE5SU9uWncwc0hubU5iM25JMnoxWWRCX1VPTEFOX1pKeTdTRDJjNEhNWmItbGtMem9BLVVEbm1uaVc4RjJWdVRYRDdscnA5SVhqQzk00gG0AUFVX3lxTE1UOWxMdmNBLTcwNVlwZUZJcUZXLUVLVXNuZWlLd25TejdvcWJNX1NjUVlydEtFT2UtMnhacUFfMEtVVlpkeHU2YVNjZzByWVZzZkx3MW5tdkFfTmZsVE9zOTRHelBkemM5X0pza1BieVUtVzNMZkpqWmZuRHZtckpPc2dqWUdMMjNYb24xcmFOanNoUnV6UmNqRHlQdnU2alN1TlhSSEg1VU43UWFFRjBHRUM3Vw?oc=5",
-      "published_at": "2026-12-31T06:13:45+00:00",
-      "regions": [
-        "mexico"
-      ]
-    },
-    {
-      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "publisher": "CNBC",
-      "publisher_url": "https://www.cnbc.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGSDVlcnFGaWY5cGpCblBic1ktOWFra2Z3eERZaThjeUl0OVRCTkhhN29kMjJJaUt5eF85eDJCUFJyQUE0ei1sdnJLQ2J3eXd6eWZfNDBHUktpTHI0dUZPWXRKM1ZGVjJqS0Qwdk81UWtrdTA5Skh3SNIBfkFVX3lxTE0xamZPbUQxUHpLLS1rUks1UXpZajB6eTE0S2FfY1ZhQ3NqUzM1dXl4bkdaUHFDcUNvVVY2djhidUg3WmhBU3ozVGFjajNvamNaSGxISVR6cU1Rc0pPRUs3MDR4M1hRUGQ4RmRRVlo1NHAyOHdRZG9xckRlWjM3dw?oc=5",
-      "published_at": "2026-12-31T06:00:01+00:00",
+      "published_at": "2027-01-01T07:07:01+00:00",
       "regions": [
         "usa"
       ]

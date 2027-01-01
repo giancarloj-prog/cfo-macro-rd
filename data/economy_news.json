@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2026-12-31T23:41:52+00:00",
+  "checked_at": "2027-01-01T07:14:55+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -23,12 +23,12 @@
     "bcrd": {
       "ok": true,
       "error": null,
-      "count": 2
+      "count": 0
     },
     "fiscal": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "dgii": {
       "ok": true,
@@ -38,7 +38,7 @@
     "finance": {
       "ok": true,
       "error": null,
-      "count": 1
+      "count": 0
     },
     "securities": {
       "ok": true,
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 4
+      "count": 0
     },
     "economist_andy": {
       "ok": true,
@@ -82,102 +82,6 @@
     }
   },
   "items": [
-    {
-      "title": "La economía dominicana: cierre 2026 y perspectivas 2027",
-      "publisher": "El Dia.com.do",
-      "publisher_url": "https://eldia.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQWhTVjZ6MFRSa0lpUDJZazFWc19IZzdHd01kZkRGMjhpVVJRZXdYWkhLbVdzUXpDbG9fWVBzWGJVeERoVmtlUEhUMXB2c0FVbjBQUWUyVXp0UndFRGtsb1huSFluNE5Pcm9wWWcyMFN4alI2LXFlWFJqYVNyQnRDOU9n?oc=5",
-      "published_at": "2026-12-31T18:33:12+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Industrias de bebidas no alcohólicas en RD impactan economía y sostenibilidad de pequeños negocios",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWFzRl9yemZwOVNLTFROa3Y2dUJuX3BsMzBHVWZjbnBlbzdVNWdDblJheVVCaW01eHE3d0ZWZkc0ZFF2bllJcmdoUHNuaUhRUGhJNTUxVjloRDRVNm1TZHE1a3lrOTRsSHk1NXZhRUxpM25VU05ueXhnMXNiT1Z6dE5Db2NrQkdYMVRsT0hFV0hMTTM1d3pTTml6VllCOUdud2h4NDg3bnViNkpjRm5WMGlwbEF4WDQ3Qlo3cXRPUmlzVTBQYlFXWnhR?oc=5",
-      "published_at": "2026-12-31T18:15:05+00:00",
-      "topics": [
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "economy"
-      ]
-    },
-    {
-      "title": "Banco Central eleva tasa de política monetaria de 5.50 % a 5.75 %",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXVLNnY1VXh2TTdWVTdDbE54RDVwZlBqN0ctajMyNFYxREdYb3p0d0pic3RqT2E2TEVmS2ZhOEsySnN0ZGdrTDZHQ2FIRE9nRmFzdk5oX3B1dnZhMXRXNDlqMklzSGR1eTNoRzBsMUJhUFlad2hOckpOWEI0Wm9aYjI0V19ZSllnSmhvZldQX0dHT3c4T0o0RXpTZUdLYy1LWndsSVh0UEPSAagBQVVfeXFMUFF1SzZ2NVV4dk03VlU3Q2xOeEQ1cGZQajdHLWozMjRWMURHWG96dHdKYnN0ak9hNkxFZktmYThLMkpzdGRna0w2R0NhSERPZ0Zhc3ZOaF9wdXZ2YTF0VzQ5ajJJc0hkdXkzaEcwbDFCYVBZWndoTnJKTlhCNFpvWmIyNFdfWUpZZ0pob2ZXUF9HR093OE9KNEV6U2VHS2MtS1p3bElYdFBD?oc=5",
-      "published_at": "2026-12-31T16:00:37+00:00",
-      "topics": [
-        "bcrd",
-        "economy",
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
-    {
-      "title": "Cinco bancos concentran el 92% del crédito destinado a la industria manufacturera en RD",
-      "publisher": "Periódico elDinero",
-      "publisher_url": "https://eldinero.com.do",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcHR3Rm5iMUQ1MGRWU3Z3UWF2LWpCbF9sVUViZjBWVGlfZGlPVC05OVQ2MkZWcDc5LUVfMzBuR1VvNm1LYVFVWHBJUEJIZnZRVDc5X0xRWl9BaVdHZXZ1UnBCbE1maFNrYkpoUTR2TjFJalhkZHlhR1NwWEFnZV9yenl2ay1iZ2FJS1EtcW5CemhpWVJOVERKTkJhM3V2R3oxWGZtbWdXUmVBQ3pxWXhUWWpOZ052OEdIUkE?oc=5",
-      "published_at": "2026-12-31T15:59:05+00:00",
-      "topics": [
-        "finance"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "finance"
-      ]
-    },
-    {
-      "title": "El análisis económico y la contrastación con el mundo real",
-      "publisher": "El Nuevo Diario",
-      "publisher_url": "https://elnuevodiario.com.do",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdUZNQ0lSR3l6QzJ6azNBbl9jUHhZQkhtLU9CWDlsTmNTdksxLWhjOE13WG5nMk9veVFqaTdZMVhDODQwWlZpVUF3aTh2OEFPelNzY2RPbVhkc2drd2V4YVNYWVBYZjB4ZmkxaFo5RnhWZ09BaERNOG5rMXBqaFZ5NGhwOW1fcW9PbjlPQS1xUzdsUQ?oc=5",
-      "published_at": "2026-12-31T15:55:53+00:00",
-      "topics": [
-        "fiscal",
-        "opinion"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "fiscal"
-      ]
-    },
-    {
-      "title": "Economía dominicana en 2026: qué impulsó el crecimiento y cuánto costó sostener los precios",
-      "publisher": "Acento",
-      "publisher_url": "https://acento.com.do",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcTZMaU1VWGZaNkNMejh6WktmZzRlR0M2YnNDTEtJVEk5TU9UOWlEd3JvemdfTEdWS182NzRsSmFQaXV5MzR4b19icEJyRFVDa202aUZheGhqU0Q0SGo2a2VxOWQtTFE0UkgzR1cyVFFWX0pUUzAtejZxU3E4MVVGN2dCODNmTzZpcUwwOXM2STA3Sm9ibnhWUzJJT2NwaHVsYmNUNmIwUlZReEhvVWU0eEVfU2NWZmNEcWx4aXdBYmNHNVhJMHNHZUsxZUR2NUnSAc8BQVVfeXFMTnE2TGlNVVhmWjZDTHo4elpLZmc0ZUdDNmJzQ0xLSVRJOU1PVDlpRHdyb3pnX0xHVktfNjc0bEphUGl1eTM0eG9fYnBCckRVQ2ttNmlGYXhoalNENEhqNmtlcTlkLUxRNFJIM0dXMlRRVl9KVFMwLXo2cVNxODFVRjdnQjgzZk82aXFMMDlzNkkwN0pvYm54VlMySU9jcGh1bGJjVDZiMFJWUXhIb1VlNHhFX1NjVmZjRHFseGl3QWJjRzVYSTBzR2VLMWVEdjVJ?oc=5",
-      "published_at": "2026-12-31T07:00:41+00:00",
-      "topics": [
-        "bcrd",
-        "economy"
-      ],
-      "economists": [],
-      "economist_match": null,
-      "searches": [
-        "bcrd",
-        "economy"
-      ]
-    },
     {
       "title": "La República Bipolar",
       "publisher": "El Caribe",
