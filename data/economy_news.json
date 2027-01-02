@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2027-01-02T06:45:44+00:00",
+  "checked_at": "2027-01-02T16:58:44+00:00",
   "topics": {
     "bcrd": "Banco Central",
     "fiscal": "Hacienda y finanzas públicas",
@@ -48,7 +48,7 @@
     "economy": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     },
     "economist_andy": {
       "ok": true,
@@ -82,6 +82,51 @@
     }
   },
   "items": [
+    {
+      "title": "Denuncian poca inversión en servicios sociales pese a crecimiento económico de RD",
+      "publisher": "El Nuevo Diario",
+      "publisher_url": "https://elnuevodiario.com.do",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnM0eG15ZFhPTS1Kc3hCbkpPUFRZM0prejdLekI0T3dfalp3eFZ2eXliSTNESWU1SS1WaVEzT2c3ejdMQV8zQVhobmtmRFNiWVgyV29rMnA4allvWG5OQ0d1ZjV0dDdIU3o5bEFDeHRiSmNJajVzZV92M0pLMHQzMGpUOFlmVHQtZHR3anBjWUhTX0czdFg3WHRaMGZOVGY3T2w0UDNsQnNzWUMxbzZzXw?oc=5",
+      "published_at": "2027-01-02T16:25:18+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "2027: El optimismo presupuestado",
+      "publisher": "Hoy Digital",
+      "publisher_url": "https://hoy.com.do",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13Vmw2T2lfSm1nYlBrQnItdTVnVnNidDA5bnlKaV9PYUhpMmVvczJwa05mRnJMRmRTVFNxWE5JRnBUaUlGS3Y3RVM4OXdTeUhMSE9YNUVqVWZ2ME12SGNqNVRnQ0NSVWMzLVFnVmo5b3ZWYURsVXY40gF8QVVfeXFMTjliTFF0ZjJYZl9iTUNYOUx4c19jZUotMzlzUGR2MGp5NXFSUXNLVG1lcUpOWmcwSTlnaUtMUHhjbnAtSHg0bEZBWWdEaHoxRS01VmhYT1psUGhoMnRzMmNsNWtsYzBTbVloeXd4ZDUwVVBWdmxLcnY3OGlEcQ?oc=5",
+      "published_at": "2027-01-02T14:42:35+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
+    {
+      "title": "Agricultura aporta hasta 7 % del PIB y concentra 9.5 por ciento del empleo",
+      "publisher": "El Caribe",
+      "publisher_url": "https://www.elcaribe.com.do",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYk9vRUJRYzlRekJaMTd6NklXODI0SXlyY053bkI5LWZPYkZoVDFINnZJa1RQVzZNUHp2OGpVcldoMjFzMkRjQUNDWUNUNXJ2NDkxYldpbExwOVhCR1lCVTBTbE41dVdYYjNKTk9vUGtzR1QtNG40OW45UE91aG9YWExCcDNpNEEwRV8wZ1NYeS12YkEzQ09wTXJkVlNEMHpFVm10TmpWTUw2bEdTRzNQVkRnaHA5OEhE?oc=5",
+      "published_at": "2027-01-02T13:00:00+00:00",
+      "topics": [
+        "economy"
+      ],
+      "economists": [],
+      "economist_match": null,
+      "searches": [
+        "economy"
+      ]
+    },
     {
       "title": "La República Bipolar",
       "publisher": "El Caribe",

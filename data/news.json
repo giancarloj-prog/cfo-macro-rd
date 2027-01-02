@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "timezone": "America/Santo_Domingo",
-  "checked_at": "2027-01-02T06:45:45+00:00",
+  "checked_at": "2027-01-02T16:58:45+00:00",
   "regions": {
     "rd": "República Dominicana",
     "centroamerica": "Centroamérica",
@@ -24,24 +24,138 @@
     "mexico": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 4
     },
     "usa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 5
     },
     "europa": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 2
     },
     "global": {
       "ok": true,
       "error": null,
-      "count": 0
+      "count": 3
     }
   },
-  "items": [],
+  "items": [
+    {
+      "title": "Aseguran medicamentos caducos y sin registro en Clínica de Guaymas",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnZXTXBlcFgzcFVvUEpoWThfdmQ1V25feWotZ0FLUnBqdFFaLUdWaGctOEVtcVZ6SDgtdzNLeXNZWHBsM3VzSHl2azhDRU9xQVJHM2NOZ2ZmNVh1d3NqcGd5ZzFySDVyN2FLcWJhNFdmaTYtU3ZVal9ESkVLNEM2Znl1TTFRZnpLNlFpQ2VQcWFGTmh0TVRuUEpCdHpVVTViXzRNZXkzdDVXektlek03MEVyRkZXd9IBtgFBVV95cUxPQkhVYXQ3dzlGWmJXSEN0UjlUd3lrUHQ5SElhZVNCN2hGOUM4YjRJN1FEdHJ1XzAzZm1EUlAxaTYxSC1LRHNMS2NkUE9PcjZTTmtnbEcydmJUR1p2di12QXBLWkQ1SlNFOVBTRE1Xb0JQUEtTWHEtYU1JRmptNU9DSVZ6UmhDd2ZXM241VDNLSW96QU1wMFdhNTI5VVFEal9USmZfNVhLc0hLdXpXZ1otSGR2MGQtQQ?oc=5",
+      "published_at": "2027-01-02T13:56:13+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Opinion | Dry January Is a Gateway Drug",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zbzdSNFo2LU5kN0JjSzhrZ29uNHRUR09GMXdDdV9ZbHVLZTdZanNOQk9QTHZHY0pqVVFSMHQ4c0l0ZTJLQkJCQ0o5REE3dkR2UE5XYTZMeU1DRmZBNE1feEtEV2JjZ0NBUGQteTNEMWdyZw?oc=5",
+      "published_at": "2027-01-02T12:00:15+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "Servicio Universal de Salud inicia en enero con urgencias y vacunas",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFp0U0FxYnU2QWZuOENBdkVrNG1wMnd3U3pVaG9oN1VwdmZsOGVLbkZMd29BY0Frb3REdUttbk9RMmR2NzJqUWdmRi10QjhJYlNZZTZzMlpLNUJwSXQxRVdXRk9yNDVkNUVhUnBjMUZOcXdGSFM4N1V4XzZ6b0FTR2RWQ29Odjl1LTJDTXhxdDg2X282OXZoSlFESFhMWUQ5dVBPeUFiRjBQcUHSAasBQVVfeXFMT2NqQjduVHdYVDkzSldpLWpJNHBGY3lsQjBYd20tQVExcllyRVdRenVlYktSVllvZm1TSlk0ZDA4bzU4NFdZNkR2UWFnbm1SWVJ0OXRzd1FXWUIycUVnemp1UUFIekZZeWhqWjYtaVNHMXQwVVJfbjhUTGNXQjAwRmJvdUZfYU1zVHJma0ZwZU9wYUlRSDhmOWFRcWpydktxWEhVbG5UbkZvb3lJ?oc=5",
+      "published_at": "2027-01-02T10:18:55+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "Xiamen Amoytop Biotech Co Ltd (688278.SS) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TMVgycGxCOUVVNm1RWHA1Q3VrUGE0anpqcm1WZVBXUkNYR1RlakliTjZJUEdKeTBmd2JpTkVBckdNUlVrVEJBYWNKYlBSenFNRmxOTXVBbUFPVTdncy1VWFdpOTFkTnFoaWMwWkxXaw?oc=5",
+      "published_at": "2027-01-02T07:53:57+00:00",
+      "regions": [
+        "usa"
+      ]
+    },
+    {
+      "title": "InSilico Medicine Cayman TopCo (O15.F) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmQUphZE43NGVmUDc2ZDItOTd1X1R5WG5ySVkteFV0NHh6QzhHVjNtby1jUk1wZUJWU2dVQ3hlRkhZWHRPcF9yRlM4SVREb2h1UDBheXFBR3p3WW5vLUFxRG1yMEhBdFdlT1E?oc=5",
+      "published_at": "2027-01-02T07:49:05+00:00",
+      "regions": [
+        "global"
+      ]
+    },
+    {
+      "title": "CEN Biotech Inc (CENBF.PK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dE5LeDRuTTRaRlF5MVRjQTc2NTdoYS1tSmhCZEhxamJzTktzY01YMmVoWTk2MUxYemx4aml2V09rZDhvcGFvY0xpWk5tc09lWW9lYzhPd3NoR3c3cVlEcHQyXzctOWwtdWdoYTRn?oc=5",
+      "published_at": "2027-01-02T07:28:45+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "31 killed in Colombian military strike on drug-trafficking group",
+      "publisher": "Euronews.com",
+      "publisher_url": "https://www.euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeWhGbXBTdlpZaUs3WnJpVDhHWVpjZG5zOFlsUnhCNjhaNGJ0X1ZNekNkVl8yYVl2UjBYZTc2YjV4cUtnTk1UdDNWX0pzYU5VWDQ1TXI1TUJzZDI3d0lXUllYbmZUajdQNWlGWGUwcVRRZ1JPNWZ2YnVJdjF0ZVVLSlJVQjJ0LWx2V0RBNE54WGVITGRhOTFrS0NYUjZLQ2FHQmc?oc=5",
+      "published_at": "2027-01-02T07:02:46+00:00",
+      "regions": [
+        "europa"
+      ]
+    },
+    {
+      "title": "Mantienen en opacidad operación de la Megafarmacia; Hacienda desaparece datos de inversión, permisos y licencia de funcionamiento",
+      "publisher": "El Universal",
+      "publisher_url": "https://www.eluniversal.com.mx",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUEh0NnJENGRvRjNOc3IzVkp6RlNNaF9ObGhKa3dTWTRNOVVQbjgwcnpyNXdwamRKLTVHM3ZGSHFZVThZdVNEUG02OGtlQkNXdnFWZnJoNUxHeW5CYThudGFnT1o3NFJyUEN5X0tKNWxvNDUzZEIzUmN0TUxRbXA0aDMxVm50Q2gyVThoaVJ3aFNvQk5ZZTJlT3Q0UHlWNkMwRDZwRlhDZlBSU3EyZU1QVG4zQk04d2MwWDhSUW9wWHhCSUZaUDNRWjJCT2ZTaUhqNHdjOXY5YTlYSnBEcThTM0Z4TU1pSWZNWFUyaWVrWGVJTXQxRUR4empn0gGOAkFVX3lxTFBMc1JRWmJ5U1FVSGxsbVNxS1lGSEZ6MkExajNTNi1nTW9sOHpjNnRhd2JTcU9PRUxfS3BqX29aRW55SjlwejZ6SGZkdjNlVUJTMWt3cThpSkhON3FIamFBUURvV1dNbEhLVE5rVWdqc3dEV2hBY3dWdmlkNjBFLWFEbzRXUlBDeDRIQWtKOUF3WW15cktUX1F5RE5SZkNzT2ZGX3pZcnQ1aVlpRW5OanI0X1BBQnFleUlsQ2xGRnpNVXVEdzNNUTNoa0pkS2lJOWV2X3JyTml4T3FFSlFqT3lKQjBxUmhFU3lMdTZCR2x4QjlyN1RvMWd4SmxlTi1VZlNlLUZlbWVQVUl5dFpaQQ?oc=5",
+      "published_at": "2027-01-02T06:59:02+00:00",
+      "regions": [
+        "mexico"
+      ]
+    },
+    {
+      "title": "China Regenerative Medicine International Ltd (8158.HK) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DSFdxdHpMTkFoc0xNaTFXdjMwQ1hHVzJUalM5NlV5N3JLY0wtODhGUDhfWDVKQW1odjF3ZTJYM25tWV81eE8yOFV4Wm5uaUsyajZ5Mi0xMWxXd3BoXzhLdVFKTW4yeC0tdUFhOQ?oc=5",
+      "published_at": "2027-01-02T06:56:20+00:00",
+      "regions": [
+        "europa",
+        "usa"
+      ]
+    },
+    {
+      "title": "Kane Biotech Inc (KNE.V) | Stock Price & Latest News",
+      "publisher": "Reuters",
+      "publisher_url": "https://www.reuters.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yQnJwaWRNTGdEcWR3dm41WDQ0YzRyYXMtUUROYmJ6UDVUWVJvOEpkaWpyMFlaZzRkTDltMWFjbWNWa2NPd0wzNFFEWkswR2RIWm5CM1hGSGN5OHljWm9QVXYtcDNmbFR6SXc?oc=5",
+      "published_at": "2027-01-02T06:32:51+00:00",
+      "regions": [
+        "global",
+        "usa"
+      ]
+    },
+    {
+      "title": "Certificado electrónico de vacunación llegará a IMSS e ISSSTE",
+      "publisher": "MILENIO",
+      "publisher_url": "https://www.milenio.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjhGTmhHWm45MDJNaEY2MDRJZi1BVXg0T21fcHl0Vk5lNmluUmhZWnlJZ1phT0MxMVBCRjRLVDhUSk1maUY3UDF1OElRY1FKRTJxZnBhaE8zZXBpQUV4QTRMTFljcnRuNkhSa0Yyd3RFMHc2NzNLT3N1aGVKU3RJTFBheXFiZ192UjJEWDdrZ2dFMjN6U0VodnVDVnp4Q0Y3bEx4ZW8xaDlhLXRJMVJ5dHhGS1VQUdIBtgFBVV95cUxNTFRCNC1Wa25MTTR5b19ZQU9MX2pMazRlU0RKeVNwUXgtWHMyYkt5TDVZYVZ2b1Q5WDZtd2pUTVhWN0Q0TVZGWWo0ZWNPdEhFNDg3eFZUTDVmcFY0ekd5Wm5oUGliS3ZhcDdaY3FWWWdxdE5TRUR5dWhUYnVqZFRSOXI2Q2hlamRwX3MtMTlXTkstZVR5WHYwQU0zMjRGcHB6am90UGxGOW9sRF9MYUc5VXhGN054QQ?oc=5",
+      "published_at": "2027-01-02T05:13:18+00:00",
+      "regions": [
+        "mexico"
+      ]
+    }
+  ],
   "discovery": "Google News RSS · medios seleccionados; enlaces al agregador redirigen a la publicación original"
 }
